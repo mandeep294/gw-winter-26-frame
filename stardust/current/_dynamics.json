@@ -1,0 +1,5426 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-10T06:39:27.027Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://frame.io/",
+   "https://frame.io/creative-cloud",
+   "https://frame.io/ai",
+   "https://frame.io/creative-management-platform",
+   "https://frame.io/whats-new",
+   "https://frame.io/pricing"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://frame.io/",
+   "status": 200,
+   "host": "frame.io",
+   "title": "Frame.io | Home",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "English (US)",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 94,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 432,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "region",
+     "heading": "Cookie Settings",
+     "textLen": 7091,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 8,
+   "media": [
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/79773132-e0c2-4980-a144-16dbd146478d",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/740c4dd9-257e-49aa-bd21-c888c9717540",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "https://embed-ssl.wistia.com/deliveries/bf82f5053890bc15413331d00de61ddb.mp4",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "https://embed-ssl.wistia.com/deliveries/b47bafe1dd4f48373b753b83e59d38a1.mp4",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/9ec744fa-3233-46d4-af62-7167d03249e1",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/0f042855-aebd-47a9-9e2e-d36d3df1b6b2",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/3835295f-ac75-4d0d-b9ac-a8a36ae6f9c8",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/151af43c-9365-40e9-8826-f846e5f15ea7",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "https://embed-ssl.wistia.com/deliveries/a1e6ceb63565a3e656b562e56ead4ab58511276d.mp4",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/promotions/V8PM7DHP?signup_as_v4_account=true",
+    "https://accounts.frame.io/promotions/V8TM7DHP2?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 3
+   },
+   "locale": {
+    "lang": "en-US",
+    "hreflang": [
+     "en-us",
+     "ru-ru",
+     "pt-br",
+     "it-it",
+     "ko-kr",
+     "es-es",
+     "de-de",
+     "fr-fr",
+     "ja-jp",
+     "zh-cn",
+     "x-default"
+    ],
+    "switcher": [
+     "https://help.frame.io/en/articles/17719235-upload-links",
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://frame.io/de-de"
+    ]
+   },
+   "cms": {
+    "digitalData": [
+     "_set"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 110,
+   "inlineFetch": false,
+   "mainText": 4855,
+   "domAddedAfterLoad": 61,
+   "hosts": {
+    "frame.io": 85,
+    "cdn.sanity.io": 31,
+    "assets.calendly.com": 2,
+    "cdn.jsdelivr.net": 1,
+    "fast.wistia.com": 6,
+    "embed-cloudfront.wistia.com": 27,
+    "www.adobe.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geo2.adobe.com": 1,
+    "geolocation.onetrust.com": 1,
+    "assets.adobedtm.com": 3,
+    "cdn.segment.com": 8,
+    "www.googleadservices.com": 4,
+    "connect.facebook.net": 2,
+    "www.googletagmanager.com": 3,
+    "ad.doubleclick.net": 1,
+    "www.google.com": 11,
+    "googleads.g.doubleclick.net": 7,
+    "stats.g.doubleclick.net": 1,
+    "analytics.google.com": 2,
+    "api.segment.io": 6,
+    "embed-ssl.wistia.com": 3,
+    "sstats.adobe.com": 4
+   },
+   "thirdPartyHosts": [
+    "cdn.sanity.io",
+    "assets.calendly.com",
+    "cdn.jsdelivr.net",
+    "fast.wistia.com",
+    "embed-cloudfront.wistia.com",
+    "www.adobe.com",
+    "cdn.cookielaw.org",
+    "geo2.adobe.com",
+    "geolocation.onetrust.com",
+    "assets.adobedtm.com",
+    "cdn.segment.com",
+    "www.googleadservices.com",
+    "connect.facebook.net",
+    "www.googletagmanager.com",
+    "ad.doubleclick.net",
+    "www.google.com",
+    "googleads.g.doubleclick.net",
+    "stats.g.doubleclick.net",
+    "analytics.google.com",
+    "api.segment.io",
+    "embed-ssl.wistia.com",
+    "sstats.adobe.com"
+   ],
+   "scripts": [
+    "https://frame.io/_next/static/chunks/main-app-25ba7ed9625fa34b.js",
+    "https://frame.io/_next/static/chunks/703-4e9d85444f208e8f.js",
+    "https://frame.io/_next/static/chunks/c15bf2b0-f804585f0530e4b4.js",
+    "https://frame.io/_next/static/chunks/3763-8a0892058d08d834.js",
+    "https://frame.io/_next/static/chunks/2467-f1f91606335da921.js",
+    "https://frame.io/_next/static/chunks/3256-bdfddc271c42c907.js",
+    "https://frame.io/_next/static/chunks/webpack-077f3f2830daa4ff.js",
+    "https://frame.io/_next/static/chunks/9546-f6936f9bcb62575e.js",
+    "https://frame.io/_next/static/chunks/1255-5d7a1067c57fa3e6.js",
+    "https://frame.io/_next/static/chunks/1288-109413e1479483a2.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/layout-031ef60079024532.js",
+    "https://frame.io/_next/static/chunks/4bd1b696-f2a5235c67c67b30.js",
+    "https://frame.io/_next/static/chunks/1822-934572251a8b6c62.js",
+    "https://frame.io/_next/static/chunks/a621794b-b0203547a61ff8a4.js",
+    "https://frame.io/_next/static/chunks/5047-1d4b18d1002d0dc0.js",
+    "https://frame.io/_next/static/chunks/5622-1bb36cdd3e553319.js",
+    "https://frame.io/_next/static/chunks/2540-40cabcf400f6e00b.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/page-1b85a8efd9340f20.js",
+    "https://frame.io/_next/static/chunks/7212-43eb8661fe4e47f3.js",
+    "https://frame.io/_next/static/chunks/129-b35003013494d798.js",
+    "https://frame.io/_next/static/chunks/da441d7b-464574f8648fa857.js",
+    "https://frame.io/_next/static/chunks/6675-afbbaadb7b58c3be.js",
+    "https://frame.io/_next/static/chunks/b3a9965d-b06a8948106fcf5e.js",
+    "https://frame.io/_next/static/chunks/5045-ea00f67986991eef.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/layout-35ba82d80f3fbfe6.js",
+    "https://frame.io/_next/static/chunks/7063-1be80918be3610dd.js",
+    "https://frame.io/_next/static/chunks/13efdb55-6b769a34e1ff2bb3.js",
+    "https://frame.io/_next/static/chunks/9785-ade05c22ce25e688.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/error-03163b1892a09c1b.js",
+    "https://frame.io/_next/static/chunks/a4634e51-0ee53329d84f012a.js",
+    "https://frame.io/_next/static/chunks/1798-caf468b2f5622a40.js",
+    "https://frame.io/_next/static/chunks/136-2430ab983ecef0eb.js",
+    "https://frame.io/_next/static/chunks/9f8d80ee-5336871f475bfa4a.js",
+    "https://frame.io/_next/static/chunks/6935-f478adcdfb8db55e.js",
+    "https://frame.io/_next/static/chunks/58e02751-1a32e2ead8c981aa.js",
+    "https://frame.io/_next/static/chunks/6855-dae4099073988de1.js",
+    "https://frame.io/_next/static/chunks/3950-42f1dea23f18c180.js",
+    "https://frame.io/_next/static/chunks/3876.d637fcfb12d0bbab.js",
+    "https://cdn.jsdelivr.net/npm/hls.js@1.1.4/dist/hls.min.js",
+    "https://assets.calendly.com/assets/external/widget.js",
+    "https://www.adobe.com/etc.clientlibs/globalnav/clientlibs/base/privacy-standalone.js",
+    "https://www.adobe.com/marketingtech/main.standard.min.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://geo2.adobe.com/json/?callback=privacy_179688476977376694",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js",
+    "https://cdn.cookielaw.org/scripttemplates/202501.1.0/otBannerSdk.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC1e755617e1dd4bee9aba06fc0f1f843b-file.min.js",
+    "https://frame.io/_next/static/chunks/tsub-middleware.3b5ded50e1762d9c.js",
+    "https://frame.io/_next/static/chunks/ajs-destination.16755e1b00ae6dc1.js",
+    "https://frame.io/_next/static/chunks/schemaFilter.be587d3b22db1b8c.js",
+    "https://cdn.segment.com/next-integrations/actions/google-analytics-4-web/1499a729b622c27a38e2.js",
+    "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+    "https://cdn.segment.com/next-integrations/integrations/adwords/2.5.3/adwords.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-tag-manager/2.5.3/google-tag-manager.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-adwords-new/1.3.0/google-adwords-new.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+    "https://www.googleadservices.com/pagead/conversion_async.js",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-MET1M1WPD1"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/review-and-approval",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/review-and-approval"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/file-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/file-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/contact",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/contact"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/present",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/present"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/workflow-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/workflow-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/integrations",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/integrations"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/c2c",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/c2c"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/mounted-storage",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/mounted-storage"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/drive",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/drive"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/media-and-entertainment",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/media-and-entertainment"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/video-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/video-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/agencies",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/agencies"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/brands",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/brands"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/photo-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/photo-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/campaign-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/campaign-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/customers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/customers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pricing",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pricing"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/resources",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/resources"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn.sanity.io/images/s6lu43cv/production-v4/10184f51ff7bd4b76fd4f8780d795831fa6d1ab9-2880x246",
+    "GET fast.wistia.com/embed/medias/z9tcxow477.m3u8",
+    "GET fast.wistia.com/embed/medias/tnxdyr634u.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/467dfc74f751c3ca5f20acea2f545d94c89252fa.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc",
+    "GET geo2.adobe.com/json/",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/019caf6e-4366-72a5-961b-00e18d1333",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+    "GET cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+    "GET embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8/seg-2-v1-a1.ts",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "POST www.google.com/ccm/collect",
+    "POST www.google.com/rmkt/collect/929747318/",
+    "POST www.google.com/measurement/conversion",
+    "POST analytics.google.com/g/collect",
+    "POST api.segment.io/v1/p",
+    "POST api.segment.io/v1/t",
+    "GET embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8/seg-3-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8/seg-4-v1-a1.ts",
+    "GET fast.wistia.com/embed/medias/1xe4bg7asg.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8",
+    "GET fast.wistia.com/embed/medias/dpbsrg07cg.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8/seg-1-v1-a1.ts",
+    "GET fast.wistia.com/embed/medias/rxqwzxleuj.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/2a997c221f266a388205bed95522feec7a3dcb3c.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/54d9bd45403317046683a620f4fa72cdb39da128.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8/seg-2-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/8dd68f4f0024f779a75df8e72c503958ac20d42e.m3u8"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/rmkt/collect/929747318/?random=1796884771484&cv=11&fst=1796884771484&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v892853501za208zd892853501xecxf1&gcd=13l3l3l3l1l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=1&auid=429082733.1796884771&dt=Frame.io%20%7C%20Home&tid=AW-929747318&en=page_view&dl=https%3A%2F%2Fframe.io%2F&scrsrc=www.googletagmanager.com&rnd=",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=429082733.1796884771&gtm=45be6c81v892853501za208zd892853501xecxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884771701&cv=11&tid=G-MET1M1WPD1&fst=1796884771701&fmt=8&en=page_view&gtm=45je6c81h1v894652466za208zd894652466xecxf1&gcd=13l3l3l3l2l1&dma=0&tag",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81h1v894652466za208zd894652466xf1&_p=1796884770833&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EgAAAGAC&_prs=ok&cid=2041463499.1796884",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884771747&cv=11&tid=G-MET1M1WPD1&fst=1796884771747&fmt=8&en=view_app_frame_io&gtm=45je6c81h1v894652466za200zd894652466xecxf1&gcd=13l3l3l3l2l1&d",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81h1v894652466za200zd894652466xf1&_p=1796884770833&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&cid=2041463499.1796884772&frm",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/p",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:31.666Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"32120532-f86a-442a-82cf-4d7526d5e770\",\"type\":\"page\",\"properties\":{\"path\":\"/\",\"referrer\":\"\",\"search\":\"\",\"title\":\"Frame.io | Home\",\"url\":\"https://frame.io\",\"client\":\"marketing site\",\"page\":\"/\",\"query_param\":\"\",\"variantName\":\"Desktop Users: Home Desktop Demo\",\"variantType\":\"desktop-u"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:31.814Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"Promoter.io\":false},\"anonymousId\":\"32120532-f86a-442a-82cf-4d7526d5e770\",\"event\":\"page-viewed-home\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/\",\"query_param\":\"\",\"variantName\":\"Desktop Users: Home Desktop Demo\",\"variantType\":\"desktop-users\",\"variantId\":\"96eef245-e733-459b-bd"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:31.821Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"AutopilotHQ\":false,\"Promoter.io\":false},\"anonymousId\":\"32120532-f86a-442a-82cf-4d7526d5e770\",\"event\":\"page-viewed\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/\",\"query_param\":\"\",\"variantName\":\"Desktop Users: Home Desktop Demo\",\"variantType\":\"desktop-users\",\"variantId\":\"96eef2"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:37.758Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"32120532-f86a-442a-82cf-4d7526d5e770\",\"event\":\"scrolled-down-25\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/\",\"query_param\":\"\",\"variantName\":\"Desktop Users: Home Desktop Demo\",\"variantType\":\"desktop-users\",\"variantId\":\"96eef245-e733-459b-bdd1-60542c1e8ae3\",\"lo"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:39.147Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"32120532-f86a-442a-82cf-4d7526d5e770\",\"event\":\"scrolled-down-50\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/\",\"query_param\":\"\",\"variantName\":\"Desktop Users: Home Desktop Demo\",\"variantType\":\"desktop-users\",\"variantId\":\"96eef245-e733-459b-bdd1-60542c1e8ae3\",\"lo"
+    }
+   ],
+   "textAtLoad": 4855,
+   "mainEmptyAtLoad": false
+  },
+  "/creative-cloud": {
+   "url": "https://frame.io/creative-cloud",
+   "status": 200,
+   "host": "frame.io",
+   "title": "Frame.io | Adobe Creative Cloud",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "English (US)",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 94,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 432,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "section",
+     "heading": "",
+     "textLen": 14,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 14,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 14,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "region",
+     "heading": "Cookie Settings",
+     "textLen": 7091,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 12,
+   "media": [
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/a10a9852-ca03-48e7-bfff-563d06e06eee",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://servedby.flashtalking.com/container/13539;99030;10307;iframe/?ftXRef=&ftXValue=&ftXType=&ftXName=&ftXNumItems=&ftXCurrency=&U1=&U2=&U3=62618642223104178752070239685450816613&U4=frame.io:creati",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://9212252.fls.doubleclick.net/activityi;src=9212252;type=invmedia;cat=gtag_004;rcb=0;ord=4695993009798;npa=0;auiddc=2070921298.1796884786;u14=https%3A%2F%2Fframe.io%2Fcreative-cloud;u19=frame.io",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://servedby.flashtalking.com/container/13539;99030;10307;iframe/?ftXRef=&ftXValue=&ftXType=&ftXName=&ftXNumItems=&ftXCurrency=&U1=&U2=&U3=62618642223104178752070239685450816613&U4=frame.io:creative-cloud&U5=&U6=&U7=&U8=&U9=&U10=&U11=&U12=&U13=&U14=&U15=&U16=&U17=&U18=&U19=&U20=&ft_referrer=https%3A%2F%2Fframe.io%2Fcreative-cloud&ns=&cb=920442.7815046828",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://9212252.fls.doubleclick.net/activityi;src=9212252;type=invmedia;cat=gtag_004;rcb=0;ord=4695993009798;npa=0;auiddc=2070921298.1796884786;u14=https%3A%2F%2Fframe.io%2Fcreative-cloud;u19=frame.io%2Fcreative-cloud;u23=frame.io%3Acreative-cloud;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c81v9180772808za200zd9180772808xecxf1;gcs=G110;gcd=13t3p3Z3t5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938468~120213116~120385423~123322201~124706729~124706737~124896444;epver=2;dc_random=1796884790_6NCleZ-m9b3fd4PlYc0hjgPY8GDjV-W02w;_dc_test=1;~oref=https%3A%2F%2Fframe.io%2Fcreative-cloud?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://support.frame.io/en/articles/16863-account-settings",
+    "https://accounts.frame.io/welcome"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en-US",
+    "hreflang": [
+     "ko-kr",
+     "pt-br",
+     "it-it",
+     "de-de",
+     "fr-fr",
+     "zh-cn",
+     "es-es",
+     "en-us",
+     "ja-jp",
+     "ru-ru",
+     "x-default"
+    ],
+    "switcher": [
+     "https://help.frame.io/en/articles/17719235-upload-links",
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://support.frame.io/en/articles/16863-account-settings",
+     "https://help.frame.io/en/"
+    ]
+   },
+   "cms": {
+    "digitalData": [
+     "_set"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 105,
+   "inlineFetch": false,
+   "mainText": 6042,
+   "domAddedAfterLoad": 139,
+   "hosts": {
+    "frame.io": 102,
+    "cdn.sanity.io": 14,
+    "assets.calendly.com": 2,
+    "www.adobe.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "geo2.adobe.com": 1,
+    "assets.adobedtm.com": 37,
+    "cdn.segment.com": 8,
+    "connect.facebook.net": 2,
+    "www.googleadservices.com": 12,
+    "www.googletagmanager.com": 10,
+    "stats.g.doubleclick.net": 1,
+    "analytics.google.com": 2,
+    "www.google.com": 51,
+    "ad.doubleclick.net": 2,
+    "googleads.g.doubleclick.net": 28,
+    "api.segment.io": 8,
+    "api.demandbase.com": 1,
+    "sstats.adobe.com": 7,
+    "s.pinimg.com": 2,
+    "pt.ispot.tv": 1,
+    "www.facebook.com": 1,
+    "www.everestjs.net": 1,
+    "bat.bing.com": 8,
+    "analytics.tiktok.com": 5,
+    "servedby.flashtalking.com": 5,
+    "lasteventf-tm.everesttech.net": 1,
+    "sc-static.net": 2,
+    "match.adsrvr.org": 1,
+    "ct.pinterest.com": 6,
+    "snap.licdn.com": 1,
+    "tr.snapchat.com": 6,
+    "d9.flashtalking.com": 2,
+    "px.ads.linkedin.com": 4,
+    "pixel.everesttech.net": 1,
+    "dpm.demdex.net": 2,
+    "analytics-ipv6.tiktokw.us": 1,
+    "pixel.tapad.com": 2,
+    "www.linkedin.com": 1,
+    "tr6.snapchat.com": 1,
+    "px4.ads.linkedin.com": 1,
+    "9212252.fls.doubleclick.net": 2,
+    "adservice.google.com": 1,
+    "cdn.jsdelivr.net": 1,
+    "fast.wistia.com": 1,
+    "embed-cloudfront.wistia.com": 3,
+    "dcs.adobedc.net": 1
+   },
+   "thirdPartyHosts": [
+    "cdn.sanity.io",
+    "assets.calendly.com",
+    "www.adobe.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "geo2.adobe.com",
+    "assets.adobedtm.com",
+    "cdn.segment.com",
+    "connect.facebook.net",
+    "www.googleadservices.com",
+    "www.googletagmanager.com",
+    "stats.g.doubleclick.net",
+    "analytics.google.com",
+    "www.google.com",
+    "ad.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "api.segment.io",
+    "api.demandbase.com",
+    "sstats.adobe.com",
+    "s.pinimg.com",
+    "pt.ispot.tv",
+    "www.facebook.com",
+    "www.everestjs.net",
+    "bat.bing.com",
+    "analytics.tiktok.com",
+    "servedby.flashtalking.com",
+    "lasteventf-tm.everesttech.net",
+    "sc-static.net",
+    "match.adsrvr.org",
+    "ct.pinterest.com",
+    "snap.licdn.com",
+    "tr.snapchat.com",
+    "d9.flashtalking.com",
+    "px.ads.linkedin.com",
+    "pixel.everesttech.net",
+    "dpm.demdex.net",
+    "analytics-ipv6.tiktokw.us",
+    "pixel.tapad.com",
+    "www.linkedin.com",
+    "tr6.snapchat.com",
+    "px4.ads.linkedin.com",
+    "9212252.fls.doubleclick.net",
+    "adservice.google.com",
+    "cdn.jsdelivr.net",
+    "fast.wistia.com",
+    "embed-cloudfront.wistia.com",
+    "dcs.adobedc.net"
+   ],
+   "scripts": [
+    "https://frame.io/_next/static/chunks/main-app-25ba7ed9625fa34b.js",
+    "https://frame.io/_next/static/chunks/3763-8a0892058d08d834.js",
+    "https://frame.io/_next/static/chunks/9546-f6936f9bcb62575e.js",
+    "https://frame.io/_next/static/chunks/2467-f1f91606335da921.js",
+    "https://frame.io/_next/static/chunks/9f8d80ee-5336871f475bfa4a.js",
+    "https://frame.io/_next/static/chunks/c15bf2b0-f804585f0530e4b4.js",
+    "https://frame.io/_next/static/chunks/3256-bdfddc271c42c907.js",
+    "https://frame.io/_next/static/chunks/1288-109413e1479483a2.js",
+    "https://frame.io/_next/static/chunks/703-4e9d85444f208e8f.js",
+    "https://frame.io/_next/static/chunks/webpack-077f3f2830daa4ff.js",
+    "https://frame.io/_next/static/chunks/2540-40cabcf400f6e00b.js",
+    "https://frame.io/_next/static/chunks/b3a9965d-b06a8948106fcf5e.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/layout-35ba82d80f3fbfe6.js",
+    "https://frame.io/_next/static/chunks/58e02751-1a32e2ead8c981aa.js",
+    "https://frame.io/_next/static/chunks/4bd1b696-f2a5235c67c67b30.js",
+    "https://frame.io/_next/static/chunks/a621794b-b0203547a61ff8a4.js",
+    "https://frame.io/_next/static/chunks/1255-5d7a1067c57fa3e6.js",
+    "https://frame.io/_next/static/chunks/1798-caf468b2f5622a40.js",
+    "https://frame.io/_next/static/chunks/da441d7b-464574f8648fa857.js",
+    "https://frame.io/_next/static/chunks/6935-f478adcdfb8db55e.js",
+    "https://frame.io/_next/static/chunks/13efdb55-6b769a34e1ff2bb3.js",
+    "https://frame.io/_next/static/chunks/136-2430ab983ecef0eb.js",
+    "https://frame.io/_next/static/chunks/1822-934572251a8b6c62.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/page-1b85a8efd9340f20.js",
+    "https://frame.io/_next/static/chunks/129-b35003013494d798.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/error-03163b1892a09c1b.js",
+    "https://frame.io/_next/static/chunks/5622-1bb36cdd3e553319.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/layout-031ef60079024532.js",
+    "https://frame.io/_next/static/chunks/7212-43eb8661fe4e47f3.js",
+    "https://frame.io/_next/static/chunks/9785-ade05c22ce25e688.js",
+    "https://frame.io/_next/static/chunks/a4634e51-0ee53329d84f012a.js",
+    "https://frame.io/_next/static/chunks/6675-afbbaadb7b58c3be.js",
+    "https://frame.io/_next/static/chunks/5045-ea00f67986991eef.js",
+    "https://frame.io/_next/static/chunks/5047-1d4b18d1002d0dc0.js",
+    "https://frame.io/_next/static/chunks/7063-1be80918be3610dd.js",
+    "https://frame.io/_next/static/chunks/3950-42f1dea23f18c180.js",
+    "https://frame.io/_next/static/chunks/6855-dae4099073988de1.js",
+    "https://frame.io/_next/static/chunks/4852.9fba6cfbabf0742b.js",
+    "https://assets.calendly.com/assets/external/widget.js",
+    "https://www.adobe.com/etc.clientlibs/globalnav/clientlibs/base/privacy-standalone.js",
+    "https://www.adobe.com/marketingtech/main.standard.min.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://cdn.cookielaw.org/scripttemplates/202501.1.0/otBannerSdk.js",
+    "https://geo2.adobe.com/json/?callback=privacy_179688478492092725",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC1e755617e1dd4bee9aba06fc0f1f843b-file.min.js",
+    "https://frame.io/_next/static/chunks/tsub-middleware.3b5ded50e1762d9c.js",
+    "https://frame.io/_next/static/chunks/ajs-destination.16755e1b00ae6dc1.js",
+    "https://frame.io/_next/static/chunks/schemaFilter.be587d3b22db1b8c.js",
+    "https://cdn.segment.com/next-integrations/actions/google-analytics-4-web/1499a729b622c27a38e2.js",
+    "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+    "https://cdn.segment.com/next-integrations/integrations/adwords/2.5.3/adwords.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-tag-manager/2.5.3/google-tag-manager.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-adwords-new/1.3.0/google-adwords-new.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googleadservices.com/pagead/conversion_async.js",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-T2RZSWS&l=dataLayer",
+    "https://www.googletagmanager.com/gtag/js?id=G-MET1M1WPD1"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/contact",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/contact"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/file-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/file-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/present",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/present"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/review-and-approval",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/review-and-approval"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/c2c",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/c2c"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/workflow-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/workflow-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/integrations",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/integrations"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/mounted-storage",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/mounted-storage"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/drive",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/drive"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/agencies",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/agencies"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/media-and-entertainment",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/media-and-entertainment"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/video-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/video-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/photo-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/photo-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/customers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/customers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/brands",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/brands"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/campaign-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/campaign-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/resources",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/resources"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pricing",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pricing"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/case-studies/the-green-knight",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/case-studies/the-green-knight"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/careers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/careers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/ios-ipad",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/ios-ipad"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/transfer",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/transfer"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/security",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/security"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/live",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/live"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/terms",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/terms"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/privacy",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/privacy"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/de-de/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/de-de/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/es-es/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/es-es/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/fr-fr/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/fr-fr/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ja-jp/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ja-jp/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/it-it/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/it-it/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ko-kr/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ko-kr/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ru-ru/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ru-ru/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pt-br/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pt-br/creative-cloud"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/zh-cn/creative-cloud",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/zh-cn/creative-cloud"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET geo2.adobe.com/json/",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/019caf6e-4366-72a5-961b-00e18d1333",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+    "GET cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/measurement/conversion",
+    "POST www.google.com/ccm/collect",
+    "POST www.google.com/rmkt/collect/929747318/",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "POST api.segment.io/v1/t",
+    "POST api.segment.io/v1/p",
+    "POST sstats.adobe.com/ee/v1/privacy/set-consent",
+    "GET lasteventf-tm.everesttech.net/",
+    "GET match.adsrvr.org/track/rid",
+    "GET ct.pinterest.com/v3/",
+    "GET ct.pinterest.com/user/",
+    "POST d9.flashtalking.com/lgc",
+    "POST www.google.com/rmkt/collect/987390658/",
+    "POST www.google.com/rmkt/collect/16667977106/",
+    "POST www.google.com/rmkt/collect/966386463/",
+    "POST bat.bing.com/p/conversions/c/e",
+    "POST www.google.com/rmkt/collect/983956512/",
+    "POST www.google.com/rmkt/collect/1004494713/",
+    "POST www.google.com/rmkt/collect/947579114/",
+    "POST www.google.com/rmkt/collect/11211611838/",
+    "POST www.google.com/rmkt/collect/16866250220/",
+    "POST www.google.com/rmkt/collect/11428554527/",
+    "POST www.google.com/rmkt/collect/16859130044/",
+    "POST www.google.com/rmkt/collect/17774168476/",
+    "POST ad.doubleclick.net/activity;src=9212252;type=invmedia;cat=gtag_004;rcb=0;ord=4695993009798;npa=0;a",
+    "POST www.google.com/rmkt/collect/17795980413/",
+    "GET www.google.com/gmp/conversion/_dc_unique_id=13840633610186714295;_dc_ptd=ChEIgJXk2AYQjuWcipm52",
+    "POST www.google.com/rmkt/collect/951622910/",
+    "POST px.ads.linkedin.com/wa/",
+    "GET fast.wistia.com/embed/medias/6309vhtc3z.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884786017&cv=11&tid=G-MET1M1WPD1&fst=1796884786017&fmt=8&en=page_view&gtm=45je6c81v894652466za208zd894652466xecxf1&gcd=13l3l3l3l2l1&dma=0&tag_e",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za208zd894652466xf1&_p=1796884785675&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EgAAAGAC&_prs=ok&cid=778257514.1796884786",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884786056&cv=11&tid=G-MET1M1WPD1&fst=1796884786056&fmt=8&en=view_app_frame_io&gtm=45je6c81v894652466za200zd894652466xecxf1&gcd=13l3l3l3l2l1&dma",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za200zd894652466xf1&_p=1796884785675&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&cid=778257514.1796884786&frm=0&",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/p",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:46.005Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"e1cf8ecf-0696-42f3-ae57-93401d18cb28\",\"type\":\"page\",\"properties\":{\"path\":\"/creative-cloud\",\"referrer\":\"\",\"search\":\"\",\"title\":\"Frame.io | Adobe Creative Cloud\",\"url\":\"https://frame.io/creative-cloud\",\"client\":\"marketing site\",\"page\":\"/creative-cloud\",\"query_param\":\"\",\"loggedIn\":\"fa"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:46.071Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"e1cf8ecf-0696-42f3-ae57-93401d18cb28\",\"event\":\"page-viewed-creative-cloud\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/creative-cloud\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":fals"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:46.078Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"AutopilotHQ\":false,\"Promoter.io\":false},\"anonymousId\":\"e1cf8ecf-0696-42f3-ae57-93401d18cb28\",\"event\":\"page-viewed\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/creative-cloud\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/929747318/?random=1796884786169&cv=11&fst=1796884786169&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v892853501za208zd892853501xecxf1&gcd=13l3l3l3l1l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=1&auid=2070921298.1796884786&dt=Frame.io%20%7C%20Adobe%20Creative%20Cloud&tid=AW-929747318&en=page_view&dl=https%3A%2F%2Fframe.io%2Fcreative-cloud&",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=2070921298.1796884786&gtm=45be6c81v892853501za208zd892853501xecxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://sstats.adobe.com/ee/v1/privacy/set-consent?configId=913eac4d-900b-45e8-9ee7-306216765cd2&requestId=fd936600-ab31-4178-8cba-55b279248168",
+     "body": "{\"consent\":[{\"standard\":\"Adobe\",\"version\":\"2.0\",\"value\":{\"collect\":{\"val\":\"y\"},\"metadata\":{\"time\":\"2026-12-10T06:39:48.076Z\"}}}],\"meta\":{\"target\":{\"migration\":true},\"state\":{\"domain\":\"frame.io\",\"cookiesEnabled\":true}},\"query\":{\"identity\":{\"fetch\":[\"ECID\"]}}}"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:49.078Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"All\":false,\"Segment.io\":true},\"anonymousId\":\"e1cf8ecf-0696-42f3-ae57-93401d18cb28\",\"event\":\"marketing-enabled\",\"type\":\"track\",\"properties\":{},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":true,\"C0003\":true,\"C0004\":true}},\"page\":{\"path\":\"/creative-cloud\",\"referrer\":\"\",\"search\""
+    }
+   ],
+   "textAtLoad": 6042,
+   "mainEmptyAtLoad": false
+  },
+  "/ai": {
+   "url": "https://frame.io/ai",
+   "status": 200,
+   "host": "frame.io",
+   "title": "Frame.io | Frame.io Ai",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "English (US)",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 94,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 432,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "region",
+     "heading": "Cookie Settings",
+     "textLen": 7091,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 8,
+   "media": [
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/368300a4-7dec-40eb-aac7-4017714d7bcc",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://bid.g.doubleclick.net/xbbe/pixel?d=KAE",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://bid.g.doubleclick.net/xbbe/pixel?d=KAE",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://bid.g.doubleclick.net/xbbe/pixel?d=KAE",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://bid.g.doubleclick.net/xbbe/pixel?d=KAE",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://bid.g.doubleclick.net/xbbe/pixel?d=KAE",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://bid.g.doubleclick.net/xbbe/pixel?d=KAE",
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en-US",
+    "hreflang": [
+     "en-us",
+     "x-default"
+    ],
+    "switcher": [
+     "https://help.frame.io/en/articles/17719235-upload-links",
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/articles/17584439-frame-io-ai-assistant",
+     "https://help.frame.io/en/"
+    ]
+   },
+   "cms": {
+    "digitalData": [
+     "_set"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 82,
+   "inlineFetch": false,
+   "mainText": 3219,
+   "domAddedAfterLoad": 55,
+   "hosts": {
+    "frame.io": 87,
+    "cdn.sanity.io": 16,
+    "assets.calendly.com": 2,
+    "www.adobe.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geo2.adobe.com": 1,
+    "assets.adobedtm.com": 3,
+    "geolocation.onetrust.com": 1,
+    "cdn.segment.com": 8,
+    "connect.facebook.net": 2,
+    "www.googletagmanager.com": 3,
+    "www.googleadservices.com": 5,
+    "analytics.google.com": 2,
+    "stats.g.doubleclick.net": 1,
+    "www.google.com": 13,
+    "api.segment.io": 7,
+    "ad.doubleclick.net": 1,
+    "googleads.g.doubleclick.net": 9,
+    "bid.g.doubleclick.net": 3,
+    "cdn.jsdelivr.net": 1,
+    "fast.wistia.com": 1,
+    "embed-cloudfront.wistia.com": 3,
+    "sstats.adobe.com": 5
+   },
+   "thirdPartyHosts": [
+    "cdn.sanity.io",
+    "assets.calendly.com",
+    "www.adobe.com",
+    "cdn.cookielaw.org",
+    "geo2.adobe.com",
+    "assets.adobedtm.com",
+    "geolocation.onetrust.com",
+    "cdn.segment.com",
+    "connect.facebook.net",
+    "www.googletagmanager.com",
+    "www.googleadservices.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "www.google.com",
+    "api.segment.io",
+    "ad.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "bid.g.doubleclick.net",
+    "cdn.jsdelivr.net",
+    "fast.wistia.com",
+    "embed-cloudfront.wistia.com",
+    "sstats.adobe.com"
+   ],
+   "scripts": [
+    "https://frame.io/_next/static/chunks/main-app-25ba7ed9625fa34b.js",
+    "https://frame.io/_next/static/chunks/webpack-077f3f2830daa4ff.js",
+    "https://frame.io/_next/static/chunks/1255-5d7a1067c57fa3e6.js",
+    "https://frame.io/_next/static/chunks/4bd1b696-f2a5235c67c67b30.js",
+    "https://frame.io/_next/static/chunks/b3a9965d-b06a8948106fcf5e.js",
+    "https://frame.io/_next/static/chunks/2467-f1f91606335da921.js",
+    "https://frame.io/_next/static/chunks/3256-bdfddc271c42c907.js",
+    "https://frame.io/_next/static/chunks/5622-1bb36cdd3e553319.js",
+    "https://frame.io/_next/static/chunks/3763-8a0892058d08d834.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/page-1b85a8efd9340f20.js",
+    "https://frame.io/_next/static/chunks/1822-934572251a8b6c62.js",
+    "https://frame.io/_next/static/chunks/703-4e9d85444f208e8f.js",
+    "https://frame.io/_next/static/chunks/1288-109413e1479483a2.js",
+    "https://frame.io/_next/static/chunks/2540-40cabcf400f6e00b.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/layout-031ef60079024532.js",
+    "https://frame.io/_next/static/chunks/7212-43eb8661fe4e47f3.js",
+    "https://frame.io/_next/static/chunks/da441d7b-464574f8648fa857.js",
+    "https://frame.io/_next/static/chunks/129-b35003013494d798.js",
+    "https://frame.io/_next/static/chunks/5045-ea00f67986991eef.js",
+    "https://frame.io/_next/static/chunks/6675-afbbaadb7b58c3be.js",
+    "https://frame.io/_next/static/chunks/a4634e51-0ee53329d84f012a.js",
+    "https://frame.io/_next/static/chunks/6935-f478adcdfb8db55e.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/error-03163b1892a09c1b.js",
+    "https://frame.io/_next/static/chunks/9f8d80ee-5336871f475bfa4a.js",
+    "https://frame.io/_next/static/chunks/c15bf2b0-f804585f0530e4b4.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/layout-35ba82d80f3fbfe6.js",
+    "https://frame.io/_next/static/chunks/6855-dae4099073988de1.js",
+    "https://frame.io/_next/static/chunks/1798-caf468b2f5622a40.js",
+    "https://frame.io/_next/static/chunks/136-2430ab983ecef0eb.js",
+    "https://frame.io/_next/static/chunks/7063-1be80918be3610dd.js",
+    "https://frame.io/_next/static/chunks/5047-1d4b18d1002d0dc0.js",
+    "https://frame.io/_next/static/chunks/a621794b-b0203547a61ff8a4.js",
+    "https://frame.io/_next/static/chunks/9785-ade05c22ce25e688.js",
+    "https://frame.io/_next/static/chunks/9546-f6936f9bcb62575e.js",
+    "https://frame.io/_next/static/chunks/58e02751-1a32e2ead8c981aa.js",
+    "https://frame.io/_next/static/chunks/3950-42f1dea23f18c180.js",
+    "https://frame.io/_next/static/chunks/13efdb55-6b769a34e1ff2bb3.js",
+    "https://frame.io/_next/static/chunks/3876.d637fcfb12d0bbab.js",
+    "https://assets.calendly.com/assets/external/widget.js",
+    "https://www.adobe.com/marketingtech/main.standard.min.js",
+    "https://www.adobe.com/etc.clientlibs/globalnav/clientlibs/base/privacy-standalone.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://geo2.adobe.com/json/?callback=privacy_179688479843291234",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC1e755617e1dd4bee9aba06fc0f1f843b-file.min.js",
+    "https://cdn.cookielaw.org/scripttemplates/202501.1.0/otBannerSdk.js",
+    "https://frame.io/_next/static/chunks/tsub-middleware.3b5ded50e1762d9c.js",
+    "https://frame.io/_next/static/chunks/ajs-destination.16755e1b00ae6dc1.js",
+    "https://frame.io/_next/static/chunks/schemaFilter.be587d3b22db1b8c.js",
+    "https://cdn.segment.com/next-integrations/actions/google-analytics-4-web/1499a729b622c27a38e2.js",
+    "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+    "https://cdn.segment.com/next-integrations/integrations/adwords/2.5.3/adwords.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-tag-manager/2.5.3/google-tag-manager.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-adwords-new/1.3.0/google-adwords-new.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-MET1M1WPD1",
+    "https://www.googleadservices.com/pagead/conversion_async.js",
+    "https://www.googletagmanager.com/gtag/js?id=AW-929747318"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/contact",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/contact"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/workflow-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/workflow-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/present",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/present"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/review-and-approval",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/review-and-approval"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/file-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/file-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/c2c",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/c2c"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/integrations",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/integrations"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/mounted-storage",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/mounted-storage"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/drive",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/drive"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/brands",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/brands"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/media-and-entertainment",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/media-and-entertainment"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/agencies",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/agencies"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/video-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/video-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/photo-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/photo-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/campaign-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/campaign-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/customers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/customers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/resources",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/resources"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pricing",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pricing"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/live",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/live"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn.sanity.io/images/s6lu43cv/production-v4/c8287263239727ec447e3e3d2a440491a1fabcb0-2880x246",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc",
+    "GET geo2.adobe.com/json/",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/019caf6e-4366-72a5-961b-00e18d1333",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+    "GET cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/measurement/conversion",
+    "POST www.google.com/rmkt/collect/929747318/",
+    "POST api.segment.io/v1/t",
+    "POST api.segment.io/v1/p",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "GET fast.wistia.com/embed/medias/6309vhtc3z.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-2-v1-a1.ts",
+    "POST sstats.adobe.com/ee/v1/interact"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884799855&cv=11&tid=G-MET1M1WPD1&fst=1796884799855&fmt=8&en=page_view&gtm=45je6c81h1v894652466za208zd894652466xecxf1&gcd=13l3l3l3l2l1&dma=0&tag",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81h1v894652466za208zd894652466xf1&_p=1796884799326&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EgAAAGAC&_prs=ok&cid=560934163.17968848",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884799969&cv=11&tid=G-MET1M1WPD1&fst=1796884799969&fmt=8&en=view_app_frame_io&gtm=45je6c81h1v894652466za200zd894652466xecxf1&gcd=13l3l3l3l2l1&d",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81h1v894652466za200zd894652466xf1&_p=1796884799326&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&cid=560934163.1796884800&frm=",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/p",
+     "body": "{\"timestamp\":\"2026-12-10T06:39:59.837Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"f269cbda-15e2-4bd5-a16c-11913e7039b7\",\"type\":\"page\",\"properties\":{\"path\":\"/ai\",\"referrer\":\"\",\"search\":\"\",\"title\":\"Frame.io | Frame.io Ai\",\"url\":\"https://frame.io/ai\",\"client\":\"marketing site\",\"page\":\"/ai\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:00.035Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"All\":false,\"Segment.io\":true},\"anonymousId\":\"f269cbda-15e2-4bd5-a16c-11913e7039b7\",\"event\":\"page-viewed-ai\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/ai\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:00.040Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"AutopilotHQ\":false,\"Promoter.io\":false},\"anonymousId\":\"f269cbda-15e2-4bd5-a16c-11913e7039b7\",\"event\":\"page-viewed\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/ai\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/929747318/?random=1796884800177&cv=11&fst=1796884800177&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v892853501za208zd892853501xecxf1&gcd=13l3l3l3l1l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&auid=469686557.1796884800&dt=Frame.io%20%7C%20Frame.io%20Ai&tid=AW-929747318&en=page_view&dl=https%3A%2F%2Fframe.io%2Fai&scrsrc=www.googletagmanag",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=469686557.1796884800&gtm=45be6c81v892853501za208zd892853501xecxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:06.463Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"f269cbda-15e2-4bd5-a16c-11913e7039b7\",\"event\":\"scrolled-down-25\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/ai\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":true,\"C0003\":true,\"C0004\":"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:07.402Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"f269cbda-15e2-4bd5-a16c-11913e7039b7\",\"event\":\"scrolled-down-50\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/ai\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":true,\"C0003\":true,\"C0004\":"
+    }
+   ],
+   "textAtLoad": 3219,
+   "mainEmptyAtLoad": false
+  },
+  "/creative-management-platform": {
+   "url": "https://frame.io/creative-management-platform",
+   "status": 200,
+   "host": "frame.io",
+   "title": "Frame.io | What is Frame.io?",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "FloatingVideoPreview_overlay__lXGKt",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": null,
+     "marker": "FloatingVideoPreview_overlay__lXGKt",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "English (US)",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 94,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 432,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 468,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "region",
+     "heading": "Cookie Settings",
+     "textLen": 7091,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 10,
+   "media": [
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/409a1243-8f8f-4466-9fc2-79f53c05cc35",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/1205c13d-daa8-42b4-b434-4fd3902e25c6",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en-US",
+    "hreflang": [
+     "de-de",
+     "es-es",
+     "pt-br",
+     "ru-ru",
+     "fr-fr",
+     "it-it",
+     "en-us",
+     "ko-kr",
+     "zh-cn",
+     "x-default"
+    ],
+    "switcher": [
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://frame.io/de-de/creative-management-platform",
+     "https://frame.io/es-es/creative-management-platform"
+    ]
+   },
+   "cms": {
+    "digitalData": [
+     "_set"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [
+    {
+     "cls": "FloatingVideoPreview_modalPlaceholder__VsjHQ",
+     "attrs": [],
+     "text": "@media screen and (max-aspect-ratio: 1.7777777777777777) { ."
+    }
+   ],
+   "listingCandidates": [],
+   "inlineScripts": 75,
+   "inlineFetch": false,
+   "mainText": 2696,
+   "domAddedAfterLoad": 53,
+   "hosts": {
+    "frame.io": 100,
+    "cdn.sanity.io": 25,
+    "assets.calendly.com": 2,
+    "cdn.jsdelivr.net": 1,
+    "fast.wistia.com": 2,
+    "embed-cloudfront.wistia.com": 6,
+    "www.adobe.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "geo2.adobe.com": 1,
+    "assets.adobedtm.com": 3,
+    "cdn.segment.com": 8,
+    "connect.facebook.net": 2,
+    "www.googleadservices.com": 5,
+    "www.googletagmanager.com": 3,
+    "analytics.google.com": 2,
+    "stats.g.doubleclick.net": 1,
+    "www.google.com": 13,
+    "api.segment.io": 7,
+    "ad.doubleclick.net": 1,
+    "googleads.g.doubleclick.net": 9,
+    "embed-ssl.wistia.com": 1,
+    "sstats.adobe.com": 5
+   },
+   "thirdPartyHosts": [
+    "cdn.sanity.io",
+    "assets.calendly.com",
+    "cdn.jsdelivr.net",
+    "fast.wistia.com",
+    "embed-cloudfront.wistia.com",
+    "www.adobe.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "geo2.adobe.com",
+    "assets.adobedtm.com",
+    "cdn.segment.com",
+    "connect.facebook.net",
+    "www.googleadservices.com",
+    "www.googletagmanager.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "www.google.com",
+    "api.segment.io",
+    "ad.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "embed-ssl.wistia.com",
+    "sstats.adobe.com"
+   ],
+   "scripts": [
+    "https://frame.io/_next/static/chunks/webpack-077f3f2830daa4ff.js",
+    "https://frame.io/_next/static/chunks/main-app-25ba7ed9625fa34b.js",
+    "https://frame.io/_next/static/chunks/703-4e9d85444f208e8f.js",
+    "https://frame.io/_next/static/chunks/3763-8a0892058d08d834.js",
+    "https://frame.io/_next/static/chunks/9546-f6936f9bcb62575e.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/layout-031ef60079024532.js",
+    "https://frame.io/_next/static/chunks/2467-f1f91606335da921.js",
+    "https://frame.io/_next/static/chunks/c15bf2b0-f804585f0530e4b4.js",
+    "https://frame.io/_next/static/chunks/6675-afbbaadb7b58c3be.js",
+    "https://frame.io/_next/static/chunks/3256-bdfddc271c42c907.js",
+    "https://frame.io/_next/static/chunks/1822-934572251a8b6c62.js",
+    "https://frame.io/_next/static/chunks/1255-5d7a1067c57fa3e6.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/error-03163b1892a09c1b.js",
+    "https://frame.io/_next/static/chunks/9785-ade05c22ce25e688.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/page-1b85a8efd9340f20.js",
+    "https://frame.io/_next/static/chunks/9f8d80ee-5336871f475bfa4a.js",
+    "https://frame.io/_next/static/chunks/4bd1b696-f2a5235c67c67b30.js",
+    "https://frame.io/_next/static/chunks/1798-caf468b2f5622a40.js",
+    "https://frame.io/_next/static/chunks/5047-1d4b18d1002d0dc0.js",
+    "https://frame.io/_next/static/chunks/da441d7b-464574f8648fa857.js",
+    "https://frame.io/_next/static/chunks/13efdb55-6b769a34e1ff2bb3.js",
+    "https://frame.io/_next/static/chunks/7063-1be80918be3610dd.js",
+    "https://frame.io/_next/static/chunks/136-2430ab983ecef0eb.js",
+    "https://frame.io/_next/static/chunks/b3a9965d-b06a8948106fcf5e.js",
+    "https://frame.io/_next/static/chunks/6935-f478adcdfb8db55e.js",
+    "https://frame.io/_next/static/chunks/5045-ea00f67986991eef.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/layout-35ba82d80f3fbfe6.js",
+    "https://frame.io/_next/static/chunks/a621794b-b0203547a61ff8a4.js",
+    "https://frame.io/_next/static/chunks/6855-dae4099073988de1.js",
+    "https://frame.io/_next/static/chunks/7212-43eb8661fe4e47f3.js",
+    "https://frame.io/_next/static/chunks/2540-40cabcf400f6e00b.js",
+    "https://frame.io/_next/static/chunks/1288-109413e1479483a2.js",
+    "https://frame.io/_next/static/chunks/5622-1bb36cdd3e553319.js",
+    "https://frame.io/_next/static/chunks/129-b35003013494d798.js",
+    "https://frame.io/_next/static/chunks/58e02751-1a32e2ead8c981aa.js",
+    "https://frame.io/_next/static/chunks/3950-42f1dea23f18c180.js",
+    "https://frame.io/_next/static/chunks/a4634e51-0ee53329d84f012a.js",
+    "https://cdn.jsdelivr.net/npm/hls.js@1.1.4/dist/hls.min.js",
+    "https://assets.calendly.com/assets/external/widget.js",
+    "https://www.adobe.com/etc.clientlibs/globalnav/clientlibs/base/privacy-standalone.js",
+    "https://www.adobe.com/marketingtech/main.standard.min.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://geo2.adobe.com/json/?callback=privacy_179688481347669303",
+    "https://cdn.cookielaw.org/scripttemplates/202501.1.0/otBannerSdk.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC1e755617e1dd4bee9aba06fc0f1f843b-file.min.js",
+    "https://frame.io/_next/static/chunks/tsub-middleware.3b5ded50e1762d9c.js",
+    "https://frame.io/_next/static/chunks/ajs-destination.16755e1b00ae6dc1.js",
+    "https://frame.io/_next/static/chunks/schemaFilter.be587d3b22db1b8c.js",
+    "https://cdn.segment.com/next-integrations/actions/google-analytics-4-web/1499a729b622c27a38e2.js",
+    "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+    "https://cdn.segment.com/next-integrations/integrations/adwords/2.5.3/adwords.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-tag-manager/2.5.3/google-tag-manager.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-adwords-new/1.3.0/google-adwords-new.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googleadservices.com/pagead/conversion_async.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-MET1M1WPD1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-T2RZSWS&l=dataLayer"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/contact",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/contact"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/file-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/file-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/workflow-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/workflow-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/present",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/present"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/integrations",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/integrations"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/review-and-approval",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/review-and-approval"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/c2c",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/c2c"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/mounted-storage",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/mounted-storage"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/drive",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/drive"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/media-and-entertainment",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/media-and-entertainment"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/video-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/video-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/photo-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/photo-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/brands",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/brands"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/agencies",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/agencies"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/campaign-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/campaign-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/customers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/customers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/resources",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/resources"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pricing",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pricing"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/live",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/live"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/terms",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/terms"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/careers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/careers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/transfer",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/transfer"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/security",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/security"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/ios-ipad",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/ios-ipad"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/privacy",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/privacy"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/de-de/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/de-de/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/es-es/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/es-es/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/fr-fr/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/fr-fr/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ko-kr/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ko-kr/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ja-jp/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ja-jp/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/it-it/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/it-it/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pt-br/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pt-br/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ru-ru/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ru-ru/creative-management-platform"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/zh-cn/creative-management-platform",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/zh-cn/creative-management-platform"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET fast.wistia.com/embed/medias/1jw1375uky.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/5cff5a7c0a3418771ff66a709b8d746852fc13b7.m3u8",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET geo2.adobe.com/json/",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/019caf6e-4366-72a5-961b-00e18d1333",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+    "GET cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/measurement/conversion",
+    "POST api.segment.io/v1/t",
+    "POST api.segment.io/v1/p",
+    "POST www.google.com/rmkt/collect/929747318/",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "GET fast.wistia.com/embed/medias/6309vhtc3z.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-2-v1-a1.ts",
+    "POST sstats.adobe.com/ee/v1/interact"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884814440&cv=11&tid=G-MET1M1WPD1&fst=1796884814440&fmt=8&en=page_view&gtm=45je6c81v894652466za208zd894652466xecxf1&gcd=13l3l3l3l2l1&dma=0&tag_e",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za208zd894652466xf1&_p=1796884814131&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EgAAAGAC&_prs=ok&cid=1944512579.179688481",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884814484&cv=11&tid=G-MET1M1WPD1&fst=1796884814484&fmt=8&en=view_app_frame_io&gtm=45je6c81v894652466za200zd894652466xecxf1&gcd=13l3l3l3l2l1&dma",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za200zd894652466xf1&_p=1796884814131&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&cid=1944512579.1796884814&frm=0",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/p",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:14.429Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"8c629b97-0685-4b56-a673-99ad9b839a3d\",\"type\":\"page\",\"properties\":{\"path\":\"/creative-management-platform\",\"referrer\":\"\",\"search\":\"\",\"title\":\"Frame.io | What is Frame.io?\",\"url\":\"https://frame.io/creative-management-platform\",\"client\":\"marketing site\",\"page\":\"/creative-management-pl"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:14.497Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"All\":false,\"Segment.io\":true},\"anonymousId\":\"8c629b97-0685-4b56-a673-99ad9b839a3d\",\"event\":\"page-viewed-creative-management-platform\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/creative-management-platform\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:14.505Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"AutopilotHQ\":false,\"Promoter.io\":false},\"anonymousId\":\"8c629b97-0685-4b56-a673-99ad9b839a3d\",\"event\":\"page-viewed\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/creative-management-platform\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"category"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/929747318/?random=1796884814769&cv=11&fst=1796884814769&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v892853501za208zd892853501xecxf1&gcd=13l3l3l3l1l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=1&auid=461420344.1796884814&dt=Frame.io%20%7C%20What%20is%20Frame.io%3F&tid=AW-929747318&en=page_view&dl=https%3A%2F%2Fframe.io%2Fcreative-manageme",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=461420344.1796884814&gtm=45be6c81v892853501za208zd892853501xecxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:20.942Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"8c629b97-0685-4b56-a673-99ad9b839a3d\",\"event\":\"scrolled-down-25\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/creative-management-platform\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:21.330Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"8c629b97-0685-4b56-a673-99ad9b839a3d\",\"event\":\"scrolled-down-50\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/creative-management-platform\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":"
+    }
+   ],
+   "textAtLoad": 2691,
+   "mainEmptyAtLoad": false
+  },
+  "/whats-new": {
+   "url": "https://frame.io/whats-new",
+   "status": 200,
+   "host": "frame.io",
+   "title": "Frame.io | What's New",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "English (US)",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 94,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 432,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "region",
+     "heading": "Cookie Settings",
+     "textLen": 7091,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 8,
+   "media": [
+    {
+     "tag": "video",
+     "src": "https://embed-ssl.wistia.com/deliveries/bf82f5053890bc15413331d00de61ddb.mp4",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "blob:https://frame.io/2d064964-947f-4b9e-940a-c411a6062b1c",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en-US",
+    "hreflang": [
+     "de-de",
+     "es-es",
+     "ru-ru",
+     "zh-cn",
+     "fr-fr",
+     "it-it",
+     "en-us",
+     "pt-br",
+     "ko-kr",
+     "x-default"
+    ],
+    "switcher": [
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://frame.io/ai",
+     "https://help.frame.io/en/",
+     "https://frame.io/de-de/whats-new"
+    ]
+   },
+   "cms": {
+    "digitalData": [
+     "_set"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "Carousel_slidesContainer__6pWO8",
+     "cards": 12,
+     "sameSite": 12,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 88,
+   "inlineFetch": false,
+   "mainText": 2154,
+   "domAddedAfterLoad": 52,
+   "hosts": {
+    "frame.io": 103,
+    "cdn.sanity.io": 18,
+    "assets.calendly.com": 2,
+    "www.adobe.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "geo2.adobe.com": 1,
+    "assets.adobedtm.com": 3,
+    "cdn.segment.com": 8,
+    "connect.facebook.net": 2,
+    "www.googleadservices.com": 5,
+    "www.googletagmanager.com": 3,
+    "analytics.google.com": 2,
+    "stats.g.doubleclick.net": 1,
+    "www.google.com": 13,
+    "api.segment.io": 7,
+    "ad.doubleclick.net": 1,
+    "googleads.g.doubleclick.net": 9,
+    "embed-ssl.wistia.com": 1,
+    "cdn.jsdelivr.net": 1,
+    "fast.wistia.com": 1,
+    "embed-cloudfront.wistia.com": 3,
+    "sstats.adobe.com": 5
+   },
+   "thirdPartyHosts": [
+    "cdn.sanity.io",
+    "assets.calendly.com",
+    "www.adobe.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "geo2.adobe.com",
+    "assets.adobedtm.com",
+    "cdn.segment.com",
+    "connect.facebook.net",
+    "www.googleadservices.com",
+    "www.googletagmanager.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "www.google.com",
+    "api.segment.io",
+    "ad.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "embed-ssl.wistia.com",
+    "cdn.jsdelivr.net",
+    "fast.wistia.com",
+    "embed-cloudfront.wistia.com",
+    "sstats.adobe.com"
+   ],
+   "scripts": [
+    "https://frame.io/_next/static/chunks/main-app-25ba7ed9625fa34b.js",
+    "https://frame.io/_next/static/chunks/703-4e9d85444f208e8f.js",
+    "https://frame.io/_next/static/chunks/webpack-077f3f2830daa4ff.js",
+    "https://frame.io/_next/static/chunks/3763-8a0892058d08d834.js",
+    "https://frame.io/_next/static/chunks/c15bf2b0-f804585f0530e4b4.js",
+    "https://frame.io/_next/static/chunks/3256-bdfddc271c42c907.js",
+    "https://frame.io/_next/static/chunks/2467-f1f91606335da921.js",
+    "https://frame.io/_next/static/chunks/9546-f6936f9bcb62575e.js",
+    "https://frame.io/_next/static/chunks/58e02751-1a32e2ead8c981aa.js",
+    "https://frame.io/_next/static/chunks/a621794b-b0203547a61ff8a4.js",
+    "https://frame.io/_next/static/chunks/da441d7b-464574f8648fa857.js",
+    "https://frame.io/_next/static/chunks/1288-109413e1479483a2.js",
+    "https://frame.io/_next/static/chunks/13efdb55-6b769a34e1ff2bb3.js",
+    "https://frame.io/_next/static/chunks/5622-1bb36cdd3e553319.js",
+    "https://frame.io/_next/static/chunks/7212-43eb8661fe4e47f3.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/layout-031ef60079024532.js",
+    "https://frame.io/_next/static/chunks/4bd1b696-f2a5235c67c67b30.js",
+    "https://frame.io/_next/static/chunks/1822-934572251a8b6c62.js",
+    "https://frame.io/_next/static/chunks/b3a9965d-b06a8948106fcf5e.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/layout-35ba82d80f3fbfe6.js",
+    "https://frame.io/_next/static/chunks/6675-afbbaadb7b58c3be.js",
+    "https://frame.io/_next/static/chunks/136-2430ab983ecef0eb.js",
+    "https://frame.io/_next/static/chunks/5045-ea00f67986991eef.js",
+    "https://frame.io/_next/static/chunks/5047-1d4b18d1002d0dc0.js",
+    "https://frame.io/_next/static/chunks/129-b35003013494d798.js",
+    "https://frame.io/_next/static/chunks/7063-1be80918be3610dd.js",
+    "https://frame.io/_next/static/chunks/a4634e51-0ee53329d84f012a.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/error-03163b1892a09c1b.js",
+    "https://frame.io/_next/static/chunks/9785-ade05c22ce25e688.js",
+    "https://frame.io/_next/static/chunks/6935-f478adcdfb8db55e.js",
+    "https://frame.io/_next/static/chunks/6855-dae4099073988de1.js",
+    "https://frame.io/_next/static/chunks/2540-40cabcf400f6e00b.js",
+    "https://frame.io/_next/static/chunks/1255-5d7a1067c57fa3e6.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/page-1b85a8efd9340f20.js",
+    "https://frame.io/_next/static/chunks/9f8d80ee-5336871f475bfa4a.js",
+    "https://frame.io/_next/static/chunks/1798-caf468b2f5622a40.js",
+    "https://frame.io/_next/static/chunks/3950-42f1dea23f18c180.js",
+    "https://frame.io/_next/static/chunks/4852.9fba6cfbabf0742b.js",
+    "https://www.adobe.com/etc.clientlibs/globalnav/clientlibs/base/privacy-standalone.js",
+    "https://www.adobe.com/marketingtech/main.standard.min.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://assets.calendly.com/assets/external/widget.js",
+    "https://geo2.adobe.com/json/?callback=privacy_179688482759934731",
+    "https://cdn.cookielaw.org/scripttemplates/202501.1.0/otBannerSdk.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC1e755617e1dd4bee9aba06fc0f1f843b-file.min.js",
+    "https://frame.io/_next/static/chunks/tsub-middleware.3b5ded50e1762d9c.js",
+    "https://frame.io/_next/static/chunks/ajs-destination.16755e1b00ae6dc1.js",
+    "https://frame.io/_next/static/chunks/schemaFilter.be587d3b22db1b8c.js",
+    "https://cdn.segment.com/next-integrations/actions/google-analytics-4-web/1499a729b622c27a38e2.js",
+    "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+    "https://cdn.segment.com/next-integrations/integrations/adwords/2.5.3/adwords.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-tag-manager/2.5.3/google-tag-manager.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-adwords-new/1.3.0/google-adwords-new.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googleadservices.com/pagead/conversion_async.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-MET1M1WPD1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-T2RZSWS&l=dataLayer"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/contact",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/contact"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/workflow-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/workflow-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pricing",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pricing"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/file-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/file-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/review-and-approval",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/review-and-approval"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/c2c",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/c2c"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/integrations",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/integrations"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/mounted-storage",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/mounted-storage"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/present",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/present"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/drive",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/drive"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/media-and-entertainment",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/media-and-entertainment"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/agencies",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/agencies"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/video-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/video-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/photo-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/photo-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/campaign-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/campaign-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/customers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/customers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/brands",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/brands"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/resources",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/resources"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/case-studies/princess-cruises",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/case-studies/princess-cruises"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/case-studies/vspeed",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/case-studies/vspeed"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/case-studies/vmware",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/case-studies/vmware"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/careers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/careers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/ios-ipad",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/ios-ipad"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/live",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/live"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/transfer",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/transfer"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/security",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/security"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/privacy",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/privacy"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/terms",
+     "query": [
+      "_rsc"
+     ],
+     "status": 308,
+     "contentType": "text/plain",
+     "example": "https://frame.io/terms"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/fr-fr/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/fr-fr/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/es-es/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/es-es/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/de-de/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/de-de/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/it-it/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/it-it/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ja-jp/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ja-jp/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ko-kr/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ko-kr/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/pt-br/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/pt-br/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/ru-ru/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/ru-ru/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/zh-cn/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/zh-cn/whats-new"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET geo2.adobe.com/json/",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/019caf6e-4366-72a5-961b-00e18d1333",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json",
+    "GET cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/measurement/conversion",
+    "POST api.segment.io/v1/t",
+    "POST api.segment.io/v1/p",
+    "POST www.google.com/rmkt/collect/929747318/",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "GET fast.wistia.com/embed/medias/6309vhtc3z.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-1-v1-a1.ts",
+    "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-2-v1-a1.ts",
+    "POST sstats.adobe.com/ee/v1/interact"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884828491&cv=11&tid=G-MET1M1WPD1&fst=1796884828491&fmt=8&en=page_view&gtm=45je6c81v894652466za208zd894652466xecxf1&gcd=13l3l3l3l2l1&dma=0&tag_e",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za208zd894652466xf1&_p=1796884828247&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EgAAAGAC&_prs=ok&cid=1036619558.179688482",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884828531&cv=11&tid=G-MET1M1WPD1&fst=1796884828531&fmt=8&en=view_app_frame_io&gtm=45je6c81v894652466za200zd894652466xecxf1&gcd=13l3l3l3l2l1&dma",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za200zd894652466xf1&_p=1796884828247&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&cid=1036619558.1796884828&frm=0",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/p",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:28.480Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"edc879d0-509b-4b80-bce5-c558ab0195d0\",\"type\":\"page\",\"properties\":{\"path\":\"/whats-new\",\"referrer\":\"\",\"search\":\"\",\"title\":\"Frame.io | What's New\",\"url\":\"https://frame.io/whats-new\",\"client\":\"marketing site\",\"page\":\"/whats-new\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:28.545Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"edc879d0-509b-4b80-bce5-c558ab0195d0\",\"event\":\"page-viewed-whats-new\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/whats-new\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":false,\"C0003\":"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:28.551Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"AutopilotHQ\":false,\"Promoter.io\":false},\"anonymousId\":\"edc879d0-509b-4b80-bce5-c558ab0195d0\",\"event\":\"page-viewed\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/whats-new\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C000"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/929747318/?random=1796884828791&cv=11&fst=1796884828791&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v892853501za208zd892853501xecxf1&gcd=13l3l3l3l1l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=1357757389.1796884829&dt=Frame.io%20%7C%20What%27s%20New&tid=AW-929747318&en=page_view&dl=https%3A%2F%2Fframe.io%2Fwhats-new&scrsrc=www.googl",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1357757389.1796884829&gtm=45be6c81v892853501za208zd892853501xecxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:34.744Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"edc879d0-509b-4b80-bce5-c558ab0195d0\",\"event\":\"scrolled-down-25\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/whats-new\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":true,\"C0003\":true,\""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:35.085Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"edc879d0-509b-4b80-bce5-c558ab0195d0\",\"event\":\"scrolled-down-50\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/whats-new\",\"query_param\":\"\",\"loggedIn\":\"false\",\"language\":\"en-us\"},\"context\":{\"consent\":{\"categoryPreferences\":{\"C0001\":true,\"C0002\":true,\"C0003\":true,\""
+    }
+   ],
+   "textAtLoad": 2154,
+   "mainEmptyAtLoad": false
+  },
+  "/pricing": {
+   "url": "https://frame.io/pricing",
+   "status": 200,
+   "host": "frame.io",
+   "title": "Frame.io | Pricing",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "English (US)",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 94,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 432,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Features",
+     "textLen": 154,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Enterprise",
+     "textLen": 122,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Resources",
+     "textLen": 116,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "region",
+     "heading": "Cookie Settings",
+     "textLen": 7091,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 8,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/promotions/V8PM7DHP?signup_as_v4_account=true",
+    "https://accounts.frame.io/promotions/V8TM7DHP2?signup_as_v4_account=true",
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://accounts.frame.io/promotions/V8PM7DHP?signup_as_v4_account=true",
+    "https://accounts.frame.io/promotions/V8TM7DHP2?signup_as_v4_account=true"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 6
+   },
+   "locale": {
+    "lang": "en-US",
+    "hreflang": [
+     "ko-kr",
+     "zh-cn",
+     "ru-ru",
+     "es-es",
+     "it-it",
+     "fr-fr",
+     "pt-br",
+     "en-us",
+     "ja-jp",
+     "de-de",
+     "x-default"
+    ],
+    "switcher": [
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://help.frame.io/en/",
+     "https://frame.io/de-de/pricing",
+     "https://frame.io/es-es/pricing"
+    ]
+   },
+   "cms": {
+    "digitalData": [
+     "_set"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 86,
+   "inlineFetch": false,
+   "mainText": 8563,
+   "domAddedAfterLoad": 53,
+   "hosts": {
+    "frame.io": 83,
+    "cdn.sanity.io": 7,
+    "assets.calendly.com": 2,
+    "www.adobe.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "geo2.adobe.com": 1,
+    "assets.adobedtm.com": 3,
+    "cdn.segment.com": 8,
+    "connect.facebook.net": 2,
+    "www.googleadservices.com": 4,
+    "www.googletagmanager.com": 3,
+    "stats.g.doubleclick.net": 1,
+    "analytics.google.com": 2,
+    "www.google.com": 11,
+    "api.segment.io": 6,
+    "ad.doubleclick.net": 1,
+    "googleads.g.doubleclick.net": 7,
+    "sstats.adobe.com": 4
+   },
+   "thirdPartyHosts": [
+    "cdn.sanity.io",
+    "assets.calendly.com",
+    "www.adobe.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "geo2.adobe.com",
+    "assets.adobedtm.com",
+    "cdn.segment.com",
+    "connect.facebook.net",
+    "www.googleadservices.com",
+    "www.googletagmanager.com",
+    "stats.g.doubleclick.net",
+    "analytics.google.com",
+    "www.google.com",
+    "api.segment.io",
+    "ad.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "sstats.adobe.com"
+   ],
+   "scripts": [
+    "https://frame.io/_next/static/chunks/webpack-077f3f2830daa4ff.js",
+    "https://frame.io/_next/static/chunks/4bd1b696-f2a5235c67c67b30.js",
+    "https://frame.io/_next/static/chunks/main-app-25ba7ed9625fa34b.js",
+    "https://frame.io/_next/static/chunks/5047-1d4b18d1002d0dc0.js",
+    "https://frame.io/_next/static/chunks/13efdb55-6b769a34e1ff2bb3.js",
+    "https://frame.io/_next/static/chunks/7063-1be80918be3610dd.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/error-03163b1892a09c1b.js",
+    "https://frame.io/_next/static/chunks/6935-f478adcdfb8db55e.js",
+    "https://frame.io/_next/static/chunks/3256-bdfddc271c42c907.js",
+    "https://frame.io/_next/static/chunks/6675-afbbaadb7b58c3be.js",
+    "https://frame.io/_next/static/chunks/5045-ea00f67986991eef.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/layout-35ba82d80f3fbfe6.js",
+    "https://frame.io/_next/static/chunks/129-b35003013494d798.js",
+    "https://frame.io/_next/static/chunks/136-2430ab983ecef0eb.js",
+    "https://frame.io/_next/static/chunks/9546-f6936f9bcb62575e.js",
+    "https://frame.io/_next/static/chunks/5622-1bb36cdd3e553319.js",
+    "https://frame.io/_next/static/chunks/9f8d80ee-5336871f475bfa4a.js",
+    "https://frame.io/_next/static/chunks/1822-934572251a8b6c62.js",
+    "https://frame.io/_next/static/chunks/2467-f1f91606335da921.js",
+    "https://frame.io/_next/static/chunks/a4634e51-0ee53329d84f012a.js",
+    "https://frame.io/_next/static/chunks/a621794b-b0203547a61ff8a4.js",
+    "https://frame.io/_next/static/chunks/3763-8a0892058d08d834.js",
+    "https://frame.io/_next/static/chunks/da441d7b-464574f8648fa857.js",
+    "https://frame.io/_next/static/chunks/3950-42f1dea23f18c180.js",
+    "https://frame.io/_next/static/chunks/c15bf2b0-f804585f0530e4b4.js",
+    "https://frame.io/_next/static/chunks/b3a9965d-b06a8948106fcf5e.js",
+    "https://frame.io/_next/static/chunks/703-4e9d85444f208e8f.js",
+    "https://frame.io/_next/static/chunks/2540-40cabcf400f6e00b.js",
+    "https://frame.io/_next/static/chunks/58e02751-1a32e2ead8c981aa.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/%5B%5B...slug%5D%5D/page-1b85a8efd9340f20.js",
+    "https://frame.io/_next/static/chunks/1798-caf468b2f5622a40.js",
+    "https://frame.io/_next/static/chunks/7212-43eb8661fe4e47f3.js",
+    "https://frame.io/_next/static/chunks/1255-5d7a1067c57fa3e6.js",
+    "https://frame.io/_next/static/chunks/app/%5Blang%5D/layout-031ef60079024532.js",
+    "https://frame.io/_next/static/chunks/9785-ade05c22ce25e688.js",
+    "https://frame.io/_next/static/chunks/1288-109413e1479483a2.js",
+    "https://frame.io/_next/static/chunks/6855-dae4099073988de1.js",
+    "https://assets.calendly.com/assets/external/widget.js",
+    "https://www.adobe.com/marketingtech/main.standard.min.js",
+    "https://www.adobe.com/etc.clientlibs/globalnav/clientlibs/base/privacy-standalone.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "https://geo2.adobe.com/json/?callback=privacy_179688484123466365",
+    "https://cdn.cookielaw.org/scripttemplates/202501.1.0/otBannerSdk.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js",
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC1e755617e1dd4bee9aba06fc0f1f843b-file.min.js",
+    "https://frame.io/_next/static/chunks/tsub-middleware.3b5ded50e1762d9c.js",
+    "https://frame.io/_next/static/chunks/ajs-destination.16755e1b00ae6dc1.js",
+    "https://frame.io/_next/static/chunks/schemaFilter.be587d3b22db1b8c.js",
+    "https://cdn.segment.com/next-integrations/actions/google-analytics-4-web/1499a729b622c27a38e2.js",
+    "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+    "https://cdn.segment.com/next-integrations/integrations/adwords/2.5.3/adwords.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-tag-manager/2.5.3/google-tag-manager.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/facebook-pixel/2.11.5/facebook-pixel.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/google-adwords-new/1.3.0/google-adwords-new.dynamic.js.gz",
+    "https://cdn.segment.com/next-integrations/integrations/vendor/commons.1b78f84a8c1751144d06.js.gz",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googleadservices.com/pagead/conversion_async.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-MET1M1WPD1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-T2RZSWS&l=dataLayer",
+    "https://connect.facebook.net/signals/config/921459044580052?v=2.9.445&r=stable&domain=frame.io&hme=cbe7cb90d14413a5ea42d5ead2d4fe3200a23595a0c28682455313c8c8b9fe96&ex_mb=______________________________"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/contact",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/contact"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/present",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/present"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/file-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/file-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/workflow-management",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/workflow-management"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/c2c",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/c2c"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/review-and-approval",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/review-and-approval"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/features/mounted-storage",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/features/mounted-storage"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/drive",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/drive"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/media-and-entertainment",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/media-and-entertainment"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/agencies",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/agencies"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/brands",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/brands"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/video-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/video-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/campaign-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/campaign-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/enterprise/photo-workflows",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/enterprise/photo-workflows"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/integrations",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/integrations"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/whats-new",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/whats-new"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/customers",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/customers"
+    },
+    {
+     "method": "GET",
+     "host": "frame.io",
+     "path": "/resources",
+     "query": [
+      "_rsc"
+     ],
+     "status": 200,
+     "contentType": "text/x-component",
+     "example": "https://frame.io/resources"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET geo2.adobe.com/json/",
+    "GET cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/019caf6e-4366-72a5-961b-00e18d1333",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+    "GET cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/measurement/conversion",
+    "POST api.segment.io/v1/p",
+    "POST api.segment.io/v1/t",
+    "POST www.google.com/ccm/collect",
+    "POST www.google.com/rmkt/collect/929747318/",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "POST sstats.adobe.com/ee/v1/interact"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884842168&cv=11&tid=G-MET1M1WPD1&fst=1796884842168&fmt=8&en=page_view&gtm=45je6c81v894652466za208zd894652466xecxf1&gcd=13l3l3l3l2l1&dma=0&tag_e",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za208zd894652466xf1&_p=1796884841907&_gaz=1&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=EgAAAGAC&_prs=ok&cid=633426872.1796884842",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/measurement/conversion?random=1796884842206&cv=11&tid=G-MET1M1WPD1&fst=1796884842206&fmt=8&en=view_app_frame_io&gtm=45je6c81v894652466za200zd894652466xecxf1&gcd=13l3l3l3l2l1&dma",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-MET1M1WPD1&gtm=45je6c81v894652466za200zd894652466xf1&_p=1796884841907&gcd=13l3l3l3l2l1&npa=0&dma=0&_eu=AAgAAGQC&_prs=ok&cid=633426872.1796884842&frm=0&",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/p",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:42.159Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"7a5e1df6-7239-42de-b134-6ce3b6afe6ce\",\"type\":\"page\",\"properties\":{\"path\":\"/pricing\",\"referrer\":\"\",\"search\":\"\",\"title\":\"Frame.io | Pricing\",\"url\":\"https://frame.io/pricing\",\"client\":\"marketing site\",\"page\":\"/pricing\",\"query_param\":\"\",\"variantName\":\"Large Enterprise\",\"variantType\":\""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:42.221Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"Promoter.io\":false},\"anonymousId\":\"7a5e1df6-7239-42de-b134-6ce3b6afe6ce\",\"event\":\"page-viewed-pricing\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/pricing\",\"query_param\":\"\",\"variantName\":\"Large Enterprise\",\"variantType\":\"large-enterprise\",\"variantId\":\"e7f7de11-4b80-4e9e-9aab-"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:42.227Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false,\"AutopilotHQ\":false,\"Promoter.io\":false},\"anonymousId\":\"7a5e1df6-7239-42de-b134-6ce3b6afe6ce\",\"event\":\"page-viewed\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/pricing\",\"query_param\":\"\",\"variantName\":\"Large Enterprise\",\"variantType\":\"large-enterprise\",\"variantId\":\"e7f7de11-4b8"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/929747318/?random=1796884842502&cv=11&fst=1796884842502&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v892853501za208zd892853501xecxf1&gcd=13l3l3l3l1l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=1&auid=1549564331.1796884842&dt=Frame.io%20%7C%20Pricing&tid=AW-929747318&en=page_view&dl=https%3A%2F%2Fframe.io%2Fpricing&scrsrc=www.googletagmana",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?_gsid=YGifaF7R7QFriY5RznVfOlaG0P94Z2sP1g&auid=1549564331.1796884842&gtm=45be6c81v892853501za208zd892853501xecxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:49.157Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"7a5e1df6-7239-42de-b134-6ce3b6afe6ce\",\"event\":\"scrolled-down-25\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/pricing\",\"query_param\":\"\",\"variantName\":\"Large Enterprise\",\"variantType\":\"large-enterprise\",\"variantId\":\"e7f7de11-4b80-4e9e-9aab-6f403923a260\",\"loggedIn"
+    },
+    {
+     "url": "https://api.segment.io/v1/t",
+     "body": "{\"timestamp\":\"2026-12-10T06:40:49.978Z\",\"integrations\":{\"Drift\":false,\"Intercom\":false,\"Appcues\":false},\"anonymousId\":\"7a5e1df6-7239-42de-b134-6ce3b6afe6ce\",\"event\":\"scrolled-down-50\",\"type\":\"track\",\"properties\":{\"client\":\"marketing site\",\"page\":\"/pricing\",\"query_param\":\"\",\"variantName\":\"Large Enterprise\",\"variantType\":\"large-enterprise\",\"variantId\":\"e7f7de11-4b80-4e9e-9aab-6f403923a260\",\"loggedIn"
+    }
+   ],
+   "textAtLoad": 8563,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-geo2-adobe-com",
+   "class": "A",
+   "feature": "unknown third-party host geo2.adobe.com",
+   "hint": "inspect",
+   "evidence": [
+    "geo2.adobe.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn-segment-com",
+   "class": "A",
+   "feature": "unknown third-party host cdn.segment.com",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.segment.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-www-google-com",
+   "class": "A",
+   "feature": "unknown third-party host www.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.google.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-api-segment-io",
+   "class": "A",
+   "feature": "unknown third-party host api.segment.io",
+   "hint": "inspect",
+   "evidence": [
+    "api.segment.io"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-digitaldata",
+   "class": "A",
+   "feature": "CMS / app settings object digitalData",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-sstats-adobe-com",
+   "class": "A",
+   "feature": "unknown third-party host sstats.adobe.com",
+   "hint": "inspect",
+   "evidence": [
+    "sstats.adobe.com"
+   ],
+   "pages": [
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn-sanity-io",
+   "class": "A",
+   "feature": "unknown third-party host cdn.sanity.io",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.sanity.io"
+   ],
+   "pages": [
+    "/",
+    "/ai"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-d9-flashtalking-com",
+   "class": "A",
+   "feature": "unknown third-party host d9.flashtalking.com",
+   "hint": "inspect",
+   "evidence": [
+    "d9.flashtalking.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-px-ads-linkedin-com",
+   "class": "A",
+   "feature": "unknown third-party host px.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px.ads.linkedin.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-floatingvideopreview-modalplaceholde",
+   "class": "CR",
+   "feature": "client-rendered slot FloatingVideoPreview_modalPlaceholder__VsjHQ",
+   "hint": "client-rendered",
+   "evidence": [
+    "@media screen and (max-aspect-ratio: 1.7777777777777777) { ."
+   ],
+   "pages": [
+    "/creative-management-platform"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-en-us-ru-ru-pt-br-it-it-ko-kr-es-es-de-",
+   "class": "I18N",
+   "feature": "locale variants en-us,ru-ru,pt-br,it-it,ko-kr,es-es,de-de,fr-fr,ja-jp,zh-cn,x-default",
+   "hint": "locale",
+   "evidence": [
+    "https://help.frame.io/en/articles/17719235-upload-links",
+    "https://help.frame.io/en/"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-ko-kr-pt-br-it-it-de-de-fr-fr-zh-cn-es-",
+   "class": "I18N",
+   "feature": "locale variants ko-kr,pt-br,it-it,de-de,fr-fr,zh-cn,es-es,en-us,ja-jp,ru-ru,x-default",
+   "hint": "locale",
+   "evidence": [
+    "https://help.frame.io/en/articles/17719235-upload-links",
+    "https://help.frame.io/en/"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-en-us-x-default",
+   "class": "I18N",
+   "feature": "locale variants en-us,x-default",
+   "hint": "locale",
+   "evidence": [
+    "https://help.frame.io/en/articles/17719235-upload-links",
+    "https://help.frame.io/en/"
+   ],
+   "pages": [
+    "/ai"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-de-de-es-es-pt-br-ru-ru-fr-fr-it-it-en-",
+   "class": "I18N",
+   "feature": "locale variants de-de,es-es,pt-br,ru-ru,fr-fr,it-it,en-us,ko-kr,zh-cn,x-default",
+   "hint": "locale",
+   "evidence": [
+    "https://help.frame.io/en/"
+   ],
+   "pages": [
+    "/creative-management-platform"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-de-de-es-es-ru-ru-zh-cn-fr-fr-it-it-en-",
+   "class": "I18N",
+   "feature": "locale variants de-de,es-es,ru-ru,zh-cn,fr-fr,it-it,en-us,pt-br,ko-kr,x-default",
+   "hint": "locale",
+   "evidence": [
+    "https://help.frame.io/en/",
+    "https://frame.io/ai"
+   ],
+   "pages": [
+    "/whats-new"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-ko-kr-zh-cn-ru-ru-es-es-it-it-fr-fr-pt-",
+   "class": "I18N",
+   "feature": "locale variants ko-kr,zh-cn,ru-ru,es-es,it-it,fr-fr,pt-br,en-us,ja-jp,de-de,x-default",
+   "hint": "locale",
+   "evidence": [
+    "https://help.frame.io/en/"
+   ],
+   "pages": [
+    "/pricing"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-carousel-slidescontainer-6pwo8-12-cards",
+   "class": "L",
+   "feature": "listing candidate Carousel_slidesContainer__6pWO8 (12 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/whats-new"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-div-content-button",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → div:content/button:content",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "English (US)",
+    "Filter Icon"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ],
+   "reach": {
+    "pages": 40,
+    "of": 17
+   }
+  },
+  {
+   "id": "m-modal-trigger-floatingvideopreview-overlay-lxgkt-target-ou",
+   "class": "M",
+   "feature": "modal trigger FloatingVideoPreview_overlay__lXGKt → target outside DOM at capture",
+   "hint": "modal",
+   "evidence": [],
+   "pages": [
+    "/creative-management-platform"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-assets-calendly-com",
+   "class": "T",
+   "feature": "unknown third-party host assets.calendly.com",
+   "hint": "inspect",
+   "evidence": [
+    "assets.calendly.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-adobe-com",
+   "class": "T",
+   "feature": "unknown third-party host www.adobe.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.adobe.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-consent-onetrust",
+   "class": "T",
+   "feature": "consent: OneTrust",
+   "role": "consent: OneTrust",
+   "hint": "tags",
+   "evidence": [
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-tag-manager-adobe-launch",
+   "class": "T",
+   "feature": "tag manager: Adobe Launch",
+   "role": "tag manager: Adobe Launch",
+   "hint": "tags",
+   "evidence": [
+    "assets.adobedtm.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "www.googleadservices.com",
+    "analytics.google.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "connect.facebook.net",
+    "ad.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "stats.g.doubleclick.net",
+    "bat.bing.com",
+    "analytics.tiktok.com",
+    "lasteventf-tm.everesttech.net",
+    "match.adsrvr.org",
+    "ct.pinterest.com",
+    "snap.licdn.com",
+    "pixel.everesttech.net",
+    "9212252.fls.doubleclick.net"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-sanity-io",
+   "class": "T",
+   "feature": "unknown third-party host cdn.sanity.io",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.sanity.io"
+   ],
+   "pages": [
+    "/creative-cloud",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-sstats-adobe-com",
+   "class": "T",
+   "feature": "unknown third-party host sstats.adobe.com",
+   "hint": "inspect",
+   "evidence": [
+    "sstats.adobe.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-api-demandbase-com",
+   "class": "T",
+   "feature": "unknown third-party host api.demandbase.com",
+   "hint": "inspect",
+   "evidence": [
+    "api.demandbase.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-s-pinimg-com",
+   "class": "T",
+   "feature": "unknown third-party host s.pinimg.com",
+   "hint": "inspect",
+   "evidence": [
+    "s.pinimg.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-pt-ispot-tv",
+   "class": "T",
+   "feature": "unknown third-party host pt.ispot.tv",
+   "hint": "inspect",
+   "evidence": [
+    "pt.ispot.tv"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-facebook-com",
+   "class": "T",
+   "feature": "unknown third-party host www.facebook.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.facebook.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-everestjs-net",
+   "class": "T",
+   "feature": "unknown third-party host www.everestjs.net",
+   "hint": "inspect",
+   "evidence": [
+    "www.everestjs.net"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-servedby-flashtalking-com",
+   "class": "T",
+   "feature": "unknown third-party host servedby.flashtalking.com",
+   "hint": "inspect",
+   "evidence": [
+    "servedby.flashtalking.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-sc-static-net",
+   "class": "T",
+   "feature": "unknown third-party host sc-static.net",
+   "hint": "inspect",
+   "evidence": [
+    "sc-static.net"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tr-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr.snapchat.com",
+   "hint": "inspect",
+   "evidence": [
+    "tr.snapchat.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID",
+   "role": "analytics: Adobe Analytics / Experience Cloud ID",
+   "hint": "tags",
+   "evidence": [
+    "dpm.demdex.net",
+    "dcs.adobedc.net"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-analytics-ipv6-tiktokw-us",
+   "class": "T",
+   "feature": "unknown third-party host analytics-ipv6.tiktokw.us",
+   "hint": "inspect",
+   "evidence": [
+    "analytics-ipv6.tiktokw.us"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-pixel-tapad-com",
+   "class": "T",
+   "feature": "unknown third-party host pixel.tapad.com",
+   "hint": "inspect",
+   "evidence": [
+    "pixel.tapad.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host www.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.linkedin.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tr6-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr6.snapchat.com",
+   "hint": "inspect",
+   "evidence": [
+    "tr6.snapchat.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-px4-ads-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host px4.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px4.ads.linkedin.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-adservice-google-com",
+   "class": "T",
+   "feature": "unknown third-party host adservice.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "adservice.google.com"
+   ],
+   "pages": [
+    "/creative-cloud"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "onetrust-text-resize"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  },
+  {
+   "id": "v-video-hosted-player",
+   "class": "V",
+   "feature": "video: hosted player",
+   "role": "video: hosted player",
+   "hint": "media",
+   "evidence": [
+    "fast.wistia.com",
+    "embed-cloudfront.wistia.com",
+    "embed-ssl.wistia.com",
+    "https://embed-ssl.wistia.com/deliveries/bf82f5053890bc15413331d00de61ddb.mp4",
+    "https://embed-ssl.wistia.com/deliveries/b47bafe1dd4f48373b753b83e59d38a1.mp4",
+    "https://embed-ssl.wistia.com/deliveries/a1e6ceb63565a3e656b562e56ead4ab58511276d.mp4"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+    "https://support.frame.io/en/articles/16863-account-settings",
+    "https://accounts.frame.io/promotions/V8PM7DHP?signup_as_v4_account=true"
+   ],
+   "pages": [
+    "/",
+    "/creative-cloud",
+    "/ai",
+    "/creative-management-platform",
+    "/whats-new",
+    "/pricing"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 17,
+  "of": 17,
+  "endpoints": {
+   "GET frame.io/": 16,
+   "GET frame.io/features/present": 15,
+   "GET frame.io/contact": 15,
+   "GET frame.io/features/workflow-management": 15,
+   "GET frame.io/features/file-management": 15,
+   "GET frame.io/features/review-and-approval": 15,
+   "GET frame.io/features/c2c": 15,
+   "GET frame.io/features/mounted-storage": 15,
+   "GET frame.io/integrations": 15,
+   "GET frame.io/drive": 14,
+   "GET frame.io/enterprise": 15,
+   "GET frame.io/enterprise/media-and-entertainment": 15,
+   "GET frame.io/enterprise/agencies": 15,
+   "GET frame.io/enterprise/photo-workflows": 15,
+   "GET frame.io/enterprise/video-workflows": 15,
+   "GET frame.io/enterprise/campaign-workflows": 15,
+   "GET frame.io/enterprise/brands": 15,
+   "GET cdn.cookielaw.org/consent/{uuid}/{uuid}.json": 17,
+   "GET frame.io/customers": 15,
+   "GET frame.io/whats-new": 14,
+   "GET frame.io/resources": 14,
+   "GET frame.io/pricing": 14,
+   "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location": 6,
+   "GET cdn.cookielaw.org/consent/{uuid}/{uuid}/en.json": 17,
+   "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json": 17,
+   "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json": 17,
+   "GET cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css": 17,
+   "GET cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings": 17,
+   "GET cdn.sanity.io/images/s6lu43cv/production-v4/c8287263239727ec447e3e3d2a440491a1fabcb0-2880x2469.png": 1,
+   "POST analytics.google.com/g/collect": 17,
+   "POST www.google.com/measurement/conversion": 17,
+   "POST api.segment.io/v1/p": 17,
+   "POST www.google.com/rmkt/collect/{n}/": 17,
+   "POST www.google.com/ccm/collect": 17,
+   "POST api.segment.io/v1/t": 17,
+   "GET c.6sc.co/": 3,
+   "GET ipv6.6sc.co/": 14,
+   "GET c.6sc.co/refresh": 3,
+   "POST c.az.contentsquare.net/pageview": 14,
+   "POST px.ads.linkedin.com/wa/": 14,
+   "POST app.clearbit.com/v1/p": 14,
+   "GET ct.pinterest.com/user/": 14,
+   "GET ct.pinterest.com/v3/": 14,
+   "GET lasteventf-tm.everesttech.net/": 3,
+   "GET match.adsrvr.org/track/rid": 14,
+   "POST d9.flashtalking.com/lgc": 14,
+   "POST bat.bing.com/p/conversions/c/h": 5,
+   "GET fast.wistia.com/embed/medias/6309vhtc3z.m3u8": 14,
+   "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8": 14,
+   "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-1-v1-a1.ts": 14,
+   "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-2-v1-a1.ts": 12,
+   "POST sstats.adobe.com/ee/or2/v1/interact": 6,
+   "POST bat.bing.com/p/conversions/c/s": 4,
+   "POST ad.doubleclick.net/ccm/s/collect": 6,
+   "POST bat.bing.com/p/conversions/c/p": 5,
+   "GET fast.wistia.com/embed/medias/oh3hz8dg8i.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/91a162485bd8093ecf7c015ca1f82f99a46f6eec.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/91a162485bd8093ecf7c015ca1f82f99a46f6eec.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/da61c6e9e3e8da527442c86a623b51451ff65e22.m3u8": 1,
+   "GET fast.wistia.com/embed/medias/3tpguisbl1.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/8d5747b0198ea3597bca78ee403d3c7e8db8c298.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/8d5747b0198ea3597bca78ee403d3c7e8db8c298.m3u8/seg-1-v1-a1.ts": 1,
+   "GET fast.wistia.com/embed/medias/pfdhx8d8us.m3u8": 1,
+   "GET fast.wistia.com/embed/medias/9k7hvph8ks.m3u8": 1,
+   "GET fast.wistia.com/embed/medias/aclu8etfdp.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/068e73de4b907c6aab1d55abee8902cd7afe09f8.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/45d9e2971658ca7acb5996a12496e80f2f07cb06.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/0e71d00d7e09972cd6e9a37f862289d8be3b9755.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/d156c6ba526b15ac3dd75e458699ced446d0ae07.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/068e73de4b907c6aab1d55abee8902cd7afe09f8.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/0e71d00d7e09972cd6e9a37f862289d8be3b9755.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/45d9e2971658ca7acb5996a12496e80f2f07cb06.m3u8/seg-1-v1-a1.ts": 1,
+   "GET a6.pinterest.com/pcv/v1/": 4,
+   "GET embed-cloudfront.wistia.com/deliveries/c1e8d8558b0aa5de1e7491083f4f8bd0e75f420f.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/8411151c8b8c56da719616128c531f75891b07d9.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/55e31fefa42d0c5cb1aea5747c25b871504342f4.m3u8": 1,
+   "GET frame.io/case-studies/the-green-knight": 1,
+   "GET fast.wistia.com/embed/medias/1jw1375uky.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/5cff5a7c0a3418771ff66a709b8d746852fc13b7.m3u8": 1,
+   "GET frame.io/case-studies/saturation": 1,
+   "GET frame.io/case-studies/vmware": 2,
+   "GET frame.io/case-studies/princess-cruises": 2,
+   "GET frame.io/case-studies/vspeed": 2,
+   "GET frame.io/case-studies/sundance-film-festival": 1,
+   "GET frame.io/case-studies/la-rams": 1,
+   "GET frame.io/case-studies/xfinity": 1,
+   "GET frame.io/case-studies/elastique-bmw": 1,
+   "GET frame.io/case-studies/sandwich": 1,
+   "GET fast.wistia.com/embed/medias/r2hfntzd8r.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/b5c4c698cc7c68572f3cc5428a8708eb00672821.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/b5c4c698cc7c68572f3cc5428a8708eb00672821.m3u8/seg-1-v1-a1.ts": 1,
+   "GET cdn.sanity.io/images/s6lu43cv/production-v4/1b6faef41393a59b2905d3a8afa09974ee782fdf-2880x2469.png": 2,
+   "GET embed-cloudfront.wistia.com/deliveries/b7551fb3fe4a8e39600d59c775f58d409d0c88bd.m3u8": 1,
+   "GET frame.io/transfer": 1,
+   "GET frame.io/features/ios-ipad": 2,
+   "GET frame.io/de-de/drive": 1,
+   "GET frame.io/live": 2,
+   "GET fast.wistia.com/embed/medias/z9tcxow477.m3u8": 1,
+   "GET fast.wistia.com/embed/medias/tnxdyr634u.m3u8": 1,
+   "GET cdn.sanity.io/images/s6lu43cv/production-v4/10184f51ff7bd4b76fd4f8780d795831fa6d1ab9-2880x2469.jpg": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/467dfc74f751c3ca5f20acea2f545d94c89252fa.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8/seg-2-v1-a1.ts": 1,
+   "GET fast.wistia.com/embed/medias/15fqi6ul5m.m3u8": 1,
+   "GET fast.wistia.com/embed/medias/rxqwzxleuj.m3u8": 1,
+   "GET fast.wistia.com/embed/medias/dpbsrg07cg.m3u8": 1,
+   "GET fast.wistia.com/embed/medias/1xe4bg7asg.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8/seg-1-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/54d9bd45403317046683a620f4fa72cdb39da128.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8/seg-2-v1-a1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/8dd68f4f0024f779a75df8e72c503958ac20d42e.m3u8": 1,
+   "POST ct.pinterest.com/stats/": 2,
+   "GET fast.wistia.com/embed/medias/l6n91hlo26.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-1-v1.ts": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-2-v1.ts": 1,
+   "POST dcs.adobedc.net/collection/{hash}": 1,
+   "POST sstats.adobe.com/ee/or2/v1/privacy/set-consent": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-3-v1.ts": 1,
+   "GET frame.io/security": 1,
+   "GET frame.io/de-de/transfer": 1,
+   "GET frame.io/careers": 1,
+   "GET frame.io/ja-jp/transfer": 1,
+   "GET frame.io/it-it/transfer": 1,
+   "GET frame.io/es-es/transfer": 1,
+   "GET frame.io/ko-kr/transfer": 1,
+   "GET frame.io/fr-fr/transfer": 1,
+   "GET embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-3-v1-a1.ts": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 0,
+  "triggerPages": {
+   "aria-haspopup": 40
+  }
+ }
+}

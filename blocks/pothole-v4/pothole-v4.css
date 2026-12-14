@@ -1,0 +1,258 @@
+/* Pothole V4 (source PotholeV4_*): a statement over square glowing media */
+/* stylelint-disable no-descending-specificity -- source cascade order kept */
+.pothole-v4 {
+  --col: calc((min(100vw - 2 * var(--grid-margin), var(--grid-max)) - (var(--grid-cols) - 1)
+    * var(--grid-gutter)) / var(--grid-cols));
+  --pad-top: 6.4rem;
+  --pad-bottom: 6.4rem;
+  --bg-offset: 5rem;
+
+  position: relative;
+  z-index: 0;
+  display: grid;
+  align-items: end;
+  padding-top: var(--pad-top);
+  padding-bottom: var(--pad-bottom);
+}
+
+.pothole-v4.last {
+  --pad-top: 0rem;
+  --pad-bottom: 34rem;
+
+  margin-bottom: -17rem;
+}
+
+.pothole-v4.first {
+  --pad-top: 31.6rem;
+  --pad-bottom: 0rem;
+}
+
+.pothole-v4 .pothole-v4-bg {
+  grid-row: 2;
+  grid-column: 1;
+}
+
+.pothole-v4.media-top .pothole-v4-bg {
+  grid-row: 1;
+}
+
+.pothole-v4 .pothole-v4-content {
+  position: relative;
+  z-index: 1;
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.pothole-v4.media-top .pothole-v4-content {
+  grid-row: 2;
+}
+
+.pothole-v4 .pothole-v4-bg-box {
+  position: relative;
+  grid-column: 1 / -1;
+  height: 100%;
+}
+
+.pothole-v4 .pothole-v4-overlay {
+  --media-size: 150vw;
+
+  position: absolute;
+  right: 50%;
+  top: calc(var(--bg-offset) * -1);
+  height: var(--media-size);
+  max-height: 150rem;
+  aspect-ratio: 1;
+  transform: translate(50%);
+}
+
+.pothole-v4.media-top .pothole-v4-overlay {
+  top: auto;
+  bottom: calc(var(--bg-offset) * -1);
+}
+
+.pothole-v4 .pothole-v4-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgb(0 0 0 / 20%), rgb(0 0 0 / 20%)),
+    linear-gradient(19deg, rgb(0 0 0 / 67%) 21.85%, rgb(0 0 0 / 0%) 73.55%);
+}
+
+.pothole-v4 .pothole-v4-media,
+.pothole-v4 .pothole-v4-media :is(picture, img, video) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pothole-v4 .pothole-v4-media {
+  position: relative;
+}
+
+.pothole-v4 .media-video {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.pothole-v4 .media-video.is-playing {
+  opacity: 1;
+}
+
+.pothole-v4 .pothole-v4-glow {
+  position: absolute;
+  z-index: 3;
+  inset: -20rem;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  background: radial-gradient(50.08% 75.75% at 50% 80%, #482a69 0%, rgb(72 42 105 / 91%) 33.36%,
+    rgb(72 42 105 / 0%) 100%);
+}
+
+.pothole-v4 .pothole-v4-glow.glow-top {
+  background: radial-gradient(50.08% 75.75% at 50% 20%, #482a69 0%, rgb(72 42 105 / 91%) 33.36%,
+    rgb(72 42 105 / 0%) 100%);
+}
+
+.pothole-v4.blue .pothole-v4-glow {
+  background: radial-gradient(50.08% 75.75% at 50% 80%, #000b35 0%, rgb(8 24 97 / 73.7%) 33.36%,
+    rgb(5 64 127 / 41%) 66%, rgb(72 42 105 / 0%) 100%);
+}
+
+.pothole-v4.blue .pothole-v4-glow.glow-top {
+  background: radial-gradient(50.08% 75.75% at 50% 20%, #000b35 0%, rgb(8 24 97 / 73.7%) 33.36%,
+    rgb(5 64 127 / 41%) 66%, rgb(72 42 105 / 0%) 100%);
+}
+
+.pothole-v4 .pothole-v4-lockup {
+  grid-column: 1 / -1;
+  align-self: center;
+  padding: 5.6rem 0;
+}
+
+.pothole-v4 .pothole-v4-title {
+  color: var(--color-grey-100);
+}
+
+.pothole-v4 .pothole-v4-title .open-quote {
+  display: inline-block;
+  text-indent: -1.91rem;
+}
+
+.pothole-v4 .pothole-v4-title + .pothole-v4-body {
+  margin-top: 2.4rem;
+}
+
+.pothole-v4 .pothole-v4-body {
+  color: var(--color-alpha-light-50);
+}
+
+.pothole-v4 .pothole-v4-body em {
+  display: block;
+  font-style: normal;
+  color: var(--color-alpha-light-50);
+}
+
+.pothole-v4 .pothole-v4-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.pothole-v4 a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+}
+
+.pothole-v4 a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+@media (width >= 768px) {
+  .pothole-v4 {
+    min-height: 70rem;
+  }
+
+  .pothole-v4.first {
+    --pad-top: 0rem;
+    --bg-offset: 1rem;
+  }
+
+  .pothole-v4.last {
+    --pad-bottom: calc(var(--parallax-start-y) * 0.5 + var(--corner-radius));
+    --bg-offset: 1rem;
+
+    min-height: calc(70rem + var(--parallax-start-y) * 0.5);
+    margin-bottom: calc(var(--parallax-start-y) * -1);
+  }
+
+  .pothole-v4 .pothole-v4-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .pothole-v4 .pothole-v4-content,
+  .pothole-v4.media-top .pothole-v4-content {
+    grid-row: 1;
+    align-self: center;
+  }
+
+  .pothole-v4 .pothole-v4-overlay {
+    --media-size: calc(var(--grid-margin-computed) * 2 + min(100vw - 2 * var(--grid-margin),
+      var(--grid-max)));
+
+    right: 0;
+    top: calc(var(--bg-offset) * -1);
+    bottom: auto;
+    transform: translate(calc(50% - var(--col)));
+  }
+
+  .pothole-v4.media-top .pothole-v4-overlay {
+    top: auto;
+    bottom: calc(var(--bg-offset) * -1);
+  }
+
+  .pothole-v4 .pothole-v4-glow {
+    inset: -30rem;
+  }
+
+  .pothole-v4 .pothole-v4-lockup {
+    grid-column: 1 / span 6;
+  }
+
+  .pothole-v4 .pothole-v4-body em {
+    display: inline;
+  }
+
+  .pothole-v4 .pothole-v4-body em::before {
+    content: '—';
+    margin: 0 calc(1rem - 0.2em);
+    color: var(--color-grey-100);
+  }
+}
+
+@media (width >= 1240px) {
+  .pothole-v4.first {
+    --bg-offset: 20rem;
+  }
+
+  .pothole-v4.last {
+    --bg-offset: 0rem;
+  }
+
+  .pothole-v4 .pothole-v4-lockup {
+    grid-column: 1 / span 5;
+  }
+
+  .pothole-v4.wide .pothole-v4-lockup {
+    grid-column: 1 / span 6;
+  }
+}

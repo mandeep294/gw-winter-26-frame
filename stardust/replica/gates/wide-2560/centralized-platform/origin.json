@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/centralized-platform",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/centralized-platform",
+    "capturedAt": "2026-12-10T17:30:51.120Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.79,
+    "variableRows": 472,
+    "maskArg": "0:148,5352:36,5532:96,6412:56,7072:136"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/centralized-platform/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:32:02.495Z"
+}

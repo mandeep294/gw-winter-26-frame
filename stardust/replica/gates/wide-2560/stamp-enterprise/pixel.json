@@ -1,0 +1,287 @@
+{
+  "a": "stardust/replica/gates/wide-2560/stamp-enterprise/origin.png",
+  "b": "stardust/replica/gates/wide-2560/stamp-enterprise/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6900,
+    "mode": "overlap"
+  },
+  "heightDelta": 82,
+  "differingPixels": 1190267,
+  "pct": 6.98,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/stamp-enterprise/diff.png",
+  "masks": [
+    {
+      "yA": 5712,
+      "h": 236,
+      "yB": 5712
+    }
+  ],
+  "maskedRows": 236,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 16.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 11.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 15.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 13.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6900,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.34,
+    "differingPixels": 1091670,
+    "compared": {
+      "width": 2560,
+      "height": 6728,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1707,
+        "shift": 5,
+        "cumulative": 5
+      },
+      {
+        "y": 3171,
+        "shift": -28,
+        "cumulative": -23
+      },
+      {
+        "y": 6009,
+        "shift": -59,
+        "cumulative": -82
+      }
+    ],
+    "maxOffset": 82,
+    "totalShift": 92,
+    "insertedRows": 5,
+    "deletedRows": 87,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 16.5,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 11.7,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 15.8,
+        "unaligned": 15.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5,
+        "unaligned": 5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.5,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.5,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.2,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 5.4,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 11.8,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6982,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/stamp-enterprise/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 70,
+    "totalShift": 92,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 92px total — +5px at y=1707, −28px at y=3171, −59px at y=6009 (bound 70px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.7%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise",
+      "source": "https://frame.io/stamp-enterprise",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4c545bd346d097e6",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "ba779d40ad723b26",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "3097299f076492f2",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "5636c64c88a3ecea",
+      "shared code": "9c7ff04194a2ed43",
+      "block book-end": "b7e36f3b064bc6d3",
+      "block hero": "0346cb3c418d5f52",
+      "block speed-bump": "189f2ce943839b0e",
+      "block standalone-text": "7f27a4eb1f04df99",
+      "block text-over-image": "bed7c59e02023905",
+      "block touts": "78ee0322a42c8e20"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 92,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 4,
+          "within": 12,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T17:54:15.199Z"
+  }
+}

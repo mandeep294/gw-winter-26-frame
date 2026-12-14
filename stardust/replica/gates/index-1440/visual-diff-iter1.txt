@@ -1,0 +1,1915 @@
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 524 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/index-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • CONTENT GAP: source 23 headings / 12 content-boxes / main 11099px vs build 18 / 12 / 11073px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+  • IMAGE DID NOT LOAD: 07440803e1ef48dc0ff2fc7fedebdfddaf4d7a8a-4261x2397.png rendered 1066x600 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: d58d400d88f4d8e069580cd3444fbcd4ac38ea7a-3840x2160.png rendered 1066x600 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 1084x325. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 254x482. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 18x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 23x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png natural 391x420 → rendered 195x183. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 1194x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x648. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 462x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x518. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 108x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x396. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 462x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x518. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 108x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x446. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 834x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x371. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 11099,
+  "textLen": 4901,
+  "images": [
+   {
+    "src": "7a478723f741b7c66f9f76ad116bc7d3fcfc05cd-3840x2160.jpg?w=1920&h=1080&q=30&auto=format&fit=max",
+    "natural": "1440x810",
+    "rendered": "986x555",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "13b6177b537aee0fc311a867ea938f16416e8670-3840x2160.jpg?w=750&h=422&q=30&auto=format&fit=max",
+    "natural": "360x202",
+    "rendered": "1386x780",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "253x325",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "1078x325",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "254x325",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "254x273",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "254x486",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "986a154c29a0b0b406905a181aee041d6e81b6e1-1080x1080.jpg?w=2400&h=2400&q=100&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1440x1440",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "93x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x196",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "4cd32b7ed6b779c6ad0b7cfb7c28ca7e23590f27-1376x745.png?w=2400&h=1299&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "344x226",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "13x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x156",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "7b29d8d228b95c915a72e1f9af07e60a164131eb-1056x745.png?w=2400&h=1693&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "264x186",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "93x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x196",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "18x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x1",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "d07d9fb521f25ca23fa887d2fb7a7c74606e89b5-2404x2144.jpg?rect=0%2C108%2C2404%2C1906&w=2400&h=2140&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "255x227",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "93x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x196",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "6e018c78ac0527bd5501ed9c072d92a030967dff-688x731.png?w=2400&h=2550&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "344x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "1189x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "a72b959dfaf3ca04e3375c9511851b935cc10c8d-1080x1080.jpg?w=2400&h=2400&q=100&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1440x1440",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "372x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x497",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "60ed6714aad3abcb1f19c061e3edf9cf28ded384-3840x2160.jpg?w=2400&h=1350&q=30&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1261x709",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "e8db81271c7a6d437841aa4fcc6b896c975ac1a5-748x1376.jpg?w=2400&h=4415&q=30&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "340x625",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "108x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x396",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "372x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x497",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "c636ca01af772df9c85329994673115863ca7dc3-3840x2160.jpg?w=2400&h=1350&q=30&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1261x709",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "c6fe737f52b942f826e4d505140b44e3641c536d-754x1498.jpg?w=2400&h=4768&q=30&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "340x675",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "108x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x446",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "32b1bd536119dd0dc0d169dd92a94d48e1873e4f-2000x2000.jpg?w=2400&h=2400&q=100&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1296x1296",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "829x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x374",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "56be069f6a33d56f51d21d721eada2449ddf424b-3840x2160.png?w=2400&h=1350&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1066x600",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "07440803e1ef48dc0ff2fc7fedebdfddaf4d7a8a-4261x2397.png?w=2400&h=1350&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1066x600",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "d58d400d88f4d8e069580cd3444fbcd4ac38ea7a-3840x2160.png?w=2400&h=1350&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1066x600",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "56be069f6a33d56f51d21d721eada2449ddf424b-3840x2160.png?w=2400&h=1350&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "07440803e1ef48dc0ff2fc7fedebdfddaf4d7a8a-4261x2397.png?w=2400&h=1350&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d58d400d88f4d8e069580cd3444fbcd4ac38ea7a-3840x2160.png?w=2400&h=1350&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "3096111ca85f843d3166ab639118d2a4bf49ee68-667x1366.png?w=256&h=524&q=80&auto=format&fit=max",
+    "natural": "239x491",
+    "rendered": "333x692",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "a6bac4a969c736026e501c30b25c11a9ec4e3729-790x788.png?w=2400&h=2394&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "7be0be63e18b838296b643302fc3b14e3b417a3c-1581x1577.png?w=2400&h=2394&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "22ea826ac886ac1bb600eb8d002ccc4cac025c94-1577x1577.png?w=2400&h=2400&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "545a8a5c075032702b281968a6a3635280b444b6-1577x1577.png?w=2400&h=2400&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "ab3eb3e52cbc7c03c2fd2b20877ad2983e80a05b-1573x1577.png?w=2400&h=2406&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "193b7c17d0b9ba9832aa837088d6073df290c9db-1573x1577.png?w=2400&h=2406&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "129f876481e332fc2eb2983b06a38ad6965b3219-1581x1577.png?w=2400&h=2394&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "4e0d8d4b86594d97174249e11e1038ca482a286d-1581x1577.png?w=2400&h=2394&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "354x354",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg?w=2400&h=1200&q=30&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1400x700",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TC-4078-1.gif?app=web&type=visit&customdata=new_user&uid=&cid=40291155014090928134360214095831453442&refid=",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=5190105&Ver=2&mid=5dfa6c40-1807-48aa-8f30-31b33cb6c8c0&bo=2&sid=9f9a5a00f46111f18110e7d06c52742d&vid=9f9ac510f46111f1b7abef51dfafc21e&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=1440&sh=1000&sc=24&tl=Frame.io%20%7C%20Home&p=https%3A%2F%2Fframe.io%2F&r=&lt=1011&evt=pageLoad&sv=2&asc=G&cdb=AQET&rn=93757",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "One platform for all your creati",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "80px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever you create,​  ​Frame.io",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Remove blockers to streamline yo",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Frame.io delivers 2.9x faster cr",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Upload, organize, and share​ fil",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Experience 2.7x faster review an",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Review with great accuracy and c",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Precise feedback",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Enhanced reviews",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Precise feedback",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Enhanced reviews",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "A central repository",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Premiere integration",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Transcription and captions",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "A central repository",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Premiere integration",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Transcription and captions",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Frame.io reduces churn in review",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Share and present securely, easi",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "See how Frame.io is reinventing ",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Plans that fit how you work.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Start using Frame.io",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "today for free.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "The Frame.io platform",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "WORKFLOW MANAGEMENT",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "FILE MANAGEMENT",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "REVIEW & APPROVAL",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "SHARING & PRESENTING",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Customers",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "PLANS & PRICING",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "For basic use",
+    "color": "rgb(97, 153, 246)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "HeroSideBySide_heroSideBySide__EHJlc",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "Touts_container__lYFO0",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "Touts_container__lYFO0",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PotholeV4_potholeV4__NAEGE",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "Bentos_cardsGrid__hpMT8",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PotholeV4_potholeV4__NAEGE",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "SideBySideItem_contentWrapper__sciF1",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "SideBySideItem_contentWrapper__sciF1",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PotholeV4_potholeV4__NAEGE",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 11073,
+  "textLen": 4901,
+  "images": [
+   {
+    "src": "7a478723f741b7c66f9f76ad116bc7d3fcfc05cd-3840x2160.jpg",
+    "natural": "1920x1080",
+    "rendered": "986x555",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "13b6177b537aee0fc311a867ea938f16416e8670-3840x2160.jpg",
+    "natural": "1920x1080",
+    "rendered": "1386x780",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "253x325",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "1084x325",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "254x325",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "254x273",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "254x482",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "986a154c29a0b0b406905a181aee041d6e81b6e1-1080x1080.jpg",
+    "natural": "1080x1080",
+    "rendered": "1440x1440",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4cd32b7ed6b779c6ad0b7cfb7c28ca7e23590f27-1376x745.png",
+    "natural": "750x406",
+    "rendered": "344x227",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "18x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x154",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "7b29d8d228b95c915a72e1f9af07e60a164131eb-1056x745.png",
+    "natural": "750x529",
+    "rendered": "262x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "23x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x183",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d07d9fb521f25ca23fa887d2fb7a7c74606e89b5-2404x2144.jpg",
+    "natural": "750x594",
+    "rendered": "255x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "6e018c78ac0527bd5501ed9c072d92a030967dff-688x731.png",
+    "natural": "750x797",
+    "rendered": "344x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "1194x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x648",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "a72b959dfaf3ca04e3375c9511851b935cc10c8d-1080x1080.jpg",
+    "natural": "1080x1080",
+    "rendered": "1440x1440",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "462x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x518",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "60ed6714aad3abcb1f19c061e3edf9cf28ded384-3840x2160.jpg",
+    "natural": "1920x1080",
+    "rendered": "1261x709",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e8db81271c7a6d437841aa4fcc6b896c975ac1a5-748x1376.jpg",
+    "natural": "748x1376",
+    "rendered": "340x625",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "108x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x396",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "462x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x518",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "c636ca01af772df9c85329994673115863ca7dc3-3840x2160.jpg",
+    "natural": "1920x1080",
+    "rendered": "1261x709",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "c6fe737f52b942f826e4d505140b44e3641c536d-754x1498.jpg",
+    "natural": "754x1498",
+    "rendered": "340x675",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "108x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x446",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "32b1bd536119dd0dc0d169dd92a94d48e1873e4f-2000x2000.jpg",
+    "natural": "1440x1440",
+    "rendered": "1440x1440",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "834x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x371",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "56be069f6a33d56f51d21d721eada2449ddf424b-3840x2160.png",
+    "natural": "1200x675",
+    "rendered": "1066x600",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "07440803e1ef48dc0ff2fc7fedebdfddaf4d7a8a-4261x2397.png",
+    "natural": "0x0",
+    "rendered": "1066x600",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "d58d400d88f4d8e069580cd3444fbcd4ac38ea7a-3840x2160.png",
+    "natural": "0x0",
+    "rendered": "1066x600",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "56be069f6a33d56f51d21d721eada2449ddf424b-3840x2160.png",
+    "natural": "1200x675",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "07440803e1ef48dc0ff2fc7fedebdfddaf4d7a8a-4261x2397.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d58d400d88f4d8e069580cd3444fbcd4ac38ea7a-3840x2160.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3096111ca85f843d3166ab639118d2a4bf49ee68-667x1366.png",
+    "natural": "667x1366",
+    "rendered": "333x682",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "a6bac4a969c736026e501c30b25c11a9ec4e3729-790x788.jpg",
+    "natural": "750x748",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7be0be63e18b838296b643302fc3b14e3b417a3c-1581x1577.jpg",
+    "natural": "750x748",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "22ea826ac886ac1bb600eb8d002ccc4cac025c94-1577x1577.jpg",
+    "natural": "750x750",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "545a8a5c075032702b281968a6a3635280b444b6-1577x1577.jpg",
+    "natural": "750x750",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ab3eb3e52cbc7c03c2fd2b20877ad2983e80a05b-1573x1577.jpg",
+    "natural": "750x752",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "193b7c17d0b9ba9832aa837088d6073df290c9db-1573x1577.jpg",
+    "natural": "750x752",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "129f876481e332fc2eb2983b06a38ad6965b3219-1581x1577.jpg",
+    "natural": "750x748",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4e0d8d4b86594d97174249e11e1038ca482a286d-1581x1577.jpg",
+    "natural": "750x748",
+    "rendered": "354x354",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg",
+    "natural": "1920x960",
+    "rendered": "1400x700",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "One platform for all your creati",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "80px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Whatever you create,​  ​Frame.io",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Remove blockers to streamline yo",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frame.io delivers 2.9x faster cr",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Upload, organize, and share​ fil",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Experience 2.7x faster review an",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Review with great accuracy and c",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Precise feedback",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Enhanced reviews",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A central repository",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Premiere integration",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transcription and captions",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "15px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frame.io reduces churn in review",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Share and present securely, easi",
+    "color": "rgba(234, 234, 255, 0.5)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "See how Frame.io is reinventing ",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Plans that fit how you work.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Start using Frame.io",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "today for free.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "The Frame.io platform",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "WORKFLOW MANAGEMENT",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "FILE MANAGEMENT",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "REVIEW & APPROVAL",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "SHARING & PRESENTING",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Customers",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "PLANS & PRICING",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "For basic use",
+    "color": "rgb(97, 153, 246)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-sbs",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "lockup",
+    "width": 896,
+    "left": 180
+   },
+   {
+    "sel": "touts",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "fio-grid",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "touts",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "pothole__content",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "fio-grid",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "bentos__grid",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "pothole__content",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "msbs",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "msbs",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "pothole__content",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}

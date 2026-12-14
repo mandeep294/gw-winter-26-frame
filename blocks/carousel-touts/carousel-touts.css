@@ -1,0 +1,249 @@
+/* Carousel with touts (source CarouselWithToutsDesktop_* / Mobile_*) + its section head */
+
+/* section head (source StandaloneText, rounded-top padding when it opens the section) */
+.carousel-touts .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.carousel-touts .standalone-text.rt {
+  padding-top: 6.4rem;
+}
+
+.carousel-touts .lockup-title-split {
+  color: var(--color-alpha-light-50);
+}
+
+.carousel-touts .lockup-title em {
+  font-style: normal;
+  color: var(--color-grey-100);
+}
+
+.carousel-touts .lockup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.carousel-touts a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+}
+
+.carousel-touts a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+.carousel-touts .carousel-touts-module {
+  position: relative;
+  z-index: 1;
+  padding-top: 2.4rem;
+  padding-bottom: 4.2rem;
+}
+
+.carousel-touts .carousel-touts-desktop {
+  display: none;
+}
+
+.carousel-touts .carousel-touts-mobile {
+  overflow: hidden;
+}
+
+.carousel-touts .carousel-touts-list {
+  row-gap: 4rem;
+}
+
+.carousel-touts .carousel-touts-item {
+  grid-column: 1 / -1;
+}
+
+.carousel-touts .carousel-touts-item-media {
+  width: 200%;
+}
+
+.carousel-touts .carousel-touts-item.is-offset .carousel-touts-item-media {
+  margin-left: -100%;
+}
+
+.carousel-touts .carousel-touts-item-media .glass-content img {
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+.carousel-touts .carousel-touts-scrubber {
+  overflow: hidden;
+  height: 2px;
+  margin-top: 1.6rem;
+  background: var(--color-alpha-light-10);
+}
+
+.carousel-touts .carousel-touts-scrubber span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--color-grey-100);
+}
+
+.carousel-touts .carousel-touts-item-desc {
+  margin-top: 2.4rem;
+}
+
+.carousel-touts .carousel-touts-title {
+  color: var(--color-grey-100);
+  text-wrap: balance;
+}
+
+.carousel-touts .carousel-touts-title + .carousel-touts-body {
+  margin-top: 0.4rem;
+}
+
+@media (width >= 768px) {
+  .carousel-touts .standalone-text.rt {
+    padding-top: 9.6rem;
+  }
+
+  .carousel-touts .lockup-narrow {
+    grid-column: 1 / span 7;
+  }
+
+  .carousel-touts .lockup-mid {
+    grid-column: 1 / span 8;
+  }
+
+  .carousel-touts .lockup-wide {
+    grid-column: 1 / span 10;
+  }
+
+  .carousel-touts .lockup-center {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  .carousel-touts .lockup-center .lockup-buttons {
+    justify-content: center;
+  }
+
+
+  .carousel-touts .carousel-touts-module {
+    padding-bottom: 4.8rem;
+  }
+
+  .carousel-touts .carousel-touts-desktop {
+    display: block;
+  }
+
+  .carousel-touts .carousel-touts-mobile {
+    display: none;
+  }
+
+  .carousel-touts .carousel-touts-stage {
+    position: relative;
+  }
+
+  .carousel-touts .carousel-touts-frame {
+    position: relative;
+    grid-column: 1 / -1;
+  }
+
+  .carousel-touts .carousel-touts-viewport {
+    position: relative;
+    overflow: hidden;
+    border-radius: 2px;
+  }
+
+  .carousel-touts .carousel-touts-track {
+    display: flex;
+    transition: transform 0.6s var(--ease-basic-butter);
+  }
+
+  .carousel-touts .carousel-touts-slide {
+    flex: 0 0 100%;
+  }
+
+  .carousel-touts .carousel-touts-slide img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .carousel-touts .carousel-touts-arrows {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .carousel-touts .carousel-touts-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 4.4rem;
+    height: 4.4rem;
+    margin-top: -2.2rem;
+    border-radius: 100%;
+    pointer-events: auto;
+    background: var(--color-alpha-light-20);
+    backdrop-filter: blur(15px);
+    box-shadow: inset 0 0 0 1px var(--color-alpha-light-5);
+    font: 13.33px Arial, sans-serif;
+  }
+
+  .carousel-touts .carousel-touts-arrow-icon svg {
+    width: 4.4rem;
+    height: 4.4rem;
+  }
+
+  .carousel-touts .carousel-touts-arrow .visually-hidden {
+    white-space: normal;
+  }
+
+  .carousel-touts .carousel-touts-arrow-prev {
+    left: 3.2rem;
+  }
+
+  .carousel-touts .carousel-touts-arrow-next {
+    right: 3.2rem;
+  }
+
+  .carousel-touts .carousel-touts-arrow.is-disabled {
+    opacity: 0.5;
+  }
+
+  .carousel-touts .carousel-touts-descs {
+    margin-top: 4.8rem;
+  }
+
+  .carousel-touts .carousel-touts-descs-row {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--grid-gutter);
+  }
+
+  .carousel-touts .carousel-touts-desc {
+    padding-right: 0.4rem;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: opacity 0.5s var(--ease-basic-butter);
+  }
+
+  .carousel-touts .carousel-touts-desc.is-active {
+    opacity: 1;
+  }
+}
+
+@media (width >= 1240px) {
+  .carousel-touts .standalone-text.rt {
+    padding-top: 12.4rem;
+  }
+
+  .carousel-touts .carousel-touts-module {
+    padding-bottom: 6.2rem;
+  }
+
+  .carousel-touts .carousel-touts-descs-row {
+    grid-template-columns: 34rem 34rem 32.8rem;
+  }
+}

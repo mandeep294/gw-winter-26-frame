@@ -1,0 +1,87 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero (source Hero_*)",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "left",
+      "class": "left",
+      "description": "11-column lockup pulled toward the page edge at 1240px+"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "frame",
+      "selector": ".hero-frame",
+      "description": "Masked by Section Metadata Corners: bottom"
+    },
+    {
+      "part": "content",
+      "selector": ".hero-content"
+    },
+    {
+      "part": "title",
+      "selector": ".hero-title"
+    },
+    {
+      "part": "body",
+      "selector": ".hero-body"
+    },
+    {
+      "part": "buttons",
+      "selector": ".hero-buttons"
+    },
+    {
+      "part": "media",
+      "selector": ".hero-media"
+    },
+    {
+      "part": "shadow",
+      "selector": ".hero-shadow",
+      "description": "Decorative glow below the hero (code assets)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image-desktop",
+      "type": "image",
+      "required": true,
+      "part": "media",
+      "description": "First image; 768px+ (the only image when one is authored)"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "part": "media",
+      "description": "Second image; below 768px"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "h1"
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "body"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "buttons",
+      "description": "**link** = white button, _link_ = glass; an .mp4 link becomes the play button opening a video dialog",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

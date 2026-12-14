@@ -1,0 +1,173 @@
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 652 ms
+unit-geometry @ 1440px, tol 4px — https://frame.io/whats-new vs http://localhost:8793/whats-new-proposed.html
+unit 1 of editorial-cards (required) a[class*=CardGridEditorial_card___]=.card-grid__list > .card-ed: origin 180,945 528×465 vs served 180,945 528×465 → Δx 0 Δy 0 Δw 0 Δh 0; 14 elements: 14 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×346 | 0,0 528×346 | 0 | 0 | 0 | 0 | ✓ |
+| image "a man editing video at a dual-monito" | 0,0 528×346 | 0,0 528×346 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 476,210 195×104 | 478,210 195×103 | +2 | 0 | 0 | -1 | ✓ |
+| image "image:picture#1" | 1,314 195×250 | 1,313 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,314 195×250 | 1,313 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,314 280×250 | 196,313 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,314 280×250 | 196,313 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:picture#3" | 476,314 195×250 | 478,313 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,314 195×250 | 478,313 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| heading "how ai in frame.io makes creative wo" | 0,378 468×49 | 0,378 468×49 | 0 | 0 | 0 | 0 | ✓ |
+| text "learn more" | 0,451 77×14 | 0,451 77×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 90,454 4×8 | 90,454 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 84,457 10×2 | | | | | 🟡 extra |
+unit 2 of editorial-cards (required) a[class*=CardGridEditorial_card___]=.card-grid__list > .card-ed: origin 732,945 528×465 vs served 732,945 528×465 → Δx 0 Δy 0 Δw 0 Δh 0; 14 elements: 14 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×346 | 0,0 528×346 | 0 | 0 | 0 | 0 | ✓ |
+| image ""new in frame.io" text over a glowin" | 0,0 528×346 | 0,0 528×346 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 476,210 195×104 | 478,210 195×103 | +2 | 0 | 0 | -1 | ✓ |
+| image "image:picture#1" | 1,314 195×250 | 1,313 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,314 195×250 | 1,313 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,314 280×250 | 196,313 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,314 280×250 | 196,313 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:picture#3" | 476,314 195×250 | 478,313 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,314 195×250 | 478,313 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| heading "new in frame.io: indesign previews, " | 0,378 468×49 | 0,378 468×49 | 0 | 0 | 0 | 0 | ✓ |
+| text "see what released" | 0,451 131×14 | 0,451 131×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 144,454 4×8 | 144,454 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 139,457 10×2 | | | | | 🟡 extra |
+unit 3 of editorial-cards (required) a[class*=CardGridEditorial_card___]=.card-grid__list > .card-ed: origin 180,1534 528×466 vs served 180,1534 528×466 → Δx 0 Δy 0 Δw 0 Δh 0; 14 elements: 14 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×345 | 0,0 528×345 | 0 | 0 | 0 | 0 | ✓ |
+| image "frame.io | june + july 2026 product " | 0,0 528×345 | 0,0 528×345 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 476,210 195×103 | 478,210 195×102 | +2 | 0 | 0 | -1 | ✓ |
+| image "image:picture#1" | 1,313 195×250 | 1,312 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,313 195×250 | 1,312 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,313 280×250 | 196,312 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,313 280×250 | 196,312 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:picture#3" | 476,313 195×250 | 478,312 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,313 195×250 | 478,312 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| heading "new in frame.io: full-screen search," | 0,377 468×49 | 0,377 468×49 | 0 | 0 | 0 | 0 | ✓ |
+| text "see what released" | 0,450 131×14 | 0,450 131×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 144,453 4×8 | 144,453 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 139,456 10×2 | | | | | 🟡 extra |
+unit 4 of editorial-cards (required) a[class*=CardGridEditorial_card___]=.card-grid__list > .card-ed: origin 732,1534 528×466 vs served 732,1534 528×466 → Δx 0 Δy 0 Δw 0 Δh 0; 14 elements: 14 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×347 | 0,0 528×347 | 0 | 0 | 0 | 0 | ✓ |
+| image "text "frame.io | may 2026 product up" | 0,0 528×347 | 0,0 528×347 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 476,210 195×105 | 478,210 195×104 | +2 | 0 | 0 | -1 | ✓ |
+| image "image:picture#1" | 1,315 195×250 | 1,314 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,315 195×250 | 1,314 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,315 280×250 | 196,314 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,315 280×250 | 196,314 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:picture#3" | 476,315 195×250 | 478,314 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,315 195×250 | 478,314 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| heading "new in frame.io: sdk updates, japane" | 0,379 468×49 | 0,379 468×49 | 0 | 0 | 0 | 0 | ✓ |
+| text "see what released" | 0,452 131×14 | 0,452 131×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 144,455 4×8 | 144,455 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 139,458 10×2 | | | | | 🟡 extra |
+unit 5 of editorial-cards (required) a[class*=CardGridEditorial_card___]=.card-grid__list > .card-ed: origin 180,2124 528×470 vs served 180,2124 528×470 → Δx 0 Δy 0 Δw 0 Δh 0; 14 elements: 14 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×351 | 0,0 528×351 | 0 | 0 | 0 | 0 | ✓ |
+| image "a glowing "frame.io drive" button su" | 0,0 528×351 | 0,0 528×351 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 476,210 195×109 | 478,210 195×108 | +2 | 0 | 0 | -1 | ✓ |
+| image "image:picture#1" | 1,319 195×250 | 1,318 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,319 195×250 | 1,318 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,319 280×250 | 196,318 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,319 280×250 | 196,318 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:picture#3" | 476,319 195×250 | 478,318 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,319 195×250 | 478,318 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| heading "introducing frame.io drive: access y" | 0,383 468×49 | 0,383 468×49 | 0 | 0 | 0 | 0 | ✓ |
+| text "see the announcement" | 0,456 159×14 | 0,456 159×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 173,459 4×8 | 173,459 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 167,462 10×2 | | | | | 🟡 extra |
+unit 6 of editorial-cards (required) a[class*=CardGridEditorial_card___]=.card-grid__list > .card-ed: origin 732,2124 528×470 vs served 732,2124 528×470 → Δx 0 Δy 0 Δw 0 Δh 0; 14 elements: 14 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×351 | 0,0 528×351 | 0 | 0 | 0 | 0 | ✓ |
+| image "frame.io march 2026 product updates " | 0,0 528×351 | 0,0 528×351 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,0 195×210 | 478,0 195×210 | +2 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 476,210 195×109 | 478,210 195×108 | +2 | 0 | 0 | -1 | ✓ |
+| image "image:picture#1" | 1,319 195×250 | 1,318 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,319 195×250 | 1,318 195×250 | 0 | -1 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,319 280×250 | 196,318 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,319 280×250 | 196,318 282×250 | 0 | -1 | +2 | 0 | ✓ |
+| image "image:picture#3" | 476,319 195×250 | 478,318 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 476,319 195×250 | 478,318 195×250 | +2 | -1 | 0 | 0 | ✓ |
+| heading "new in frame.io: workfront integrati" | 0,383 468×49 | 0,383 468×49 | 0 | 0 | 0 | 0 | ✓ |
+| text "see what released" | 0,456 131×14 | 0,456 131×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 144,459 4×8 | 144,459 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 139,462 10×2 | | | | | 🟡 extra |
+unit 1 of story-slides (required) [class*=CarouselSlide_slide__]=.cs-carousel__track > .cs-slide: origin 180,4096 528×352 vs served 180,4096 528×352 → Δx 0 Δy 0 Δw 0 Δh 0; 16 elements: 9 within 4px, 7 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.CarouselSlide_slideImage__" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.Dim_medium__gYn_R.EnhancedMe" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 483,0 195×210 | 478,0 195×210 | -5 | 0 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 483,0 195×210 | 478,0 195×210 | -5 | 0 | 0 | 0 | ✗ |
+| image "image:svg#1" | 24,24 182×46 | 24,24 182×46 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 483,210 195×105 | 478,210 195×109 | -5 | 0 | 0 | +4 | ✗ |
+| heading "princess cruises sails through compl" | 24,249 480×49 | 24,249 480×49 | 0 | 0 | 0 | 0 | ✓ |
+| link "see their story" | 24,314 123×14 | 24,314 123×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,315 195×250 | 1,319 195×250 | 0 | +4 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,315 195×250 | 1,319 195×250 | 0 | +4 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,315 287×250 | 196,319 282×250 | 0 | +4 | -5 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,315 287×250 | 196,319 282×250 | 0 | +4 | -5 | 0 | ✗ |
+| image "image:picture#3" | 483,315 195×250 | 478,319 195×250 | -5 | +4 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 483,315 195×250 | 478,319 195×250 | -5 | +4 | 0 | 0 | ✗ |
+| image "image:svg#2" | 142,317 4×8 | 142,317 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 136,320 10×2 | | | | | 🟡 extra |
+unit 2 of story-slides (required) [class*=CarouselSlide_slide__]=.cs-carousel__track > .cs-slide: origin 732,4096 528×352 vs served 732,4096 528×352 → Δx 0 Δy 0 Δw 0 Δh 0; 16 elements: 9 within 4px, 7 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#5" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.CarouselSlide_slideImage__" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.Dim_medium__gYn_R.EnhancedMe" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 483,0 195×210 | 478,0 195×210 | -5 | 0 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 483,0 195×210 | 478,0 195×210 | -5 | 0 | 0 | 0 | ✗ |
+| image "image:svg#1" | 24,24 117×18 | 24,24 117×18 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 483,210 195×105 | 478,210 195×109 | -5 | 0 | 0 | +4 | ✗ |
+| heading "adobe’s integrated supply chain save" | 24,249 480×49 | 24,249 480×49 | 0 | 0 | 0 | 0 | ✓ |
+| link "see their story" | 24,314 123×14 | 24,314 123×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,315 195×250 | 1,319 195×250 | 0 | +4 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,315 195×250 | 1,319 195×250 | 0 | +4 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,315 287×250 | 196,319 282×250 | 0 | +4 | -5 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,315 287×250 | 196,319 282×250 | 0 | +4 | -5 | 0 | ✗ |
+| image "image:picture#3" | 483,315 195×250 | 478,319 195×250 | -5 | +4 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 483,315 195×250 | 478,319 195×250 | -5 | +4 | 0 | 0 | ✗ |
+| image "image:svg#2" | 142,317 4×8 | 142,317 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 136,320 10×2 | | | | | 🟡 extra |
+unit 3 of story-slides (required) [class*=CarouselSlide_slide__]=.cs-carousel__track > .cs-slide: origin 1284,4096 528×352 vs served 1284,4096 528×352 → Δx 0 Δy 0 Δw 0 Δh 0; 17 elements: 10 within 4px, 7 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.Dim_dim80__DASdq.CarouselSli" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#5" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.CarouselSlide_slideImage__" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.Dim_medium__gYn_R.EnhancedMe" | 0,0 528×352 | 0,0 528×352 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 483,0 195×210 | 478,0 195×210 | -5 | 0 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 483,0 195×210 | 478,0 195×210 | -5 | 0 | 0 | 0 | ✗ |
+| image "image:svg#1" | 24,24 89×24 | 24,24 89×24 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 483,210 195×105 | 478,210 195×109 | -5 | 0 | 0 | +4 | ✗ |
+| heading "frame.io helped v/speed show how up " | 24,249 480×49 | 24,249 480×49 | 0 | 0 | 0 | 0 | ✓ |
+| link "see their story" | 24,314 123×14 | 24,314 123×14 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,315 195×250 | 1,319 195×250 | 0 | +4 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,315 195×250 | 1,319 195×250 | 0 | +4 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,315 287×250 | 196,319 282×250 | 0 | +4 | -5 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,315 287×250 | 196,319 282×250 | 0 | +4 | -5 | 0 | ✗ |
+| image "image:picture#3" | 483,315 195×250 | 478,319 195×250 | -5 | +4 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 483,315 195×250 | 478,319 195×250 | -5 | +4 | 0 | 0 | ✗ |
+| image "image:svg#2" | 142,317 4×8 | 142,317 4×8 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.arrow__tail#1" | — | 136,320 10×2 | | | | | 🟡 extra |
+Units: 9 compared; elements within 112, off 21, hidden 0, missing 0 → FAIL
+json → stardust/replica/gates/whats-new-1440/units-iter1.json

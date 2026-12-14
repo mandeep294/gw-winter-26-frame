@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/content-supply-chain",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/content-supply-chain",
+    "capturedAt": "2026-12-10T17:35:35.968Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.93,
+    "variableRows": 1260,
+    "maskArg": "0:128,3592:36,4332:156,6712:476,9792:116,11032:36,11132:56,16332:256"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/content-supply-chain/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:37:34.067Z"
+}

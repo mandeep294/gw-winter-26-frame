@@ -1,0 +1,36 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-10T17:23:54.872Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 105,
+   "controls": 56,
+   "total": 0
+  },
+  "groups": [],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 6,
+   "within": 39,
+   "off": 1,
+   "hidden": 5,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 6
+  },
+  "required": true,
+  "errors": []
+ }
+}

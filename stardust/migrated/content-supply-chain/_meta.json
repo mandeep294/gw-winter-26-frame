@@ -1,0 +1,351 @@
+{
+  "slug": "content-supply-chain",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "creative-cloud",
+  "modules": [
+    "bentos",
+    "book-end",
+    "floating-video",
+    "hero-tube",
+    "side-by-sides",
+    "speed-bump",
+    "standalone-text"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "div",
+    "div"
+  ],
+  "canonShas": {
+    "header": "55b413abd085",
+    "footer": "91b4ca4e8d91",
+    "css": "2852cc75540c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frame.io | Content Supply Chain",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "canonical": "https://frame.io/content-supply-chain",
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frame.io | Content Supply Chain",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "url": "https://frame.io/content-supply-chain"
+  },
+  "migratedAt": "2026-12-10T13:19:18Z",
+  "designSha": "f93a55369a11",
+  "migrationJsonSha": "98b541000f9f",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "eeb857d7c5e5",
+  "sourceProposedSha": "d34f7534d68d",
+  "fidelityTier": "sibling",
+  "archetypeSource": "creative-cloud",
+  "archetypeSha": "272794ed787b",
+  "variants": [
+    "bentos head-before-80 head-after-36 before-36 after-124;bentos head-center head-after-24 before-24 after-80;bentos head-mid head-before-80 head-after-36 before-36 after-80;bentos head-wide head-before-80 head-after-36 before-36 after-80;book-end before-124;side-by-sides stack;speed-bump before-124 after-124;standalone-text ends-with after-32;standalone-text quote-display before-80 after-160;"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "encoder cluster-program-1 (verbatim from stardust/current/pages/content-supply-chain.html); deviations in contentDeviations[]",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /content-supply-chain)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "cta-href",
+      "source": "button \"Chat with an Expert\" (Calendly popup)",
+      "target": "https://calendly.com/d/csgd-cpz-y3d",
+      "reason": "Calendly popup trigger authored as a link to its Calendly URL"
+    },
+    {
+      "kind": "heading-level",
+      "source": "h1 (DistortedText quote)",
+      "target": "h2",
+      "reason": "one h1 per page (delivery-lint); the WebGL quote keeps its display size via the block variant"
+    }
+  ],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/vmware",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/ios-ipad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/live",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy#my-personal-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de-de/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/es-es/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr-fr/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it-it/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ja-jp/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ko-kr/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pt-br/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ru-ru/content-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/zh-cn/content-supply-chain",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "content-supply-chain/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "content-supply-chain/_meta.json",
+  "driverVersion": "1"
+}

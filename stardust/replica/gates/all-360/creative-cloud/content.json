@@ -1,0 +1,7183 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T18:24:22.441Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/creative-cloud",
+  "at": "2026-12-10T18:24:22.304Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10442,
+  "root": "main#page-wrapper",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p#4bacc6d9d19d > span.PortableText_link__0_w3U.typography_inlineLink__40h2E > a",
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 26,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationWrapper__rCBDL > div.AnnouncementBanner_announcementBanner__g9QLM.Navigation_navigationBannerEl__zSvOh > button.AnnouncementBanner_closeButton__jZGzk",
+    "x": 326,
+    "y": 12,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationInner__zlXmn.global_grid__4e_JW > div.Navigation_left__dy5ft > a.Navigation_logoLeft__Nk3b3",
+    "x": 24,
+    "y": 67,
+    "w": 30,
+    "h": 34,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > a.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 246,
+    "y": 77,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > button.ToggleButton_navMobileButton__WW3qe",
+    "x": 314,
+    "y": 74,
+    "w": 25,
+    "h": 20,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > h1#d6bde8c29824",
+    "x": 24,
+    "y": 296,
+    "w": 312,
+    "h": 242,
+    "level": 1,
+    "text": "streamline your workflow with frame.io + adobe creative cloud."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > p#92781365a0bd",
+    "x": 24,
+    "y": 550,
+    "w": 312,
+    "h": 170,
+    "text": "Add powerful media and asset management and collaboration to your Adobe Creative"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Hero_content___5zob > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > a.Button_white__XYP1F.Button_base__1G9eD",
+    "x": 24,
+    "y": 745,
+    "w": 312,
+    "h": 38,
+    "text": "sign in with adobe",
+    "href": "/welcome/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Hero_content___5zob > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 798,
+    "w": 312,
+    "h": 38,
+    "text": "see how it works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.Hero_backgroundWrapper__s1VpK > picture > img.Hero_backgroundImageContainer__LCVoC.Image_image__4HGeB",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 900,
+    "text": "",
+    "file": "ca9795f0c5c0faa8bd08fa43fcf31c4308c4938d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 865,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#9d1f0cf24a43",
+    "x": 24,
+    "y": 1112,
+    "w": 312,
+    "h": 11,
+    "text": "Built right in"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#cee5fa6f2e3f",
+    "x": 24,
+    "y": 1134,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "collaborate where you create."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#ec8352a8c5bc",
+    "x": 24,
+    "y": 1215,
+    "w": 312,
+    "h": 146,
+    "text": "Start collaborating right from within Premiere using real-time frame accurate co"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#1815859e4cbb",
+    "x": 24,
+    "y": 1435,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "two frame.io users"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#a7e9629fbc81",
+    "x": 24,
+    "y": 1459,
+    "w": 312,
+    "h": 65,
+    "text": "Share your Frame.io account with another user to stay connected from home, the o"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#0fecacc10f51",
+    "x": 24,
+    "y": 1582,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "five concurrent projects"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#bea3979afd1c",
+    "x": 24,
+    "y": 1605,
+    "w": 312,
+    "h": 44,
+    "text": "Keep your work for multiple clients organized with support for up to 5 concurren"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#4db2d6041b46",
+    "x": 24,
+    "y": 1707,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "100gb frame.io storage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#7c7a426fe56e",
+    "x": 24,
+    "y": 1730,
+    "w": 312,
+    "h": 65,
+    "text": "Enough footage to host multiple 4K HDR projects, audio files, LUTs, scripts, pho"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#ce0d3c1c0c9c",
+    "x": 24,
+    "y": 1854,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "camera to cloud"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#07cddc2ba43b",
+    "x": 24,
+    "y": 1877,
+    "w": 312,
+    "h": 44,
+    "text": "Send media right from your camera into your Frame.io account over WIFI, 5G, or L"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#644d9183ea71",
+    "x": 24,
+    "y": 2005,
+    "w": 312,
+    "h": 11,
+    "text": "Easier reviews"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#025a33bd469f",
+    "x": 24,
+    "y": 2027,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "see feedback in select adobe subscriptions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#1fc5139f70ff",
+    "x": 24,
+    "y": 2108,
+    "w": 312,
+    "h": 170,
+    "text": "Get stakeholder feedback as frame-accurate comments in the Frame.io extension or"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 2605,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 2605,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 2605,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 2326,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 2536,
+    "w": 195,
+    "h": 69,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.GlassWrapper_glassWrapperContent__L5PB1.SingleImageMediaContainer_mediaWrapperContent__s_ItH > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 29,
+    "y": 2331,
+    "w": 544,
+    "h": 302,
+    "text": "",
+    "file": "4ed83aaf69587110c245dfd7e73d17e911a2dd45"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#e1df5fa9e661",
+    "x": 24,
+    "y": 2704,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "centralize feedback"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#f2d9ca567530",
+    "x": 24,
+    "y": 2728,
+    "w": 312,
+    "h": 65,
+    "text": "Get rid of email chains and sticky notes. See all the feedback from stakeholders"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#1b8114a253cf",
+    "x": 24,
+    "y": 2851,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "render directly to frame.io"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#4fdf1d0eecc6",
+    "x": 24,
+    "y": 2875,
+    "w": 312,
+    "h": 65,
+    "text": "Render and automatically upload your sequence or entire render queue to Frame.io"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#17793adc483e",
+    "x": 24,
+    "y": 2998,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "easily post versions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#30214ad91e9b",
+    "x": 24,
+    "y": 3021,
+    "w": 312,
+    "h": 65,
+    "text": "Automatically stack versions of a sequence or comp in Frame.io, so clients alway"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > span#3dcf481f8a92",
+    "x": 24,
+    "y": 3539,
+    "w": 312,
+    "h": 11,
+    "text": "Remote made easy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > h2#0d43387cb001",
+    "x": 24,
+    "y": 3562,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "collaborate from anywhere."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > p#f05321b271f2",
+    "x": 24,
+    "y": 3643,
+    "w": 312,
+    "h": 97,
+    "text": "Centralize media, project files, and feedback, making it easier to work with rem"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.TextOverImage_backgroundWrapper__Wp4I8 > picture > img.TextOverImage_backgroundImage___gzIo.Image_image__4HGeB",
+    "x": 0,
+    "y": 3139,
+    "w": 360,
+    "h": 601,
+    "text": "",
+    "file": "5cea347ce6e3adf2aa75a8eb9f74d9ca2b247829"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#06aca1f13b46",
+    "x": 24,
+    "y": 3766,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "camera to cloud"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#e3af10f3f1c0",
+    "x": 24,
+    "y": 3789,
+    "w": 312,
+    "h": 65,
+    "text": "Quickly upload footage and images from your camera to editing tools like Adobe L"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#12328e8d58c3",
+    "x": 24,
+    "y": 3912,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "organize everything"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#43707f3b813e",
+    "x": 24,
+    "y": 3936,
+    "w": 312,
+    "h": 87,
+    "text": "Flexible metadata lets you tag, sort, and group assets by assignee, due date, ne"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#b790fc4e3171",
+    "x": 24,
+    "y": 4081,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "keep clients updated"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#823e0992aed4",
+    "x": 24,
+    "y": 4104,
+    "w": 312,
+    "h": 65,
+    "text": "Notify clients in real-time so they can view dailies or work-in-progress right o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#cb4d042e4bd1",
+    "x": 24,
+    "y": 4254,
+    "w": 312,
+    "h": 11,
+    "text": "Additional features"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#dba8e4513ef6",
+    "x": 24,
+    "y": 4276,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "but wait, there’s more…"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#fc759234d78a",
+    "x": 24,
+    "y": 4323,
+    "w": 312,
+    "h": 243,
+    "text": "In addition to the features included with Frame.io for Creative Cloud, you’ll ge"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > h5#35462f6821bf",
+    "x": 24,
+    "y": 4614,
+    "w": 312,
+    "h": 24,
+    "level": 5,
+    "text": "do more with a team plan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > p#b4a09d93b0d2",
+    "x": 24,
+    "y": 4644,
+    "w": 312,
+    "h": 131,
+    "text": "Get access to custom metadata to build workflows that fit any creative process, "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 5132,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 5132,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 5132,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 4814,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 5024,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 4814,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "dc3d0cd29626902cc7493917d91c1f28e2749eca"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > h5#c0d11acbdb96",
+    "x": 24,
+    "y": 5290,
+    "w": 312,
+    "h": 24,
+    "level": 5,
+    "text": "more storage and more users"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > p#743541de0a97",
+    "x": 24,
+    "y": 5320,
+    "w": 312,
+    "h": 109,
+    "text": "Life’s easier when projects and team members are all in one place. The Frame.io "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 5786,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 5786,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 5786,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 5468,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 5678,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 5468,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "d2210d891d52ad696eaa760c7aa249bae5152fb9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > h5#caed525fc2a0",
+    "x": 24,
+    "y": 5944,
+    "w": 312,
+    "h": 48,
+    "level": 5,
+    "text": "industry-leading security & compliance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > p#3279db00bc5a",
+    "x": 24,
+    "y": 5998,
+    "w": 312,
+    "h": 109,
+    "text": "Frame.io is designed and certified to meet industry privacy and security standar"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 6464,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 6464,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 6464,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 6146,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 6356,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 6146,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "108f51ef93a6ae8415dd9970e911fc7776724983"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.Faq_content__VItbH > h2#10f85bc030f6",
+    "x": 24,
+    "y": 6622,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Faq_content__VItbH > h2#10f85bc030f6 > span",
+    "x": 24,
+    "y": 6621,
+    "w": 304,
+    "h": 29,
+    "text": "Frequently asked questions"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6683,
+    "w": 312,
+    "h": 39,
+    "text": "what is frame.io for adobe creative cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6683,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what is frame.io for adobe creative cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6787,
+    "w": 312,
+    "h": 39,
+    "text": "what’s included in frame.io for creative cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6787,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what’s included in frame.io for creative cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6891,
+    "w": 312,
+    "h": 39,
+    "text": "how do i begin using frame.io for creative cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6891,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "how do i begin using frame.io for creative cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6995,
+    "w": 312,
+    "h": 59,
+    "text": "i have an existing frame.io account. can i log in with my adobe id to use this t"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6995,
+    "w": 312,
+    "h": 59,
+    "label": "trigger",
+    "value": "i have an existing frame.io account. can i log in with my ad",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 7118,
+    "w": 312,
+    "h": 39,
+    "text": "am i charged when i sign in to frame.io with my adobe id?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 7118,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "am i charged when i sign in to frame.io with my adobe id?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 7222,
+    "w": 312,
+    "h": 39,
+    "text": "what creative cloud accounts include a frame.io account?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 7222,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what creative cloud accounts include a frame.io account?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 7326,
+    "w": 312,
+    "h": 39,
+    "text": "do i need to update premiere to get started?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 7326,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "do i need to update premiere to get started?",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#3a1c14e7a383",
+    "x": 24,
+    "y": 7482,
+    "w": 312,
+    "h": 11,
+    "text": "Customer stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#2b5b3e0a51bf",
+    "x": 24,
+    "y": 7505,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "the best creators rely on frame.io"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#f3a0a1dacea2",
+    "x": 24,
+    "y": 7586,
+    "w": 312,
+    "h": 49,
+    "text": "Insights from some of the most respected creators in the industry."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PageSection_pageSection__8v9It.PageSection_isSameLevelSection__pBwzj > article.SpeedBump_speedbump__yi9Mc.ModuleWrapper_moduleWrapper__BCXKK > a",
+    "x": 0,
+    "y": 7682,
+    "w": 360,
+    "h": 400,
+    "text": "learn how frame.io helped filmmaker david lowery create a modern classic from ac",
+    "href": "/case-studies/the-green-knight"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 8052,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 8052,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 8052,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 7682,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 305,
+    "y": 7892,
+    "w": 195,
+    "h": 160,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.SpeedBump_backgroundOverlay__4S_pQ > picture > img.SpeedBump_background__orxze.Image_image__4HGeB",
+    "x": 0,
+    "y": 7682,
+    "w": 360,
+    "h": 440,
+    "text": "",
+    "file": "f6c6609c01c4d945503edd7449ffcabde3926d45"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SpeedBump_contentContainer__P3hT2.global_grid__4e_JW > div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#0eab0027fbb4",
+    "x": 24,
+    "y": 7852,
+    "w": 312,
+    "h": 144,
+    "level": 4,
+    "text": "learn how frame.io helped filmmaker david lowery create a modern classic from across three continents"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BookEnd_container__ubcoM.global_grid__4e_JW > div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > h3#865d870a9f26",
+    "x": 24,
+    "y": 8242,
+    "w": 312,
+    "h": 58,
+    "level": 3,
+    "text": "ready to use frame.io for adobe creative cloud?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BookEnd_container__ubcoM.global_grid__4e_JW > div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > p#3efd15b66d7b",
+    "x": 24,
+    "y": 8312,
+    "w": 312,
+    "h": 49,
+    "text": "Sign in with your Adobe ID to start collaborating today."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > a.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 93,
+    "y": 8385,
+    "w": 173,
+    "h": 38,
+    "text": "sign in with adobe",
+    "href": "/welcome"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img.Video_thumbnail__SvFQE.Video_shown__Hhp71",
+    "x": -420,
+    "y": 8582,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowPrimary__ofbyn.global_grid__4e_JW > div.Footer_columnLogo__ZmOOW > a",
+    "x": 24,
+    "y": 8852,
+    "w": 312,
+    "h": 34,
+    "text": "",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 8934,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8961,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8996,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9031,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9065,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9100,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9135,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9170,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9204,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9239,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 9306,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9333,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9367,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9402,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9437,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9472,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9506,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9541,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9576,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 9643,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9669,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9704,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9739,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9774,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 9840,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9867,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9902,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9937,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 10004,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > button.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 24,
+    "y": 10030,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 10061,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 10096,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > a.AdobeLogo_adobeLogo__DGZYd",
+    "x": 24,
+    "y": 10205,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > span.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U",
+    "x": 55,
+    "y": 10207,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 10233,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 10261,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > button#manage-cookies",
+    "x": 24,
+    "y": 10289,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 10317,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 10345,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 10345,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 24,
+    "y": 10401,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 50,
+    "y": 10401,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 76,
+    "y": 10401,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 102,
+    "y": 10401,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 109,
+    "controls": 55,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/creative-cloud",
+  "at": "2026-12-10T18:24:17.782Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10441,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > span.announcement-link > a",
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 26,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-wrapper > div.announcement > button.announcement-close",
+    "x": 326,
+    "y": 12,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo > p > a",
+    "x": 24,
+    "y": 67,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > a.text-link",
+    "x": 246,
+    "y": 77,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "label": "toggle mobile navigation",
+    "value": "toggle mobile navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-title.t-title1 > h1#streamline-your-workflow-with-frameio--adobe-creative-cloud",
+    "x": 24,
+    "y": 296,
+    "w": 312,
+    "h": 242,
+    "level": 1,
+    "text": "streamline your workflow with frame.io + adobe creative cloud."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-body > p",
+    "x": 24,
+    "y": 550,
+    "w": 312,
+    "h": 170,
+    "text": "Add powerful media and asset management and collaboration to your Adobe Creative"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 745,
+    "w": 312,
+    "h": 38,
+    "text": "sign in with adobe",
+    "href": "/welcome/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-buttons > div.btn.btn-glass",
+    "x": 24,
+    "y": 798,
+    "w": 312,
+    "h": 38,
+    "text": "see how it works"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image.hero-image-mobile > picture > img",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 900,
+    "text": "editor at a desktop monitor organizing clips with custom fie",
+    "file": "media_1f250756a7126a878f4e94515088f35064"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 196,
+    "y": 865,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 305,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.logo-wall-logo > picture > img",
+    "x": 36,
+    "y": 990,
+    "w": 61,
+    "h": 31,
+    "text": "mediamonks",
+    "file": "media_18804c37cf4f8c8eda4ac5934923f19908"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.logo-wall-logo > picture > img",
+    "x": 181,
+    "y": 998,
+    "w": 93,
+    "h": 17,
+    "text": "turner",
+    "file": "media_166f548e7fa322f83eb536f2d35f5ab259"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.logo-wall-logo > picture > img",
+    "x": 358,
+    "y": 995,
+    "w": 76,
+    "h": 23,
+    "text": "vice",
+    "file": "media_19c9cbc2d48f82430b7ba5ed18f61e8f5d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 1112,
+    "w": 312,
+    "h": 11,
+    "text": "Built right in"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#collaborate-where-you-create",
+    "x": 24,
+    "y": 1134,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "collaborate where you create."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 24,
+    "y": 1215,
+    "w": 312,
+    "h": 146,
+    "text": "Start collaborating right from within Premiere using real-time frame accurate co"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1409,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3#two-frameio-users",
+    "x": 24,
+    "y": 1435,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "two frame.io users"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1459,
+    "w": 312,
+    "h": 65,
+    "text": "Share your Frame.io account with another user to stay connected from home, the o"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1556,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3#five-concurrent-projects",
+    "x": 24,
+    "y": 1582,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "five concurrent projects"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1605,
+    "w": 312,
+    "h": 44,
+    "text": "Keep your work for multiple clients organized with support for up to 5 concurren"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1681,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3#100gb-frameio-storage",
+    "x": 24,
+    "y": 1707,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "100gb frame.io storage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1730,
+    "w": 312,
+    "h": 65,
+    "text": "Enough footage to host multiple 4K HDR projects, audio files, LUTs, scripts, pho"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1828,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3#camera-to-cloud",
+    "x": 24,
+    "y": 1854,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "camera to cloud"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1877,
+    "w": 312,
+    "h": 44,
+    "text": "Send media right from your camera into your Frame.io account over WIFI, 5G, or L"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 2005,
+    "w": 312,
+    "h": 11,
+    "text": "Easier reviews"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-title.t-title2 > h2#see-feedback-in-select-adobe-subscriptions",
+    "x": 24,
+    "y": 2027,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "see feedback in select adobe subscriptions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-body > p",
+    "x": 24,
+    "y": 2108,
+    "w": 312,
+    "h": 170,
+    "text": "Get stakeholder feedback as frame-accurate comments in the Frame.io extension or"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 2605,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 2605,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 2605,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 2326,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 2536,
+    "w": 195,
+    "h": 69,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.glass-content > picture > img",
+    "x": 29,
+    "y": 2331,
+    "w": 544,
+    "h": 302,
+    "text": "",
+    "file": "media_10c760c4d9e3691e923b14b61cedeaba1d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 2678,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 2704,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "centralize feedback"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2728,
+    "w": 312,
+    "h": 65,
+    "text": "Get rid of email chains and sticky notes. See all the feedback from stakeholders"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 2825,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 2851,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "render directly to frame.io"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2875,
+    "w": 312,
+    "h": 65,
+    "text": "Render and automatically upload your sequence or entire render queue to Frame.io"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 2972,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 2998,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "easily post versions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 3021,
+    "w": 312,
+    "h": 65,
+    "text": "Automatically stack versions of a sequence or comp in Frame.io, so clients alway"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 3539,
+    "w": 312,
+    "h": 11,
+    "text": "Remote made easy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#collaborate-from-anywhere",
+    "x": 24,
+    "y": 3562,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "collaborate from anywhere."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 24,
+    "y": 3643,
+    "w": 312,
+    "h": 97,
+    "text": "Centralize media, project files, and feedback, making it easier to work with rem"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-over-image-image.text-over-image-mobile > picture > img",
+    "x": 0,
+    "y": 3139,
+    "w": 360,
+    "h": 601,
+    "text": "creative reviewing a video with comments in frame.io on a la",
+    "file": "media_1b73862fa9ee8bff96a172d42651fa7e33"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 3740,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3#camera-to-cloud-1",
+    "x": 24,
+    "y": 3766,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "camera to cloud"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 3789,
+    "w": 312,
+    "h": 65,
+    "text": "Quickly upload footage and images from your camera to editing tools like Adobe L"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 3886,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3#organize-everything",
+    "x": 24,
+    "y": 3912,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "organize everything"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 3936,
+    "w": 312,
+    "h": 87,
+    "text": "Flexible metadata lets you tag, sort, and group assets by assignee, due date, ne"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 4055,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3#keep-clients-updated",
+    "x": 24,
+    "y": 4081,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "keep clients updated"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 4104,
+    "w": 312,
+    "h": 65,
+    "text": "Notify clients in real-time so they can view dailies or work-in-progress right o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 4254,
+    "w": 312,
+    "h": 11,
+    "text": "Additional features"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-title.t-title2 > h2#but-wait-theres-more",
+    "x": 24,
+    "y": 4276,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "but wait, there’s more…"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-body > p",
+    "x": 24,
+    "y": 4323,
+    "w": 312,
+    "h": 243,
+    "text": "In addition to the features included with Frame.io for Creative Cloud, you’ll ge"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-title.t-title5 > h3#do-more-with-a-team-plan",
+    "x": 24,
+    "y": 4614,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "do more with a team plan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-body.t-body > p",
+    "x": 24,
+    "y": 4644,
+    "w": 312,
+    "h": 131,
+    "text": "Get access to custom metadata to build workflows that fit any creative process, "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 5133,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 5133,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 5133,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 4814,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 5024,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 4814,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_1091cada2105d95b6b15e1f7da653e89b4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-title.t-title5 > h3#more-storage-and-more-users",
+    "x": 24,
+    "y": 5290,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "more storage and more users"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-body.t-body > p",
+    "x": 24,
+    "y": 5320,
+    "w": 312,
+    "h": 109,
+    "text": "Life’s easier when projects and team members are all in one place. The Frame.io "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 5787,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 5787,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 5787,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 5468,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 5678,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 5468,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_166be2583cb4602ca744eed40982a91cff"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-title.t-title5 > h3#industry-leading-security--compliance",
+    "x": 24,
+    "y": 5944,
+    "w": 312,
+    "h": 48,
+    "level": 3,
+    "text": "industry-leading security & compliance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-body.t-body > p",
+    "x": 24,
+    "y": 5998,
+    "w": 312,
+    "h": 109,
+    "text": "Frame.io is designed and certified to meet industry privacy and security standar"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 6465,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 6465,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 6465,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 6146,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 6356,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 6146,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_183e3fb366b68cb8c707679e2efafd85d7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-inner.fio-grid > div.faq-title.t-title3 > h2#frequentlyasked-questions",
+    "x": 24,
+    "y": 6622,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-title.t-title3 > h2#frequentlyasked-questions > span",
+    "x": 24,
+    "y": 6621,
+    "w": 304,
+    "h": 29,
+    "text": "Frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-is-frameio-for-adobe-creative-cloud",
+    "x": 24,
+    "y": 6683,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "what is frame.io for adobe creative cloud?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-for-adobe-creative-cloud > span#faq-1-1-q",
+    "x": 24,
+    "y": 6683,
+    "w": 312,
+    "h": 39,
+    "text": "what is frame.io for adobe creative cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-for-adobe-creative-cloud > span#faq-1-1-q",
+    "x": 24,
+    "y": 6683,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what is frame.io for adobe creative cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#whats-included-in-frameio-for-creative-cloud",
+    "x": 24,
+    "y": 6787,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "what’s included in frame.io for creative cloud?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#whats-included-in-frameio-for-creative-cloud > span#faq-2-2-q",
+    "x": 24,
+    "y": 6787,
+    "w": 312,
+    "h": 39,
+    "text": "what’s included in frame.io for creative cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#whats-included-in-frameio-for-creative-cloud > span#faq-2-2-q",
+    "x": 24,
+    "y": 6787,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what’s included in frame.io for creative cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#how-do-i-begin-using-frameio-for-creative-cloud",
+    "x": 24,
+    "y": 6891,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "how do i begin using frame.io for creative cloud?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#how-do-i-begin-using-frameio-for-creative-cloud > span#faq-3-3-q",
+    "x": 24,
+    "y": 6891,
+    "w": 312,
+    "h": 39,
+    "text": "how do i begin using frame.io for creative cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#how-do-i-begin-using-frameio-for-creative-cloud > span#faq-3-3-q",
+    "x": 24,
+    "y": 6891,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "how do i begin using frame.io for creative cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#i-have-an-existing-frameio-account-can-i-log-in-with-my-adobe-id-to-use-this-trial",
+    "x": 24,
+    "y": 6995,
+    "w": 312,
+    "h": 59,
+    "level": 3,
+    "text": "i have an existing frame.io account. can i log in with my adobe id to use this trial?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#i-have-an-existing-frameio-account-can-i-log-in-with-my-adobe-id-to-use-this-trial > span#faq-4-4-q",
+    "x": 24,
+    "y": 6995,
+    "w": 312,
+    "h": 59,
+    "text": "i have an existing frame.io account. can i log in with my adobe id to use this t"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#i-have-an-existing-frameio-account-can-i-log-in-with-my-adobe-id-to-use-this-trial > span#faq-4-4-q",
+    "x": 24,
+    "y": 6995,
+    "w": 312,
+    "h": 59,
+    "label": "trigger",
+    "value": "i have an existing frame.io account. can i log in with my ad",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#am-i-charged-when-i-sign-in-to-frameio-with-my-adobe-id",
+    "x": 24,
+    "y": 7118,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "am i charged when i sign in to frame.io with my adobe id?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#am-i-charged-when-i-sign-in-to-frameio-with-my-adobe-id > span#faq-5-5-q",
+    "x": 24,
+    "y": 7118,
+    "w": 312,
+    "h": 39,
+    "text": "am i charged when i sign in to frame.io with my adobe id?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#am-i-charged-when-i-sign-in-to-frameio-with-my-adobe-id > span#faq-5-5-q",
+    "x": 24,
+    "y": 7118,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "am i charged when i sign in to frame.io with my adobe id?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-creative-cloud-accounts-include-a-frameio-account",
+    "x": 24,
+    "y": 7222,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "what creative cloud accounts include a frame.io account?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-creative-cloud-accounts-include-a-frameio-account > span#faq-6-6-q",
+    "x": 24,
+    "y": 7222,
+    "w": 312,
+    "h": 39,
+    "text": "what creative cloud accounts include a frame.io account?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-creative-cloud-accounts-include-a-frameio-account > span#faq-6-6-q",
+    "x": 24,
+    "y": 7222,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what creative cloud accounts include a frame.io account?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#do-i-need-to-update-premiere-to-get-started",
+    "x": 24,
+    "y": 7326,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "do i need to update premiere to get started?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#do-i-need-to-update-premiere-to-get-started > span#faq-7-7-q",
+    "x": 24,
+    "y": 7326,
+    "w": 312,
+    "h": 39,
+    "text": "do i need to update premiere to get started?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#do-i-need-to-update-premiere-to-get-started > span#faq-7-7-q",
+    "x": 24,
+    "y": 7326,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "do i need to update premiere to get started?",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 7482,
+    "w": 312,
+    "h": 11,
+    "text": "Customer stories"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-title.t-title2 > h2#the-best-creators-rely-on-frameio",
+    "x": 24,
+    "y": 7505,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "the best creators rely on frame.io"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-body > p",
+    "x": 24,
+    "y": 7586,
+    "w": 312,
+    "h": 49,
+    "text": "Insights from some of the most respected creators in the industry."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump.block > div.speed-bump-card > a.speed-bump-link",
+    "x": 0,
+    "y": 7682,
+    "w": 360,
+    "h": 400,
+    "text": "learn how frame.io helped filmmaker david lowery create a modern classic from ac",
+    "href": "/case-studies/the-green-knight"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 1,
+    "y": 8052,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 196,
+    "y": 8052,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 305,
+    "y": 8052,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 305,
+    "y": 7682,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 305,
+    "y": 7892,
+    "w": 195,
+    "h": 160,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-bg > picture > img",
+    "x": 0,
+    "y": 7682,
+    "w": 360,
+    "h": 440,
+    "text": "still from the green knight: a man raising an axe on a rocky",
+    "file": "media_133375de6bcd648d3d11c519850e47deb2"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 7730,
+    "w": 146,
+    "h": 20,
+    "text": "the green knight",
+    "file": "media_174bba08d092431ba23e56b39927f4c061"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-title.t-body-xl > h3#learn-how-frameio-helped-filmmaker-david-lowery-create-a-modern-classic-from-across-three-continents",
+    "x": 24,
+    "y": 7852,
+    "w": 312,
+    "h": 144,
+    "level": 3,
+    "text": "learn how frame.io helped filmmaker david lowery create a modern classic from across three continents"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-content > div.book-end-title.t-title3 > h3#ready-to-use-frameio-for-adobe-creative-cloud",
+    "x": 24,
+    "y": 8242,
+    "w": 312,
+    "h": 58,
+    "level": 3,
+    "text": "ready to use frame.io for adobe creative cloud?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-content > div.book-end-body.t-body-medium > p",
+    "x": 24,
+    "y": 8312,
+    "w": 312,
+    "h": 49,
+    "text": "Sign in with your Adobe ID to start collaborating today."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-buttons > p.button-wrapper > a.button.secondary",
+    "x": 93,
+    "y": 8385,
+    "w": 173,
+    "h": 38,
+    "text": "sign in with adobe",
+    "href": "/welcome"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.footer-video > picture > img",
+    "x": -420,
+    "y": 8581,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "media_1123a592a25f967a645eccf43ecc2fd90d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 8852,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logotype",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 8934,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8961,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8996,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9031,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9065,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9100,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9135,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9170,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9204,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9239,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 9306,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9333,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9367,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9402,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9437,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9472,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9506,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9541,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9576,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 9643,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9669,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9704,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9739,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9774,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 9840,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9867,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9902,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9937,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 10004,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10030,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales",
+    "href": "/creative-cloud"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10061,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10096,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > a",
+    "x": 24,
+    "y": 10205,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > span.site-footer-copyright-text",
+    "x": 55,
+    "y": 10207,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10233,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10261,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10289,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences",
+    "href": "/creative-cloud"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10317,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 10345,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 10345,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 24,
+    "y": 10401,
+    "w": 16,
+    "h": 16,
+    "text": "instagram",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 50,
+    "y": 10401,
+    "w": 16,
+    "h": 16,
+    "text": "youtube",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 76,
+    "y": 10401,
+    "w": 16,
+    "h": 16,
+    "text": "facebook",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 102,
+    "y": 10401,
+    "w": 16,
+    "h": 16,
+    "text": "twitter",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 109,
+    "controls": 55,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "streamline your workflow with frame.io + adobe creative cloud.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 2,
+    "image": 3
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 2
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "collaborate where you create.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "see feedback in select adobe subscriptions.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 7
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 7,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "collaborate from anywhere.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "but wait, there’s more…",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 18
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 9,
+    "imageHidden": 9
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 7,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 7,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "the best creators rely on frame.io",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 6
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 8,
+   "heading": "ready to use frame.io for adobe creative cloud?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 1
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"two frame.io users\" (y 1435) has no origin heading",
+   "text": "two frame.io users"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"five concurrent projects\" (y 1582) has no origin heading",
+   "text": "five concurrent projects"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"100gb frame.io storage\" (y 1707) has no origin heading",
+   "text": "100gb frame.io storage"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"camera to cloud\" (y 1854) has no origin heading",
+   "text": "camera to cloud"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"centralize feedback\" (y 2704) has no origin heading",
+   "text": "centralize feedback"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"render directly to frame.io\" (y 2851) has no origin heading",
+   "text": "render directly to frame.io"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"easily post versions\" (y 2998) has no origin heading",
+   "text": "easily post versions"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"camera to cloud\" (y 3766) has no origin heading",
+   "text": "camera to cloud"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"organize everything\" (y 3912) has no origin heading",
+   "text": "organize everything"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"keep clients updated\" (y 4081) has no origin heading",
+   "text": "keep clients updated"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"do more with a team plan\" (y 4614) has no origin heading",
+   "text": "do more with a team plan"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"more storage and more users\" (y 5290) has no origin heading",
+   "text": "more storage and more users"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"industry-leading security & compliance\" (y 5944) has no origin heading",
+   "text": "industry-leading security & compliance"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what is frame.io for adobe creative cloud?\" (y 6683) has no origin heading",
+   "text": "what is frame.io for adobe creative cloud?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what’s included in frame.io for creative cloud?\" (y 6787) has no origin heading",
+   "text": "what’s included in frame.io for creative cloud?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"how do i begin using frame.io for creative cloud?\" (y 6891) has no origin heading",
+   "text": "how do i begin using frame.io for creative cloud?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"i have an existing frame.io account. can i log in with my adobe id to use this trial?\" (y 6995) has no origin heading",
+   "text": "i have an existing frame.io account. can i log in with my adobe id to use this trial?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"am i charged when i sign in to frame.io with my adobe id?\" (y 7118) has no origin heading",
+   "text": "am i charged when i sign in to frame.io with my adobe id?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what creative cloud accounts include a frame.io account?\" (y 7222) has no origin heading",
+   "text": "what creative cloud accounts include a frame.io account?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"do i need to update premiere to get started?\" (y 7326) has no origin heading",
+   "text": "do i need to update premiere to get started?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"learn how frame.io helped filmmaker david lowery create a modern classic from across three continents\" (y 7852) has no origin heading",
+   "text": "learn how frame.io helped filmmaker david lowery create a modern classic from across three continents"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"collaborate where you create.\": 0 origin → 4 served visible",
+   "band": 2,
+   "origin": 0,
+   "eds": 4,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"see feedback in select adobe subscriptions.\": 7 origin → 7 served visible (+3 clipped away)",
+   "band": 3,
+   "origin": 7,
+   "eds": 7,
+   "hidden": 3
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"collaborate from anywhere.\": 0 origin → 3 served visible",
+   "band": 4,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"but wait, there’s more…\": 18 origin → 9 served visible (+9 clipped away)",
+   "band": 5,
+   "origin": 18,
+   "eds": 9,
+   "hidden": 9
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"the best creators rely on frame.io\": 6 origin → 4 served visible (+3 clipped away)",
+   "band": 7,
+   "origin": 6,
+   "eds": 4,
+   "hidden": 3
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 21,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 5,
+  "findings": 26,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 23,
+    "w": 114,
+    "h": 14
+   },
+   {
+    "x": 246,
+    "y": 76,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 293,
+    "w": 213,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 342,
+    "w": 277,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 264,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 439,
+    "w": 163,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 487,
+    "w": 305,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 551,
+    "w": 265,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 576,
+    "w": 297,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 600,
+    "w": 238,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 250,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 649,
+    "w": 285,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 673,
+    "w": 243,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 697,
+    "w": 259,
+    "h": 21
+   },
+   {
+    "x": 117,
+    "y": 755,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 131,
+    "y": 808,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 1111,
+    "w": 109,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 1133,
+    "w": 157,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1168,
+    "w": 237,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1216,
+    "w": 256,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1241,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1265,
+    "w": 256,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1289,
+    "w": 297,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1313,
+    "w": 289,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1338,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1435,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1460,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1481,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1503,
+    "w": 110,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1582,
+    "w": 172,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1606,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1628,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1707,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1731,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1753,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1775,
+    "w": 70,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1854,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1878,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1900,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2004,
+    "w": 116,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 2026,
+    "w": 301,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2061,
+    "w": 282,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2109,
+    "w": 252,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2134,
+    "w": 291,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2158,
+    "w": 289,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2182,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2207,
+    "w": 291,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2231,
+    "w": 247,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2255,
+    "w": 84,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2704,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2729,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2751,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2772,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2851,
+    "w": 191,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2876,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2897,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2919,
+    "w": 228,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2998,
+    "w": 138,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3022,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3044,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3066,
+    "w": 172,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3538,
+    "w": 136,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3561,
+    "w": 157,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3595,
+    "w": 210,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3644,
+    "w": 303,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3668,
+    "w": 299,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3692,
+    "w": 276,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3716,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3766,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3790,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3812,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3834,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3912,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3937,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3959,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3980,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4002,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4081,
+    "w": 149,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4105,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4127,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4149,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4253,
+    "w": 157,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4275,
+    "w": 308,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 4324,
+    "w": 304,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4348,
+    "w": 288,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4373,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4397,
+    "w": 309,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4421,
+    "w": 252,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4445,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4470,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4494,
+    "w": 303,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4518,
+    "w": 296,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4543,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4615,
+    "w": 217,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4645,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4667,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4688,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4710,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4732,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4754,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5291,
+    "w": 246,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5321,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5342,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5364,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5386,
+    "w": 300,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5408,
+    "w": 37,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5945,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5969,
+    "w": 189,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5999,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6020,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6042,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6064,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6086,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6621,
+    "w": 125,
+    "h": 29
+   },
+   {
+    "x": 149,
+    "y": 6621,
+    "w": 179,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6683,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6702,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6787,
+    "w": 215,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6806,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6891,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6910,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6995,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7014,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7034,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7118,
+    "w": 208,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7138,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7222,
+    "w": 216,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7242,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7326,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7346,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7481,
+    "w": 137,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7504,
+    "w": 235,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 7538,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 7587,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7611,
+    "w": 300,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7851,
+    "w": 220,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7880,
+    "w": 202,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7909,
+    "w": 250,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7938,
+    "w": 235,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7967,
+    "w": 273,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 8019,
+    "w": 77,
+    "h": 16
+   },
+   {
+    "x": 39,
+    "y": 8241,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 51,
+    "y": 8270,
+    "w": 258,
+    "h": 29
+   },
+   {
+    "x": 32,
+    "y": 8313,
+    "w": 297,
+    "h": 21
+   },
+   {
+    "x": 93,
+    "y": 8337,
+    "w": 174,
+    "h": 21
+   },
+   {
+    "x": 117,
+    "y": 8395,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 8933,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8961,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8996,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9031,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9065,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9100,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9135,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9170,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9204,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9239,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9305,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9333,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9367,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9402,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9437,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9472,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9506,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9541,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9576,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9642,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9669,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9704,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9739,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9774,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9839,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9867,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9902,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9937,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 10003,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10028,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 10061,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 10096,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 10207,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10233,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10261,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10289,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10317,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 10355,
+    "w": 56,
+    "h": 12
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 23,
+    "w": 114,
+    "h": 14
+   },
+   {
+    "x": 246,
+    "y": 76,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 293,
+    "w": 213,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 342,
+    "w": 277,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 264,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 439,
+    "w": 163,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 487,
+    "w": 305,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 551,
+    "w": 265,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 576,
+    "w": 297,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 600,
+    "w": 238,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 250,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 649,
+    "w": 285,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 673,
+    "w": 243,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 697,
+    "w": 259,
+    "h": 21
+   },
+   {
+    "x": 117,
+    "y": 755,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 131,
+    "y": 808,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 1111,
+    "w": 109,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 1133,
+    "w": 157,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1168,
+    "w": 237,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1216,
+    "w": 256,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1241,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1265,
+    "w": 256,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1289,
+    "w": 297,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1313,
+    "w": 289,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1338,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1435,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1460,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1481,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1503,
+    "w": 110,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1582,
+    "w": 172,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1606,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1628,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1707,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1731,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1753,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1775,
+    "w": 70,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1854,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1878,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1900,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2004,
+    "w": 116,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 2026,
+    "w": 301,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2061,
+    "w": 282,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2109,
+    "w": 252,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2134,
+    "w": 291,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2158,
+    "w": 289,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2182,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2207,
+    "w": 291,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2231,
+    "w": 247,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2255,
+    "w": 84,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2704,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2729,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2751,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2772,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2851,
+    "w": 191,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2876,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2897,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2919,
+    "w": 228,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2998,
+    "w": 138,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3022,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3044,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3066,
+    "w": 172,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3538,
+    "w": 136,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3561,
+    "w": 157,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3595,
+    "w": 210,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3644,
+    "w": 303,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3668,
+    "w": 299,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3692,
+    "w": 276,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3716,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3766,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3790,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3812,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3834,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3912,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3937,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3959,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3980,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4002,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4081,
+    "w": 149,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4105,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4127,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4149,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4253,
+    "w": 157,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4275,
+    "w": 308,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 4324,
+    "w": 304,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4348,
+    "w": 288,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4373,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4397,
+    "w": 309,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4421,
+    "w": 252,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4445,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4470,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4494,
+    "w": 303,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4518,
+    "w": 296,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4543,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4615,
+    "w": 217,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 4645,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4667,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4688,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4710,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4732,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4754,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5291,
+    "w": 246,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5321,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5342,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5364,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5386,
+    "w": 300,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5408,
+    "w": 37,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5945,
+    "w": 140,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5969,
+    "w": 189,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 5999,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6020,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6042,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6064,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6086,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6621,
+    "w": 125,
+    "h": 29
+   },
+   {
+    "x": 149,
+    "y": 6621,
+    "w": 179,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 6683,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6702,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6787,
+    "w": 215,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6806,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6891,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6910,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6995,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7014,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7034,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7118,
+    "w": 208,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7138,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7222,
+    "w": 216,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7242,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7326,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7346,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7481,
+    "w": 137,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7504,
+    "w": 235,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 7538,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 7587,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7611,
+    "w": 300,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7851,
+    "w": 220,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7880,
+    "w": 202,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7909,
+    "w": 250,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7938,
+    "w": 235,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 7967,
+    "w": 273,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 8019,
+    "w": 77,
+    "h": 16
+   },
+   {
+    "x": 39,
+    "y": 8241,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 51,
+    "y": 8270,
+    "w": 258,
+    "h": 29
+   },
+   {
+    "x": 32,
+    "y": 8313,
+    "w": 297,
+    "h": 21
+   },
+   {
+    "x": 93,
+    "y": 8337,
+    "w": 174,
+    "h": 21
+   },
+   {
+    "x": 117,
+    "y": 8395,
+    "w": 125,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 8933,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8961,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8996,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9031,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9065,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9100,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9135,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9170,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9204,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9239,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9305,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9333,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9367,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9402,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9437,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9472,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9506,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9541,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9576,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9642,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9669,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9704,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9739,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9774,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9839,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9867,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9902,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9937,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 10003,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10028,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 10061,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 10096,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 10207,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10233,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10261,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10289,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 10317,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 10355,
+    "w": 56,
+    "h": 12
+   }
+  ]
+ }
+}

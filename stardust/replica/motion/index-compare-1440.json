@@ -1,0 +1,141 @@
+{
+  "live": "stardust/replica/motion/index-live-1440.json",
+  "build": "stardust/replica/motion/index-proto-1440.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 4,
+  "counts": {
+    "behaviors": 17,
+    "parity": 3,
+    "missing": 3,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 4,
+    "advisory": 6
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "tolerance",
+      "deltas": [
+        "magnitude delta 50px > 8px [restore threshold: live y≤200, build y≤150]"
+      ],
+      "note": "Δheight 0px, restore at y≤200, n/a",
+      "line": "motion header scroll-morph: magnitude delta 50px > 8px [restore threshold: live y≤200, build y≤150] (Δheight 0px, restore at y≤200, n/a)"
+    },
+    {
+      "cls": "widget",
+      "name": "button[class*=ButtonCarouselArrow_buttonCarouselArrow]:nth-of-type(2) → .carousel__arrow--next",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget button[class*=ButtonCarouselArrow_buttonCarouselArrow]:nth-of-type(2) → .carousel__arrow--next: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "[class*=CarouselWithToutsDesktop_descriptionButton]:nth-of-type(3) → .carousel__desc:nth-of-type(3)",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [class*=CarouselWithToutsDesktop_descriptionButton]:nth-of-type(3) → .carousel__desc:nth-of-type(3): dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=FeatureCard_bentoCard] → .bento",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=FeatureCard_bentoCard] → .bento: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=Button_ghost] → .btn--ghost",
+      "state": "advisory",
+      "note": "no hover diff on live; build changes span.transform — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented",
+      "line": "motion hover [class*=Button_ghost] → .btn--ghost: extra on build — advisory (no hover diff on live; build changes span.transform — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=PricingCard_cardDetailBulletSvgButton] → .pricing-card__info",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=PricingCard_cardDetailBulletSvgButton] → .pricing-card__info: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "102 event(s) on live, 22 on build, 500ms",
+      "line": "motion transition opacity: parity (102 event(s) on live, 22 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "49 event(s) on live, 46 on build, 500ms",
+      "line": "motion transition transform: parity (49 event(s) on live, 46 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "advisory",
+      "note": "2 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion",
+      "line": "motion transition background-color: extra on build — advisory (2 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion)"
+    },
+    {
+      "cls": "transition",
+      "name": "width",
+      "state": "advisory",
+      "note": "2 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion",
+      "line": "motion transition width: extra on build — advisory (2 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion)"
+    },
+    {
+      "cls": "class",
+      "name": "CarouselWithToutsDesktop_active__Y2jef",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class CarouselWithToutsDesktop_active__Y2jef: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "global_carouselArrowsButtonDisabled__QZQlO",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class global_carouselArrowsButtonDisabled__QZQlO: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-disabled",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-disabled: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-loaded",
+      "state": "advisory",
+      "note": "added 18× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-loaded: extra on build — advisory (added 18× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "media",
+      "name": "video#1 ab13b0e1-c07c-4452-b40b-61ee18bbc6d4",
+      "state": "missing",
+      "note": "live playing, build paused (readyState 0) — the capture freeze is not the spec",
+      "line": "motion media video#1 ab13b0e1-c07c-4452-b40b-61ee18bbc6d4: MISSING on build (live playing, build paused (readyState 0) — the capture freeze is not the spec)"
+    },
+    {
+      "cls": "media",
+      "name": "video#2 1916e2ef-81fd-46f7-baf6-9ce29f8a0d00",
+      "state": "parity",
+      "note": "paused on both",
+      "line": "motion media video#2 1916e2ef-81fd-46f7-baf6-9ce29f8a0d00: parity (paused on both)"
+    }
+  ]
+}

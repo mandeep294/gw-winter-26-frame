@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://frame.io/pricing
+  no cap origin — content runs 2560px wide at 2560 (fluid)
+  modules  4 sections: none capped · full-bleed ×4
+  contentMaxWidth fluid · shellMaxWidth fluid · root #page-wrapper
+build  http://localhost:8795/pricing-proposed.html
+  no cap origin — content runs 2560px wide at 2560 (fluid)
+  modules  4 sections: none capped · full-bleed ×4
+  contentMaxWidth fluid · shellMaxWidth fluid · root #page-wrapper
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✓ module 1/4: full-bleed on both
+  ✓ module 2/4: full-bleed on both
+  ✓ module 3/4: full-bleed on both
+  ✓ module 4/4: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 5 rows failed (evidence stardust/replica/gates/pricing-2560/cap-iter.json)

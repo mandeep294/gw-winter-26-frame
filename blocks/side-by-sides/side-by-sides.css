@@ -1,0 +1,1082 @@
+/* Side by sides (source SideBySides_* / SideBySideItem_*); media frame, glass, shadow,
+   tout and lockup type come from the shared canon */
+.side-by-sides {
+  position: relative;
+  z-index: 1;
+}
+
+.side-by-sides .side-by-sides-items {
+  padding-top: 2.4rem;
+}
+
+.side-by-sides .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.side-by-sides .standalone-text.spacer-before {
+  padding-top: 4.2rem;
+}
+
+.side-by-sides .sbs {
+  position: relative;
+}
+
+.side-by-sides .sbs + .sbs {
+  margin-top: 8.4rem;
+}
+
+.side-by-sides .sbs-text {
+  position: relative;
+  z-index: 2;
+  grid-column: 1 / -1;
+  align-self: center;
+  margin-bottom: 4rem;
+}
+
+.side-by-sides .sbs-title {
+  text-wrap: balance;
+}
+
+.side-by-sides .sbs-title + .sbs-body {
+  margin-top: 0.6rem;
+}
+
+.side-by-sides .sbs-body .button-wrapper {
+  margin-top: 2.4rem;
+}
+
+.side-by-sides .sbs-media {
+  position: relative;
+  z-index: 2;
+  grid-column: 1 / -1;
+  align-self: center;
+  aspect-ratio: 0.888;
+  margin-bottom: 4rem;
+}
+
+.side-by-sides .sbs-media picture {
+  display: block;
+  height: 100%;
+}
+
+/* the framed image overscans its clip for the parallax drift */
+.side-by-sides .media-frame-clip picture {
+  height: calc(100% + 4rem);
+}
+
+.side-by-sides .media-frame-clip img {
+  height: 100%;
+}
+
+/* bleed: oversized glass-framed screenshot running off the page edge */
+.side-by-sides .sbs-bleed .sbs-media {
+  aspect-ratio: auto;
+  height: 31.2rem;
+}
+
+.side-by-sides .sbs-bleed .glass {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 200%;
+  max-width: calc(31.2rem * 1.7743);
+  height: 100%;
+  transform: translateY(-50%);
+}
+
+.side-by-sides .sbs-bleed .sbs-touts {
+  position: relative;
+  z-index: 2;
+  grid-column: 1 / -1;
+}
+
+.side-by-sides .sbs-touts-tablet {
+  display: none;
+}
+
+.side-by-sides .tout-icon :is(p, span) {
+  display: flex;
+}
+
+/* covered: room below for the next (covering) section to slide over */
+.side-by-sides.covered {
+  padding-bottom: 10.4rem;
+  margin-bottom: -5.2rem;
+}
+
+@media (width >= 768px) {
+  .side-by-sides .side-by-sides-items {
+    padding-top: 3.2rem;
+  }
+
+  .side-by-sides .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .side-by-sides .standalone-text.spacer-before {
+    padding-top: 4.8rem;
+  }
+
+  .side-by-sides .sbs + .sbs {
+    margin-top: 9.6rem;
+  }
+
+  .side-by-sides .sbs-text,
+  .side-by-sides .sbs-media {
+    grid-row: 1;
+    margin-bottom: 0;
+  }
+
+  .side-by-sides .sbs-text-right .sbs-media {
+    grid-column: 1 / span 6;
+  }
+
+  .side-by-sides .sbs-text-right .sbs-text {
+    grid-column: 8 / span 5;
+  }
+
+  .side-by-sides .sbs-text-left .sbs-media {
+    grid-column: 7 / span 6;
+  }
+
+  .side-by-sides .sbs-text-left .sbs-text {
+    grid-column: 1 / span 5;
+  }
+
+  .side-by-sides .sbs-title + .sbs-body {
+    margin-top: 1rem;
+  }
+
+  .side-by-sides .sbs-bleed .sbs-media {
+    grid-column: 7 / -1;
+    width: calc(100% + var(--grid-margin-computed));
+    height: 59.2rem;
+  }
+
+  .side-by-sides .sbs-bleed .glass {
+    width: 300%;
+    max-width: calc(59.2rem * 1.7743);
+  }
+
+  .side-by-sides .sbs-bleed .sbs-touts {
+    grid-column: 1 / span 3;
+    grid-row: 1;
+    grid-template-columns: minmax(0, 1fr);
+    align-self: center;
+  }
+
+  .side-by-sides .sbs-bleed .sbs-touts .tout {
+    grid-column: 1 / -1;
+  }
+
+  .side-by-sides .media-frame-clip picture {
+    height: calc(100% + 8rem);
+  }
+
+  .side-by-sides .sbs-bleed .sbs-touts-tablet {
+    display: grid;
+  }
+
+  .side-by-sides .sbs-bleed .sbs-touts-mobile {
+    display: none;
+  }
+
+  .side-by-sides.covered {
+    padding-bottom: 18.1rem;
+    margin-bottom: -18.1rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides .standalone-text.spacer-before {
+    padding-top: 6.2rem;
+  }
+
+  .side-by-sides .sbs + .sbs {
+    margin-top: 12.4rem;
+  }
+
+  .side-by-sides .sbs-text-right .sbs-text,
+  .side-by-sides .sbs-text-left .sbs-text {
+    grid-column-end: span 4;
+  }
+
+  .side-by-sides .sbs-title + .sbs-body {
+    margin-top: 1.2rem;
+  }
+
+  .side-by-sides .sbs-bleed .sbs-media {
+    height: 76.7rem;
+  }
+
+  .side-by-sides .sbs-bleed .glass {
+    width: 200%;
+    max-width: calc(76.7rem * 1.7743);
+  }
+
+  .side-by-sides.covered {
+    padding-bottom: 22.8rem;
+    margin-bottom: -22.8rem;
+  }
+}
+
+/* titled item (source SideBySideItem titleContent + touts, isTablet / isMobile sets):
+   title (title2, or title4 for a deeper heading) over a single column of touts */
+.side-by-sides .sbs-title-small {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.side-by-sides .sbs-eyebrow + .sbs-title {
+  margin-top: 1.2rem;
+}
+
+.side-by-sides .sbs-titled .sbs-touts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 3.2rem;
+}
+
+.side-by-sides .sbs-titled .sbs-touts .tout {
+  grid-column: 1 / -1;
+}
+
+.side-by-sides .sbs-titled .sbs-touts-tablet {
+  display: none;
+}
+
+.side-by-sides .sbs-titled .sbs-touts-mobile {
+  position: relative;
+  z-index: 2;
+  grid-column: 1 / -1;
+}
+
+.side-by-sides .sbs-titled .sbs-media {
+  margin-bottom: 4rem;
+}
+
+.side-by-sides .sbs-link {
+  margin-top: 3.2rem;
+}
+
+.side-by-sides .sbs-link p {
+  display: contents;
+}
+
+@media (width >= 768px) {
+  .side-by-sides .sbs-titled .sbs-media {
+    margin-bottom: 0;
+  }
+
+  .side-by-sides .sbs-titled .sbs-touts-tablet {
+    display: grid;
+    width: calc((100% - 4 * var(--grid-gutter)) / 5 * 3 + 2 * var(--grid-gutter));
+    margin-top: 4.8rem;
+  }
+
+  .side-by-sides .sbs-titled .sbs-touts-mobile {
+    display: none;
+  }
+
+  .side-by-sides .sbs-titled.sbs-text-left .sbs-text {
+    grid-column: 1 / span 5;
+  }
+
+  .side-by-sides .sbs-titled.sbs-text-right .sbs-text {
+    grid-column: 8 / span 5;
+  }
+
+  .side-by-sides .sbs-titled.sbs-bleed .sbs-media {
+    grid-column: 7 / -1;
+  }
+
+  .side-by-sides .sbs-titled.sbs-bleed.sbs-text-right .sbs-media {
+    grid-column: 1 / span 6;
+    width: calc(100% + var(--grid-margin-computed));
+    margin-left: calc(var(--grid-margin-computed) * -1);
+  }
+
+  .side-by-sides .sbs-titled.sbs-bleed.sbs-text-right .glass {
+    right: 0;
+    left: auto;
+  }
+
+  .side-by-sides .sbs-title-small {
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides .sbs-titled.sbs-text-right .sbs-text,
+  .side-by-sides .sbs-titled.sbs-text-left .sbs-text {
+    grid-column-end: span 5;
+  }
+
+  .side-by-sides .sbs-title-small {
+    font-size: 2.5rem;
+  }
+}
+
+/* multi (source SideBySideItem_* / MultiImageMediaContainer_*): background + foreground
+   screens drifting with the scroll, lockup and touts beside them */
+.side-by-sides.multi .side-by-sides-items {
+  padding-top: 0;
+}
+
+.side-by-sides .msbs {
+  position: relative;
+}
+
+.side-by-sides .msbs + .msbs {
+  margin-top: 8.4rem;
+}
+
+.side-by-sides .msbs-text-left {
+  padding-bottom: 4rem;
+}
+
+.side-by-sides .msbs-content,
+.side-by-sides .msbs-lockup {
+  grid-column: 1 / -1;
+}
+
+.side-by-sides .msbs-lockup .lockup-eyebrow {
+  width: fit-content;
+}
+
+.side-by-sides .msbs-title {
+  color: var(--color-grey-100);
+  text-wrap: balance;
+}
+
+.side-by-sides .msbs-lockup .lockup-eyebrow + .msbs-title {
+  margin-top: 1.2rem;
+}
+
+.side-by-sides .msbs-media {
+  position: relative;
+  grid-column: 1 / -1;
+  height: 50.5rem;
+  margin-top: 3.9rem;
+}
+
+.side-by-sides .msbs-text-right .msbs-media {
+  margin-top: 0;
+}
+
+.side-by-sides .msbs-touts {
+  display: grid;
+  grid-column: 1 / -1;
+  row-gap: 3.2rem;
+  margin-top: 1.6rem;
+}
+
+.side-by-sides .msbs-touts-tablet {
+  display: none;
+}
+
+.side-by-sides .msbs-touts .lockup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 3.2rem;
+}
+
+.side-by-sides .msbs a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+
+  gap: 0.6rem;
+}
+
+.side-by-sides .msbs-bg {
+  position: absolute;
+  top: 2.5rem;
+  left: 0;
+  width: 100%;
+  height: 48rem;
+}
+
+.side-by-sides .msbs-bg .glass {
+  position: absolute;
+  top: 0;
+  left: 8.1rem;
+  width: 80.3rem;
+  height: 45.6rem;
+}
+
+.side-by-sides .msbs-text-right .msbs-bg .glass {
+  left: auto;
+  right: 8.1rem;
+}
+
+.side-by-sides .msbs-fg {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 24.6rem;
+}
+
+.side-by-sides .msbs-text-right .msbs-fg {
+  left: auto;
+  right: 0;
+}
+
+.side-by-sides .msbs .glass-content {
+  position: relative;
+  height: 100%;
+}
+
+.side-by-sides .msbs .glass-content img {
+  height: 100%;
+}
+
+.side-by-sides .msbs .media-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.side-by-sides .msbs .media-video.is-playing {
+  opacity: 1;
+}
+
+.side-by-sides .msbs .msbs-fg .glass {
+  height: 44.5rem;
+}
+
+.side-by-sides .msbs-text-right .msbs-fg .glass {
+  height: 48rem;
+}
+
+@media (width >= 768px) {
+  .side-by-sides .msbs + .msbs {
+    margin-top: 9.6rem;
+  }
+
+  .side-by-sides .msbs-text-left {
+    padding-bottom: 0;
+  }
+
+  .side-by-sides .msbs-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    grid-row: 1;
+  }
+
+  .side-by-sides .msbs-text-left .msbs-content {
+    grid-column: 1 / span 5;
+  }
+
+  .side-by-sides .msbs-text-right .msbs-content {
+    grid-column: 8 / span 4;
+  }
+
+  .side-by-sides .msbs-media {
+    grid-row: 1;
+    height: 60rem;
+    margin-top: 0;
+  }
+
+  .side-by-sides .msbs-bg {
+    top: 0;
+    height: 100%;
+  }
+
+  /* both layers drift +12% → -12% of their height across the item's scroll range
+     (--mm-progress 0 → 1, side-by-sides.js), transform .5s */
+  .side-by-sides .msbs-bg,
+  .side-by-sides .msbs-fg {
+    transform: translateY(calc(12% - 24% * var(--mm-progress, 0.5)));
+    transition: transform 0.5s var(--ease-micro-bounce);
+  }
+
+  .side-by-sides .msbs-text-left .msbs-media {
+    grid-column: 7 / -1;
+    margin-right: calc(var(--grid-margin-computed) * -1);
+  }
+
+  .side-by-sides .msbs-text-right .msbs-media {
+    grid-column: 1 / span 6;
+    margin-left: calc(var(--grid-margin-computed) * -1);
+  }
+
+  .side-by-sides .msbs-touts-tablet {
+    display: grid;
+    margin-top: 4.8rem;
+  }
+
+  .side-by-sides .msbs-text-right .msbs-touts-tablet {
+    margin-top: 0;
+  }
+
+  .side-by-sides .msbs-touts-mobile {
+    display: none;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides .msbs {
+    --col: calc((min(100vw - 2 * var(--grid-margin), var(--grid-max)) - (var(--grid-cols) - 1)
+      * var(--grid-gutter)) / var(--grid-cols));
+  }
+
+  .side-by-sides .msbs + .msbs {
+    margin-top: 12.4rem;
+  }
+
+  .side-by-sides .msbs-media {
+    height: 76.1rem;
+  }
+
+  .side-by-sides .msbs-lockup,
+  .side-by-sides .msbs-touts {
+    max-width: calc(var(--col) * 5 + var(--grid-gutter) * 4);
+  }
+
+  .side-by-sides .msbs-touts .tout {
+    max-width: calc(var(--col) * 3 + var(--grid-gutter) * 2);
+  }
+
+  .side-by-sides .msbs-text-left .msbs-content {
+    justify-content: flex-start;
+    padding-top: 15.2rem;
+  }
+
+  .side-by-sides .msbs-text-right .msbs-content {
+    grid-column: 8 / span 4;
+    justify-content: flex-start;
+    padding-top: 19.1rem;
+  }
+
+  .side-by-sides .msbs-bg .glass {
+    left: 9rem;
+    width: 127.5rem;
+    height: 72.3rem;
+  }
+
+  .side-by-sides .msbs-text-right .msbs-bg .glass {
+    left: auto;
+    right: 9rem;
+  }
+
+  .side-by-sides .msbs-fg {
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 35.4rem;
+    height: 100%;
+  }
+
+  .side-by-sides .msbs .msbs-fg .glass {
+    height: 63.9rem;
+  }
+
+  .side-by-sides .msbs-text-right .msbs-fg .glass {
+    height: 68.9rem;
+  }
+}
+
+.side-by-sides .sbs-touts .sbs-title-small {
+  grid-column: 1 / -1;
+  margin-bottom: -0.8rem;
+}
+
+/* spacing variants (source decorations spacer before/after, per module; values are the
+   1240px rem x10, laddered down per breakpoint): head-before-N / head-after-N on the head,
+   before-N above the items, after-N below the block; joined = a second side-by-sides block
+   continuing the previous one (the source item-to-item gap) */
+.side-by-sides.head-before-24 .standalone-text,
+.side-by-sides.head-before-32 .standalone-text,
+.side-by-sides.head-before-48 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.side-by-sides.head-before-62 .standalone-text,
+.side-by-sides.head-before-80 .standalone-text {
+  padding-top: 4.2rem;
+}
+
+.side-by-sides.head-before-124 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.side-by-sides.head-after-24 .standalone-text,
+.side-by-sides.head-after-32 .standalone-text,
+.side-by-sides.head-after-48 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.side-by-sides.head-after-62 .standalone-text,
+.side-by-sides.head-after-80 .standalone-text {
+  padding-bottom: 4.2rem;
+}
+
+.side-by-sides.head-after-124 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.side-by-sides.before-24 .side-by-sides-items,
+.side-by-sides.before-32 .side-by-sides-items,
+.side-by-sides.before-48 .side-by-sides-items {
+  padding-top: 2.4rem;
+}
+
+.side-by-sides.before-62 .side-by-sides-items,
+.side-by-sides.before-80 .side-by-sides-items {
+  padding-top: 4.2rem;
+}
+
+.side-by-sides.before-124 .side-by-sides-items {
+  padding-top: 6.4rem;
+}
+
+.side-by-sides.after-24,
+.side-by-sides.after-32,
+.side-by-sides.after-48 {
+  padding-bottom: 2.4rem;
+}
+
+.side-by-sides.after-62,
+.side-by-sides.after-80 {
+  padding-bottom: 4.2rem;
+}
+
+.side-by-sides.after-124 {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .side-by-sides.head-before-32 .standalone-text,
+  .side-by-sides.head-before-48 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .side-by-sides.head-before-62 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .side-by-sides.head-before-80 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .side-by-sides.head-before-124 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .side-by-sides.head-after-32 .standalone-text,
+  .side-by-sides.head-after-48 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .side-by-sides.head-after-62 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .side-by-sides.head-after-80 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .side-by-sides.head-after-124 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .side-by-sides.before-32 .side-by-sides-items,
+  .side-by-sides.before-48 .side-by-sides-items {
+    padding-top: 3.2rem;
+  }
+
+  .side-by-sides.before-62 .side-by-sides-items {
+    padding-top: 4.8rem;
+  }
+
+  .side-by-sides.before-80 .side-by-sides-items {
+    padding-top: 6.2rem;
+  }
+
+  .side-by-sides.before-124 .side-by-sides-items {
+    padding-top: 9.6rem;
+  }
+
+  .side-by-sides.after-32,
+  .side-by-sides.after-48 {
+    padding-bottom: 3.2rem;
+  }
+
+  .side-by-sides.after-62 {
+    padding-bottom: 4.8rem;
+  }
+
+  .side-by-sides.after-80 {
+    padding-bottom: 6.2rem;
+  }
+
+  .side-by-sides.after-124 {
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides.head-before-48 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .side-by-sides.head-before-62 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .side-by-sides.head-before-80 .standalone-text {
+    padding-top: 8rem;
+  }
+
+  .side-by-sides.head-before-124 .standalone-text {
+    padding-top: 12.4rem;
+  }
+
+  .side-by-sides.head-after-48 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .side-by-sides.head-after-62 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .side-by-sides.head-after-80 .standalone-text {
+    padding-bottom: 8rem;
+  }
+
+  .side-by-sides.head-after-124 .standalone-text {
+    padding-bottom: 12.4rem;
+  }
+
+  .side-by-sides.before-48 .side-by-sides-items {
+    padding-top: 4.8rem;
+  }
+
+  .side-by-sides.before-62 .side-by-sides-items {
+    padding-top: 6.2rem;
+  }
+
+  .side-by-sides.before-80 .side-by-sides-items {
+    padding-top: 8rem;
+  }
+
+  .side-by-sides.before-124 .side-by-sides-items {
+    padding-top: 12.4rem;
+  }
+
+  .side-by-sides.after-48 {
+    padding-bottom: 4.8rem;
+  }
+
+  .side-by-sides.after-62 {
+    padding-bottom: 6.2rem;
+  }
+
+  .side-by-sides.after-80 {
+    padding-bottom: 8rem;
+  }
+
+  .side-by-sides.after-124 {
+    padding-bottom: 12.4rem;
+  }
+}
+
+.side-by-sides.joined .side-by-sides-items {
+  padding-top: 8.4rem;
+}
+
+@media (width >= 768px) {
+  .side-by-sides.joined .side-by-sides-items {
+    padding-top: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides.joined .side-by-sides-items {
+    padding-top: 12.4rem;
+  }
+}
+
+/* title5 (source title5SideBySide): a titled item's entries are title-5 headings with their
+   body on four of the five columns, not title-6 touts */
+.side-by-sides.title5 .sbs-titled .sbs-touts {
+  row-gap: 4rem;
+}
+
+.side-by-sides.title5 .sbs-titled .tout-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.33;
+}
+
+.side-by-sides.title5 .sbs-titled .tout-title + .tout-body {
+  margin-top: 0.6rem;
+}
+
+.side-by-sides.title5 .sbs-titled .sbs-link {
+  display: flex;
+  width: fit-content;
+  margin-top: 2.4rem;
+}
+
+@media (width >= 768px) {
+  .side-by-sides.title5 .sbs-titled .sbs-touts {
+    row-gap: 4.8rem;
+  }
+
+  .side-by-sides.title5 .sbs-titled .sbs-touts-tablet {
+    width: calc((100% - 4 * var(--grid-gutter)) / 5 * 4 + 3 * var(--grid-gutter));
+  }
+
+  .side-by-sides.title5 .sbs-titled .tout-title {
+    font-size: 1.7rem;
+    letter-spacing: -0.025em;
+    line-height: 1.23;
+  }
+
+  .side-by-sides.title5 .sbs-titled .tout-title + .tout-body {
+    margin-top: 1rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides.title5 .sbs-titled .tout-title {
+    font-size: 2rem;
+  }
+
+  .side-by-sides.title5 .sbs-titled .tout-title + .tout-body {
+    margin-top: 1.2rem;
+  }
+}
+
+/* `stack` (source SideBySideStack: sticky cards, each padded by half the 160/240 spacer
+   from 768px, the first pulled up by that half) */
+@media (width >= 768px) {
+  .side-by-sides.stack .side-by-sides-items > .sbs {
+    padding: 4.4rem 0;
+  }
+
+  .side-by-sides.stack .side-by-sides-items > .sbs:first-child {
+    margin-top: -4.4rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides.stack .side-by-sides-items > .sbs {
+    padding: 6.8rem 0;
+  }
+
+  .side-by-sides.stack .side-by-sides-items > .sbs:first-child {
+    margin-top: -6.8rem;
+  }
+}
+
+/* the eyebrow box is its text (source inline label) */
+.side-by-sides .sbs-eyebrow p {
+  width: fit-content;
+}
+
+/* a title deeper than h2 heading the touts: 3.2rem down to the first tout (measured) */
+.side-by-sides .sbs-titled .sbs-touts:has(> .sbs-title-small) .sbs-title-small {
+  margin-bottom: 0.4rem;
+}
+
+/* the text link's box takes its arrow in (source AnimatedSvgArrow inside the anchor) */
+.side-by-sides .sbs-link a {
+  padding-right: 1.8rem;
+  margin-right: -1.8rem;
+}
+
+@media (width >= 768px) {
+  .side-by-sides .sbs-link a {
+    white-space: nowrap;
+  }
+
+  /* a title deeper than h2 heading the touts: no gap above it */
+  .side-by-sides .sbs-titled .sbs-touts-tablet:has(> .sbs-title-small) {
+    margin-top: 0;
+  }
+}
+
+/* phones (source SideBySideItem contentWrapper, 4rem after each content block): a titled
+   item's touts sit 4rem under the media and keep 4rem below them; a title-5 item reads
+   lockup, entries, then media; an item whose title heads the touts opens on its media */
+@media (width < 768px) {
+  .side-by-sides .sbs-titled .sbs-touts-mobile {
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+  }
+
+  .side-by-sides.title5 .sbs-titled .sbs-touts-mobile {
+    order: 1;
+    margin-top: 0;
+  }
+
+  .side-by-sides.title5 .sbs-titled .sbs-text {
+    margin-bottom: 2.4rem;
+  }
+
+  .side-by-sides.title5 .sbs-titled .sbs-media {
+    order: 2;
+  }
+
+  .side-by-sides .sbs-titled .sbs-text:has(> .sbs-touts-tablet:only-child) {
+    display: none;
+  }
+
+  .side-by-sides .sbs-titled .sbs-touts-mobile:has(> .sbs-title-small) {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+}
+
+/* `stack` on phones: the cards run in a horizontal swipe row (source SideBySideStack
+   wrapper is a flex row below 768px) */
+@media (width < 768px) {
+  .side-by-sides.stack .side-by-sides-items {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .side-by-sides.stack .side-by-sides-items > .sbs {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+  }
+}
+
+/* `lockup`: an eyebrow above a title2 heading in plain items */
+.side-by-sides.lockup .sbs-eyebrow + .sbs-title {
+  margin-top: 1.6rem;
+}
+
+.side-by-sides.lockup .sbs-body .button-wrapper {
+  margin-top: 2.4rem;
+}
+
+/* `glass-square`: a plain item's media in a square glass frame running off the edge
+   (source GlassWrapper, measured 767px square at 1440, the image 753px inside) */
+.side-by-sides.glass-square .sbs-bleed .glass {
+  width: auto;
+  max-width: none;
+  aspect-ratio: 1;
+}
+
+@media (width >= 1240px) {
+  .side-by-sides.glass-square .sbs-bleed .sbs-media {
+    height: 76.7rem;
+  }
+}
+
+/* `text-5`: the text column on 5 grid columns from 1240px (measured 436px at 1440) */
+@media (width >= 1240px) {
+  .side-by-sides.text-5 .sbs-text-right .sbs-text,
+  .side-by-sides.text-5 .sbs-text-left .sbs-text {
+    grid-column-end: span 5;
+  }
+}
+
+/* phones: a bleed screenshot beside right-hand text runs off the left edge (source isBleed
+   alignRight), its right side on the grid */
+@media (width < 768px) {
+  .side-by-sides .sbs-bleed.sbs-text-right .glass {
+    right: 0;
+    left: auto;
+  }
+}
+
+/* `title4` (source title4SideBySide + SingleImageMediaContainer logo): eyebrow, title4,
+   body and a text link beside a framed image carrying the customer logo */
+.side-by-sides .t-title4 {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.side-by-sides.title4 .sbs-title + .sbs-body {
+  margin-top: 1.2rem;
+}
+
+.side-by-sides.title4 .sbs-body .sbs-link {
+  margin-top: 2.4rem;
+}
+
+.side-by-sides .sbs-logo {
+  position: absolute;
+  z-index: 3;
+  bottom: 3.2rem;
+  left: 3.2rem;
+  pointer-events: none;
+}
+
+.side-by-sides .sbs-logo :is(picture, img) {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: auto;
+}
+
+@media (width >= 768px) {
+  .side-by-sides .sbs-logo {
+    bottom: 4rem;
+    left: 4rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides .t-title4 {
+    font-size: 2.5rem;
+    line-height: 1.12;
+  }
+
+  .side-by-sides.title4 .sbs-text-right .sbs-text,
+  .side-by-sides.title4 .sbs-text-left .sbs-text {
+    grid-column-end: span 3;
+  }
+}
+
+/* `body-medium` (source title2SideBySide bodies in typography_bodyMedium): the item body
+   at body-medium size, 12px under the title, 24px between paragraphs */
+.side-by-sides.body-medium .sbs-title + .sbs-body {
+  margin-top: 1.2rem;
+}
+
+.side-by-sides.body-medium .sbs-body p {
+  font-size: 1.8rem;
+  letter-spacing: 0.025em;
+  line-height: 1.35;
+}
+
+.side-by-sides.body-medium .sbs-body p + p {
+  margin-top: 2.4rem;
+}
+
+@media (width >= 768px) {
+  .side-by-sides.body-medium .sbs-body p {
+    font-size: 1.7rem;
+    letter-spacing: 0;
+    line-height: 1.45;
+  }
+}
+
+@media (width >= 1240px) {
+  .side-by-sides.body-medium .sbs-body p {
+    font-size: 1.8rem;
+  }
+}

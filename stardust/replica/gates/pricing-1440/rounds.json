@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T09:39:09.306Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T09:45:23.155Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T09:55:17.884Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: pixel 0.47% unaligned, dh 0, Clipped 0, units PASS, overflow ok, chrome crops 0.20%/0.01%; the only fail is 4 ROLE SWAP reds (Book a meeting/Book a Meeting/Talk with Sales: source cta vs build body) = live-side hydration flake, out-of-round re-run 0 red / 0 nothing-lost (content-diff-post.txt), same precedent as index",
+          "at": "2026-12-10T09:58:20.229Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T15-06-33-485Z",
+          "at": "2026-12-10T15:08:18.669Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T15-09-24-493Z",
+          "at": "2026-12-10T15:11:20.456Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-11-32-868Z",
+          "at": "2026-12-10T15:12:44.857Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-19-16-681Z",
+          "at": "2026-12-10T15:21:06.472Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-25-06-025Z",
+          "at": "2026-12-10T15:26:54.948Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T16-51-07-053Z",
+          "at": "2026-12-10T16:59:19.323Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T18-20-23-329Z",
+          "at": "2026-12-10T18:23:20.321Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T19-29-40-462Z",
+          "at": "2026-12-10T19:32:02.421Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "published row PASS 1.32% dh 0; residuals: covering-section standalone shadow under the table not paintable from a block (foundation request, as index); live marquee/sticky rows masked; Calendly popup CTAs delivered as links to the Calendly URL",
+          "at": "2026-12-10T15:29:01.867Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

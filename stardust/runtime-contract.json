@@ -1,0 +1,55 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper around div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonLook": "a.button.primary and .accent = prototype .btn--white; a.button.secondary = .btn--glass (styles/styles.css)",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "sectionMetadata": {
+    "rendering": "server-side: `style` → classes on the section div (ONE value, deploy #120); other keys → data-* attributes",
+    "axes": {
+      "Overlap": "top | bottom | both (margin ∓ --corner-radius)",
+      "Corners": "top | bottom | both (masks)",
+      "Motion": "revealed | covering (scroll-linked, scripts/motion.js)",
+      "Padding": "top-half | bottom-half",
+      "Layer": "10 | 11 | 12 (z-index)"
+    },
+    "note": "main > .section is the prototype's .page-section and .page-section__inner in one box (background #000); a per-page section look (hp-s0 gradient …) is a block's or a single `style` value's job"
+  },
+  "classNaming": "prototype BEM in kebab-case: block__el--mod → block-el-mod (stylelint selector-class-pattern)",
+  "sharedCanon": {
+    "file": "styles/styles.css",
+    "classes": [".fio-grid", ".t-title1 .t-title2 .t-title3 .t-title5 .t-title6 .t-body .t-body-medium .t-body-xl .t-eyebrow .t-button .t-label .t-footnote .t-balance",
+      ".btn .btn-white .btn-glass .btn-with-icon .btn-icon .btn-group", ".text-link .arrow .arrow-tail .text-link-arrow",
+      ".module", ".shadow .shadow-bottom(-left|-middle|-right) .shadow-right .shadow-top-right .shadow-middle-right",
+      ".lockup .lockup-eyebrow .lockup-title .lockup-body .lockup-center .lockup-cols-8",
+      ".touts .touts-4 .touts-spacer-before .tout .tout-icon .tout-title .tout-body",
+      ".media-frame .media-frame-clip .glass .glass-content", ".visually-hidden"],
+    "notInFoundation": "module CSS (hero, logo-wall, standalone-text, side-by-sides, text-over-image, faq/accordion, speed-bump, book-end/footer-video/footer-glow, carousel, pricing …) is lifted into each block's own CSS from stardust/prototypes/shared.css and the per-archetype CSS",
+    "reset": "h1–h6, p, ul, ol, li, figure, blockquote: margin 0, padding 0, font inherit; type comes from a wrapper class (EW2)"
+  },
+  "tokens": { "source": "design/tokens", "generated": "styles/tokens.css (loaded before styles.css in head.html)", "check": "npm run lint:tokens" },
+  "fonts": {
+    "faces": "FrameGothic 400–600 (fonts/framegothic.woff2), NeueMachinaInktrap 400 (fonts/neuemachinainktrap.woff) in styles/fonts.css, font-display swap",
+    "fallbacks": "metric-matched 'FrameGothic Fallback' / 'NeueMachinaInktrap Fallback' in styles/styles.css",
+    "register": "R-01 (licence to be confirmed by the owner)"
+  },
+  "chrome": {
+    "header": "fixed overlay (position fixed, z 100) above the hero; body > header reserves height 0 (deploy #108); scroll states in header.js",
+    "headerDocument": "/nav — sections: announcement (optional), brand, menu (nested lists → mega panels), tools",
+    "bannerMetadata": "page metadata `banner`: none = no announcement; /fragments/banner-sales = the pricing bar",
+    "footer": "margin-top -corner-radius over the last section; --footer-progress slide-in at 768px+",
+    "footerDocument": "/footer — sections: brand, groups (label p + ul), legal, language, socials",
+    "markers": "#talk-with-sales (sales modal) and #cookie-preferences (CMP) links await the dynamics/martech owners"
+  },
+  "motion": {
+    "module": "scripts/motion.js (loaded in loadLazy)",
+    "sections": "Motion revealed|covering via section metadata",
+    "images": "img[data-parallax-img] (value 'desktop' = 768px+ only) inside [data-parallax-trigger]"
+  },
+  "breakpoints": "mobile-first min-width only: 430 / 600 / 768 / 900 (nav) / 960 / 1240 / 1921; npm run lint:breakpoints",
+  "martech": "scripts/martech.js ships, every contract part disabled (owner decision)"
+}

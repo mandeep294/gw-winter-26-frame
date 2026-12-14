@@ -1,0 +1,16 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://frame.io/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-12-10T08:01:44.005Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: 1 delta(s)
+  region live:  div.Navigation_navigationWrapper__rCBDL — auto-detected (no usable <header> landmark), box 0,0 1440×116; selector body > header > div
+  region build: unresolved — no header resolved (1 candidate(s): header.site-header not rendered)
+  MISSING      REGION header: on the live page (body > header > div), not on the build — no header resolved (1 candidate(s): header.site-header not rendered)
+
+■ footer: ✓ parity — 38 paired of 38/38 texts, 8/8 icons
+  region live:  footer.Footer_footer__1e_Nd — outermost <footer>, box 0,10979 1440×838; selector body > div:nth-of-type(2) > footer
+  region build: footer.site-footer — outermost <footer>, box 0,10953 1440×838; selector body > div > footer
+  advisory     REGION OFFSET: page Δy -26px (10979→10953) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  advisory     REST STATE: 0 live / 11 build text(s) inside panels not shown at rest left out (live: none; build: opacity:0 11) — --strict-names counts them
+
+✗ 1 delta(s), 2 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

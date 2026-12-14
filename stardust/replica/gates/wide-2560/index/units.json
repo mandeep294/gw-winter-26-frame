@@ -1,0 +1,5263 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T17:43:25.136Z",
+  "tol": 4,
+  "n": 4,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/",
+  "at": "2026-12-10T17:42:44.498Z",
+  "docH": 14025
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/",
+  "at": "2026-12-10T17:43:24.779Z",
+  "docH": 13896
+ },
+ "results": [
+  {
+   "sel": "[class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout, .touts.touts-4 .touts-grid > .tout",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 23,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 23,
+        "h": 22,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:file management for creatives",
+       "role": "heading",
+       "text": "file management for creatives",
+       "edsText": "file management for creatives",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#file-management-for-creatives",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:upload nearly any creative file lightnin",
+       "role": "text",
+       "text": "upload nearly any creative file lightning-fast to a cloud wo",
+       "edsText": "upload nearly any creative file lightning-fast to a cloud wo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 1551,
+       "w": 307,
+       "h": 137
+      },
+      "eds": {
+       "x": 630,
+       "y": 1542,
+       "w": 307,
+       "h": 137
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 6,
+        "w": 21,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 6,
+        "w": 21,
+        "h": 19,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:best-in-class review & approval",
+       "role": "heading",
+       "text": "best-in-class review & approval",
+       "edsText": "best-in-class review & approval",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#best-in-class-review--approval",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:get actionable feedback on videos, image",
+       "role": "text",
+       "text": "get actionable feedback on videos, images, and docs that’s e",
+       "edsText": "get actionable feedback on videos, images, and docs that’s e",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 961,
+       "y": 1551,
+       "w": 307,
+       "h": 137
+      },
+      "eds": {
+       "x": 961,
+       "y": 1542,
+       "w": 307,
+       "h": 137
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 23,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 8,
+        "w": 23,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:customized workflow management",
+       "role": "heading",
+       "text": "customized workflow management",
+       "edsText": "customized workflow management",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#customized-workflow-management",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:assign creative tasks, track milestones,",
+       "role": "text",
+       "text": "assign creative tasks, track milestones, and build unique wo",
+       "edsText": "assign creative tasks, track milestones, and build unique wo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1292,
+       "y": 1551,
+       "w": 307,
+       "h": 137
+      },
+      "eds": {
+       "x": 1292,
+       "y": 1542,
+       "w": 307,
+       "h": 137
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:beautiful sharing & presentations",
+       "role": "heading",
+       "text": "beautiful sharing & presentations",
+       "edsText": "beautiful sharing & presentations",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 34,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#beautiful-sharing--presentations",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:showcase your work with custom-branded s",
+       "role": "text",
+       "text": "showcase your work with custom-branded shares and presentati",
+       "edsText": "showcase your work with custom-branded shares and presentati",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 61,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1623,
+       "y": 1551,
+       "w": 307,
+       "h": 137
+      },
+      "eds": {
+       "x": 1623,
+       "y": 1542,
+       "w": 307,
+       "h": 137
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=Bentos_bentoCardWrapper]=.bentos__grid > .bento-wrap, .bentos .bentos-grid .feature-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "article.Bentos_bentos___7ocP.global_grid__4e_JW > div.Bentos_cardsGrid__hpMT8 > div.Bentos_bentoCardWrapper__JOqaj"
+     },
+     "eds": {
+      "path": "div.bentos-grid > div.bentos-item.feature-card-wrapper > div.feature-card.block"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 196,
+       "y": 461,
+       "w": 166,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 196,
+       "y": 461,
+       "w": 166,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 0,
+       "w": 195,
+       "h": 210,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 0,
+       "w": 195,
+       "h": 210,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#4"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 210,
+       "w": 195,
+       "h": 251,
+       "absY": 4540,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#5"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.feature-card-card.bg-fg",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 417,
+       "h": 491,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "relative",
+       "key": "box:div.feature-card-card.bg-fg#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#organize-and-prioritize",
+       "text": "organize and prioritize",
+       "boxed": false,
+       "x": 28,
+       "y": 322,
+       "w": 361,
+       "h": 23,
+       "absY": 4652,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:organize and prioritize"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "tag, sort, and group assets into collections your way, using",
+       "boxed": false,
+       "x": 28,
+       "y": 349,
+       "w": 361,
+       "h": 76,
+       "absY": 4679,
+       "hidden": false,
+       "fs": 17,
+       "lh": 25,
+       "fw": "400",
+       "color": "rgba(234, 234, 255, 0.5)",
+       "bg": null,
+       "position": "static",
+       "key": "text:tag, sort, and group assets into collect"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 417,
+       "h": 276,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img#6"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 47,
+       "y": 246,
+       "w": 195,
+       "h": 250,
+       "absY": 4575,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#5"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 47,
+       "y": 246,
+       "w": 195,
+       "h": 250,
+       "absY": 4575,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 242,
+       "y": 246,
+       "w": 73,
+       "h": 250,
+       "absY": 4575,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#6"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 242,
+       "y": 246,
+       "w": 73,
+       "h": 250,
+       "absY": 4575,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 316,
+       "y": 246,
+       "w": 195,
+       "h": 250,
+       "absY": 4575,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#7"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 316,
+       "y": 246,
+       "w": 195,
+       "h": 250,
+       "absY": 4575,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 316,
+       "y": 46,
+       "w": 195,
+       "h": 199,
+       "absY": 4376,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#8"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 316,
+       "y": 46,
+       "w": 195,
+       "h": 199,
+       "absY": 4376,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#4"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.glass",
+       "text": "",
+       "boxed": true,
+       "x": 46,
+       "y": 46,
+       "w": 324,
+       "h": 229,
+       "absY": 4376,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": "rgba(157, 157, 255, 0.05)",
+       "position": "static",
+       "key": "box:div.glass#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 47,
+       "y": 47,
+       "w": 322,
+       "h": 227,
+       "absY": 4377,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#9"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "frame.io interface screenshot",
+       "boxed": false,
+       "x": 47,
+       "y": 47,
+       "w": 322,
+       "h": 227,
+       "absY": 4377,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:frame.io interface screenshot"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 4367,
+       "w": 415,
+       "h": 489
+      },
+      "eds": {
+       "x": 630,
+       "y": 4330,
+       "w": 417,
+       "h": 491
+      },
+      "dx": 0,
+      "dy": -37,
+      "dw": 2,
+      "dh": 2
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 24,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "article.Bentos_bentos___7ocP.global_grid__4e_JW > div.Bentos_cardsGrid__hpMT8 > div.Bentos_bentoCardWrapper__JOqaj"
+     },
+     "eds": {
+      "path": "div.bentos-grid > div.bentos-item.feature-card-wrapper > div.feature-card.block"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 196,
+       "y": 461,
+       "w": 166,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 196,
+       "y": 461,
+       "w": 166,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 0,
+       "w": 195,
+       "h": 210,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 0,
+       "w": 195,
+       "h": 210,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#4"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 210,
+       "w": 195,
+       "h": 251,
+       "absY": 4540,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#5"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.feature-card-card.fg-framed",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 417,
+       "h": 491,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "relative",
+       "key": "box:div.feature-card-card.fg-framed#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#work-without-the-wait",
+       "text": "work without the wait",
+       "boxed": false,
+       "x": 28,
+       "y": 357,
+       "w": 361,
+       "h": 23,
+       "absY": 4687,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:work without the wait"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "stream files directly into creative apps and work as if they",
+       "boxed": false,
+       "x": 28,
+       "y": 384,
+       "w": 361,
+       "h": 50,
+       "absY": 4714,
+       "hidden": false,
+       "fs": 17,
+       "lh": 25,
+       "fw": "400",
+       "color": "rgba(234, 234, 255, 0.5)",
+       "bg": null,
+       "position": "static",
+       "key": "text:stream files directly into creative apps"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 45,
+       "y": 281,
+       "w": 195,
+       "h": 250,
+       "absY": 4610,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#5"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 45,
+       "y": 281,
+       "w": 195,
+       "h": 250,
+       "absY": 4610,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 240,
+       "y": 281,
+       "w": 79,
+       "h": 250,
+       "absY": 4610,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#6"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 240,
+       "y": 281,
+       "w": 79,
+       "h": 250,
+       "absY": 4610,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 319,
+       "y": 281,
+       "w": 195,
+       "h": 250,
+       "absY": 4610,
+       "hidden": true,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#7"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 319,
+       "y": 281,
+       "w": 195,
+       "h": 250,
+       "absY": 4610,
+       "hidden": true,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 319,
+       "y": 46,
+       "w": 195,
+       "h": 210,
+       "absY": 4376,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#8"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 319,
+       "y": 46,
+       "w": 195,
+       "h": 210,
+       "absY": 4376,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#4"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 319,
+       "y": 256,
+       "w": 195,
+       "h": 24,
+       "absY": 4586,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#5"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.feature-card-fg-clip",
+       "text": "",
+       "boxed": true,
+       "x": 44,
+       "y": 46,
+       "w": 330,
+       "h": 264,
+       "absY": 4376,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": "rgba(157, 157, 255, 0.05)",
+       "position": "static",
+       "key": "box:div.feature-card-fg-clip#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 51,
+       "y": 53,
+       "w": 316,
+       "h": 250,
+       "absY": 4383,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#9"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.img-fade.is-loaded",
+       "text": "",
+       "boxed": false,
+       "x": 51,
+       "y": 53,
+       "w": 316,
+       "h": 250,
+       "absY": 4383,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img.img-fade.is-loaded#6"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1073,
+       "y": 4367,
+       "w": 415,
+       "h": 489
+      },
+      "eds": {
+       "x": 1071,
+       "y": 4330,
+       "w": 417,
+       "h": 491
+      },
+      "dx": -2,
+      "dy": -37,
+      "dw": 2,
+      "dh": 2
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 24,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "article.Bentos_bentos___7ocP.global_grid__4e_JW > div.Bentos_cardsGrid__hpMT8 > div.Bentos_bentoCardWrapper__JOqaj"
+     },
+     "eds": {
+      "path": "div.bentos-grid > div.bentos-item.feature-card-wrapper > div.feature-card.block"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 196,
+       "y": 461,
+       "w": 166,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 196,
+       "y": 461,
+       "w": 166,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 461,
+       "w": 195,
+       "h": 250,
+       "absY": 4790,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 0,
+       "w": 195,
+       "h": 210,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 0,
+       "w": 195,
+       "h": 210,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#4"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 362,
+       "y": 210,
+       "w": 195,
+       "h": 251,
+       "absY": 4540,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#5"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.feature-card-card.bg",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 417,
+       "h": 491,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "relative",
+       "key": "box:div.feature-card-card.bg#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#navigate-easily",
+       "text": "navigate easily",
+       "boxed": false,
+       "x": 28,
+       "y": 309,
+       "w": 361,
+       "h": 23,
+       "absY": 4638,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:navigate easily"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "panel-based workspaces and nested folder trees make finding ",
+       "boxed": false,
+       "x": 28,
+       "y": 336,
+       "w": 361,
+       "h": 76,
+       "absY": 4666,
+       "hidden": false,
+       "fs": 17,
+       "lh": 25,
+       "fw": "400",
+       "color": "rgba(234, 234, 255, 0.5)",
+       "bg": null,
+       "position": "static",
+       "key": "text:panel-based workspaces and nested folder"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "frame.io interface screenshot",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 417,
+       "h": 406,
+       "absY": 4330,
+       "hidden": false,
+       "fs": 19,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:frame.io interface screenshot"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1515,
+       "y": 4367,
+       "w": 415,
+       "h": 489
+      },
+      "eds": {
+       "x": 1513,
+       "y": 4330,
+       "w": 417,
+       "h": 491
+      },
+      "dx": -2,
+      "dy": -37,
+      "dw": 2,
+      "dh": 2
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 13,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=PricingCard_pricingCard__]=.pricing__cards > .pricing-card, .pricing-overview .pricing-overview-cards .pricing-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.pricing-overview-cards > div.pricing-overview-item.pricing-card-wrapper > div.pricing-card.block"
+     },
+     "rows": [
+      {
+       "key": "text:for basic use",
+       "role": "text",
+       "text": "for basic use",
+       "edsText": "for basic use",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:free",
+       "role": "text",
+       "text": "free",
+       "edsText": "free",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 60,
+        "w": 240,
+        "h": 35
+       },
+       "eds": {
+        "x": 29,
+        "y": 60,
+        "w": 237,
+        "h": 35,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "text:$0",
+       "role": "text",
+       "text": "$0",
+       "edsText": "$0",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 95,
+        "w": 43,
+        "h": 35
+       },
+       "eds": {
+        "x": 29,
+        "y": 95,
+        "w": 43,
+        "h": 35,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 159,
+        "w": 249,
+        "h": 133
+       },
+       "eds": {
+        "x": 29,
+        "y": 159,
+        "w": 246,
+        "h": 133,
+        "sel": "div.pricing-card-desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:start experiencing frame.io right now. n",
+       "role": "text",
+       "text": "start experiencing frame.io right now. no credit card requir",
+       "edsText": "start experiencing frame.io right now. no credit card requir",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 188,
+        "w": 249,
+        "h": 76
+       },
+       "eds": {
+        "x": 29,
+        "y": 188,
+        "w": 246,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:free plan includes",
+       "role": "text",
+       "text": "free plan includes",
+       "edsText": "free plan includes",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 338,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 338,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:up to 2 members",
+       "role": "text",
+       "text": "up to 2 members",
+       "edsText": "up to 2 members",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 371,
+        "w": 122,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 371,
+        "w": 122,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:2gb storage",
+       "role": "text",
+       "text": "2gb storage",
+       "edsText": "2gb storage",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 402,
+        "w": 88,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 402,
+        "w": 88,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 431,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 431,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:2gb mounted storage",
+       "role": "text",
+       "text": "2gb mounted storage",
+       "edsText": "2gb mounted storage",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 433,
+        "w": 157,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 433,
+        "w": 157,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 434,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 432,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:up to 2 projects",
+       "role": "text",
+       "text": "up to 2 projects",
+       "edsText": "up to 2 projects",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 464,
+        "w": 112,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 464,
+        "w": 112,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 493,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 493,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:camera to cloud",
+       "role": "text",
+       "text": "camera to cloud",
+       "edsText": "camera to cloud",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 495,
+        "w": 121,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 495,
+        "w": 121,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 496,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 494,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:transcription and captions",
+       "role": "text",
+       "text": "transcription and captions",
+       "edsText": "transcription and captions",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 526,
+        "w": 188,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 526,
+        "w": 188,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "link:sign up now",
+       "role": "link",
+       "text": "sign up now",
+       "edsText": "sign up now",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 789,
+        "w": 249,
+        "h": 46
+       },
+       "eds": {
+        "x": 29,
+        "y": 789,
+        "w": 246,
+        "h": 46,
+        "sel": "a.button.primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/600",
+        "eds": "16/16/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 11488,
+       "w": 307,
+       "h": 864
+      },
+      "eds": {
+       "x": 630,
+       "y": 11333,
+       "w": 304,
+       "h": 864
+      },
+      "dx": 0,
+      "dy": -155,
+      "dw": -3,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 17,
+      "within": 17,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.pricing-overview-cards > div.pricing-overview-item.pricing-card-wrapper > div.pricing-card.block"
+     },
+     "rows": [
+      {
+       "key": "text:for professionals",
+       "role": "text",
+       "text": "for professionals",
+       "edsText": "for professionals",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:pro",
+       "role": "text",
+       "text": "pro",
+       "edsText": "pro",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 60,
+        "w": 240,
+        "h": 35
+       },
+       "eds": {
+        "x": 29,
+        "y": 60,
+        "w": 237,
+        "h": 35,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "text:$ 15",
+       "role": "text",
+       "text": "$ 15",
+       "edsText": "$15",
+       "byPosition": true,
+       "origin": {
+        "x": 29,
+        "y": 92,
+        "w": 54,
+        "h": 41
+       },
+       "eds": {
+        "x": 29,
+        "y": 92,
+        "w": 54,
+        "h": 41,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "text:per member",
+       "role": "text",
+       "text": "per member",
+       "edsText": "per member",
+       "byPosition": false,
+       "origin": {
+        "x": 92,
+        "y": 95,
+        "w": 94,
+        "h": 19
+       },
+       "eds": {
+        "x": 92,
+        "y": 95,
+        "w": 94,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:per month + tax",
+       "role": "text",
+       "text": "per month + tax",
+       "edsText": "per month + tax",
+       "byPosition": false,
+       "origin": {
+        "x": 92,
+        "y": 110,
+        "w": 94,
+        "h": 19
+       },
+       "eds": {
+        "x": 92,
+        "y": 110,
+        "w": 94,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 159,
+        "w": 249,
+        "h": 133
+       },
+       "eds": {
+        "x": 29,
+        "y": 159,
+        "w": 246,
+        "h": 133,
+        "sel": "div.pricing-card-desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:share and present securely, easily, and ",
+       "role": "text",
+       "text": "share and present securely, easily, and beautifully.",
+       "edsText": "share and present securely, easily, and beautifully.",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 188,
+        "w": 249,
+        "h": 76
+       },
+       "eds": {
+        "x": 29,
+        "y": 188,
+        "w": 246,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:everything in free, plus",
+       "role": "text",
+       "text": "everything in free, plus",
+       "edsText": "everything in free, plus",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 338,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 338,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:up to 5 members",
+       "role": "text",
+       "text": "up to 5 members",
+       "edsText": "up to 5 members",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 370,
+        "w": 122,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 370,
+        "w": 122,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:2 tb included + 2tb per additional membe",
+       "role": "text",
+       "text": "2 tb included + 2tb per additional member",
+       "edsText": "2 tb included + 2tb per additional member",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 402,
+        "w": 239,
+        "h": 40
+       },
+       "eds": {
+        "x": 29,
+        "y": 402,
+        "w": 239,
+        "h": 40,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 453,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 453,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:250gb mounted storage",
+       "role": "text",
+       "text": "250gb mounted storage",
+       "edsText": "250gb mounted storage",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 455,
+        "w": 176,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 455,
+        "w": 176,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 455,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 453,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:unlimited projects",
+       "role": "text",
+       "text": "unlimited projects",
+       "edsText": "unlimited projects",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 486,
+        "w": 129,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 486,
+        "w": 129,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:custom-branded shares",
+       "role": "text",
+       "text": "custom-branded shares",
+       "edsText": "custom-branded shares",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 517,
+        "w": 174,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 517,
+        "w": 174,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 546,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 546,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:passphrase-protected shares",
+       "role": "text",
+       "text": "passphrase-protected shares",
+       "edsText": "passphrase-protected shares",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 548,
+        "w": 210,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 548,
+        "w": 210,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 549,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 547,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#3",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 577,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 577,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:share link expiration",
+       "role": "text",
+       "text": "share link expiration",
+       "edsText": "share link expiration",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 579,
+        "w": 142,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 579,
+        "w": 142,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 580,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 578,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#4",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 608,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 608,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:share permissions",
+       "role": "text",
+       "text": "share permissions",
+       "edsText": "share permissions",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 610,
+        "w": 130,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 610,
+        "w": 130,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 611,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 609,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:comment attachments",
+       "role": "text",
+       "text": "comment attachments",
+       "edsText": "comment attachments",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 641,
+        "w": 166,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 641,
+        "w": 166,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:one static watermark template",
+       "role": "text",
+       "text": "one static watermark template",
+       "edsText": "one static watermark template",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 672,
+        "w": 220,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 672,
+        "w": 220,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#5",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 702,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 702,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:upload links‡",
+       "role": "text",
+       "text": "upload links‡",
+       "edsText": "upload links‡",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 704,
+        "w": 97,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 704,
+        "w": 97,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 704,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 702,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "link:start free trial",
+       "role": "link",
+       "text": "start free trial",
+       "edsText": "start free trial",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 789,
+        "w": 249,
+        "h": 46
+       },
+       "eds": {
+        "x": 29,
+        "y": 789,
+        "w": 246,
+        "h": 46,
+        "sel": "a.button.primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/600",
+        "eds": "16/16/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 961,
+       "y": 11488,
+       "w": 307,
+       "h": 864
+      },
+      "eds": {
+       "x": 962,
+       "y": 11333,
+       "w": 304,
+       "h": 864
+      },
+      "dx": 1,
+      "dy": -155,
+      "dw": -3,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 30,
+      "within": 30,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.pricing-overview-cards > div.pricing-overview-item.pricing-card-wrapper > div.pricing-card.block"
+     },
+     "rows": [
+      {
+       "key": "text:most popular",
+       "role": "text",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:team",
+       "role": "text",
+       "text": "team",
+       "edsText": "team",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 60,
+        "w": 240,
+        "h": 35
+       },
+       "eds": {
+        "x": 29,
+        "y": 60,
+        "w": 237,
+        "h": 35,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "text:$ 25",
+       "role": "text",
+       "text": "$ 25",
+       "edsText": "$25",
+       "byPosition": true,
+       "origin": {
+        "x": 29,
+        "y": 92,
+        "w": 60,
+        "h": 41
+       },
+       "eds": {
+        "x": 29,
+        "y": 92,
+        "w": 60,
+        "h": 41,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "text:per member",
+       "role": "text",
+       "text": "per member",
+       "edsText": "per member",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 95,
+        "w": 94,
+        "h": 19
+       },
+       "eds": {
+        "x": 98,
+        "y": 95,
+        "w": 94,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:per month + tax",
+       "role": "text",
+       "text": "per month + tax",
+       "edsText": "per month + tax",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 110,
+        "w": 94,
+        "h": 19
+       },
+       "eds": {
+        "x": 98,
+        "y": 110,
+        "w": 94,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 159,
+        "w": 249,
+        "h": 133
+       },
+       "eds": {
+        "x": 29,
+        "y": 159,
+        "w": 246,
+        "h": 133,
+        "sel": "div.pricing-card-desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:remove blockers to create and deliver hi",
+       "role": "text",
+       "text": "remove blockers to create and deliver high-quality content f",
+       "edsText": "remove blockers to create and deliver high-quality content f",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 188,
+        "w": 249,
+        "h": 76
+       },
+       "eds": {
+        "x": 29,
+        "y": 188,
+        "w": 246,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:everything in pro, plus",
+       "role": "text",
+       "text": "everything in pro, plus",
+       "edsText": "everything in pro, plus",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 338,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 338,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:up to 15 members",
+       "role": "text",
+       "text": "up to 15 members",
+       "edsText": "up to 15 members",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 371,
+        "w": 128,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 371,
+        "w": 128,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:3tb included + 2tb per additional member",
+       "role": "text",
+       "text": "3tb included + 2tb per additional member",
+       "edsText": "3tb included + 2tb per additional member",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 402,
+        "w": 237,
+        "h": 40
+       },
+       "eds": {
+        "x": 29,
+        "y": 402,
+        "w": 237,
+        "h": 40,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 453,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 453,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:500gb mounted storage †",
+       "role": "text",
+       "text": "500gb mounted storage †",
+       "edsText": "500gb mounted storage †",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 455,
+        "w": 187,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 455,
+        "w": 187,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 456,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 454,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:restricted projects & folders",
+       "role": "text",
+       "text": "restricted projects & folders",
+       "edsText": "restricted projects & folders",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 486,
+        "w": 201,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 486,
+        "w": 201,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 515,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 515,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:internal comments",
+       "role": "text",
+       "text": "internal comments",
+       "edsText": "internal comments",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 517,
+        "w": 133,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 517,
+        "w": 133,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 518,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 516,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "link:start free trial",
+       "role": "link",
+       "text": "start free trial",
+       "edsText": "start free trial",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 789,
+        "w": 249,
+        "h": 46
+       },
+       "eds": {
+        "x": 29,
+        "y": 789,
+        "w": 246,
+        "h": 46,
+        "sel": "a.button.primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/600",
+        "eds": "16/16/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1292,
+       "y": 11488,
+       "w": 307,
+       "h": 864
+      },
+      "eds": {
+       "x": 1294,
+       "y": 11333,
+       "w": 304,
+       "h": 864
+      },
+      "dx": 2,
+      "dy": -155,
+      "dw": -3,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 18,
+      "within": 18,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.pricing-overview-cards > div.pricing-overview-item.pricing-card-wrapper > div.pricing-card.block"
+     },
+     "rows": [
+      {
+       "key": "text:for multiple teams",
+       "role": "text",
+       "text": "for multiple teams",
+       "edsText": "for multiple teams",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:enterprise",
+       "role": "text",
+       "text": "enterprise",
+       "edsText": "enterprise",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 60,
+        "w": 240,
+        "h": 35
+       },
+       "eds": {
+        "x": 29,
+        "y": 60,
+        "w": 237,
+        "h": 35,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "text:custom",
+       "role": "text",
+       "text": "custom",
+       "edsText": "custom",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 95,
+        "w": 126,
+        "h": 35
+       },
+       "eds": {
+        "x": 29,
+        "y": 95,
+        "w": 126,
+        "h": 35,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "35/35/600",
+        "eds": "35/35/600"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 159,
+        "w": 249,
+        "h": 133
+       },
+       "eds": {
+        "x": 29,
+        "y": 159,
+        "w": 246,
+        "h": 133,
+        "sel": "div.pricing-card-desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:industry-leading security, scalability, ",
+       "role": "text",
+       "text": "industry-leading security, scalability, and admin controls.",
+       "edsText": "industry-leading security, scalability, and admin controls.",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 188,
+        "w": 249,
+        "h": 76
+       },
+       "eds": {
+        "x": 29,
+        "y": 188,
+        "w": 246,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "text:everything in team, plus",
+       "role": "text",
+       "text": "everything in team, plus",
+       "edsText": "everything in team, plus",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 338,
+        "w": 249,
+        "h": 13
+       },
+       "eds": {
+        "x": 29,
+        "y": 338,
+        "w": 246,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/400",
+        "eds": "14/13/400"
+       }
+      },
+      {
+       "key": "text:custom members and storage",
+       "role": "text",
+       "text": "custom members and storage",
+       "edsText": "custom members and storage",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 370,
+        "w": 216,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 370,
+        "w": 216,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:single sign-on",
+       "role": "text",
+       "text": "single sign-on",
+       "edsText": "single sign-on",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 402,
+        "w": 101,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 402,
+        "w": 101,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 431,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 431,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:multiple team workspaces",
+       "role": "text",
+       "text": "multiple team workspaces",
+       "edsText": "multiple team workspaces",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 433,
+        "w": 185,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 433,
+        "w": 185,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 434,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 432,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 462,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 462,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:2tb mounted storage",
+       "role": "text",
+       "text": "2tb mounted storage",
+       "edsText": "2tb mounted storage",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 464,
+        "w": 155,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 464,
+        "w": 155,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 465,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 463,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#3",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 493,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 493,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:session-based watermarking**",
+       "role": "text",
+       "text": "session-based watermarking**",
+       "edsText": "session-based watermarking**",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 495,
+        "w": 223,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 495,
+        "w": 223,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 496,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 494,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:unlimited watermarking templates",
+       "role": "text",
+       "text": "unlimited watermarking templates",
+       "edsText": "unlimited watermarking templates",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 526,
+        "w": 244,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 526,
+        "w": 244,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#4",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 556,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 556,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:asset lifecycle management",
+       "role": "text",
+       "text": "asset lifecycle management",
+       "edsText": "asset lifecycle management",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 557,
+        "w": 205,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 557,
+        "w": 205,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 558,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 556,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#5",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 587,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 587,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:secure sharing*",
+       "role": "text",
+       "text": "secure sharing*",
+       "edsText": "secure sharing*",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 588,
+        "w": 116,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 588,
+        "w": 116,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 589,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 587,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#6",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 618,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 618,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:priority in-app support",
+       "role": "text",
+       "text": "priority in-app support",
+       "edsText": "priority in-app support",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 619,
+        "w": 161,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 619,
+        "w": 161,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#6",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 620,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 618,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#7",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 649,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 649,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:storage connect*",
+       "role": "text",
+       "text": "storage connect*",
+       "edsText": "storage connect*",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 651,
+        "w": 129,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 651,
+        "w": 129,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#7",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 651,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 650,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#8",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 680,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 680,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:forensic watermarking*",
+       "role": "text",
+       "text": "forensic watermarking*",
+       "edsText": "forensic watermarking*",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 682,
+        "w": 173,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 682,
+        "w": 173,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#8",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 683,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 681,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#9",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 711,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 253,
+        "y": 711,
+        "w": 28,
+        "h": 28,
+        "sel": "button.pricing-card-info",
+        "role": "button"
+       },
+       "dx": -3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "text:digital rights management*",
+       "role": "text",
+       "text": "digital rights management*",
+       "edsText": "digital rights management*",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 713,
+        "w": 199,
+        "h": 18
+       },
+       "eds": {
+        "x": 29,
+        "y": 713,
+        "w": 199,
+        "h": 18,
+        "sel": "span.pricing-card-item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/500",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "image:svg#9",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 714,
+        "w": 19,
+        "h": 20
+       },
+       "eds": {
+        "x": 262,
+        "y": 712,
+        "w": 19,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": -3,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "15/22/500"
+       }
+      },
+      {
+       "key": "link:book a meeting",
+       "role": "link",
+       "text": "book a meeting",
+       "edsText": "book a meeting",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 789,
+        "w": 249,
+        "h": 46
+       },
+       "eds": {
+        "x": 29,
+        "y": 789,
+        "w": 246,
+        "h": 46,
+        "sel": "div.btn.btn-white",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/16/600",
+        "eds": "16/16/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1623,
+       "y": 11488,
+       "w": 307,
+       "h": 864
+      },
+      "eds": {
+       "x": 1626,
+       "y": 11333,
+       "w": 304,
+       "h": 864
+      },
+      "dx": 3,
+      "dy": -155,
+      "dw": -3,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 37,
+      "within": 37,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 114,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

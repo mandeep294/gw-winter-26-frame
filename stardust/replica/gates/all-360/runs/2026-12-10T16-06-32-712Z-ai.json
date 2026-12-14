@@ -1,0 +1,659 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-10T16:06:32.711Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://frame.io",
+    "eds": "https://main--d4c5a3af--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "ai",
+      "content-supply-chain",
+      "creative-management-platform",
+      "transfer",
+      "drive"
+    ]
+  },
+  "totals": {
+    "pages": 5,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 5,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 5,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 3,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 5,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "ai",
+      "path": "/ai",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 24.93,
+      "textPct": 26.95,
+      "heightDelta": 693,
+      "originH": 10525,
+      "edsH": 9832,
+      "alignedPct": 24.93,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 24.93% > 10%",
+        "Δh 693px > 5% of 10525",
+        "units off 17 hidden 10 missing 1"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 7,
+        "off": 17,
+        "hidden": 10,
+        "missing": 1,
+        "errors": 0,
+        "requiredOff": 28
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 196,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.08%)",
+      "reference": "stardust/replica/gates/all-360/ai",
+      "noiseFloor": 0.08,
+      "variableRows": 196,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:21.3%",
+        "3000-3500:30.7%",
+        "3500-4000:31%",
+        "4000-4500:25.8%",
+        "4500-5000:24.3%",
+        "5000-5500:15.4%",
+        "5500-6000:23%",
+        "6000-6500:17.4%",
+        "6500-7000:18.3%",
+        "7000-7500:37.7%",
+        "7500-8000:61.9%",
+        "8000-8500:65.9%",
+        "8500-9000:44.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "content-supply-chain",
+      "path": "/content-supply-chain",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15,
+      "textPct": 29.04,
+      "heightDelta": 9,
+      "originH": 15034,
+      "edsH": 15025,
+      "alignedPct": 14.81,
+      "alignedUsed": true,
+      "totalShift": 9,
+      "steps": [
+        {
+          "y": 13563,
+          "shift": -8,
+          "cumulative": -8
+        },
+        {
+          "y": 15033,
+          "shift": -1,
+          "cumulative": -9
+        }
+      ],
+      "offsetBound": 150,
+      "offsetTolerance": 751,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 14.81% (unaligned 15%) > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 312,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.14%)",
+      "reference": "stardust/replica/gates/all-360/content-supply-chain",
+      "noiseFloor": 0.14,
+      "variableRows": 312,
+      "hint": null,
+      "hotBands": [
+        "500-1000:51.6%",
+        "1000-1500:32.3%",
+        "3000-3500:20.7%",
+        "3500-4000:17.6%",
+        "4500-5000:24.2%",
+        "5500-6000:24%",
+        "6000-6500:18.4%",
+        "11000-11500:46%",
+        "11500-12000:27.3%",
+        "12000-12500:52.1%",
+        "12500-13000:29.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "creative-management-platform",
+      "path": "/creative-management-platform",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 25.47,
+      "textPct": 31.13,
+      "heightDelta": 124,
+      "originH": 12727,
+      "edsH": 12603,
+      "alignedPct": 16.49,
+      "alignedUsed": true,
+      "totalShift": 678,
+      "steps": [
+        {
+          "y": 0,
+          "shift": 48,
+          "cumulative": 48
+        },
+        {
+          "y": 253,
+          "shift": 73,
+          "cumulative": 121
+        },
+        {
+          "y": 984,
+          "shift": 27,
+          "cumulative": 148
+        },
+        {
+          "y": 2792,
+          "shift": -75,
+          "cumulative": 73
+        },
+        {
+          "y": 3861,
+          "shift": -1,
+          "cumulative": 72
+        },
+        {
+          "y": 4368,
+          "shift": 64,
+          "cumulative": 136
+        },
+        {
+          "y": 5073,
+          "shift": 64,
+          "cumulative": 200
+        },
+        {
+          "y": 5740,
+          "shift": -102,
+          "cumulative": 98
+        },
+        {
+          "y": 7414,
+          "shift": -8,
+          "cumulative": 90
+        },
+        {
+          "y": 10822,
+          "shift": -90,
+          "cumulative": 0
+        },
+        {
+          "y": 11109,
+          "shift": -123,
+          "cumulative": -123
+        },
+        {
+          "y": 11298,
+          "shift": -1,
+          "cumulative": -124
+        }
+      ],
+      "offsetBound": 127,
+      "offsetTolerance": 636,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 16.49% (unaligned 25.47%) > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 196,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.13%)",
+      "reference": "stardust/replica/gates/all-360/creative-management-platform",
+      "noiseFloor": 0.13,
+      "variableRows": 196,
+      "hint": null,
+      "hotBands": [
+        "0-500:21.8%",
+        "500-1000:23.6%",
+        "1000-1500:23.8%",
+        "1500-2000:35%",
+        "2000-2500:38.5%",
+        "2500-3000:18.7%",
+        "3000-3500:50%",
+        "3500-4000:46.4%",
+        "4000-4500:33.9%",
+        "5000-5500:42.1%",
+        "5500-6000:41.5%",
+        "6000-6500:48.9%",
+        "7000-7500:30.8%",
+        "8000-8500:16.9%",
+        "9000-9500:21.2%",
+        "9500-10000:20.5%",
+        "10000-10500:23.1%",
+        "10500-11000:56.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "drive",
+      "path": "/drive",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.89,
+      "textPct": 27.03,
+      "heightDelta": 4,
+      "originH": 5033,
+      "edsH": 5029,
+      "alignedPct": 13.12,
+      "alignedUsed": true,
+      "totalShift": 88,
+      "steps": [
+        {
+          "y": 2747,
+          "shift": -44,
+          "cumulative": -44
+        },
+        {
+          "y": 3234,
+          "shift": 42,
+          "cumulative": -2
+        },
+        {
+          "y": 3553,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 5032,
+          "shift": -1,
+          "cumulative": -4
+        }
+      ],
+      "offsetBound": 50,
+      "offsetTolerance": 251,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 13.12% (unaligned 13.89%) > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 14,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 10,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 176,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.86%)",
+      "reference": "stardust/replica/gates/all-360/drive",
+      "noiseFloor": 1.86,
+      "variableRows": 176,
+      "hint": null,
+      "hotBands": [
+        "0-500:26.5%",
+        "500-1000:34.5%",
+        "1500-2000:21.2%",
+        "2500-3000:17.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "transfer",
+      "path": "/transfer",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.27,
+      "textPct": 28.44,
+      "heightDelta": 15,
+      "originH": 4995,
+      "edsH": 4980,
+      "alignedPct": 10.47,
+      "alignedUsed": true,
+      "totalShift": 115,
+      "steps": [
+        {
+          "y": 288,
+          "shift": 48,
+          "cumulative": 48
+        },
+        {
+          "y": 1840,
+          "shift": -10,
+          "cumulative": 38
+        },
+        {
+          "y": 2222,
+          "shift": 2,
+          "cumulative": 40
+        },
+        {
+          "y": 3152,
+          "shift": -40,
+          "cumulative": 0
+        },
+        {
+          "y": 3377,
+          "shift": -14,
+          "cumulative": -14
+        },
+        {
+          "y": 4994,
+          "shift": -1,
+          "cumulative": -15
+        }
+      ],
+      "offsetBound": 50,
+      "offsetTolerance": 249,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 10.47% (unaligned 14.27%) > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 176,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.87%)",
+      "reference": "stardust/replica/gates/all-360/transfer",
+      "noiseFloor": 0.87,
+      "variableRows": 176,
+      "hint": null,
+      "hotBands": [
+        "0-500:23.5%",
+        "500-1000:24.6%",
+        "1500-2000:32.5%",
+        "2000-2500:19.8%"
+      ],
+      "error": null
+    }
+  ]
+}

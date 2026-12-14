@@ -1,0 +1,124 @@
+/* Hero tube (source HeroTube_* + Tube_*): centred lockup over two 3D tubes */
+.hero-tube.block {
+  position: relative;
+  z-index: 2;
+  padding-top: calc(var(--nav-height) + var(--banner-height, 0px) + 6.4rem);
+  overflow: hidden;
+  background-color: var(--color-grey-00);
+}
+
+.hero-tube .hero-tube-lockup {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.hero-tube .hero-tube-title {
+  color: var(--color-grey-100);
+  text-wrap: balance;
+}
+
+.hero-tube .hero-tube-title :is(h1, h2) {
+  margin: 0;
+  font: inherit;
+}
+
+.hero-tube .hero-tube-body {
+  margin-top: 1.2rem;
+  color: var(--color-grey-90);
+  font-size: 1.8rem;
+  letter-spacing: 0.025em;
+  line-height: 1.35;
+}
+
+.hero-tube .hero-tube-body p {
+  margin: 0;
+}
+
+.hero-tube .hero-tube-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.6rem;
+  margin-top: 3.2rem;
+}
+
+.hero-tube .hero-tube-buttons p {
+  margin: 0;
+}
+
+.hero-tube .hero-tube-tubes {
+  position: relative;
+  margin-top: 4rem;
+  pointer-events: none;
+}
+
+.hero-tube .hero-tube-tube {
+  --tube-height: 11rem;
+
+  position: relative;
+  height: var(--tube-height);
+}
+
+.hero-tube .hero-tube-tube-2 {
+  --tube-height: 25rem;
+
+  top: 1rem;
+}
+
+.hero-tube .hero-tube-assets {
+  position: absolute;
+  left: 50%;
+  height: 100%;
+  transform: translateX(-50%);
+}
+
+.hero-tube .hero-tube-asset img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: var(--tube-height);
+}
+
+.hero-tube .hero-tube-ball {
+  position: absolute;
+  z-index: -1;
+  top: 5%;
+  left: 0;
+  height: 71%;
+  transform: translateX(-150%);
+}
+
+.hero-tube .hero-tube-ball img {
+  width: auto;
+  height: 100%;
+}
+
+@media (width >= 768px) {
+  .hero-tube.block {
+    padding-top: calc(var(--nav-height) + var(--banner-height, 0px) + 16rem);
+  }
+
+  .hero-tube .hero-tube-body {
+    max-width: 66.66%;
+    margin-inline: auto;
+  }
+
+  .hero-tube .hero-tube-tubes {
+    margin-top: 6.4rem;
+  }
+
+  .hero-tube .hero-tube-tube-1 {
+    --tube-height: 25rem;
+  }
+
+  .hero-tube .hero-tube-tube-2 {
+    --tube-height: 60rem;
+
+    top: 2rem;
+  }
+
+  .hero-tube .hero-tube-tube-2 .hero-tube-ball {
+    top: 1.5%;
+    height: 31%;
+  }
+}

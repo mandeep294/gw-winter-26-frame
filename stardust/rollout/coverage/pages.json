@@ -1,0 +1,781 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T10:58:25.374Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T18:53:40.858Z",
+  "pages": [
+    {
+      "slug": "ai",
+      "path": "/ai",
+      "title": "Frame.io | Frame.io Ai",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:43a0877ed91abbe9003b63ae07f15fbbec4aa4e89c54401ae09c0fd7b99c62fc",
+        "currentStatePath": "stardust/current/pages/ai.json",
+        "sourceUrl": "https://frame.io/ai"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/ai",
+        "deployedAt": "2026-12-10T15:35:27.058Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.81,
+          "heightDelta": 348,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 11.77% (unaligned 20.81%) > 10%",
+            "units off 1 hidden 10 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "capture-review-deliver",
+      "path": "/capture-review-deliver",
+      "title": "Frame.io | Capture, Review, Deliver",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c744e0d9a2ab94595245774bc1de1c87c3b087eef9d986a73142e4aa6df04c49",
+        "currentStatePath": "stardust/current/pages/capture-review-deliver.json",
+        "sourceUrl": "https://frame.io/capture-review-deliver"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver",
+        "deployedAt": "2026-12-10T12:27:10.947Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.26,
+          "heightDelta": 3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 15 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "capture-to-campaign",
+      "path": "/capture-to-campaign",
+      "title": "Frame.io | From Capture to Campaign",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f0efae31a943216890c4cd545984c488abf2c36016bfc0337a170bc4b7e9860f",
+        "currentStatePath": "stardust/current/pages/capture-to-campaign.json",
+        "sourceUrl": "https://frame.io/capture-to-campaign"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign",
+        "deployedAt": "2026-12-10T12:27:10.886Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.92,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 15 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "centralized-platform",
+      "path": "/centralized-platform",
+      "title": "Frame.io | Centralized Platform",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0ea4e1c5c8f51345f9a43000d66b344d42963b198b298469476f12f9373b085d",
+        "currentStatePath": "stardust/current/pages/centralized-platform.json",
+        "sourceUrl": "https://frame.io/centralized-platform"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/centralized-platform",
+        "deployedAt": "2026-12-10T12:27:11.007Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.15,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 15 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "content-supply-chain",
+      "path": "/content-supply-chain",
+      "title": "Frame.io | Content Supply Chain",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2ea8e9c3376a87a0c460cc9813458e070b737d316b5a8f26c8751a3a0bf1ee1c",
+        "currentStatePath": "stardust/current/pages/content-supply-chain.json",
+        "sourceUrl": "https://frame.io/content-supply-chain"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain",
+        "deployedAt": "2026-12-10T15:35:27.302Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.9,
+          "heightDelta": 43,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 14.86% (unaligned 14.9%) > 10%"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "creative-cloud",
+      "path": "/creative-cloud",
+      "title": "Frame.io | Adobe Creative Cloud",
+      "templateId": "creative-cloud",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/creative-cloud/_meta.json",
+        "sourceHash": "sha256:768f46ba9f6e7545680a3ac1cd5336166db4753eafd9c5e577668300a20d1e0d",
+        "sourceUrl": "https://frame.io/creative-cloud",
+        "migratedTree": "stardust/migrated/creative-cloud/index.html"
+      },
+      "blocks": [
+        "hero",
+        "touts",
+        "side-by-sides",
+        "faq",
+        "text-over-image",
+        "speed-bump",
+        "logo-wall"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/creative-cloud",
+        "deployedAt": "2026-12-10T11:43:22.978Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.79,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 26,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 20 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "creative-management-platform",
+      "path": "/creative-management-platform",
+      "title": "Frame.io | What is Frame.io?",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8dde37fb8bd672281a554702e2d155d10fd7b74e5df6b14d4d47668230e78e54",
+        "currentStatePath": "stardust/current/pages/creative-management-platform.json",
+        "sourceUrl": "https://frame.io/creative-management-platform"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform",
+        "deployedAt": "2026-12-10T15:35:27.390Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.22,
+          "heightDelta": 140,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 10.94% (unaligned 20.22%) > 10%"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "customers",
+      "path": "/customers",
+      "title": "Frame.io | Customers",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:239646e646ee3699ce29f1a3c8bd13cb76a5282c8ace60175a7bdaac09bae7ab",
+        "currentStatePath": "stardust/current/pages/customers.json",
+        "sourceUrl": "https://frame.io/customers"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/customers",
+        "deployedAt": "2026-12-10T15:35:27.471Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.94,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [
+            "units off 13 hidden 24 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "drive",
+      "path": "/drive",
+      "title": "Frame.io | Frame.io Drive",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:afea4c27e16e10ebf55631c2de63c1ace08f6ed46192cea43b158865a944cabd",
+        "currentStatePath": "stardust/current/pages/drive.json",
+        "sourceUrl": "https://frame.io/drive"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/drive",
+        "deployedAt": "2026-12-10T15:35:27.138Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.18,
+          "heightDelta": 4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Frame.io | Home",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:fd094a0fc5e7838bb112ba9a615da320791f5ce1490f56c18453e65c80339dcc",
+        "sourceUrl": "https://frame.io/"
+      },
+      "blocks": [
+        "hero-gradient",
+        "hero-transition-v4",
+        "touts",
+        "side-by-sides",
+        "bentos",
+        "logo-wall",
+        "feature-card",
+        "pothole-v4",
+        "pricing-overview",
+        "pricing-card"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/",
+        "deployedAt": "2026-12-10T12:22:25.338Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.8,
+          "heightDelta": 22,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 19,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 15 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "photo-cloud-workflow",
+      "path": "/photo-cloud-workflow",
+      "title": "Frame.io | Welcome to Cloud Photography",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e079e5463918916e4258145a7621f14bc07e534d9fd7a2cc75ee6d6c8ae262e2",
+        "currentStatePath": "stardust/current/pages/photo-cloud-workflow.json",
+        "sourceUrl": "https://frame.io/photo-cloud-workflow"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow",
+        "deployedAt": "2026-12-10T12:27:11.063Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.24,
+          "heightDelta": -9,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 15 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing",
+      "title": "Frame.io | Pricing",
+      "templateId": "pricing",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/pricing/_meta.json",
+        "sourceHash": "sha256:63baaf92f83008a7cc78c3004c6442b766f2bdbf9ec9c0eaeee9b004ccbbf736",
+        "sourceUrl": "https://frame.io/pricing",
+        "migratedTree": "stardust/migrated/pricing/index.html"
+      },
+      "blocks": [
+        "pricing-overview",
+        "pricing-card",
+        "faq",
+        "logo-wall",
+        "pothole",
+        "calendly"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/pricing",
+        "deployedAt": "2026-12-10T15:06:30.357Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.91,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 27,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "resources",
+      "path": "/resources",
+      "title": "Frame.io | Resources",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c6aea98fb9b2a7a552974a99851241692f3346025f073d863e01173f3c312734",
+        "currentStatePath": "stardust/current/pages/resources.json",
+        "sourceUrl": "https://frame.io/resources"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/resources",
+        "deployedAt": "2026-12-10T15:35:27.560Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.78,
+          "heightDelta": -195,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 17,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "security",
+      "path": "/security",
+      "title": "Frame.io | Security",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2c8d59cb1bac6ffaf6790afe9dd59501d77040e38a1af38184567fe0e541c68b",
+        "currentStatePath": "stardust/current/pages/security.json",
+        "sourceUrl": "https://frame.io/security"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/security",
+        "deployedAt": "2026-12-10T12:27:11.122Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.32,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 15 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "stamp-enterprise",
+      "path": "/stamp-enterprise",
+      "title": "Frame.io | STAMP Enterprise Growth",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:79b1df954913629439aa5ede10d0c482374368a3aab1c07185fac9d11d390b28",
+        "currentStatePath": "stardust/current/pages/stamp-enterprise.json",
+        "sourceUrl": "https://frame.io/stamp-enterprise"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise",
+        "deployedAt": "2026-12-10T12:27:11.177Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.24,
+          "heightDelta": 19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "transfer",
+      "path": "/transfer",
+      "title": "Frame.io | Transfer App",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a38856a4d30bbc2f36c50446315a3ba013c9d52f776ee96be84c5318cc917960",
+        "currentStatePath": "stardust/current/pages/transfer.json",
+        "sourceUrl": "https://frame.io/transfer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/transfer",
+        "deployedAt": "2026-12-10T15:35:27.215Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.28,
+          "heightDelta": 15,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 10.46% (unaligned 14.28%) > 10%"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    },
+    {
+      "slug": "whats-new",
+      "path": "/whats-new",
+      "title": "Frame.io | What’s New",
+      "templateId": "whats-new",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/whats-new/_meta.json",
+        "sourceHash": "sha256:77721544b86bb4ef821c55857be2faeaedf0c69d4148809dac7da5a3610dc20f",
+        "sourceUrl": "https://frame.io/whats-new",
+        "migratedTree": "stardust/migrated/whats-new/index.html"
+      },
+      "blocks": [
+        "hero",
+        "pothole-v4",
+        "card-grid-editorial",
+        "carousel"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d4c5a3af--aemcoder.aem.page/whats-new",
+        "deployedAt": "2026-12-10T14:41:02.094Z",
+        "verifiedAt": "2026-12-10T18:53:40.858Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.35,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 24 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T18:50:02.031Z"
+        }
+      }
+    }
+  ]
+}

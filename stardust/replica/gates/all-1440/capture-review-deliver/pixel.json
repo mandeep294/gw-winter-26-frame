@@ -1,0 +1,226 @@
+{
+  "a": "stardust/replica/gates/all-1440/capture-review-deliver/origin.png",
+  "b": "stardust/replica/gates/all-1440/capture-review-deliver/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7007,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 115415,
+  "pct": 1.17,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/capture-review-deliver/diff.png",
+  "masks": [
+    {
+      "yA": 5952,
+      "h": 156,
+      "yB": 5952
+    }
+  ],
+  "maskedRows": 156,
+  "textPct": 0.78,
+  "textBoxes": 120,
+  "textPixels": 798909,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 4.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7007,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.1,
+    "differingPixels": 108718,
+    "compared": {
+      "width": 1440,
+      "height": 6852,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6169,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 1,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8.8,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4.6,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.1,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7007,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/capture-review-deliver/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 70,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.2%)"
+}

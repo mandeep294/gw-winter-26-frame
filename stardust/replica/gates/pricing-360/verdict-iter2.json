@@ -1,0 +1,112 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/pricing-360/diff-iter2.png",
+    "json": "stardust/replica/gates/pricing-360/pixel-iter2.json",
+    "pct": 3.23,
+    "alignedPct": 0.67,
+    "alignedUsed": true,
+    "totalShift": 15,
+    "steps": [
+      {
+        "y": 4132,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4243,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 4455,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4566,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 4674,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4785,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 4893,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 5579,
+        "shift": -1,
+        "cumulative": -2
+      },
+      {
+        "y": 5690,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 5798,
+        "shift": -1,
+        "cumulative": -2
+      },
+      {
+        "y": 6374,
+        "shift": -1,
+        "cumulative": -3
+      },
+      {
+        "y": 6622,
+        "shift": 1,
+        "cumulative": -2
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 292,
+    "noiseFloor": 0.12,
+    "reason": "offsets: 15 step(s), 15px total — −1px at y=4132, +1px at y=4243, −1px at y=4455, +1px at y=4566, −1px at y=4674, +1px at y=4785, … 9 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-10T09:35:35.234Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "3012:56,3372:236"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/pricing-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/pricing-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/pricing-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/pricing-360/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/pricing-360/units-iter2.txt"
+    }
+  },
+  "structural": 0,
+  "nothingLost": 4,
+  "at": "2026-12-10T09:45:16.275Z"
+}

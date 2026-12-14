@@ -1,0 +1,547 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-10T14:46:40.076Z",
+  "url": "https://frame.io/customers",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://frame.io/customers",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 9525,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "FrameGothic, \"FrameGothic Fallback\"",
+    "n": 76
+   },
+   {
+    "stack": "NeueMachinaInktrap, \"NeueMachinaInktrap Fallback\"",
+    "n": 11
+   },
+   {
+    "stack": "Arial",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "FrameGothic 400 600 normal",
+   "NeueMachinaInktrap 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/20 400 FrameGothic",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 31,
+    "roles": {
+     "span": 3,
+     "button": 2,
+     "link": 26
+    },
+    "sample": "faster time to market"
+   },
+   {
+    "key": "14/14 600 FrameGothic",
+    "fontSize": 14,
+    "lineHeight": 14,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "link": 10,
+     "button": 1
+    },
+    "sample": "See Their Story"
+   },
+   {
+    "key": "12/10.8 400 NeueMachinaInktrap uppercase",
+    "fontSize": 12,
+    "lineHeight": 10.8,
+    "fontWeight": "400",
+    "fontFamily": "NeueMachinaInktrap",
+    "textTransform": "uppercase",
+    "n": 11,
+    "roles": {
+     "span": 6,
+     "p": 5
+    },
+    "sample": "Measurable Creative Impact"
+   },
+   {
+    "key": "25/28 600 FrameGothic",
+    "fontSize": 25,
+    "lineHeight": 28,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h4": 4,
+     "h2": 2
+    },
+    "sample": "Saturation.io brings its entire creative process together in Frame.io, from fir…"
+   },
+   {
+    "key": "20/24.6 600 FrameGothic",
+    "fontSize": 20,
+    "lineHeight": 24.6,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h5": 6
+    },
+    "sample": "Sundance used Frame.io C2C to make this the most inclusive and accessible festi…"
+   },
+   {
+    "key": "10/normal 400 FrameGothic",
+    "fontSize": 10,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "span": 1,
+     "link": 3,
+     "button": 2
+    },
+    "sample": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "key": "15/21.75 400 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 21.75,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 4
+    },
+    "sample": "With Frame.io Drive, the team works directly with cloud-stored assets in its cr…"
+   },
+   {
+    "key": "80/57.6 500 FrameGothic",
+    "fontSize": 80,
+    "lineHeight": 57.6,
+    "fontWeight": "500",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "50%"
+   },
+   {
+    "key": "18/26.1 400 FrameGothic",
+    "fontSize": 18,
+    "lineHeight": 26.1,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "See how brands, agencies, and production teams of all sizes worldwide use Frame…"
+   },
+   {
+    "key": "48/48.96 600 FrameGothic",
+    "fontSize": 48,
+    "lineHeight": 48.96,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Results you can see. And measure."
+   },
+   {
+    "key": "13.33/normal 400 Arial",
+    "fontSize": 13.33,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 2
+    },
+    "sample": "Go to previous slide"
+   },
+   {
+    "key": "80/83.2 600 FrameGothic",
+    "fontSize": 80,
+    "lineHeight": 83.2,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Collaborate and conquer."
+   },
+   {
+    "key": "38/44.08 600 FrameGothic",
+    "fontSize": 38,
+    "lineHeight": 44.08,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Accelerate your team’s content creation process."
+   },
+   {
+    "key": "16/16 400 FrameGothic",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Talk with Sales"
+   },
+   {
+    "key": "14/13.44 600 FrameGothic",
+    "fontSize": 14,
+    "lineHeight": 13.44,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Schedule a Meeting"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(252, 252, 252)",
+    "n": 54
+   },
+   {
+    "color": "rgb(245, 245, 248)",
+    "n": 12
+   },
+   {
+    "color": "rgba(234, 234, 255, 0.5)",
+    "n": 10
+   },
+   {
+    "color": "rgb(91, 83, 255)",
+    "n": 6
+   },
+   {
+    "color": "rgba(233, 233, 255, 0.7)",
+    "n": 5
+   },
+   {
+    "color": "rgb(106, 107, 131)",
+    "n": 1
+   },
+   {
+    "color": "rgb(129, 133, 159)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 32,
+   "right": 32,
+   "content": 1376,
+   "leftCommon": {
+    "x": 180,
+    "n": 17
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":0,"h":1487,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Collaborate and conquer."},
+  {"i":1,"region":"main","y":1467,"h":5792,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Measurable Creative Impact"},
+  {"i":2,"region":"main","y":7239,"h":1467,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"“The impact Frame.io has on our workflow is in time. Our te…"},
+  {"i":3,"region":"footer","y":8592,"h":838,"background":"none","paddingTop":96,"paddingBottom":48,"selectorHint":"footer.Footer_footer__1e_Nd","firstText":"Features"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Collaborate and conquer.","x":456,"y":322,"w":528,"h":166,"fontFamily":"FrameGothic","fontSize":80,"lineHeight":83.2,"fontWeight":"600","letterSpacing":-3.6,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":2},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"See how brands, agencies, and production teams of all sizes worldwide use Frame…","x":456,"y":500,"w":528,"h":78,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":26.1,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(129, 133, 159)","lines":3},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":-192,"y":-204,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/fe66ac0173b91928e883a8bec93a12bc23cdcc94-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":-192,"y":78,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/ef069b71e2cc7ba1d1536a28228cf3adf31c5e4d-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":-192,"y":360,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/c08d49b5de1ccb65ada1bd6d22cdd46845b23904-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":-192,"y":642,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,202],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/372f7daea00f995257c16bd0a0f40decc5fc4a31-2500x1406.jpg?w=750&h=422&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":-192,"y":924,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,540],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/663129e4370e993f72c29ac3ed78ab7e1e5d2c81-1200x1800.jpg?w=750&h=1125&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":176,"y":-382,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/b0c571c046b16af6ffdc5d85cb9b4d822755e8d0-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":176,"y":-100,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/705d5de7e7bdffd2082345ea40d5f3547485512d-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":176,"y":751,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/aaf7d9f36f3c4bbc73cd5670873da28ff67d6fe5-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":176,"y":1034,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/710a3d3a9a00db67e0a2f532f8d5455af732b275-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":544,"y":-487,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/76c022f390a8133c39fc21d445b5842a9b4c6181-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":544,"y":-205,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,202],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/6494726ae44904da5bed128661bcefedfd288d48-2400x1350.png?w=750&h=422&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":544,"y":846,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,311],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/bb4b3e233151bab41ed45a7033ae0ef74d1828d8-1116x966.png?w=750&h=649&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":544,"y":1128,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,244],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/aa387d9c706777b8eddf2aac8e1cee1034454ce8-1424x966.png?w=750&h=509&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":912,"y":-330,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,240],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/db9000bc8371a02a3cd85d34b6913ca817a088f8-4096x2731.jpg?w=750&h=500&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":912,"y":-48,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,420],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/8c09e9d061d0925007829991c0d6d1f6da3da67e-1120x1309.png?w=750&h=877&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":912,"y":783,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,214],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/12ca75c1589cad357db8ae8f7e50eb0c02c830b0-2500x1490.png?w=750&h=447&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":912,"y":1065,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/abe1e61d98323bcf233873e41f089f85f552fe11-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1280,"y":-183,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/92cd650cfb7afe58088a4160e931c0eef3087993-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1280,"y":99,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/fe66ac0173b91928e883a8bec93a12bc23cdcc94-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1280,"y":381,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/ef069b71e2cc7ba1d1536a28228cf3adf31c5e4d-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1280,"y":663,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/c08d49b5de1ccb65ada1bd6d22cdd46845b23904-1280x960.jpg?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1280,"y":945,"w":344,"h":258,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[344,258]},"natural":[360,202],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/372f7daea00f995257c16bd0a0f40decc5fc4a31-2500x1406.jpg?w=750&h=422&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":58,"y":1310,"w":123,"h":48,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":277,"y":1313,"w":81,"h":41,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":454,"y":1323,"w":124,"h":22,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":674,"y":1319,"w":101,"h":30,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":871,"y":1314,"w":98,"h":39,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1065,"y":1315,"w":112,"h":37,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1273,"y":1305,"w":87,"h":58,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1,"y":1452,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":196,"y":1452,"w":1189,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1385,"y":1452,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Measurable Creative Impact","x":180,"y":1363,"w":436,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(91, 83, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Results you can see. And measure.","x":180,"y":1386,"w":436,"h":98,"fontFamily":"FrameGothic","fontSize":48,"lineHeight":48.96,"fontWeight":"600","letterSpacing":-1.92,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"From launch speed to delivery scale, creative teams are using Frame.io to move …","x":180,"y":1496,"w":436,"h":78,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":26.1,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":181,"y":1812,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":376,"y":1812,"w":93,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":469,"y":1812,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":469,"y":1622,"w":195,"h":190,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":204,"y":1646,"w":182,"h":46,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"50%","x":204,"y":1692,"w":296,"h":58,"fontFamily":"FrameGothic","fontSize":80,"lineHeight":57.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"faster time to market","x":204,"y":1762,"w":296,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":549,"y":1812,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":744,"y":1812,"w":93,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":837,"y":1812,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":837,"y":1622,"w":195,"h":190,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":572,"y":1646,"w":157,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"7x","x":572,"y":1670,"w":296,"h":58,"fontFamily":"FrameGothic","fontSize":80,"lineHeight":57.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"accelerated delivery speed","x":572,"y":1740,"w":296,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":917,"y":1812,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1112,"y":1812,"w":93,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1205,"y":1812,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1205,"y":1622,"w":195,"h":190,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":940,"y":1646,"w":117,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"20%","x":940,"y":1664,"w":296,"h":58,"fontFamily":"FrameGothic","fontSize":80,"lineHeight":57.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"fewer revisions","x":940,"y":1734,"w":296,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Case Studies","x":364,"y":1966,"w":712,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"center","color":"rgb(91, 83, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Better workflow. No matter what the work is.","x":364,"y":1989,"w":712,"h":98,"fontFamily":"FrameGothic","fontSize":48,"lineHeight":48.96,"fontWeight":"600","letterSpacing":-1.92,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Faster post-production. Shorter review cycles. Better collaboration. Content cr…","x":364,"y":2099,"w":712,"h":52,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":26.1,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(234, 234, 255, 0.5)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Branded Content","x":180,"y":2350,"w":133,"h":12,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(91, 83, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Saturation.io brings its entire creative process together in Frame.io, from fir…","x":180,"y":2374,"w":252,"h":140,"fontFamily":"FrameGothic","fontSize":25,"lineHeight":28,"fontWeight":"600","letterSpacing":-0.75,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"With Frame.io Drive, the team works directly with cloud-stored assets in its cr…","x":180,"y":2526,"w":252,"h":109,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See Their Story","x":180,"y":2659,"w":123,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/saturation"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":298,"y":2662,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/saturation"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":772,"y":2746,"w":150,"h":23,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":733,"y":2776,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":928,"y":2776,"w":282,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1210,"y":2776,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1210,"y":2215,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1210,"y":2425,"w":195,"h":351,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"A person holding a smartphone displaying a media library app above printed pape…","x":732,"y":2215,"w":528,"h":675,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[528,595]},"natural":[720,539],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/93622ea7193ce9e4ac1b5bcff249c9ba016b6482-2880x2160.png?w=750&h=563&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Branded Content","x":824,"y":3069,"w":133,"h":12,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(91, 83, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Princess Cruises sails through complex productions using Frame.io and Adobe Cre…","x":824,"y":3093,"w":252,"h":140,"fontFamily":"FrameGothic","fontSize":25,"lineHeight":28,"fontWeight":"600","letterSpacing":-0.75,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Frame.io helped Princess Cruises stay on course throughout the creation of thei…","x":824,"y":3245,"w":252,"h":109,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See Their Story","x":824,"y":3377,"w":123,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/princess-cruises"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":942,"y":3381,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/princess-cruises"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":220,"y":3442,"w":182,"h":46,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":181,"y":3495,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":376,"y":3495,"w":282,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":658,"y":3495,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":658,"y":2933,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":658,"y":3143,"w":195,"h":351,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Mountain landscape.","x":180,"y":2933,"w":528,"h":675,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[528,595]},"natural":[720,810],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/b848f311b2dfcc039dbfa45c86e293150edefb11-1056x1188.png?w=750&h=844&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Branded Content","x":180,"y":3802,"w":133,"h":12,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(91, 83, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Adobe’s integrated content supply chain saves VMware by Broadcom big time.","x":180,"y":3825,"w":252,"h":112,"fontFamily":"FrameGothic","fontSize":25,"lineHeight":28,"fontWeight":"600","letterSpacing":-0.75,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"An end-to-end Adobe workflow gives VMware by Broadcom a 60% reduction in time s…","x":180,"y":3949,"w":252,"h":109,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See Their Story","x":180,"y":4082,"w":123,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/vmware"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":298,"y":4085,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/vmware"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":772,"y":4189,"w":117,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":733,"y":4213,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":928,"y":4213,"w":282,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1210,"y":4213,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1210,"y":3652,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1210,"y":3862,"w":195,"h":351,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"VMware conference floor.","x":732,"y":3572,"w":528,"h":675,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[528,595]},"natural":[720,810],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/fce109ab59734278b0460a850a6925338addb969-1056x1188.png?w=750&h=844&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Branded Content","x":824,"y":4559,"w":133,"h":12,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(91, 83, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Growing securely and sustainably with Frame.io Enterprise.","x":824,"y":4583,"w":436,"h":56,"fontFamily":"FrameGothic","fontSize":25,"lineHeight":28,"fontWeight":"600","letterSpacing":-0.75,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Stamp Productions gains a competitive edge by using Frame.io to work across con…","x":824,"y":4651,"w":436,"h":87,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":4},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See Their Story","x":824,"y":4762,"w":123,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/stamp"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":942,"y":4765,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/stamp"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":220,"y":4896,"w":73,"h":29,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":181,"y":4932,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":376,"y":4932,"w":282,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":658,"y":4932,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":658,"y":4371,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":658,"y":4581,"w":195,"h":351,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Coach training people in a gym.","x":180,"y":4291,"w":528,"h":675,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[528,595]},"natural":[720,810],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/cb768a2d6092cc29d6fb23121f7ef71ff23ae9e7-1056x1188.png?w=750&h=844&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":181,"y":5411,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max","href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":376,"y":5411,"w":280,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max","href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":5411,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max","href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":5089,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max","href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":5299,"w":195,"h":112,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max","href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Streetscape in a snowy town at night.","x":180,"y":5089,"w":528,"h":353,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,353]},"natural":[720,481],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/a263f62ddcde3e6c28c6627b445175b907e2a4a8-4320x2892.png?w=750&h=502&q=80&auto=format&fit=max","href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":220,"y":5352,"w":90,"h":51,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,353]},"href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Sundance used Frame.io C2C to make this the most inclusive and accessible festi…","x":180,"y":5475,"w":468,"h":49,"fontFamily":"FrameGothic","fontSize":20,"lineHeight":24.6,"fontWeight":"600","letterSpacing":-0.5,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2,"href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"See Their Story","x":180,"y":5548,"w":105,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":298,"y":5551,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/sundance-film-festival"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":733,"y":5407,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max","href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":928,"y":5407,"w":280,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max","href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":5407,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max","href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":5089,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max","href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":5299,"w":195,"h":108,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max","href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Glass facade of a building.","x":732,"y":5089,"w":528,"h":350,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"natural":[720,477],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/c99094f6efbfc15e5ca65c6ad8af38dcb32f9d81-1056x700.png?w=750&h=497&q=80&auto=format&fit=max","href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":772,"y":5375,"w":157,"h":24,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Xfinity's virtual agency uses Frame.io to increase content velocity and creativ…","x":732,"y":5471,"w":468,"h":49,"fontFamily":"FrameGothic","fontSize":20,"lineHeight":24.6,"fontWeight":"600","letterSpacing":-0.5,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2,"href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"See Their Story","x":732,"y":5544,"w":105,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":850,"y":5548,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/xfinity"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":181,"y":6004,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max","href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":376,"y":6004,"w":280,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max","href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":6004,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max","href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":5686,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max","href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":5896,"w":195,"h":108,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max","href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Athlete being interviewed in locker room.","x":180,"y":5686,"w":528,"h":350,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"natural":[720,477],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/f226e7543d5a7979a9e905c1fcaeb5c3f513a441-1057x700.png?w=750&h=497&q=80&auto=format&fit=max","href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":220,"y":5964,"w":45,"h":32,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"The Los Angeles Rams up their social media game by using Frame.io to speed deli…","x":180,"y":6068,"w":468,"h":49,"fontFamily":"FrameGothic","fontSize":20,"lineHeight":24.6,"fontWeight":"600","letterSpacing":-0.5,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2,"href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"See Their Story","x":180,"y":6141,"w":105,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":298,"y":6144,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/la-rams"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":733,"y":6005,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max","href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":928,"y":6005,"w":280,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max","href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":6005,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max","href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":5686,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max","href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":5896,"w":195,"h":109,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max","href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Airplane above the clouds.","x":732,"y":5686,"w":528,"h":351,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,351]},"natural":[720,478],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/860d7af90b7d1370330f943503f328531a444072-1056x701.png?w=750&h=498&q=80&auto=format&fit=max","href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":772,"y":5972,"w":89,"h":24,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,351]},"href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Frame.io helped V/SPEED show how up close and personal they got with a tornado.","x":732,"y":6068,"w":468,"h":49,"fontFamily":"FrameGothic","fontSize":20,"lineHeight":24.6,"fontWeight":"600","letterSpacing":-0.5,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2,"href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"See Their Story","x":732,"y":6142,"w":105,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":850,"y":6145,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/vspeed"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":181,"y":6598,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max","href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":376,"y":6598,"w":280,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max","href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":6598,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max","href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":6280,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max","href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":656,"y":6490,"w":195,"h":109,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max","href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Person being interviewed.","x":180,"y":6280,"w":528,"h":350,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"natural":[719,477],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d165b2d5e5338fb887a3ebea5ea142c82fad079f-1057x701.png?w=750&h=497&q=80&auto=format&fit=max","href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":220,"y":6558,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Sandwich uses Frame.io C2C as the special sauce in their end-to-end workflow.","x":180,"y":6662,"w":468,"h":49,"fontFamily":"FrameGothic","fontSize":20,"lineHeight":24.6,"fontWeight":"600","letterSpacing":-0.5,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2,"href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"See Their Story","x":180,"y":6735,"w":105,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":298,"y":6738,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/sandwich"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":733,"y":6598,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max","href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":928,"y":6598,"w":280,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max","href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":6598,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max","href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":6280,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max","href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1208,"y":6490,"w":195,"h":108,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max","href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Car on display surrounded by balloons.","x":732,"y":6280,"w":528,"h":350,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"natural":[720,477],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/8d9af974248011589f86234668705e80b952d916-1056x700.png?w=750&h=497&q=80&auto=format&fit=max","href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":772,"y":6553,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%","mask":true,"by":[528,350]},"href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Elastique. used Frame.io to securely share BMW’s new designs from pre-vis to fi…","x":732,"y":6661,"w":468,"h":49,"fontFamily":"FrameGothic","fontSize":20,"lineHeight":24.6,"fontWeight":"600","letterSpacing":-0.5,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2,"href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"See Their Story","x":732,"y":6735,"w":105,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":850,"y":6738,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/elastique-bmw"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Show More","x":668,"y":6873,"w":103,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":763,"y":6877,"w":9,"h":9,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1,"y":6976,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":196,"y":6976,"w":1189,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1385,"y":6976,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":176,"y":7902,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":371,"y":7902,"w":849,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":1220,"y":7902,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":1220,"y":7383,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":1220,"y":7593,"w":195,"h":309,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"Landscape of a rugged, high plains terrain with few green trees and a winding r…","x":175,"y":7383,"w":1090,"h":556,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[1090,556]},"natural":[840,439],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/00a22f7dff132d38273c005fc22a59499097be27-3360x1887.png?rect=0,65,3360,1758&w=1200&h=628&q=70&auto=format"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":268,"y":7693,"w":64,"h":18,"fit":"fill","shape":{"pos":"50% 50%","r":"10px","by":[1090,556]}},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"“The impact Frame.io has on our workflow is in time. Our team is used to seeing…","x":268,"y":7727,"w":533,"h":112,"fontFamily":"FrameGothic","fontSize":25,"lineHeight":28,"fontWeight":"600","letterSpacing":-0.75,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"button","text":"Arlo Rosner Exec. Producer & Sr. Manager of Content","x":268,"y":7855,"w":533,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":1330,"y":7902,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"David Lowery, director of the movie The Green Knight, working on a laptop showi…","x":1329,"y":7383,"w":1090,"h":556,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[1090,556]},"natural":[840,439],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36c3ac39cfeb65d6422cc4867849896990d67154-2880x1920.png?rect=0,207,2880,1507&w=1200&h=628&q=70&auto=format"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1422,"y":7663,"w":146,"h":20,"fit":"fill","shape":{"pos":"50% 50%","r":"10px","by":[1090,556]}},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"“Whether I’m in New York or London or Ireland, the way we’ve set up Adobe Premi…","x":1422,"y":7699,"w":533,"h":140,"fontFamily":"FrameGothic","fontSize":25,"lineHeight":28,"fontWeight":"600","letterSpacing":-0.75,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"button","text":"David Lowery Director, The Green Knight","x":1422,"y":7855,"w":533,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":-783,"y":7902,"w":849,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":66,"y":7902,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,400],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":66,"y":7383,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,336],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"","x":66,"y":7593,"w":195,"h":309,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[312,1],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"button","text":"Mark LaFleur, founder Old Fast Glass","x":-979,"y":7383,"w":1090,"h":556,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[1090,556]},"natural":[840,439],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/b151ca5b301ebdbe58061fb88e22f1782dc049ad-2880x1920.png?rect=0,207,2880,1507&w=1200&h=628&q=70&auto=format"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":32,"y":7639,"w":44,"h":44,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Go to previous slide","x":32,"y":7639,"w":44,"h":44,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":4},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1364,"y":7639,"w":44,"h":44,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Go to next slide","x":1364,"y":7639,"w":44,"h":44,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Accelerate your team’s content creation process.","x":456,"y":8099,"w":528,"h":88,"fontFamily":"FrameGothic","fontSize":38,"lineHeight":44.08,"fontWeight":"600","letterSpacing":-1.33,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Schedule a Meeting","x":629,"y":8211,"w":182,"h":40,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":13.44,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":20,"y":8411,"w":1400,"h":700,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1440,720],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg?w=1920&h=960&q=30&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":20,"y":8411,"w":1400,"h":700,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,960],"src":"blob:https://frame.io/dfc513f5-e969-4aec-9146-a20044557e49"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":180,"y":8688,"w":30,"h":34,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/home"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Features","x":456,"y":8688,"w":268,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Workflow Management","x":456,"y":8714,"w":197,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/workflow-management"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"File Management","x":456,"y":8750,"w":152,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/file-management"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Share & Present","x":456,"y":8786,"w":144,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/present"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Review & Approval","x":456,"y":8822,"w":163,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/review-and-approval"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"iOS & iPad","x":456,"y":8858,"w":102,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/ios-ipad"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Camera to Cloud","x":456,"y":8894,"w":152,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/c2c"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Transfer","x":456,"y":8930,"w":85,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/transfer"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Integrations","x":456,"y":8966,"w":113,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/integrations"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Security","x":456,"y":9002,"w":63,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/security"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Resources","x":724,"y":8688,"w":268,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blog","x":724,"y":8714,"w":58,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://blog.frame.io/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Stories","x":724,"y":8750,"w":155,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/customers"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Frame.io Live","x":724,"y":8786,"w":123,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/live"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"What's New","x":724,"y":8822,"w":111,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/whats-new"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Support","x":724,"y":8858,"w":85,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://help.frame.io/en/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Resource Hub","x":724,"y":8894,"w":129,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/resources"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Developers","x":724,"y":8930,"w":108,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://developer.adobe.com/frameio/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Status","x":724,"y":8966,"w":49,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://status.frame.io/"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Enterprise","x":992,"y":8688,"w":268,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Overview","x":992,"y":8714,"w":94,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Agencies","x":992,"y":8750,"w":93,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/agencies"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Brands","x":992,"y":8786,"w":77,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/brands"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Media & Entertainment","x":992,"y":8822,"w":171,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/media-and-entertainment"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Use cases","x":992,"y":8882,"w":268,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Video","x":992,"y":8909,"w":67,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/video-workflows"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Photo","x":992,"y":8945,"w":69,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/photo-workflows"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Marketing Campaign","x":992,"y":8981,"w":156,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/campaign-workflows"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Company","x":992,"y":9041,"w":268,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Talk with Sales","x":992,"y":9068,"w":132,"h":32,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":992,"y":9100,"w":83,"h":36,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/careers"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":992,"y":9136,"w":85,"h":20,"fontFamily":"FrameGothic","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/contact"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":180,"y":9358,"w":19,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.adobe.com"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"© 2025 Adobe Inc. All rights reserved.","x":211,"y":9360,"w":174,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms","x":405,"y":9360,"w":29,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/terms"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":454,"y":9360,"w":35,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/privacy"},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Cookie preferences","x":509,"y":9360,"w":91,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do not sell or share my personal information","x":620,"y":9360,"w":203,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/privacy#my-personal-information"},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"English (US)","x":963,"y":9350,"w":114,"h":32,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(106, 107, 131)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"button","text":"","x":971,"y":9358,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"button","text":"","x":1058,"y":9361,"w":10,"h":10,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":1166,"y":9358,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/frame_io"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":1192,"y":9358,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/c/Frameioapp"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":1218,"y":9358,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/frameioapp/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":1244,"y":9358,"w":16,"h":17,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.twitter.com/frame_io"}
+ ]
+}

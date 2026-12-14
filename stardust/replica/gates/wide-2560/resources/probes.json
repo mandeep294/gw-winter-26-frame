@@ -1,0 +1,34 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-10T17:47:24.902Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 0,
+   "textNodes": 147,
+   "controls": 135,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "p.tile-table-label",
+    "path": "div#tile-table-case-studies > div.tile-table-items > button.tile-table-tile > p.tile-table-label",
+    "text": "xfinity creative",
+    "cutMin": 8,
+    "cutMax": 8
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

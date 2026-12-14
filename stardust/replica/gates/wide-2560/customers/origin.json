@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/customers",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/customers",
+    "capturedAt": "2026-12-10T17:40:07.375Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.36,
+    "variableRows": 760,
+    "maskArg": "0:148,792:76,1432:96,2232:36,9952:276,10292:36,10492:56,10672:36"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/customers/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:41:43.712Z"
+}

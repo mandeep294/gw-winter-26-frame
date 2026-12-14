@@ -1,0 +1,432 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-10T14:48:04.050Z",
+  "url": "https://frame.io/resources",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://frame.io/resources",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 7353,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "FrameGothic, \"FrameGothic Fallback\"",
+    "n": 107
+   },
+   {
+    "stack": "NeueMachinaInktrap, \"NeueMachinaInktrap Fallback\"",
+    "n": 6
+   }
+  ],
+  "loadedFaces": [
+   "FrameGothic 400 600 normal",
+   "NeueMachinaInktrap 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "11/13.75 500 FrameGothic",
+    "fontSize": 11,
+    "lineHeight": 13.75,
+    "fontWeight": "500",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 59,
+    "roles": {
+     "button": 59
+    },
+    "sample": "Metadata & Collections"
+   },
+   {
+    "key": "15/18.75 400 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 18.75,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 26,
+    "roles": {
+     "link": 26
+    },
+    "sample": "Workflow Management"
+   },
+   {
+    "key": "15/19.5 500 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 19.5,
+    "fontWeight": "500",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h4": 8
+    },
+    "sample": "Get started with Version 4"
+   },
+   {
+    "key": "12/10.8 400 NeueMachinaInktrap uppercase",
+    "fontSize": 12,
+    "lineHeight": 10.8,
+    "fontWeight": "400",
+    "fontFamily": "NeueMachinaInktrap",
+    "textTransform": "uppercase",
+    "n": 6,
+    "roles": {
+     "span": 1,
+     "p": 5
+    },
+    "sample": "Frame.io RESOURCE HUB"
+   },
+   {
+    "key": "10/normal 400 FrameGothic",
+    "fontSize": 10,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "span": 1,
+     "link": 3,
+     "button": 2
+    },
+    "sample": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "key": "14/13.44 600 FrameGothic",
+    "fontSize": 14,
+    "lineHeight": 13.44,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 2,
+     "button": 1
+    },
+    "sample": "Start Free Trial"
+   },
+   {
+    "key": "24/28.8 600 FrameGothic",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 1,
+     "h2": 1
+    },
+    "sample": "Educational Resources"
+   },
+   {
+    "key": "44/48.4 600 FrameGothic",
+    "fontSize": 44,
+    "lineHeight": 48.4,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Frame.io learning, tips, and support."
+   },
+   {
+    "key": "18/24.3 400 FrameGothic",
+    "fontSize": 18,
+    "lineHeight": 24.3,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Get the most out of Frame.io features and tools with this free library of train…"
+   },
+   {
+    "key": "15/15 400 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 15,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Talk with Sales"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(163, 164, 191)",
+    "n": 59
+   },
+   {
+    "color": "rgb(252, 252, 252)",
+    "n": 44
+   },
+   {
+    "color": "rgba(233, 233, 255, 0.7)",
+    "n": 5
+   },
+   {
+    "color": "rgb(245, 245, 248)",
+    "n": 2
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 1
+   },
+   {
+    "color": "rgb(106, 107, 131)",
+    "n": 1
+   },
+   {
+    "color": "rgb(222, 223, 238)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 24,
+   "content": 312,
+   "leftCommon": {
+    "x": 49,
+    "n": 32
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":0,"h":661,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Frame.io RESOURCE HUB"},
+  {"i":1,"region":"main","y":641,"h":4489,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Educational Resources"},
+  {"i":2,"region":"main","y":5110,"h":625,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Start using Frame.io today for free."},
+  {"i":3,"region":"footer","y":5715,"h":1637,"background":"none","paddingTop":48,"paddingBottom":24,"selectorHint":"footer.Footer_footer__1e_Nd","firstText":"Features"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"span","role":null,"text":"Frame.io RESOURCE HUB","x":24,"y":136,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(245, 245, 248)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Frame.io learning, tips, and support.","x":24,"y":159,"w":312,"h":145,"fontFamily":"FrameGothic","fontSize":44,"lineHeight":48.4,"fontWeight":"600","letterSpacing":-1.32,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":3},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"Get the most out of Frame.io features and tools with this free library of train…","x":24,"y":316,"w":312,"h":146,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"left","color":"rgb(222, 223, 238)","lines":6},
+  {"section":0,"region":"main","kind":"control","tag":"a","role":"link","text":"Start Free Trial","x":24,"y":486,"w":312,"h":38,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":13.44,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://accounts.frame.io/welcome"},
+  {"section":0,"region":"main","kind":"text","tag":"span","role":"button","text":"Schedule a Meeting","x":48,"y":552,"w":240,"h":13,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":13.44,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":1},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":313,"y":554,"w":9,"h":10,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"Two women using Frame.io on a computer.","x":0,"y":0,"w":360,"h":661,"fit":"cover","shape":{"pos":"52.1847% 31.5559%"},"natural":[396,396],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d6dd9c1d81c648d77200108b9326bd9ca6a5073f-2880x1921.jpg?rect=0,0,2109,1921&fp-x=0.5218469509637479&fp-y=0.3155590222163924&w=750&h=750&q=70&fit=crop…"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Educational Resources","x":24,"y":705,"w":312,"h":29,"fontFamily":"FrameGothic","fontSize":24,"lineHeight":28.8,"fontWeight":"600","letterSpacing":-0.36,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Get started with Version 4","x":24,"y":798,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":864,"w":20,"h":22,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Metadata & Collections","x":49,"y":895,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":864,"w":20,"h":22,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Player and commenting","x":211,"y":895,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":961,"w":20,"h":22,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Workspaces","x":49,"y":992,"w":64,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":961,"w":20,"h":22,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Sharing","x":211,"y":992,"w":40,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":1059,"w":20,"h":22,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Design and performance","x":49,"y":1090,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":1059,"w":20,"h":22,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"iPhone and iPad","x":211,"y":1090,"w":83,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":1157,"w":20,"h":22,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io V4 keynote","x":49,"y":1188,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Webinar","x":24,"y":1261,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":1327,"w":55,"h":21,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Red Bull Media House","x":49,"y":1357,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":1327,"w":55,"h":21,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io Quick Start","x":211,"y":1357,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":1424,"w":55,"h":21,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Admin Role Overview","x":49,"y":1455,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Case Studies","x":24,"y":1528,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":83,"y":1588,"w":33,"h":33,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":179,"y":1597,"w":164,"h":14,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":68,"y":1668,"w":62,"h":24,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":225,"y":1673,"w":72,"h":15,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":44,"y":1735,"w":110,"h":43,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":247,"y":1741,"w":29,"h":30,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":28,"y":1818,"w":142,"h":29,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":228,"y":1819,"w":66,"h":27,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":59,"y":1885,"w":81,"h":46,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":196,"y":1899,"w":131,"h":19,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":74,"y":1972,"w":51,"h":24,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":228,"y":1974,"w":66,"h":21,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":51,"y":2052,"w":96,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":221,"y":2049,"w":80,"h":23,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":27,"y":2125,"w":144,"h":23,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":232,"y":2128,"w":58,"h":17,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,64]}},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Made in Frame","x":24,"y":2207,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":2271,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Soaring with V/Speed","x":49,"y":2304,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":2271,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Bill Murray's ‘New Worlds’","x":211,"y":2304,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":2369,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Old Fast Glass’ Lens Tests","x":49,"y":2401,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":2369,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Making The Green Knight","x":211,"y":2401,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":2467,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"The Bon Jovi Docuseries","x":49,"y":2499,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":2467,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Serving Fun with Sandwich","x":211,"y":2499,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":2564,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Malka’s Bi-Coastal Workflow","x":49,"y":2597,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Product Tips","x":24,"y":2670,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":2734,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Adding a Team Member","x":49,"y":2766,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":2734,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Adding a collaborator","x":211,"y":2766,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":2831,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Creating a project","x":49,"y":2864,"w":93,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":2831,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Uploading your media","x":211,"y":2864,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":2929,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Navigating your assets","x":49,"y":2962,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":2929,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Leaving a comment","x":211,"y":2962,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3027,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Creating version stacks","x":49,"y":3059,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3027,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Creating a review link","x":211,"y":3059,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3125,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Managing shared links","x":49,"y":3157,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3125,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Recovering deleted assets","x":211,"y":3157,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3222,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Copy & Paste Comments","x":49,"y":3255,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3222,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Using the account switcher","x":211,"y":3255,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3320,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Using the player controls","x":49,"y":3353,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3320,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"How to use groups","x":211,"y":3353,"w":96,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3418,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Using the image viewer","x":49,"y":3450,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3418,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"iOS App: Navigating Assets","x":211,"y":3450,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3516,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"iOS App: Leaving comments","x":49,"y":3548,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3516,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io for stills","x":211,"y":3548,"w":87,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Camera to Cloud","x":24,"y":3621,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3685,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"What is C2C","x":49,"y":3717,"w":64,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3685,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"On-Location Networking","x":211,"y":3717,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3783,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Teradek Cube 655","x":49,"y":3815,"w":95,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3783,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Authenticating sound devices","x":211,"y":3815,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3880,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"C2C Tips, Tricks, & Gotchas","x":49,"y":3913,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3880,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"C2C post-production","x":211,"y":3913,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":3978,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"DaVinci Resolve Dailies","x":49,"y":4011,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":3978,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"ColorFront Express Dailies","x":211,"y":4011,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4076,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"C2C and Avid","x":49,"y":4108,"w":71,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":4076,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"C2C and Premiere","x":211,"y":4108,"w":95,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4174,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"C2C and Final Cut Pro","x":49,"y":4206,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":4174,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"C2C and DaVinci Resolve","x":211,"y":4206,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4271,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Even more C2C workflows","x":49,"y":4304,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Research, PDFs & Guides","x":24,"y":4377,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4441,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io V4 Enterprise Guide","x":49,"y":4473,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":4441,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Pfeiffer Report","x":211,"y":4473,"w":75,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4538,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io Enterprise","x":49,"y":4571,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":4538,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io for every team","x":211,"y":4571,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4636,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Scaling video workflow","x":49,"y":4669,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":4636,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"C2C for Enterprise","x":211,"y":4669,"w":96,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4734,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Storage Connect","x":49,"y":4766,"w":89,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":4734,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Understanding user roles","x":211,"y":4766,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":4832,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Marketing Video Guide","x":49,"y":4864,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Other Resources","x":24,"y":4937,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":49,"y":5001,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io Insider Blog","x":49,"y":5033,"w":100,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":211,"y":5001,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%","r":"5px","by":[150,86]}},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Frame.io Support","x":211,"y":5033,"w":90,"h":14,"fontFamily":"FrameGothic","fontSize":11,"lineHeight":13.75,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(163, 164, 191)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1,"y":5095,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=256&h=328&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":196,"y":5095,"w":109,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,239],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=256&h=64000&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":305,"y":5095,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=256&h=327&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Start using Frame.io today for free.","x":24,"y":5214,"w":312,"h":58,"fontFamily":"FrameGothic","fontSize":24,"lineHeight":28.8,"fontWeight":"600","letterSpacing":-0.36,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Start free trial","x":109,"y":5296,"w":142,"h":38,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":13.44,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":1,"href":"https://accounts.frame.io/welcome/?signup_as_v4_account=true"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":-420,"y":5493,"w":1200,"h":600,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[360,180],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg?w=750&h=375&q=30&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":-420,"y":5493,"w":1200,"h":600,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,960],"src":"blob:https://frame.io/f0524bb0-9c56-45a4-894b-34a5412831d2"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":5763,"w":30,"h":34,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/home"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Features","x":24,"y":5845,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Workflow Management","x":24,"y":5872,"w":174,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/workflow-management"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"File Management","x":24,"y":5907,"w":132,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/file-management"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Share & Present","x":24,"y":5942,"w":124,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/present"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Review & Approval","x":24,"y":5976,"w":142,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/review-and-approval"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"iOS & iPad","x":24,"y":6011,"w":85,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/ios-ipad"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Camera to Cloud","x":24,"y":6046,"w":132,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/c2c"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Transfer","x":24,"y":6081,"w":69,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/transfer"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Integrations","x":24,"y":6115,"w":95,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/integrations"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Security","x":24,"y":6150,"w":59,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/security"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Resources","x":24,"y":6217,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blog","x":24,"y":6244,"w":44,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://blog.frame.io/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Stories","x":24,"y":6278,"w":135,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/customers"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Frame.io Live","x":24,"y":6313,"w":105,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/live"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"What's New","x":24,"y":6348,"w":93,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/whats-new"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Support","x":24,"y":6383,"w":69,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://help.frame.io/en/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Resource Hub","x":24,"y":6417,"w":110,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/resources"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Developers","x":24,"y":6452,"w":91,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://developer.adobe.com/frameio/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Status","x":24,"y":6487,"w":46,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://status.frame.io/"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Enterprise","x":24,"y":6554,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Overview","x":24,"y":6581,"w":78,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Agencies","x":24,"y":6615,"w":76,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/agencies"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Brands","x":24,"y":6650,"w":61,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/brands"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Media & Entertainment","x":24,"y":6685,"w":160,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/media-and-entertainment"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Use cases","x":24,"y":6752,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Video","x":24,"y":6778,"w":52,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/video-workflows"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Photo","x":24,"y":6813,"w":54,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/photo-workflows"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Marketing Campaign","x":24,"y":6848,"w":146,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/campaign-workflows"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Company","x":24,"y":6915,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Talk with Sales","x":24,"y":6941,"w":113,"h":31,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":24,"y":6972,"w":68,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/careers"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":24,"y":7007,"w":80,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/contact"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":7116,"w":19,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.adobe.com"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"© 2025 Adobe Inc. All rights reserved.","x":55,"y":7118,"w":174,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms","x":24,"y":7144,"w":29,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/terms"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":24,"y":7172,"w":35,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/privacy"},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"Cookie preferences","x":24,"y":7200,"w":312,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do not sell or share my personal information","x":24,"y":7228,"w":203,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/privacy#my-personal-information"},
+  {"section":3,"region":"footer","kind":"control","tag":"button","role":"button","text":"English (US)","x":24,"y":7256,"w":114,"h":32,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(106, 107, 131)","lines":1},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"button","text":"","x":32,"y":7264,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"button","text":"","x":120,"y":7267,"w":10,"h":10,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":7312,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/frame_io"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":50,"y":7312,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/c/Frameioapp"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":76,"y":7312,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/frameioapp/"},
+  {"section":3,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":102,"y":7312,"w":16,"h":17,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.twitter.com/frame_io"}
+ ]
+}

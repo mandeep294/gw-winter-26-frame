@@ -1,0 +1,355 @@
+{
+  "slug": "creative-cloud",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "touts",
+    "side-by-sides",
+    "faq",
+    "text-over-image",
+    "speed-bump",
+    "logo-wall",
+    "book-end"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-section",
+    "page-section",
+    "page-section",
+    "page-section",
+    "page-section",
+    "page-section",
+    "page-section"
+  ],
+  "canonShas": {
+    "header": "830ba9748074",
+    "footer": "1e488754c0ec",
+    "css": "2852cc75540c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frame.io | Adobe Creative Cloud",
+    "description": "Frame.io is the world&#39;s leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frame.io | Adobe Creative Cloud",
+    "description": "Frame.io is the world&#39;s leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "url": "https://frame.io/creative-cloud"
+  },
+  "migratedAt": "2026-12-10T10:57:49Z",
+  "designSha": "30c5b35182d5",
+  "migrationJsonSha": "98b541000f9f",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "083a966ad318",
+  "sourceProposedSha": "272794ed787b",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim from prototype gated in replica phase 4 (content-diff 0 red / 0 nothing-lost)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 20,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/drive",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/drive",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/the-green-knight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/ios-ipad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/transfer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/security",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/live",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy#my-personal-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de-de/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/es-es/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr-fr/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it-it/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ja-jp/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ko-kr/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pt-br/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ru-ru/creative-cloud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/zh-cn/creative-cloud",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "creative-cloud/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "creative-cloud/_meta.json",
+  "driverVersion": "1"
+}

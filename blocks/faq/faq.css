@@ -1,0 +1,213 @@
+/* FAQ (source Faq_* / AccordionItem_* / FaqItem_*) */
+.faq {
+  position: relative;
+  z-index: 1;
+}
+
+.faq .faq-title {
+  grid-column: 1 / -1;
+  margin-bottom: 3.2rem;
+  text-wrap: balance;
+}
+
+.faq .faq-title br {
+  display: none;
+}
+
+.faq .faq-items {
+  grid-column: 1 / -1;
+}
+
+.faq .accordion-item {
+  padding: 3.2rem 0;
+  border-bottom: 1px solid var(--color-alpha-light-10);
+}
+
+.faq .accordion-item:first-child {
+  padding-top: 0;
+}
+
+.faq .accordion-item-header {
+  color: var(--color-grey-100);
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq .accordion-item-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.faq .accordion-item-icon {
+  display: block;
+  flex-shrink: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-left: 4rem;
+  transition: transform 0.5s var(--ease-basic-butter);
+}
+
+.faq .accordion-item-icon svg {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.faq .accordion-item-icon path {
+  fill: var(--color-alpha-light-60);
+}
+
+.faq .accordion-item.is-open .accordion-item-icon {
+  transform: rotate(180deg);
+}
+
+.faq .accordion-item-panel {
+  overflow: hidden;
+  height: 0;
+  padding-right: 4rem;
+  transition: height 0.5s var(--ease-basic-butter);
+}
+
+.faq .accordion-item-body {
+  padding-top: 0.8rem;
+  color: var(--color-grey-60);
+  font-size: 1.5rem;
+  line-height: 1.45;
+}
+
+.faq .accordion-item-body :is(p, ul, ol) + :is(p, ul, ol) {
+  margin-top: 1.6rem;
+}
+
+.faq .accordion-item-body a {
+  color: var(--color-grey-88);
+  text-decoration: underline;
+}
+
+@media (width >= 768px) {
+  .faq .faq-title {
+    grid-column: 1 / span 6;
+  }
+
+  .faq .faq-title br {
+    display: inline;
+  }
+
+  .faq .faq-items {
+    padding-top: 3.2rem;
+  }
+
+  .faq .accordion-item-panel {
+    padding-right: 6.4rem;
+  }
+}
+
+/* spacing variants (source decorations spacer before/after; 1240px rem x10, laddered down):
+   before-N above the block, after-N below it */
+.faq.before-24,
+.faq.before-32,
+.faq.before-48 {
+  padding-top: 2.4rem;
+}
+
+.faq.before-62,
+.faq.before-80 {
+  padding-top: 4.2rem;
+}
+
+.faq.before-124 {
+  padding-top: 6.4rem;
+}
+
+.faq.after-24,
+.faq.after-32,
+.faq.after-48 {
+  padding-bottom: 2.4rem;
+}
+
+.faq.after-62,
+.faq.after-80 {
+  padding-bottom: 4.2rem;
+}
+
+.faq.after-124 {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .faq.before-32,
+  .faq.before-48 {
+    padding-top: 3.2rem;
+  }
+
+  .faq.before-62 {
+    padding-top: 4.8rem;
+  }
+
+  .faq.before-80 {
+    padding-top: 6.2rem;
+  }
+
+  .faq.before-124 {
+    padding-top: 9.6rem;
+  }
+
+  .faq.after-32,
+  .faq.after-48 {
+    padding-bottom: 3.2rem;
+  }
+
+  .faq.after-62 {
+    padding-bottom: 4.8rem;
+  }
+
+  .faq.after-80 {
+    padding-bottom: 6.2rem;
+  }
+
+  .faq.after-124 {
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .faq.before-48 {
+    padding-top: 4.8rem;
+  }
+
+  .faq.before-62 {
+    padding-top: 6.2rem;
+  }
+
+  .faq.before-80 {
+    padding-top: 8rem;
+  }
+
+  .faq.before-124 {
+    padding-top: 12.4rem;
+  }
+
+  .faq.after-48 {
+    padding-bottom: 4.8rem;
+  }
+
+  .faq.after-62 {
+    padding-bottom: 6.2rem;
+  }
+
+  .faq.after-80 {
+    padding-bottom: 8rem;
+  }
+
+  .faq.after-124 {
+    padding-bottom: 12.4rem;
+  }
+}
+
+/* phone spacer exceptions (source sp-h-a-sm larger than the ladder): sm-after-N */
+@media (width < 768px) {
+  .faq.sm-after-80 {
+    padding-bottom: 8rem;
+  }
+}

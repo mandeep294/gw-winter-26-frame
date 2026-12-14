@@ -1,0 +1,612 @@
+/* Hero transition V4 (source HeroTransitionV4_*) + its section head */
+
+main > .section.hero-transition-v4-container {
+  background: radial-gradient(88.74% 117.03% at 0% 1.38%, #0e0f20 0%, #0e1023 26.36%,
+    #0e0f20 33.88%, #0e0f21 40.23%, #000 63.04%);
+}
+
+/* section head (source StandaloneText, rounded-top padding when it opens the section) */
+.hero-transition-v4 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4 .standalone-text.rt {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4 .lockup-title-split {
+  color: var(--color-alpha-light-50);
+}
+
+.hero-transition-v4 .lockup-title em {
+  font-style: normal;
+  color: var(--color-grey-100);
+}
+
+.hero-transition-v4 .lockup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.hero-transition-v4 a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+}
+
+.hero-transition-v4 a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+.hero-transition-v4 .hero-transition-v4-module {
+  position: relative;
+  z-index: -1;
+  padding: 2.4rem 0;
+}
+
+/* scale 1.3 → 1 while --hero-progress runs from 0.1 to 0.3 (0.5 from 768px) */
+.hero-transition-v4 .hero-transition-v4-inner {
+  --start-transition: 0.1;
+  --end-transition: 0.3;
+  --clamped-progress: clamp(var(--start-transition), var(--hero-progress, 0),
+    var(--end-transition));
+  --scale: calc((var(--clamped-progress) - var(--start-transition))
+    / (var(--end-transition) - var(--start-transition)) * -0.3 + 1.3);
+
+  position: relative;
+  grid-column: 1 / -1;
+  width: 110%;
+  margin-left: -5%;
+  transform: scale(var(--scale));
+  transform-origin: center top;
+}
+
+.hero-transition-v4 .glass-content {
+  position: relative;
+}
+
+.hero-transition-v4 .glass-content img {
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+.hero-transition-v4 .media-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.hero-transition-v4 .media-video.is-playing {
+  opacity: 1;
+}
+
+.hero-transition-v4 .hero-transition-v4-shadow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+@media (width >= 768px) {
+  .hero-transition-v4 .standalone-text.rt {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4 .lockup-narrow {
+    grid-column: 1 / span 7;
+  }
+
+  .hero-transition-v4 .lockup-mid {
+    grid-column: 1 / span 8;
+  }
+
+  .hero-transition-v4 .lockup-wide {
+    grid-column: 1 / span 10;
+  }
+
+  .hero-transition-v4 .lockup-center {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  .hero-transition-v4 .lockup-center .lockup-buttons {
+    justify-content: center;
+  }
+
+  .hero-transition-v4 .hero-transition-v4-inner {
+    --end-transition: 0.5;
+
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+@media (width >= 1240px) {
+  .hero-transition-v4 .standalone-text.rt {
+    padding-top: 12.4rem;
+  }
+}
+
+/* spacer variants (source decorations spacer before/after, per module: N = the 1240px
+   rem x10, laddered per breakpoint) */
+
+.hero-transition-v4.head-before-24 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.head-before-32 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.head-before-36 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.head-before-48 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.head-before-62 .standalone-text {
+  padding-top: 4.2rem;
+}
+
+.hero-transition-v4.head-before-80 .standalone-text {
+  padding-top: 4.2rem;
+}
+
+.hero-transition-v4.head-before-96 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.head-before-120 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.head-before-124 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.head-before-160 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.head-before-192 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.head-after-24 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.head-after-32 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.head-after-36 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.head-after-48 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.head-after-62 .standalone-text {
+  padding-bottom: 4.2rem;
+}
+
+.hero-transition-v4.head-after-80 .standalone-text {
+  padding-bottom: 4.2rem;
+}
+
+.hero-transition-v4.head-after-96 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.head-after-120 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.head-after-124 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.head-after-160 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.head-after-192 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.before-24 .hero-transition-v4-module {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.before-32 .hero-transition-v4-module {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.before-36 .hero-transition-v4-module {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.before-48 .hero-transition-v4-module {
+  padding-top: 2.4rem;
+}
+
+.hero-transition-v4.before-62 .hero-transition-v4-module {
+  padding-top: 4.2rem;
+}
+
+.hero-transition-v4.before-80 .hero-transition-v4-module {
+  padding-top: 4.2rem;
+}
+
+.hero-transition-v4.before-96 .hero-transition-v4-module {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.before-120 .hero-transition-v4-module {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.before-124 .hero-transition-v4-module {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.before-160 .hero-transition-v4-module {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.before-192 .hero-transition-v4-module {
+  padding-top: 6.4rem;
+}
+
+.hero-transition-v4.after-24 .hero-transition-v4-module {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.after-32 .hero-transition-v4-module {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.after-36 .hero-transition-v4-module {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.after-48 .hero-transition-v4-module {
+  padding-bottom: 2.4rem;
+}
+
+.hero-transition-v4.after-62 .hero-transition-v4-module {
+  padding-bottom: 4.2rem;
+}
+
+.hero-transition-v4.after-80 .hero-transition-v4-module {
+  padding-bottom: 4.2rem;
+}
+
+.hero-transition-v4.after-96 .hero-transition-v4-module {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.after-120 .hero-transition-v4-module {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.after-124 .hero-transition-v4-module {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.after-160 .hero-transition-v4-module {
+  padding-bottom: 6.4rem;
+}
+
+.hero-transition-v4.after-192 .hero-transition-v4-module {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .hero-transition-v4.head-before-32 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .hero-transition-v4.head-before-36 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .hero-transition-v4.head-before-48 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .hero-transition-v4.head-before-62 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .hero-transition-v4.head-before-80 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .hero-transition-v4.head-before-96 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.head-before-120 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.head-before-124 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.head-before-160 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.head-before-192 .standalone-text {
+    padding-top: 12.4rem;
+  }
+
+  .hero-transition-v4.head-after-32 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .hero-transition-v4.head-after-36 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .hero-transition-v4.head-after-48 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .hero-transition-v4.head-after-62 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .hero-transition-v4.head-after-80 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .hero-transition-v4.head-after-96 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.head-after-120 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.head-after-124 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.head-after-160 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.head-after-192 .standalone-text {
+    padding-bottom: 12.4rem;
+  }
+
+  .hero-transition-v4.before-32 .hero-transition-v4-module {
+    padding-top: 3.2rem;
+  }
+
+  .hero-transition-v4.before-36 .hero-transition-v4-module {
+    padding-top: 3.2rem;
+  }
+
+  .hero-transition-v4.before-48 .hero-transition-v4-module {
+    padding-top: 3.2rem;
+  }
+
+  .hero-transition-v4.before-62 .hero-transition-v4-module {
+    padding-top: 4.8rem;
+  }
+
+  .hero-transition-v4.before-80 .hero-transition-v4-module {
+    padding-top: 6.2rem;
+  }
+
+  .hero-transition-v4.before-96 .hero-transition-v4-module {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.before-120 .hero-transition-v4-module {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.before-124 .hero-transition-v4-module {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.before-160 .hero-transition-v4-module {
+    padding-top: 9.6rem;
+  }
+
+  .hero-transition-v4.before-192 .hero-transition-v4-module {
+    padding-top: 12.4rem;
+  }
+
+  .hero-transition-v4.after-32 .hero-transition-v4-module {
+    padding-bottom: 3.2rem;
+  }
+
+  .hero-transition-v4.after-36 .hero-transition-v4-module {
+    padding-bottom: 3.2rem;
+  }
+
+  .hero-transition-v4.after-48 .hero-transition-v4-module {
+    padding-bottom: 3.2rem;
+  }
+
+  .hero-transition-v4.after-62 .hero-transition-v4-module {
+    padding-bottom: 4.8rem;
+  }
+
+  .hero-transition-v4.after-80 .hero-transition-v4-module {
+    padding-bottom: 6.2rem;
+  }
+
+  .hero-transition-v4.after-96 .hero-transition-v4-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.after-120 .hero-transition-v4-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.after-124 .hero-transition-v4-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.after-160 .hero-transition-v4-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-transition-v4.after-192 .hero-transition-v4-module {
+    padding-bottom: 12.4rem;
+  }
+
+}
+
+@media (width >= 1240px) {
+  .hero-transition-v4.head-before-36 .standalone-text {
+    padding-top: 3.6rem;
+  }
+
+  .hero-transition-v4.head-before-48 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .hero-transition-v4.head-before-62 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .hero-transition-v4.head-before-80 .standalone-text {
+    padding-top: 8rem;
+  }
+
+  .hero-transition-v4.head-before-120 .standalone-text {
+    padding-top: 12rem;
+  }
+
+  .hero-transition-v4.head-before-124 .standalone-text {
+    padding-top: 12.4rem;
+  }
+
+  .hero-transition-v4.head-before-160 .standalone-text {
+    padding-top: 16rem;
+  }
+
+  .hero-transition-v4.head-before-192 .standalone-text {
+    padding-top: 19.2rem;
+  }
+
+  .hero-transition-v4.head-after-36 .standalone-text {
+    padding-bottom: 3.6rem;
+  }
+
+  .hero-transition-v4.head-after-48 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .hero-transition-v4.head-after-62 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .hero-transition-v4.head-after-80 .standalone-text {
+    padding-bottom: 8rem;
+  }
+
+  .hero-transition-v4.head-after-120 .standalone-text {
+    padding-bottom: 12rem;
+  }
+
+  .hero-transition-v4.head-after-124 .standalone-text {
+    padding-bottom: 12.4rem;
+  }
+
+  .hero-transition-v4.head-after-160 .standalone-text {
+    padding-bottom: 16rem;
+  }
+
+  .hero-transition-v4.head-after-192 .standalone-text {
+    padding-bottom: 19.2rem;
+  }
+
+  .hero-transition-v4.before-36 .hero-transition-v4-module {
+    padding-top: 3.6rem;
+  }
+
+  .hero-transition-v4.before-48 .hero-transition-v4-module {
+    padding-top: 4.8rem;
+  }
+
+  .hero-transition-v4.before-62 .hero-transition-v4-module {
+    padding-top: 6.2rem;
+  }
+
+  .hero-transition-v4.before-80 .hero-transition-v4-module {
+    padding-top: 8rem;
+  }
+
+  .hero-transition-v4.before-120 .hero-transition-v4-module {
+    padding-top: 12rem;
+  }
+
+  .hero-transition-v4.before-124 .hero-transition-v4-module {
+    padding-top: 12.4rem;
+  }
+
+  .hero-transition-v4.before-160 .hero-transition-v4-module {
+    padding-top: 16rem;
+  }
+
+  .hero-transition-v4.before-192 .hero-transition-v4-module {
+    padding-top: 19.2rem;
+  }
+
+  .hero-transition-v4.after-36 .hero-transition-v4-module {
+    padding-bottom: 3.6rem;
+  }
+
+  .hero-transition-v4.after-48 .hero-transition-v4-module {
+    padding-bottom: 4.8rem;
+  }
+
+  .hero-transition-v4.after-62 .hero-transition-v4-module {
+    padding-bottom: 6.2rem;
+  }
+
+  .hero-transition-v4.after-80 .hero-transition-v4-module {
+    padding-bottom: 8rem;
+  }
+
+  .hero-transition-v4.after-120 .hero-transition-v4-module {
+    padding-bottom: 12rem;
+  }
+
+  .hero-transition-v4.after-124 .hero-transition-v4-module {
+    padding-bottom: 12.4rem;
+  }
+
+  .hero-transition-v4.after-160 .hero-transition-v4-module {
+    padding-bottom: 16rem;
+  }
+
+  .hero-transition-v4.after-192 .hero-transition-v4-module {
+    padding-bottom: 19.2rem;
+  }
+
+}
+
+/* head body paragraphs 24px apart (source allLockup body stack) */
+.hero-transition-v4 .lockup-body p + p {
+  margin-top: 2.4rem;
+}

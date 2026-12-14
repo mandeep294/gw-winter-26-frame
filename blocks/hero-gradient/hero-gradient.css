@@ -1,0 +1,267 @@
+/* Hero gradient (source HeroGradient_* + HeroSideBySide_*) */
+
+main > .section.hero-gradient-container {
+  background: linear-gradient(195deg, rgb(10 0 30) 0%, rgb(2 0 10) 80%, rgb(12 29 50) 100%);
+}
+
+.hero-gradient {
+  --col: calc((min(100vw - 2 * var(--grid-margin), var(--grid-max)) - (var(--grid-cols) - 1)
+    * var(--grid-gutter)) / var(--grid-cols));
+}
+
+/* static stand-in for the source HeroGradient WebGL canvas (captured haze, measured per
+   region); it spans the whole section like the source canvas */
+.hero-gradient .hero-gradient-glow {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 100%;
+  pointer-events: none;
+  background:
+    radial-gradient(42% 22% at 72% 22%, rgb(70 62 170 / 30%) 0%, rgb(70 62 170 / 0%) 100%),
+    radial-gradient(55% 25% at 40% 28%, rgb(48 30 110 / 28%) 0%, rgb(48 30 110 / 0%) 100%),
+    radial-gradient(60% 20% at 50% 62%, rgb(40 30 100 / 22%) 0%, rgb(40 30 100 / 0%) 100%);
+}
+
+.hero-gradient .hero-gradient-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 144rem;
+  margin: 0 auto;
+  padding-top: calc(var(--nav-height) + var(--banner-height) + 6.4rem + 2.4rem);
+  padding-bottom: 3.2rem;
+}
+
+.hero-gradient .hero-gradient-content {
+  width: 100%;
+  padding: 0 2.4rem;
+}
+
+.hero-gradient .hero-gradient-title {
+  color: var(--color-grey-100);
+  text-wrap: balance;
+}
+
+.hero-gradient .hero-gradient-body {
+  margin-top: 1.2rem;
+  color: var(--color-grey-90);
+  font-size: 1.8rem;
+  letter-spacing: 0.025em;
+  line-height: 1.35;
+}
+
+.hero-gradient .hero-gradient-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.hero-gradient .hero-gradient-buttons p {
+  display: flex;
+}
+
+.hero-gradient .hero-gradient-buttons a.button {
+  flex: 1 1 auto;
+}
+
+.hero-gradient a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+.hero-gradient .hero-gradient-media {
+  width: 100%;
+  padding: 4.8rem 1.6rem 0;
+  pointer-events: none;
+}
+
+.hero-gradient .glass-content {
+  position: relative;
+}
+
+.hero-gradient .glass-content img {
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+.hero-gradient .media-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.hero-gradient .media-video.is-playing {
+  opacity: 1;
+}
+
+@media (width >= 768px) {
+  .hero-gradient .hero-gradient-inner {
+    padding-top: calc(9.6rem + var(--nav-height));
+    padding-bottom: 4.8rem;
+  }
+
+  .hero-gradient .hero-gradient-body {
+    font-size: 1.7rem;
+    letter-spacing: 0;
+    line-height: 1.45;
+  }
+
+  .hero-gradient .hero-gradient-buttons {
+    flex-direction: row;
+  }
+
+  .hero-gradient .hero-gradient-buttons a.button {
+    flex: none;
+  }
+
+  .hero-gradient .hero-gradient-media {
+    padding: 9.6rem 2.4rem 0;
+  }
+}
+
+@media (width >= 1240px) {
+  .hero-gradient .hero-gradient-glow {
+    background:
+      radial-gradient(48% 24% at 56% 68%, rgb(62 60 104 / 58%) 0%, rgb(62 60 104 / 0%) 100%),
+      radial-gradient(42% 22% at 72% 22%, rgb(70 62 170 / 26%) 0%, rgb(70 62 170 / 0%) 100%),
+      radial-gradient(55% 25% at 40% 28%, rgb(48 30 110 / 20%) 0%, rgb(48 30 110 / 0%) 100%),
+      linear-gradient(180deg, rgb(44 40 56 / 36%) 0%, rgb(44 40 56 / 22%) 45%,
+        rgb(44 40 56 / 0%) 80%);
+  }
+
+  .hero-gradient:not(.screen) .hero-gradient-inner {
+    flex-direction: row;
+    padding-top: calc(var(--nav-height) + var(--banner-height) + 12.4rem);
+    padding-bottom: 6.2rem;
+  }
+
+  .hero-gradient:not(.screen) .hero-gradient-content {
+    flex: none;
+    width: calc(var(--col) * 7 + var(--grid-gutter) * 6);
+    padding: 0 var(--col) 0 4.8rem;
+  }
+
+  .hero-gradient .hero-gradient-body {
+    font-size: 1.8rem;
+  }
+
+  .hero-gradient:not(.screen) .hero-gradient-media {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    padding: 0;
+  }
+
+  .hero-gradient:not(.screen) .hero-gradient-media .glass {
+    width: 100rem;
+  }
+}
+
+/* HeroScreen (variant `screen`): centred lockup from 768px (source textLockupCenter,
+   12 columns); on phones the glass CTAs take the primary look
+   (source forceMobilePrimaryButtonsTheme); `glass-mobile` keeps the glass look (source
+   glass <button>s, which that theme does not reach) */
+.hero-gradient .hero-gradient-eyebrow {
+  margin-bottom: 1.6rem;
+}
+
+@media (width < 768px) {
+  .hero-gradient.screen:not(.glass-mobile) a.button.secondary {
+    --btn-bg: var(--color-grey-97);
+    --btn-color: #000;
+    --btn-border: var(--color-grey-80);
+    --btn-hover-bg: var(--color-alpha-light-70);
+  }
+}
+
+@media (width >= 768px) {
+  .hero-gradient.screen .hero-gradient-content {
+    text-align: center;
+  }
+
+  .hero-gradient.screen .hero-gradient-buttons {
+    justify-content: center;
+  }
+}
+
+/* HeroScreen spacing (source HeroScreen_*: content top, inner top, media top, bottom) */
+@media (width >= 768px) {
+  .hero-gradient.screen .hero-gradient-inner {
+    padding-top: calc(var(--nav-height) + 9.6rem + 3.2rem);
+    padding-bottom: 9.6rem;
+  }
+
+  .hero-gradient.screen .hero-gradient-media {
+    padding: 9.6rem 4.8rem 0;
+  }
+}
+
+@media (width >= 1240px) {
+  .hero-gradient.screen .hero-gradient-inner {
+    padding-top: calc(var(--nav-height) + 12.4rem + 6.4rem);
+    padding-bottom: 12.4rem;
+  }
+
+  /* measured at 1440 on the source: eyebrow 26px above the title, buttons 10px below
+     the body; the banner overlays the screen hero (source --content-wrapper-top) */
+  .hero-gradient.screen .hero-gradient-eyebrow {
+    margin-bottom: 2.6rem;
+  }
+
+  .hero-gradient.screen .hero-gradient-buttons {
+    margin-top: 1rem;
+  }
+
+  .hero-gradient.screen .hero-gradient-media {
+    padding: 12.4rem 4.8rem 0;
+  }
+}
+
+/* HeroScreen bottom: `after-24` (a spacer-after module), `covered` (the next, covering
+   section slides over the screen's lower part) */
+.hero-gradient.screen.after-24 .hero-gradient-inner {
+  padding-bottom: 2.4rem;
+}
+
+.hero-gradient.screen.covered .hero-gradient-inner {
+  padding-bottom: 8.4rem;
+}
+
+@media (width >= 768px) {
+  .hero-gradient.screen.covered .hero-gradient-inner {
+    padding-bottom: 10rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .hero-gradient.screen.covered .hero-gradient-inner {
+    padding-bottom: 15rem;
+  }
+}
+
+/* HeroScreen lockup (measured at 1440: content 1080px centred, body 712px; `cols-10` =
+   source textLockupColumns10: eyebrow and title 896px) */
+@media (width >= 1240px) {
+  .hero-gradient.screen .hero-gradient-content {
+    max-width: 108rem;
+    margin-inline: auto;
+    padding: 0;
+  }
+
+  .hero-gradient.screen .hero-gradient-body {
+    max-width: 71.2rem;
+    margin-inline: auto;
+  }
+
+  .hero-gradient.screen.cols-10 :is(.hero-gradient-eyebrow, .hero-gradient-title) {
+    max-width: 89.6rem;
+    margin-inline: auto;
+  }
+}

@@ -1,0 +1,1105 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/creative-cloud-1440/vdiff-iter3/
+
+build red flags (advisory): 
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 1189x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 462x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x524. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 282x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x352. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 282x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x352. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 282x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x352. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 829x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png natural 390x2 → rendered 195x176. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 8504,
+  "textLen": 6096,
+  "images": [
+   {
+    "src": "ca9795f0c5c0faa8bd08fa43fcf31c4308c4938d-5760x3840.png?w=1920&h=1280&q=70&auto=format",
+    "natural": "1584x1056",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "1189x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "462x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x524",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "4ed83aaf69587110c245dfd7e73d17e911a2dd45-3836x2162.png?w=1920&h=1082&q=80&auto=format&fit=max",
+    "natural": "1440x811",
+    "rendered": "1347x753",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5cea347ce6e3adf2aa75a8eb9f74d9ca2b247829-5760x3276.png?w=2400&h=1365&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1440x720",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "282x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x351",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "dc3d0cd29626902cc7493917d91c1f28e2749eca-528x594.png?w=2400&h=2700&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "528x675",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "282x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x351",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "d2210d891d52ad696eaa760c7aa249bae5152fb9-528x594.png?w=2400&h=2700&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "528x675",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "282x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x351",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "108f51ef93a6ae8415dd9970e911fc7776724983-528x594.png?w=2400&h=2700&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "528x675",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "829x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x176",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "f6c6609c01c4d945503edd7449ffcabde3926d45-1280x960.jpg?fp-x=0.5&fp-y=0.4698797487745095&w=2400&h=1800&q=80&fit=max&crop=focalpoint&auto=format",
+    "natural": "0x0",
+    "rendered": "1080x496",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg?w=2400&h=1200&q=30&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1400x700",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "1189x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x760",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TC-4078-1.gif?app=web&type=visit&customdata=new_user&uid=&cid=40291155014090928134360214095831453442&refid=",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=5190105&Ver=2&mid=773afdf9-6428-4a02-baa7-f42d3554875c&bo=2&sid=9f9a5a00f46111f18110e7d06c52742d&vid=9f9ac510f46111f1b7abef51dfafc21e&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=1440&sh=1000&sc=24&tl=Frame.io%20%7C%20Adobe%20Creative%20Cloud&p=https%3A%2F%2Fframe.io%2Fcreative-cloud&r=&lt=1485&evt=pageLoad&sv=2&asc=G&cdb=AQET&rn=722887",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Streamline your workflow with Fr",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "80px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Collaborate where you create.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "See feedback in select Adobe sub",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Collaborate from anywhere.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "But wait, there’s more…",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "The best creators rely on Frame.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to use Frame.io for Adobe ",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Built right in",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Easier reviews",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Remote made easy",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Additional features",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Customer stories",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Features",
+    "color": "rgba(233, 233, 255, 0.7)"
+   },
+   {
+    "text": "Resources",
+    "color": "rgba(233, 233, 255, 0.7)"
+   },
+   {
+    "text": "Enterprise",
+    "color": "rgba(233, 233, 255, 0.7)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 124
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "Touts_container__lYFO0",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "SideBySideItem_contentWrapper__sciF1",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "Touts_container__lYFO0",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "SideBySideItem_contentWrapper__sciF1",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "SideBySideItem_contentWrapper__sciF1",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "SideBySideItem_contentWrapper__sciF1",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 8504,
+  "textLen": 6096,
+  "images": [
+   {
+    "src": "ca9795f0c5c0faa8bd08fa43fcf31c4308c4938d-5760x3840.jpg",
+    "natural": "1920x1280",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "1189x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "462x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x524",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "4ed83aaf69587110c245dfd7e73d17e911a2dd45-3836x2162.jpg",
+    "natural": "1920x1082",
+    "rendered": "1347x753",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5cea347ce6e3adf2aa75a8eb9f74d9ca2b247829-5760x3276.jpg",
+    "natural": "1920x1280",
+    "rendered": "1440x720",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "282x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x352",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "dc3d0cd29626902cc7493917d91c1f28e2749eca-528x594.jpg",
+    "natural": "750x844",
+    "rendered": "528x675",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "282x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x352",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "d2210d891d52ad696eaa760c7aa249bae5152fb9-528x594.jpg",
+    "natural": "750x844",
+    "rendered": "528x675",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "282x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x352",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "108f51ef93a6ae8415dd9970e911fc7776724983-528x594.jpg",
+    "natural": "750x844",
+    "rendered": "528x675",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "829x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x210",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x176",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "f6c6609c01c4d945503edd7449ffcabde3926d45-1280x960.jpg",
+    "natural": "1280x960",
+    "rendered": "1080x496",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg",
+    "natural": "1920x960",
+    "rendered": "1400x700",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Streamline your workflow with Fr",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "80px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Collaborate where you create.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "See feedback in select Adobe sub",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Collaborate from anywhere.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "But wait, there’s more…",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What is Frame.io for Adobe Creat",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What’s included in Frame.io for ",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How do I begin using Frame.io fo",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "I have an existing Frame.io Acco",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Am I charged when I sign in to F",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What Creative Cloud accounts inc",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do I need to update Premiere to ",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The best creators rely on Frame.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to use Frame.io for Adobe ",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Built right in",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Easier reviews",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Remote made easy",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Additional features",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Customer stories",
+    "color": "rgb(137, 82, 253)"
+   },
+   {
+    "text": "Features",
+    "color": "rgba(233, 233, 255, 0.7)"
+   },
+   {
+    "text": "Resources",
+    "color": "rgba(233, 233, 255, 0.7)"
+   },
+   {
+    "text": "Enterprise",
+    "color": "rgba(233, 233, 255, 0.7)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero__content",
+    "width": 988,
+    "left": 124
+   },
+   {
+    "sel": "fio-grid",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "touts",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "lockup",
+    "width": 896,
+    "left": 272
+   },
+   {
+    "sel": "sbs",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "text-over-image__container",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "touts",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "lockup",
+    "width": 896,
+    "left": 272
+   },
+   {
+    "sel": "sbs",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "sbs",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "sbs",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   }
+  ]
+ }
+}

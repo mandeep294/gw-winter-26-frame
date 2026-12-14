@@ -1,0 +1,559 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/pricing-1440/vdiff-iter2/
+
+build red flags (advisory): 
+  • STRETCHED IMAGE: 7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png natural 2x500 → rendered 1194x250. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 9893,
+  "textLen": 8601,
+  "images": [
+   {
+    "src": "dd1705dcb4b45503d30981963c24e17a743ed1d2-2880x8442.png?rect=0%2C0%2C2880%2C3046&w=1920&h=5628&q=80&auto=format&fit=max",
+    "natural": "1440x1522",
+    "rendered": "1440x1698",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=1200&h=1538&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=1200&h=300000&q=80&auto=format&fit=max",
+    "natural": "1x400",
+    "rendered": "1189x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=1200&h=1535&q=80&auto=format&fit=max",
+    "natural": "312x400",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=1200&h=1289&q=80&auto=format&fit=max",
+    "natural": "312x336",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=1200&h=6&q=80&auto=format&fit=max",
+    "natural": "312x1",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "41555aa1ac458b41a13ca8ffb51c70ac978ef72e-2880x1760.png?w=2400&h=1467&q=80&auto=format&fit=max",
+    "natural": "0x0",
+    "rendered": "1440x1065",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TC-4078-1.gif?app=web&type=visit&customdata=new_user&uid=&cid=40291155014090928134360214095831453442&refid=",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=5190105&Ver=2&mid=7ccdc381-86c3-4125-b01e-3dcad1e3599a&bo=2&sid=9f9a5a00f46111f18110e7d06c52742d&vid=9f9ac510f46111f1b7abef51dfafc21e&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=1440&sh=1000&sc=24&tl=Frame.io%20%7C%20Pricing&p=https%3A%2F%2Fframe.io%2Fpricing&r=&lt=2389&evt=pageLoad&sv=2&asc=G&cdb=AQET&rn=867410",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Plans designed for how you work.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "80px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Compare plans",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "“We’ve coined the term “collabor",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "32px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h3",
+    "text": "Deliver creative projects at you",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Save 13%",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "For basic use",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Free Plan includes",
+    "color": "rgb(245, 245, 248)"
+   },
+   {
+    "text": "For professionals",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Everything in Free, plus",
+    "color": "rgb(245, 245, 248)"
+   },
+   {
+    "text": "Most popular",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Everything in Pro, plus",
+    "color": "rgb(245, 245, 248)"
+   },
+   {
+    "text": "For multiple teams",
+    "color": "rgb(97, 153, 246)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PricingTable_header__Cb17b",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "PortableText_portableText__iCL6x",
+    "width": 1080,
+    "left": 180
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 9889,
+  "textLen": 8020,
+  "images": [
+   {
+    "src": "dd1705dcb4b45503d30981963c24e17a743ed1d2-1920x2031.png",
+    "natural": "1920x2030",
+    "rendered": "1440x1698",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+    "natural": "390x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+    "natural": "2x500",
+    "rendered": "1194x250",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+    "natural": "391x500",
+    "rendered": "195x250",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+    "natural": "391x420",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+    "natural": "390x2",
+    "rendered": "195x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "41555aa1ac458b41a13ca8ffb51c70ac978ef72e-1920x1097.jpg",
+    "natural": "1920x1097",
+    "rendered": "1440x1065",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Plans designed for how you work.",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "80px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Compare plans",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "48px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "“We’ve coined the term “collabor",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "32px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How do monthly and annual pricin",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How many users are included in P",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Is there a minimum contract leng",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How does the free trial work?",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Will I be charged sales tax?",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Who on my account can add paid u",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What happens if I exceed my curr",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What types of Enterprise plans d",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do my external clients need to h",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Can I upgrade my plan mid-cycle?",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What are Access Groups?",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What's the difference between Mo",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Why is Mounted Storage separate ",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "16px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deliver creative projects at you",
+    "color": "rgb(252, 252, 252)",
+    "fontSize": "38px",
+    "family": "FrameGothic Fallback",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Save 13%",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "For basic use",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Free Plan includes",
+    "color": "rgb(245, 245, 248)"
+   },
+   {
+    "text": "For professionals",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Everything in Free, plus",
+    "color": "rgb(245, 245, 248)"
+   },
+   {
+    "text": "Most popular",
+    "color": "rgb(97, 153, 246)"
+   },
+   {
+    "text": "Everything in Pro, plus",
+    "color": "rgb(245, 245, 248)"
+   },
+   {
+    "text": "For multiple teams",
+    "color": "rgb(97, 153, 246)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "pricing-overview",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "ptable__header",
+    "width": 1080,
+    "left": 180
+   },
+   {
+    "sel": "qpothole__content",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   },
+   {
+    "sel": "accordion-item__body",
+    "width": 1016,
+    "left": 180
+   }
+  ]
+ }
+}

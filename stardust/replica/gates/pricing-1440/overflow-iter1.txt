@@ -1,0 +1,8 @@
+measure  http://localhost:8795/pricing-proposed.html
+  widths 1440 · 1 selector(s) · 1 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight  10707
+  html
+       x     0  y      0  w  1440  h 10707  vis  "Talk to sales: 877–702–3623 Features Fe…"
+      display: block

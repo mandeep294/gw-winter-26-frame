@@ -1,0 +1,6177 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T18:29:19.900Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/capture-to-campaign",
+  "at": "2026-12-10T18:29:19.785Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8535,
+  "root": "main#page-wrapper",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p#4bacc6d9d19d > span.PortableText_link__0_w3U.typography_inlineLink__40h2E > a",
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 26,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationWrapper__rCBDL > div.AnnouncementBanner_announcementBanner__g9QLM.Navigation_navigationBannerEl__zSvOh > button.AnnouncementBanner_closeButton__jZGzk",
+    "x": 326,
+    "y": 12,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationInner__zlXmn.global_grid__4e_JW > div.Navigation_left__dy5ft > a.Navigation_logoLeft__Nk3b3",
+    "x": 24,
+    "y": 67,
+    "w": 30,
+    "h": 34,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > a.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 246,
+    "y": 77,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > button.ToggleButton_navMobileButton__WW3qe",
+    "x": 314,
+    "y": 74,
+    "w": 25,
+    "h": 20,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > h1#4b1d4028a429",
+    "x": 24,
+    "y": 466,
+    "w": 312,
+    "h": 145,
+    "level": 1,
+    "text": "create better videos with fewer hurdles."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > p#4ed63b361948",
+    "x": 24,
+    "y": 623,
+    "w": 312,
+    "h": 97,
+    "text": "Streamline your photography, design, and video content on a single platform so e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Hero_content___5zob > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > a.Button_white__XYP1F.Button_base__1G9eD",
+    "x": 24,
+    "y": 745,
+    "w": 312,
+    "h": 38,
+    "text": "book a demo",
+    "href": "/welcome"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Hero_content___5zob > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 798,
+    "w": 312,
+    "h": 38,
+    "text": "watch the video"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.Hero_backgroundWrapper__s1VpK > picture > img.Hero_backgroundImageContainer__LCVoC.Image_image__4HGeB",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 900,
+    "text": "",
+    "file": "e71cc35b286d2d21c2a6cf91bd423de95d4a925f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 865,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#51f15482141a",
+    "x": 24,
+    "y": 984,
+    "w": 312,
+    "h": 11,
+    "text": "A new way to work"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#5f0865a455db",
+    "x": 24,
+    "y": 1007,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "one platform. many advantages."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#a5bd61056f06",
+    "x": 24,
+    "y": 1088,
+    "w": 312,
+    "h": 121,
+    "text": "Hyperspeed your workflows. Get everyone on the same page from pre-pro to post. S"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#7e55ff87512f",
+    "x": 24,
+    "y": 1286,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "native integration with top gear and apps"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#e1773cbfb50e",
+    "x": 24,
+    "y": 1329,
+    "w": 231,
+    "h": 44,
+    "text": "Send videos and photos straight to the cloud from your camera."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#c6b88ee0e8c2",
+    "x": 24,
+    "y": 1434,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "collaborate early and often, across all teams"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#ac24527e08d9",
+    "x": 24,
+    "y": 1477,
+    "w": 231,
+    "h": 44,
+    "text": "Creators and stakeholders can work together start to finish."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#7cdce5637807",
+    "x": 24,
+    "y": 1581,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "connect video, photo, and print teams together"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#fabf886c8fc9",
+    "x": 24,
+    "y": 1624,
+    "w": 231,
+    "h": 44,
+    "text": "All your media assets and teams share a single platform."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#c15ce507bea5",
+    "x": 24,
+    "y": 1729,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "accessible anywhere, on almost anything"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#93ac7852b96a",
+    "x": 24,
+    "y": 1772,
+    "w": 231,
+    "h": 44,
+    "text": "Stakeholders can review on web and award-winning iOS apps."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > h2#a874433c960a",
+    "x": 24,
+    "y": 1863,
+    "w": 312,
+    "h": 104,
+    "level": 2,
+    "text": "accelerate your workflow with camera to cloud"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 2325,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 2325,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 2325,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 2007,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 2217,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 2007,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "e71a11582500b956f76da4c21e50df97569ae196"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#81cdcdfc9732",
+    "x": 24,
+    "y": 2438,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "stop waiting on hard drives"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#77caf0a6eec8",
+    "x": 24,
+    "y": 2462,
+    "w": 312,
+    "h": 44,
+    "text": "Start editing sooner for faster project turnarounds."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#b105da12ae1f",
+    "x": 24,
+    "y": 2537,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "centralized collaboration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#a21422d7a030",
+    "x": 24,
+    "y": 2561,
+    "w": 312,
+    "h": 44,
+    "text": "Creators can create — and reviewers can review — moments after the shutter snaps"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#50f722898d06",
+    "x": 24,
+    "y": 2636,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "automatic uploads"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#b99a4a64a5fe",
+    "x": 24,
+    "y": 2660,
+    "w": 312,
+    "h": 65,
+    "text": "Videos are automatically uploaded, organized, and distributed to the teams that "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > div.ButtonGroup_buttonGroup__IqHNF.title6Tout_buttonGroup__o4_OK > a.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 24,
+    "y": 2757,
+    "w": 259,
+    "h": 14,
+    "text": "learn more about camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > h2#3bddfc2d76e1",
+    "x": 24,
+    "y": 2895,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "workflow simplified"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 3287,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 3287,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 3287,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 2969,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 3179,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 2969,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "7a562f755f4ff8dd7f65d906d41e4c50bae708ea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#36ffdc9ec640",
+    "x": 24,
+    "y": 3401,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "faster photo workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#8e596d55e0fa",
+    "x": 24,
+    "y": 3424,
+    "w": 312,
+    "h": 65,
+    "text": "Go from camera to edit faster with the Frame.io direct connection to Adobe Light"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#ce9e0fe64133",
+    "x": 24,
+    "y": 3521,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "centralize everything from anywhere"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#f3b1da1c3673",
+    "x": 24,
+    "y": 3545,
+    "w": 312,
+    "h": 22,
+    "text": "Centralize everything from anywhere."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#af699e8868c8",
+    "x": 24,
+    "y": 3599,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "one platform to rule them all"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#52ee11f74db9",
+    "x": 24,
+    "y": 3622,
+    "w": 312,
+    "h": 44,
+    "text": "Photos, design files, video — your teams only need one platform to grab what the"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SideBySideItem_contentWrapper__sciF1.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.SideBySideItem_content__UZ90N > h2#943d67f2411c",
+    "x": 24,
+    "y": 3790,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "streamline review and approval"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 4217,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 4217,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 4217,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 3899,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 4109,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 3899,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "99a86614cd1f5ce3eb5d4466ca9ca2bd013ac31d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#5d45a3a713ad",
+    "x": 24,
+    "y": 4330,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "increase transparency"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#5accb8f2be7b",
+    "x": 24,
+    "y": 4354,
+    "w": 312,
+    "h": 44,
+    "text": "Shared work and feedback remain in context, reducing churn and confusion."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#595c63731734",
+    "x": 24,
+    "y": 4429,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "improve sharing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#c742b31c6ed4",
+    "x": 24,
+    "y": 4453,
+    "w": 312,
+    "h": 44,
+    "text": "An all-media cloud-first workflow makes presentations a snap."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h3#238db1427366",
+    "x": 24,
+    "y": 4528,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "stay in the creative zone"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#2d588dd05825",
+    "x": 24,
+    "y": 4552,
+    "w": 312,
+    "h": 44,
+    "text": "Integrations with popular editing software bring notes to your workspace."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > div.ButtonGroup_buttonGroup__IqHNF.title6Tout_buttonGroup__o4_OK > a.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 24,
+    "y": 4627,
+    "w": 118,
+    "h": 14,
+    "text": "start free trial",
+    "href": "/welcome"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PageSection_pageSection__8v9It.PageSection_isRevealedSection__sEtWE > article.SpeedBump_speedbump__yi9Mc.ModuleWrapper_moduleWrapper__BCXKK > a",
+    "x": 0,
+    "y": 4729,
+    "w": 360,
+    "h": 273,
+    "text": "camera to cloud gives you a faster and more secure path from camera capture to e",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 4972,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 4972,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 4972,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 4729,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 305,
+    "y": 4939,
+    "w": 195,
+    "h": 33,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.SpeedBump_backgroundOverlay__4S_pQ > picture > img.SpeedBump_background__orxze.Image_image__4HGeB",
+    "x": 0,
+    "y": 4728,
+    "w": 360,
+    "h": 313,
+    "text": "",
+    "file": "91e18b3185b74864ae402e466123562931d842e7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SpeedBump_contentContainer__P3hT2.global_grid__4e_JW > div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#44d645df848a",
+    "x": 24,
+    "y": 4777,
+    "w": 312,
+    "h": 115,
+    "level": 4,
+    "text": "camera to cloud gives you a faster and more secure path from camera capture to edit."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > span#317eb6cbaf8e",
+    "x": 24,
+    "y": 5454,
+    "w": 312,
+    "h": 11,
+    "text": "Frame.io Enterprise"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > h2#8dcf8888eed2",
+    "x": 24,
+    "y": 5477,
+    "w": 312,
+    "h": 104,
+    "level": 2,
+    "text": "creative by design. enterprise grade features by demand."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > div.ButtonGroup_buttonGroup__IqHNF.title2Block_buttonGroup__xBk9L > a.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 5604,
+    "w": 235,
+    "h": 38,
+    "text": "explore frame.io enterprise",
+    "href": "/capture-to-campaign"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.TextOverImage_backgroundWrapper__Wp4I8 > picture > img.TextOverImage_backgroundImage___gzIo.Image_image__4HGeB",
+    "x": 0,
+    "y": 5054,
+    "w": 360,
+    "h": 620,
+    "text": "",
+    "file": "aac3252afc3ed18aaf1285f9ef1cf6a25220f3b4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.Faq_content__VItbH > h3#edcf51f65850",
+    "x": 24,
+    "y": 5706,
+    "w": 312,
+    "h": 29,
+    "level": 3,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Faq_content__VItbH > h3#edcf51f65850 > span",
+    "x": 24,
+    "y": 5705,
+    "w": 304,
+    "h": 29,
+    "text": "Frequently asked questions"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 5767,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 5767,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 5851,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io camera to cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 5851,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io camera to cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 5936,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io enterprise?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 5936,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io enterprise?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6020,
+    "w": 312,
+    "h": 39,
+    "text": "what frame.io plan do i need to use camera to cloud"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6020,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what frame.io plan do i need to use camera to cloud",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6124,
+    "w": 312,
+    "h": 39,
+    "text": "what devices support frame.io camera to cloud"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6124,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what devices support frame.io camera to cloud",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6228,
+    "w": 312,
+    "h": 39,
+    "text": "i have a creative cloud account. do i already have access to frame.io?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 6228,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "i have a creative cloud account. do i already have access to",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BookEnd_container__ubcoM.global_grid__4e_JW > div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > h3#9880f2944383",
+    "x": 24,
+    "y": 6396,
+    "w": 312,
+    "h": 58,
+    "level": 3,
+    "text": "centralize and streamline your workflow now."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > a.Button_white__XYP1F.Button_base__1G9eD",
+    "x": 106,
+    "y": 6478,
+    "w": 148,
+    "h": 38,
+    "text": "start free trial",
+    "href": "/welcome"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img.Video_thumbnail__SvFQE.Video_shown__Hhp71",
+    "x": -420,
+    "y": 6676,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowPrimary__ofbyn.global_grid__4e_JW > div.Footer_columnLogo__ZmOOW > a",
+    "x": 24,
+    "y": 6946,
+    "w": 312,
+    "h": 34,
+    "text": "",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 7028,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7054,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7089,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7124,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7159,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7193,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7228,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7263,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7298,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7332,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 7399,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7426,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7461,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7496,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7530,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7565,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7600,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7635,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7669,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 7736,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7763,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7798,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7832,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7867,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 7934,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7961,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 7995,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8030,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 8097,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > button.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 24,
+    "y": 8124,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8155,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8189,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > a.AdobeLogo_adobeLogo__DGZYd",
+    "x": 24,
+    "y": 8298,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > span.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U",
+    "x": 55,
+    "y": 8300,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 8326,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 8354,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > button#manage-cookies",
+    "x": 24,
+    "y": 8382,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 8410,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 8438,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 8438,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 24,
+    "y": 8494,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 50,
+    "y": 8494,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 76,
+    "y": 8494,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 102,
+    "y": 8494,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 106,
+    "controls": 59,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign",
+  "at": "2026-12-10T18:29:16.845Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8513,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > span.announcement-link > a",
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 26,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-wrapper > div.announcement > button.announcement-close",
+    "x": 326,
+    "y": 12,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo > p > a",
+    "x": 24,
+    "y": 67,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > a.text-link",
+    "x": 246,
+    "y": 77,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "label": "toggle mobile navigation",
+    "value": "toggle mobile navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-title.t-title1 > h1#create-better-videos-with-fewer-hurdles",
+    "x": 24,
+    "y": 466,
+    "w": 312,
+    "h": 145,
+    "level": 1,
+    "text": "create better videos with fewer hurdles."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-body > p",
+    "x": 24,
+    "y": 623,
+    "w": 312,
+    "h": 97,
+    "text": "Streamline your photography, design, and video content on a single platform so e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 745,
+    "w": 312,
+    "h": 38,
+    "text": "book a demo",
+    "href": "/welcome"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-buttons > div.btn.btn-glass",
+    "x": 24,
+    "y": 798,
+    "w": 312,
+    "h": 38,
+    "text": "watch the video"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image.hero-image-mobile > picture > img",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 900,
+    "text": "",
+    "file": "media_1766306cd0aad4f2ae50b2b7c728221cfb"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 196,
+    "y": 865,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 305,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 984,
+    "w": 312,
+    "h": 11,
+    "text": "A new way to work"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#one-platform-many-advantages",
+    "x": 24,
+    "y": 1007,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "one platform. many advantages."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 24,
+    "y": 1088,
+    "w": 312,
+    "h": 121,
+    "text": "Hyperspeed your workflows. Get everyone on the same page from pre-pro to post. S"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-tout-reviews > img",
+    "x": 24,
+    "y": 1259,
+    "w": 20,
+    "h": 19,
+    "text": "",
+    "file": "tout-reviews"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#native-integration-with-top-gear-and-apps",
+    "x": 24,
+    "y": 1286,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "native integration with top gear and apps"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1329,
+    "w": 231,
+    "h": 44,
+    "text": "Send videos and photos straight to the cloud from your camera."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-tout-people > img",
+    "x": 24,
+    "y": 1410,
+    "w": 18,
+    "h": 16,
+    "text": "",
+    "file": "tout-people"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#collaborate-early-and-often-across-all-teams",
+    "x": 24,
+    "y": 1434,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "collaborate early and often, across all teams"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1477,
+    "w": 231,
+    "h": 44,
+    "text": "Creators and stakeholders can work together start to finish."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-tout-asset-grid > img",
+    "x": 24,
+    "y": 1552,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "tout-asset-grid"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#connect-video-photo-and-print-teams-together",
+    "x": 24,
+    "y": 1578,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "connect video, photo, and print teams together"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1621,
+    "w": 231,
+    "h": 44,
+    "text": "All your media assets and teams share a single platform."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-tout-globe > img",
+    "x": 24,
+    "y": 1697,
+    "w": 21,
+    "h": 21,
+    "text": "",
+    "file": "tout-globe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#accessible-anywhere-on-almost-anything",
+    "x": 24,
+    "y": 1726,
+    "w": 231,
+    "h": 39,
+    "level": 6,
+    "text": "accessible anywhere, on almost anything"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1769,
+    "w": 231,
+    "h": 44,
+    "text": "Stakeholders can review on web and award-winning iOS apps."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-title.t-title2 > h2#accelerate-your-workflow-with-camera-to-cloud",
+    "x": 24,
+    "y": 1860,
+    "w": 312,
+    "h": 104,
+    "level": 2,
+    "text": "accelerate your workflow with camera to cloud"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 2322,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 2322,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 2322,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 2004,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 2214,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 2004,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_1bfb054ad8295c655349c85714037f1cc0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 2435,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "stop waiting on hard drives"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2459,
+    "w": 312,
+    "h": 44,
+    "text": "Start editing sooner for faster project turnarounds."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 2534,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "centralized collaboration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2558,
+    "w": 312,
+    "h": 44,
+    "text": "Creators can create — and reviewers can review — moments after the shutter snaps"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 2633,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "automatic uploads"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2657,
+    "w": 312,
+    "h": 65,
+    "text": "Videos are automatically uploaded, organized, and distributed to the teams that "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-link.sbs-link > p > a",
+    "x": 24,
+    "y": 2754,
+    "w": 259,
+    "h": 14,
+    "text": "learn more about camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-title.t-title2 > h2#workflow-simplified",
+    "x": 24,
+    "y": 2897,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "workflow simplified"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 3289,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 3289,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 3289,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 2971,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 3181,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 2971,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_169a71f88f760becf7079e90c6405173e4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 3402,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "faster photo workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 3426,
+    "w": 312,
+    "h": 65,
+    "text": "Go from camera to edit faster with the Frame.io direct connection to Adobe Light"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 3523,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "centralize everything from anywhere"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 3547,
+    "w": 312,
+    "h": 22,
+    "text": "Centralize everything from anywhere."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 3600,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "one platform to rule them all"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 3624,
+    "w": 312,
+    "h": 44,
+    "text": "Photos, design files, video — your teams only need one platform to grab what the"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-text > div.sbs-title.t-title2 > h2#streamline-review-and-approval",
+    "x": 24,
+    "y": 3791,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "streamline review and approval"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 4219,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 4219,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 4219,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 3900,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 4110,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 3900,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_119d69edfa19b2c5e676d23a3d574c910e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 4332,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "increase transparency"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 4355,
+    "w": 312,
+    "h": 44,
+    "text": "Shared work and feedback remain in context, reducing churn and confusion."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 4431,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "improve sharing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 4454,
+    "w": 312,
+    "h": 44,
+    "text": "An all-media cloud-first workflow makes presentations a snap."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h3",
+    "x": 24,
+    "y": 4530,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "stay in the creative zone"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 4553,
+    "w": 312,
+    "h": 44,
+    "text": "Integrations with popular editing software bring notes to your workspace."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-link.sbs-link > p > a",
+    "x": 24,
+    "y": 4629,
+    "w": 118,
+    "h": 14,
+    "text": "start free trial",
+    "href": "/welcome"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump.before-48 > div.speed-bump-card > a.speed-bump-link",
+    "x": 0,
+    "y": 4736,
+    "w": 360,
+    "h": 273,
+    "text": "camera to cloud gives you a faster and more secure path from camera capture to e",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 1,
+    "y": 4979,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 196,
+    "y": 4979,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 305,
+    "y": 4979,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 305,
+    "y": 4736,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 305,
+    "y": 4946,
+    "w": 195,
+    "h": 33,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-bg > picture > img",
+    "x": 0,
+    "y": 4736,
+    "w": 360,
+    "h": 313,
+    "text": "",
+    "file": "media_1d66100c28e36da321dcb2b4736be01a1a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-title.t-body-xl > h4#camera-to-cloud-gives-you-a-faster-and-more-secure-path-from-camera-capture-to-edit",
+    "x": 24,
+    "y": 4784,
+    "w": 312,
+    "h": 115,
+    "level": 4,
+    "text": "camera to cloud gives you a faster and more secure path from camera capture to edit."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 5461,
+    "w": 312,
+    "h": 11,
+    "text": "Frame.io Enterprise"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#creative-by-design-enterprise-grade-features-by-demand",
+    "x": 24,
+    "y": 5483,
+    "w": 312,
+    "h": 104,
+    "level": 2,
+    "text": "creative by design. enterprise grade features by demand."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup-body > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 5611,
+    "w": 235,
+    "h": 38,
+    "text": "explore frame.io enterprise",
+    "href": "/capture-to-campaign"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-over-image-image.text-over-image-mobile > picture > img",
+    "x": 0,
+    "y": 5061,
+    "w": 360,
+    "h": 601,
+    "text": "",
+    "file": "media_178355386b4a60bfaa57cdcc8bf973ef2e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-inner.fio-grid > div.faq-title.t-title3 > h3#frequentlyasked-questions",
+    "x": 24,
+    "y": 5697,
+    "w": 312,
+    "h": 29,
+    "level": 3,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-title.t-title3 > h3#frequentlyasked-questions > span",
+    "x": 24,
+    "y": 5696,
+    "w": 304,
+    "h": 29,
+    "text": "Frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-is-frameio",
+    "x": 24,
+    "y": 5757,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "what is frame.io?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio > span#faq-1-1-q",
+    "x": 24,
+    "y": 5757,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio > span#faq-1-1-q",
+    "x": 24,
+    "y": 5757,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-is-frameio-camera-to-cloud",
+    "x": 24,
+    "y": 5842,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "what is frame.io camera to cloud?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-camera-to-cloud > span#faq-2-2-q",
+    "x": 24,
+    "y": 5842,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io camera to cloud?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-camera-to-cloud > span#faq-2-2-q",
+    "x": 24,
+    "y": 5842,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io camera to cloud?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-is-frameio-enterprise",
+    "x": 24,
+    "y": 5926,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "what is frame.io enterprise?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-enterprise > span#faq-3-3-q",
+    "x": 24,
+    "y": 5926,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io enterprise?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-enterprise > span#faq-3-3-q",
+    "x": 24,
+    "y": 5926,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io enterprise?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-frameio-plan-do-i-need-to-use-camera-to-cloud",
+    "x": 24,
+    "y": 6011,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "what frame.io plan do i need to use camera to cloud"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-frameio-plan-do-i-need-to-use-camera-to-cloud > span#faq-4-4-q",
+    "x": 24,
+    "y": 6011,
+    "w": 312,
+    "h": 39,
+    "text": "what frame.io plan do i need to use camera to cloud"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-frameio-plan-do-i-need-to-use-camera-to-cloud > span#faq-4-4-q",
+    "x": 24,
+    "y": 6011,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what frame.io plan do i need to use camera to cloud",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-devices-support-frameio-camera-to-cloud",
+    "x": 24,
+    "y": 6115,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "what devices support frame.io camera to cloud"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-devices-support-frameio-camera-to-cloud > span#faq-5-5-q",
+    "x": 24,
+    "y": 6115,
+    "w": 312,
+    "h": 39,
+    "text": "what devices support frame.io camera to cloud"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-devices-support-frameio-camera-to-cloud > span#faq-5-5-q",
+    "x": 24,
+    "y": 6115,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "what devices support frame.io camera to cloud",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#i-have-a-creative-cloud-account-do-i-already-have-access-to-frameio",
+    "x": 24,
+    "y": 6219,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "i have a creative cloud account. do i already have access to frame.io?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#i-have-a-creative-cloud-account-do-i-already-have-access-to-frameio > span#faq-6-6-q",
+    "x": 24,
+    "y": 6219,
+    "w": 312,
+    "h": 39,
+    "text": "i have a creative cloud account. do i already have access to frame.io?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#i-have-a-creative-cloud-account-do-i-already-have-access-to-frameio > span#faq-6-6-q",
+    "x": 24,
+    "y": 6219,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "i have a creative cloud account. do i already have access to",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-content > div.book-end-title.t-title3 > h3#centralize-and-streamline-your-workflow-now",
+    "x": 24,
+    "y": 6375,
+    "w": 312,
+    "h": 58,
+    "level": 3,
+    "text": "centralize and streamline your workflow now."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-buttons > p.button-wrapper > a.button.primary",
+    "x": 106,
+    "y": 6456,
+    "w": 148,
+    "h": 38,
+    "text": "start free trial",
+    "href": "/welcome"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.footer-video > picture > img",
+    "x": -420,
+    "y": 6653,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "media_1123a592a25f967a645eccf43ecc2fd90d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 6924,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logotype",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 7006,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7033,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7068,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7102,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7137,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7172,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7207,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7241,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7276,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7311,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 7378,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7405,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7439,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7474,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7509,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7544,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7578,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7613,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7648,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 7715,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7741,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7776,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7811,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7846,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 7912,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7939,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7974,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8009,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 8075,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8102,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales",
+    "href": "/capture-to-campaign"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8133,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8168,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > a",
+    "x": 24,
+    "y": 8277,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > span.site-footer-copyright-text",
+    "x": 55,
+    "y": 8279,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8305,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8333,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8361,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences",
+    "href": "/capture-to-campaign"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8389,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 8417,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 8417,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 24,
+    "y": 8473,
+    "w": 16,
+    "h": 16,
+    "text": "instagram",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 50,
+    "y": 8473,
+    "w": 16,
+    "h": 16,
+    "text": "youtube",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 76,
+    "y": 8473,
+    "w": 16,
+    "h": 16,
+    "text": "facebook",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 102,
+    "y": 8473,
+    "w": 16,
+    "h": 16,
+    "text": "twitter",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 105,
+    "controls": 59,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "create better videos with fewer hurdles.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 2,
+    "image": 3
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "one platform. many advantages.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "accelerate your workflow with camera to cloud",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "stop waiting on hard drives",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "centralized collaboration",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "automatic uploads",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "workflow simplified",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 8,
+   "heading": "faster photo workflows",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "centralize everything from anywhere",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "one platform to rule them all",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "streamline review and approval",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 12,
+   "heading": "increase transparency",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "improve sharing",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "stay in the creative zone",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 7
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 15,
+   "heading": "creative by design. enterprise grade features by demand.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 6,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 6,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "centralize and streamline your workflow now.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 1
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what is frame.io?\" (y 5757) has no origin heading",
+   "text": "what is frame.io?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what is frame.io camera to cloud?\" (y 5842) has no origin heading",
+   "text": "what is frame.io camera to cloud?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what is frame.io enterprise?\" (y 5926) has no origin heading",
+   "text": "what is frame.io enterprise?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what frame.io plan do i need to use camera to cloud\" (y 6011) has no origin heading",
+   "text": "what frame.io plan do i need to use camera to cloud"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what devices support frame.io camera to cloud\" (y 6115) has no origin heading",
+   "text": "what devices support frame.io camera to cloud"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"i have a creative cloud account. do i already have access to frame.io?\" (y 6219) has no origin heading",
+   "text": "i have a creative cloud account. do i already have access to frame.io?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"one platform. many advantages.\": 0 origin → 4 served visible",
+   "band": 2,
+   "origin": 0,
+   "eds": 4,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"accelerate your workflow with camera to cloud\": 6 origin → 3 served visible (+3 clipped away)",
+   "band": 3,
+   "origin": 6,
+   "eds": 3,
+   "hidden": 3
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"workflow simplified\": 6 origin → 3 served visible (+3 clipped away)",
+   "band": 7,
+   "origin": 6,
+   "eds": 3,
+   "hidden": 3
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"streamline review and approval\": 6 origin → 3 served visible (+3 clipped away)",
+   "band": 11,
+   "origin": 6,
+   "eds": 3,
+   "hidden": 3
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"stay in the creative zone\": 7 origin → 4 served visible (+3 clipped away)",
+   "band": 14,
+   "origin": 7,
+   "eds": 4,
+   "hidden": 3
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 6,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 5,
+  "findings": 11,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 23,
+    "w": 114,
+    "h": 14
+   },
+   {
+    "x": 246,
+    "y": 76,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 463,
+    "w": 265,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 512,
+    "w": 222,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 560,
+    "w": 272,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 649,
+    "w": 268,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 673,
+    "w": 280,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 697,
+    "w": 251,
+    "h": 21
+   },
+   {
+    "x": 135,
+    "y": 755,
+    "w": 90,
+    "h": 16
+   },
+   {
+    "x": 134,
+    "y": 808,
+    "w": 112,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 983,
+    "w": 142,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 1006,
+    "w": 184,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1040,
+    "w": 247,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1089,
+    "w": 285,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1113,
+    "w": 290,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1137,
+    "w": 280,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1162,
+    "w": 301,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1186,
+    "w": 119,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1286,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1306,
+    "w": 128,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1330,
+    "w": 224,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1352,
+    "w": 215,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1434,
+    "w": 151,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1453,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1478,
+    "w": 213,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1500,
+    "w": 195,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1581,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1601,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1625,
+    "w": 224,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1647,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1729,
+    "w": 152,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1748,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1773,
+    "w": 223,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1795,
+    "w": 201,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1862,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1897,
+    "w": 185,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1931,
+    "w": 230,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2438,
+    "w": 190,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2463,
+    "w": 258,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2484,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2537,
+    "w": 177,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2562,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2583,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2636,
+    "w": 134,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2661,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2682,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2704,
+    "w": 78,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2756,
+    "w": 241,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2894,
+    "w": 264,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3401,
+    "w": 164,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3425,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3447,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3469,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3521,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3546,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3599,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3623,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3645,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3789,
+    "w": 239,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3823,
+    "w": 175,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 4330,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4355,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4376,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4429,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4454,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4475,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4528,
+    "w": 173,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4553,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4574,
+    "w": 213,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4626,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4776,
+    "w": 253,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4805,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4834,
+    "w": 189,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4862,
+    "w": 258,
+    "h": 29
+   },
+   {
+    "x": 48,
+    "y": 4926,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5453,
+    "w": 154,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 5476,
+    "w": 257,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 5510,
+    "w": 223,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 5545,
+    "w": 276,
+    "h": 36
+   },
+   {
+    "x": 48,
+    "y": 5614,
+    "w": 187,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5705,
+    "w": 125,
+    "h": 29
+   },
+   {
+    "x": 149,
+    "y": 5705,
+    "w": 179,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 5767,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5851,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5936,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6020,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6040,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6124,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6144,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6228,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6248,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 39,
+    "y": 6395,
+    "w": 281,
+    "h": 29
+   },
+   {
+    "x": 75,
+    "y": 6424,
+    "w": 211,
+    "h": 29
+   },
+   {
+    "x": 130,
+    "y": 6488,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7027,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7054,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7089,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7124,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7159,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7193,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7228,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7263,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7298,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7332,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7398,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7426,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7461,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7496,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7530,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7565,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7600,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7635,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7669,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7735,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7763,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7798,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7832,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7867,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7933,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7961,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7995,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8030,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8096,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8122,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8155,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8189,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 8300,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8326,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8354,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8382,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8410,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 8448,
+    "w": 56,
+    "h": 12
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 23,
+    "w": 114,
+    "h": 14
+   },
+   {
+    "x": 246,
+    "y": 76,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 463,
+    "w": 265,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 512,
+    "w": 222,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 560,
+    "w": 272,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 649,
+    "w": 268,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 673,
+    "w": 280,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 697,
+    "w": 251,
+    "h": 21
+   },
+   {
+    "x": 135,
+    "y": 755,
+    "w": 90,
+    "h": 16
+   },
+   {
+    "x": 134,
+    "y": 808,
+    "w": 112,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 983,
+    "w": 142,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 1006,
+    "w": 184,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1040,
+    "w": 247,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1089,
+    "w": 285,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1113,
+    "w": 290,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1137,
+    "w": 280,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1162,
+    "w": 301,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1186,
+    "w": 119,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1286,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1306,
+    "w": 128,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1330,
+    "w": 224,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1352,
+    "w": 215,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1434,
+    "w": 151,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1453,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1478,
+    "w": 213,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1500,
+    "w": 195,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1578,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1598,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1622,
+    "w": 224,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1644,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1726,
+    "w": 152,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1745,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1770,
+    "w": 223,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1792,
+    "w": 201,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1859,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1894,
+    "w": 185,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1928,
+    "w": 230,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2435,
+    "w": 190,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2460,
+    "w": 258,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2481,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2534,
+    "w": 177,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2559,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2580,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2633,
+    "w": 134,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2658,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2679,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2701,
+    "w": 78,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2753,
+    "w": 241,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2896,
+    "w": 264,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3402,
+    "w": 164,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3427,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3449,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3470,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3523,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3548,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3600,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3625,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3647,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3790,
+    "w": 239,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3825,
+    "w": 175,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 4332,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4356,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4378,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4431,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4455,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4477,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4530,
+    "w": 173,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4554,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4576,
+    "w": 213,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4628,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4783,
+    "w": 253,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4811,
+    "w": 241,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4840,
+    "w": 189,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 4869,
+    "w": 258,
+    "h": 29
+   },
+   {
+    "x": 48,
+    "y": 4933,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5460,
+    "w": 154,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 5482,
+    "w": 257,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 5517,
+    "w": 223,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 5551,
+    "w": 276,
+    "h": 36
+   },
+   {
+    "x": 48,
+    "y": 5621,
+    "w": 187,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5696,
+    "w": 125,
+    "h": 29
+   },
+   {
+    "x": 149,
+    "y": 5696,
+    "w": 179,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 5757,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5842,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5926,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6011,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6030,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6115,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6134,
+    "w": 121,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6219,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6238,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 39,
+    "y": 6374,
+    "w": 281,
+    "h": 29
+   },
+   {
+    "x": 75,
+    "y": 6403,
+    "w": 211,
+    "h": 29
+   },
+   {
+    "x": 130,
+    "y": 6467,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7005,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7033,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7068,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7102,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7137,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7172,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7207,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7241,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7276,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7311,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7377,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7405,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7439,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7474,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7509,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7544,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7578,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7613,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7648,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7714,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7741,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7776,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7811,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7846,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7911,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 7939,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7974,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8009,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8074,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8100,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8133,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8168,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 8279,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8305,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8333,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8361,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8389,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 8427,
+    "w": 56,
+    "h": 12
+   }
+  ]
+ }
+}

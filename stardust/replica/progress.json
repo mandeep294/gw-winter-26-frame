@@ -1,0 +1,752 @@
+{
+  "_provenance": {
+    "writtenBy": "replica phase 3/4 (creative-cloud archetype agent)",
+    "writtenAt": "2026-12-10T07:57:46.411739Z"
+  },
+  "types": {
+    "program": {
+      "archetype": "creative-cloud",
+      "pageType": "program",
+      "liveUrl": "https://frame.io/creative-cloud",
+      "prototype": "stardust/prototypes/creative-cloud-proposed.html",
+      "css": [
+        "stardust/prototypes/shared.css",
+        "stardust/prototypes/creative-cloud.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared.js"
+      ],
+      "main": "#page-wrapper",
+      "widths": {
+        "360": {
+          "rounds": 3,
+          "confirmations": 1,
+          "pixelAligned": 0.76,
+          "pixelUnaligned": 0.79,
+          "dh": -1,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 2
+          },
+          "chromeParity": "quiet",
+          "unitGeometry": "PASS",
+          "overflow": "ok (iter2 failed overflow 780px, fixed with paint containment)",
+          "verdict": "pass",
+          "evidence": "stardust/replica/gates/creative-cloud-360/verdict-iter4.json"
+        },
+        "1440": {
+          "rounds": 3,
+          "pixelAligned": 0.2,
+          "pixelUnaligned": 0.3,
+          "dh": -1,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 2
+          },
+          "chromeParity": "quiet",
+          "unitGeometry": "FAIL in iter3 (units declared that round); PASS out-of-round after fix (15 units, 0 off)",
+          "overflow": "ok",
+          "verdict": "accept-residual (rounds.mjs decide, cap reached)",
+          "postCapVerification": "build-side stitch vs frozen reference: aligned 0.21% / unaligned 0.30%; unit-geometry PASS; cap-probe PASS",
+          "evidence": "stardust/replica/gates/creative-cloud-1440/verdict-iter3.json"
+        }
+      },
+      "capProbe": "PASS at 2560 (content cap 2000 = 2000, 7/7 modules full-bleed)",
+      "justified": [
+        {
+          "probe": "visual",
+          "flag": "STRETCHED IMAGE x11 (shadow slices 2x500 / 390x2)",
+          "why": "mirrors source Shadow module: 1px-wide PNG slices stretched by design"
+        },
+        {
+          "probe": "content",
+          "flag": "FONT FORK advisory (svg <title> text, mega-link counters)",
+          "why": "svg titles have no rendered face on either side",
+          "permanent": true
+        },
+        {
+          "probe": "source-spec",
+          "flag": "speed-bump picture Δy +60 at scroll 0 (1440)",
+          "why": "source spec captured the image mid-parallax after the settle pass; runtime probe shows transform none / top 7083 at scroll 0, which the prototype reproduces"
+        }
+      ],
+      "residuals": [
+        {
+          "width": 1440,
+          "probe": "unit-geometry",
+          "cause": "repeated-unit families declared in iter3; source picture>img granularity and full-bleed unit boxes mirrored after the cap",
+          "pct": 0,
+          "flaggedFor": "user",
+          "fixedOutOfRound": true
+        },
+        {
+          "width": 360,
+          "band": "y 7500-8500",
+          "pct": 5.2,
+          "cause": "speed-bump background crop/scale differs slightly from live rendition (same image, same object-position); plus book-end glow blend",
+          "flaggedFor": "user"
+        },
+        {
+          "band": "rows 1052:76 (1440) / 972:56 (360)",
+          "pct": null,
+          "cause": "logo-wall marquee: nondeterministic position, masked by the frozen reference",
+          "flaggedFor": "delivery",
+          "permanent": true
+        },
+        {
+          "band": "rows 8172:236 (1440) / 8632:196 (360)",
+          "pct": null,
+          "cause": "book-end footer video (Wistia HLS blob): live frames vary per capture; prototype shows the source poster image",
+          "flaggedFor": "delivery",
+          "permanent": true
+        }
+      ],
+      "captureState": [
+        {
+          "what": "logo-wall marquee frozen at frame 0 = captured offset by stitch-shot",
+          "where": "section 1 logo wall",
+          "restoreAtDelivery": "continuous marquee ~175px/s (implemented as CSS animation; reduced-motion: static)"
+        },
+        {
+          "what": "book-end arcs video shown as its poster image (no source file harvestable: blob/HLS)",
+          "where": "section 6 footer video",
+          "restoreAtDelivery": "autoplay muted loop video (Wistia media) behind the footer"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "header scroll morph: hide (-116px) on scroll down, back without banner (-36px) on scroll up, whole near top",
+          "desktop hover mega-menus (Features/Enterprise/Resources) with backdrop expanding to --subnav-height",
+          "mobile drawer toggle (NavMobile_open, noScroll)",
+          "FAQ accordion open (AccordionItem_isOpen)",
+          "scroll-linked section parallax: revealed section -24.8rem->0, covering section +24.8rem->0 (power2), desktop only",
+          "side-by-side image parallax 0->-8rem (mobile -4rem) per item; speed-bump background parallax desktop only",
+          "footer slide -100px->0 over the last footer-height of scroll (>=768)",
+          "logo-wall marquee"
+        ],
+        "implemented": [
+          "header scroll morph (shared.js)",
+          "hover/click mega-menus (shared.js + CSS)",
+          "mobile drawer with groups (shared.js)",
+          "FAQ accordion (shared.js)",
+          "section reveal/cover parallax (shared.js)",
+          "image parallax (shared.js, data-parallax-img)",
+          "footer progress (shared.js)",
+          "logo-wall marquee (CSS animation)",
+          "footer language selector panel (click)"
+        ],
+        "dead": [],
+        "notes": "motion-compare: class-name MISSING lines are naming equivalents (is-open / is-drawer-open / html overflow lock); header restore timing within one sample"
+      },
+      "status": "residuals-logged"
+    },
+    "landing": {
+      "archetype": "index",
+      "pageType": "landing",
+      "liveUrl": "https://frame.io/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/shared.css",
+        "stardust/prototypes/index.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared.js",
+        "stardust/prototypes/index.js"
+      ],
+      "main": "#page-wrapper",
+      "widths": {
+        "360": {
+          "rounds": 3,
+          "pixelAligned": 1.45,
+          "pixelUnaligned": 3.15,
+          "dh": -2,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 4
+          },
+          "chromeParity": "quiet (crops: header 0.22%, footer 0.67%)",
+          "unitGeometry": "FAIL in iter3 (bento card 2 foreground glow slices 195 vs 188 px); PASS out-of-round after fix (11 units, 0 off)",
+          "overflow": "ok",
+          "verdict": "accept-residual (rounds.mjs decide, cap reached)",
+          "postCapVerification": "unit-geometry 360 PASS (units-post.txt); build-side stitch vs frozen reference aligned 1.45% / unaligned 3.15% (unchanged)",
+          "evidence": "stardust/replica/gates/index-360/verdict-iter3.json"
+        },
+        "1440": {
+          "rounds": 3,
+          "pixelAligned": 4.21,
+          "pixelUnaligned": 4.22,
+          "dh": 1,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 2,
+            "nothingLostYellow": 0,
+            "advisory": 4,
+            "note": "the 2 reds are ROLE SWAP flakes on the live side ('Book a Meeting', 'Talk with Sales'); out-of-round re-run 0 red / 0 nothing-lost (content-diff-post.txt)"
+          },
+          "chromeParity": "quiet (crops: header 0.21%, footer 1.80%)",
+          "unitGeometry": "PASS (11 units, 0 off)",
+          "overflow": "ok",
+          "verdict": "accept-residual (rounds.mjs decide, cap reached)",
+          "postCapVerification": "content-diff 0 red / 0 nothing-lost (content-diff-post.txt); build-side stitch vs frozen reference aligned 4.21% (unchanged); cap-probe PASS",
+          "evidence": "stardust/replica/gates/index-1440/verdict-iter3.json"
+        }
+      },
+      "capProbe": "PASS at 2560 (content cap 2000 = 2000, module 254 = 254, 3 full-bleed; evidence stardust/replica/gates/index-2560/cap-iter.json)",
+      "justified": [
+        {
+          "probe": "source-spec",
+          "flag": "compare not exit 0: 0 section height deltas at both widths (total offset 3 px / 6 px), node offs only",
+          "why": "section 4 nodes +248 at 1440 = the covering-section parallax state the spec captured (0) vs scroll-0 rest (248, as live measure shows); logo-wall marquee, hero/pothole video elements and the HeroGradient canvas pair by order; multi-image and mosaic media sit at scroll-dependent parallax offsets"
+        },
+        {
+          "probe": "content",
+          "flag": "ROLE SWAP 'Book a Meeting' / 'Talk with Sales' (source cta vs build body), 1440 iter2-3, 360 iter1",
+          "why": "live-side hydration flake: the same probe classifies both as body on both sides in other runs (index-1440 content-diff-post.txt, index-360 content-diff-post.txt)"
+        },
+        {
+          "probe": "visual",
+          "flag": "STRETCHED IMAGE (shadow slices 2x500 / 390x2)",
+          "why": "mirrors the source Shadow module: 1px slices stretched by design",
+          "permanent": true
+        },
+        {
+          "probe": "content",
+          "flag": "FONT FORK advisory (logo svg titles)",
+          "why": "svg <title> text has no rendered face on either side",
+          "permanent": true
+        }
+      ],
+      "residuals": [
+        {
+          "width": 1440,
+          "band": "y 2000-2500",
+          "pct": 31.5,
+          "cause": "capture-state: the frozen live reference shows section 1's upper modules (eyebrow/title, hero-transition media, touts) unrevealed (near-black) under the gate's timer hold; the prototype shows the revealed state visitors see",
+          "flaggedFor": "user"
+        },
+        {
+          "width": 1440,
+          "band": "y 9000-9500",
+          "pct": 11,
+          "cause": "standout mosaic: the live columns/device ride a GSAP scroll parallax, so the live stitch loses the lower cards at a chunk seam; prototype holds the captured offsets statically",
+          "flaggedFor": "delivery"
+        },
+        {
+          "band": "rows 0:268,792:216,2692:536,3772:116,4052:696,4772:616,5652:656,6572:356,8172:216,8412:616,10832:236 (1440) / 672:116,872:76,2332:36,3132:176,4952:76,5092:56,7592:116,13692:196 (360)",
+          "pct": null,
+          "cause": "self-varying live rows masked by the frozen reference (announcement/header, logo-wall marquee, autoplay videos in hero, potholes and multi-image media, mosaic, footer arcs video)",
+          "flaggedFor": "delivery",
+          "permanent": true
+        },
+        {
+          "band": "hero section haze",
+          "pct": null,
+          "cause": "HeroGradient WebGL canvas replaced by a static measured radial-gradient stand-in",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "captureState": [
+        {
+          "what": "logo-wall marquee frozen at frame 0 = captured offset",
+          "where": "section 0 logo wall",
+          "restoreAtDelivery": "continuous marquee (shared CSS animation; reduced-motion: static)"
+        },
+        {
+          "what": "hero, hero-transition, multi-image side-by-side and pothole videos shown as their poster/thumbnail images (hero/transition/side-by-side sources are blob/HLS, not harvestable)",
+          "where": "sections 0, 1, 3",
+          "restoreAtDelivery": "autoplay muted loop video (Wistia media; pothole mp4s: embed-ssl.wistia.com/deliveries/b47bafe1dd4f48373b753b83e59d38a1.mp4, a1e6ceb63565a3e656b562e56ead4ab58511276d.mp4, bf82f5053890bc15413331d00de61ddb.mp4)"
+        },
+        {
+          "what": "book-end arcs video shown as its poster image",
+          "where": "section 4 footer video",
+          "restoreAtDelivery": "autoplay muted loop video behind the footer"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "header scroll morph (shared)",
+          "carousel description/arrow click: active description + slide, end arrow disabled",
+          "multi-image side-by-side media parallax (transform .5s, scroll-linked)",
+          "hero transition scale 1.3 -> 1 (scroll-linked)",
+          "image load fade (Image_animated opacity 0 -> 1, .4s)",
+          "video thumbnail -> video crossfade (opacity .2s) and hero video autoplay loop",
+          "standout mosaic column/device scroll parallax (GSAP transforms)"
+        ],
+        "implemented": [
+          "header scroll morph (shared.js)",
+          "carousel with touts (index.js)",
+          "multi-image media parallax +12% -> -12% (index.js + CSS)",
+          "hero transition scale via --hero-progress (index.js + CSS)",
+          "image load fade (index.js + CSS)"
+        ],
+        "dead": [
+          "bento card hover (no measured diff)",
+          "pricing info button hover (no measured diff)"
+        ],
+        "notes": "motion-compare 1440/360: class MISSING lines are naming equivalents (is-active / is-disabled); header restore threshold y<=150 vs live y<=200 is the shared canon's (not changed); hero/pothole videos and mosaic parallax not implemented (videos: captureState restoreAtDelivery; mosaic: unrecorded GSAP magnitudes, logged residual); pixel re-run after motion returned to the gated values (1440 4.21%, 360 1.45%)"
+      },
+      "status": "residuals-logged"
+    },
+    "listing": {
+      "archetype": "whats-new",
+      "pageType": "listing",
+      "liveUrl": "https://frame.io/whats-new",
+      "prototype": "stardust/prototypes/whats-new-proposed.html",
+      "css": [
+        "stardust/prototypes/shared.css",
+        "stardust/prototypes/whats-new.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared.js",
+        "stardust/prototypes/whats-new.js"
+      ],
+      "main": "#page-wrapper",
+      "widths": {
+        "360": {
+          "rounds": 2,
+          "pixelAligned": 1.01,
+          "pixelUnaligned": 1.05,
+          "dh": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 12,
+            "nothingLostYellow": 0,
+            "advisory": 2,
+            "note": "the 12 reds are MISSING ICON on the live side only: the source's lazy carousel slide images are 48x48 placeholders in content-diff's unscrolled probe (287x382 once scrolled); evidence slide-img-probe.txt, content-diff-icons-post.txt"
+          },
+          "chromeParity": "quiet (crops: header 0.36%, footer 0.66%)",
+          "unitGeometry": "PASS (8 units, 0 off)",
+          "overflow": "ok",
+          "verdict": "accept-residual (rounds.mjs decide after 2 counted rounds; every other bar item passes)",
+          "evidence": "stardust/replica/gates/whats-new-360/verdict-iter2.json"
+        },
+        "1440": {
+          "rounds": 2,
+          "pixelAligned": 0.57,
+          "pixelUnaligned": 0.68,
+          "dh": -1,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 2
+          },
+          "chromeParity": "quiet (crops: header 0.33%, footer 0.01%)",
+          "unitGeometry": "PASS (9 units, 0 off)",
+          "overflow": "ok",
+          "verdict": "pass (iter2, post-motion)",
+          "evidence": "stardust/replica/gates/whats-new-1440/verdict-iter2.json"
+        }
+      },
+      "capProbe": "PASS at 2560 (content cap 2000 = 2000, 2 full-bleed modules; evidence stardust/replica/gates/whats-new-2560/cap-iter.json)",
+      "justified": [
+        {
+          "probe": "source-spec",
+          "flag": "compare not exit 0: 0 section height deltas at both widths (total offset 3 px / 1 px), node offs only",
+          "why": "section 2 nodes +248 at 1440 = the covering-section parallax state the spec captured (0) vs scroll-0 rest (248), as on index; shadow slices pair by order; live card images report object-position 50% 50% (the inline --object-position var is not applied on the source); the pothole video is shown as its poster (captureState)"
+        },
+        {
+          "probe": "content",
+          "flag": "MISSING ICON x12 at 360 (carousel slide images, source 48x48)",
+          "why": "live lazy-placeholder state under the unscrolled probe; slide-img-probe.txt"
+        },
+        {
+          "probe": "visual",
+          "flag": "STRETCHED IMAGE (shadow slices 2x500 / 390x2)",
+          "why": "mirrors the source Shadow module: 1px slices stretched by design",
+          "permanent": true
+        },
+        {
+          "probe": "content",
+          "flag": "FONT FORK advisory (carousel logo svg titles)",
+          "why": "svg <title> text has no rendered face on either side",
+          "permanent": true
+        },
+        {
+          "probe": "content",
+          "flag": "ICON MOVED [header] advisory (logo svg anchor)",
+          "why": "same canon header as the gated archetypes; anchor naming only"
+        }
+      ],
+      "residuals": [
+        {
+          "width": 360,
+          "band": "content-diff attribute layer",
+          "pct": null,
+          "cause": "capture-state: source slide <img> lazy placeholders (48x48) read as icons before the carousel is scrolled into view",
+          "flaggedFor": "delivery"
+        },
+        {
+          "band": "rows 3352:216,4092:96,4892:236 (1440) / 3672:276,3992:76,5492:176 (360)",
+          "pct": null,
+          "cause": "self-varying live rows masked by the frozen reference (pothole and footer arcs videos, carousel glow canvas)",
+          "flaggedFor": "delivery",
+          "permanent": true
+        },
+        {
+          "band": "carousel slide glow",
+          "pct": null,
+          "cause": "source Glow_glowCanvas (WebGL) behind the active slides not recreated; the static Shadow slices carry the glow",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "captureState": [
+        {
+          "what": "pothole video shown as its 1080x1080 thumbnail",
+          "where": "section 1 pothole",
+          "restoreAtDelivery": "autoplay muted loop video (embed-ssl.wistia.com/deliveries/bf82f5053890bc15413331d00de61ddb.mp4)"
+        },
+        {
+          "what": "book-end arcs video shown as its poster image",
+          "where": "section 2 footer video",
+          "restoreAtDelivery": "autoplay muted loop video behind the footer"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "header scroll morph (shared)",
+          "hero scroll dim (decorations_overlay opacity 0 -> .9 over the hero height)",
+          "Show More / Show Less toggle: all 20 hidden cards, caret rotate .06s",
+          "carousel next arrow / dots: next slide gains isActive, dot active, inactive dim + lockup opacity .5s",
+          "image load fade (Image_animated: cards .5s, slides .4s)",
+          "pothole and footer video thumbnail -> video crossfade (.2s)"
+        ],
+        "implemented": [
+          "header scroll morph (shared.js)",
+          "hero scroll dim (whats-new.js)",
+          "Show More / Show Less (whats-new.js + CSS)",
+          "two-up carousel arrows, dots, slide activation (role=button slides, whats-new.js)",
+          "image load fade (whats-new.js + CSS)"
+        ],
+        "dead": [
+          "editorial card hover (no measured diff)",
+          "carousel slide hover (no measured diff)"
+        ],
+        "notes": "motion-compare 1440/360: class MISSING lines are naming equivalents (is-active / dots is-active); transform timing advisory = the build track slide (.6s) vs the live JS-driven slide move (not a CSS transition); videos not implemented (captureState restoreAtDelivery); 1440 iter2 and 360 iter2 ran after the motion layer"
+      },
+      "status": "residuals-logged"
+    },
+    "unique": {
+      "archetype": "pricing",
+      "pageType": "unique",
+      "liveUrl": "https://frame.io/pricing",
+      "prototype": "stardust/prototypes/pricing-proposed.html",
+      "css": [
+        "stardust/prototypes/shared.css",
+        "stardust/prototypes/pricing.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared.js",
+        "stardust/prototypes/pricing.js"
+      ],
+      "main": "#page-wrapper",
+      "widths": {
+        "360": {
+          "rounds": 3,
+          "pixelAligned": 1.14,
+          "pixelUnaligned": 3.36,
+          "dh": -41,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 10
+          },
+          "chromeParity": "quiet (crops: header 0.24%, footer 0.00%)",
+          "unitGeometry": "PASS (17 units, 0 off)",
+          "overflow": "ok",
+          "verdict": "accept-residual (rounds.mjs decide, cap reached): dh -41 = build dropped the kept isStuck +40px plan-header padding after the table (pricing.js regression in the iter3 fix, corrected after the round) + alternating 1px row-rounding steps in the plan slides",
+          "evidence": "stardust/replica/gates/pricing-360/verdict-iter3.json"
+        },
+        "1440": {
+          "rounds": 3,
+          "pixelAligned": null,
+          "pixelUnaligned": 0.47,
+          "dh": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "structuralRed": 4,
+            "nothingLostYellow": 0,
+            "advisory": 10,
+            "note": "the 4 reds are ROLE SWAP live-side hydration flakes ('Book a meeting', 'Book a Meeting' x2, 'Talk with Sales'); out-of-round re-run 0 red / 0 nothing-lost (content-diff-post.txt)"
+          },
+          "chromeParity": "quiet (crops: header 0.20%, footer 0.01%)",
+          "unitGeometry": "PASS (17 units, 0 off)",
+          "overflow": "ok",
+          "verdict": "accept-residual (rounds.mjs decide, cap reached; every bar item passes, the reds are the content-diff flake)",
+          "evidence": "stardust/replica/gates/pricing-1440/verdict-iter3.json"
+        }
+      },
+      "capProbe": "PASS at 2560 (fluid content on both sides, 4 full-bleed modules; evidence stardust/replica/gates/pricing-2560/cap-iter.json)",
+      "justified": [
+        {
+          "probe": "source-spec",
+          "flag": "compare not exit 0: 0 section height deltas at both widths (total offset 0 px / 1 px), node offs only",
+          "why": "logo-wall marquee svgs pair by order while the row animates (captured rest offset -250px, as the program archetype froze its own); the quote pothole media sits at its scroll-linked parallax state (source --pothole-progress) — the spec captured a mid-scroll state, the prototype at scroll 0; section shadow slices within 3 px"
+        },
+        {
+          "probe": "content",
+          "flag": "ROLE SWAP x4 at 1440 iter3 (source cta vs build body)",
+          "why": "live-side hydration flake, same texts as the landing archetype; 360 iter3 and the 1440 out-of-round re-run classify them identically on both sides (content-diff-post.txt)"
+        },
+        {
+          "probe": "visual",
+          "flag": "STRETCHED IMAGE (shadow slice 2x500)",
+          "why": "mirrors the source Shadow module: 1px slices stretched by design",
+          "permanent": true
+        },
+        {
+          "probe": "content",
+          "flag": "FONT FORK advisory (logo-wall svg titles)",
+          "why": "svg <title> text has no rendered face on either side",
+          "permanent": true
+        },
+        {
+          "probe": "content",
+          "flag": "ICON MOVED [header] advisory (logo svg anchor)",
+          "why": "same canon header as the gated archetypes; anchor naming only"
+        },
+        {
+          "probe": "content",
+          "flag": "MISSING BODY / EXTRA advisory '$ 0' vs '$0' (x3)",
+          "why": "the source splits the price into two text nodes ($<!-- -->0); same visible string"
+        }
+      ],
+      "residuals": [
+        {
+          "width": 360,
+          "band": "page height / row steps",
+          "pct": null,
+          "cause": "iter3 build dropped the source's kept isStuck state (+40px plan-header padding) after the table; corrected in pricing.js after the capped round — prototype table 360: aligned 0.74% (1.04%), dh +1; what remains is 12+ alternating 1px offset steps (19px total > bound 8) in the stuck-header/plan-slide stretch of the stitch: static layout matches to the sub-pixel (header 3182.42/150.50, slide categories at the same fractional y on both sides), so the steps come from the stitched scroll states, not the layout",
+          "flaggedFor": "delivery"
+        },
+        {
+          "width": 1440,
+          "band": "rows 1392:96 (1440) / 3012:56, 3372:236 (360)",
+          "pct": null,
+          "cause": "self-varying live rows masked by the frozen reference (logo marquee, plan switcher/sticky header)",
+          "flaggedFor": "delivery",
+          "permanent": true
+        },
+        {
+          "band": "quote pothole (y 7000-7500 at 1440 iter1-2)",
+          "pct": null,
+          "cause": "scroll-linked state of the source media (--pothole-progress) and the covering section's shadow at the stitch positions; reproduced in pricing.js, gone in iter3 (0.47% page)",
+          "flaggedFor": "delivery"
+        },
+        {
+          "band": "plan cards: annual prices",
+          "pct": null,
+          "cause": "the Monthly/Annually toggle only moves its active state in the prototype: the annual price figures are not in the capture (no rewording, nothing invented)",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "captureState": [
+        {
+          "what": "logo wall marquee frozen at the captured offset (-250px)",
+          "where": "section 0 logo wall",
+          "restoreAtDelivery": "continuous marquee (shared logo-wall animation)"
+        },
+        {
+          "what": "Calendly 'Schedule a Meeting' floating widget not rendered",
+          "where": "body (third-party, outside the content root)",
+          "restoreAtDelivery": "Calendly embed as configured on the source"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "header scroll morph (shared)",
+          "compare-plans header sticks (isStuck) and steps below the site header when it shows (isDesktopNavigationShowing, .12s/.3s)",
+          "mobile sticky plan CTA bar slides up while the table is stuck (stickyCtaContainer.sticky, .5s)",
+          "mobile plan switcher: selectedPlan + opacity/background .5s, plan slides follow",
+          "Monthly/Annually radio isActive",
+          "compare category accordion: icon rotate + height .5s",
+          "FAQ accordion: icon rotate + height .5s",
+          "pothole image load fade (Image_animated .4s)",
+          "scroll-linked parallax: pricing background yPercent -10 -> 10, pothole media (--pothole-progress)"
+        ],
+        "implemented": [
+          "header scroll morph (shared.js)",
+          "sticky header + nav-showing offset (pricing.js)",
+          "mobile sticky CTA bar (pricing.js + CSS)",
+          "plan switcher, slides, CTA slide (pricing.js)",
+          "plan toggle active state (pricing.js)",
+          "category accordions with integer panel heights (pricing.js)",
+          "FAQ accordion (shared.js)",
+          "pothole image fade (lazy + pricing.js)",
+          "background + pothole parallax, covering-section shadow follow (pricing.js)"
+        ],
+        "dead": [
+          "radio/category/FAQ/switcher widget frames (no sampled track change on live)",
+          "card info button hover, View all Features hover (no measured diff)",
+          "Calendly widget transitions (third party, outside the content root)"
+        ],
+        "notes": "motion-compare 1440/360: class MISSING lines are naming equivalents (is-stuck / is-nav-showing / is-sticky / is-selected / is-active / is-open); header scroll-morph timing advisory is the shared canon's (as on the other archetypes); 1440 iter3 and 360 iter3 ran after the motion layer"
+      },
+      "prototypeTable": "1440: 0.47%, dh 0, clipped 0, PASS (stardust/replica/gates/prototypes-1440/summary.md); 360: aligned 0.74% (1.04%), dh +1, clipped 0, FAIL on offsets alone (12+ x 1px steps, 19px > bound 8) — residual above (stardust/replica/gates/prototypes-360/summary.md)",
+      "status": "residuals-logged"
+    }
+  },
+  "siblings": {
+    "ai": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "bentos head-mid head-before-124 head-after-24 before-24 after-124;book-end before-124;hero-gradient screen after-24;hero-transition-v4 head-before-124 head-after-24 before-24;side-by-sides bleed after-124 before-124;side-by-sides lockup after-80 before-124;standalone-media before-24 after-24;standalone-text before-124 after-24;text-over-image revealed covered;touts four covered before-24;touts three before-24 after-80;"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/ai/index.html"
+    },
+    "content-supply-chain": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "bentos head-before-80 head-after-36 before-36 after-124;bentos head-center head-after-24 before-24 after-80;bentos head-mid head-before-80 head-after-36 before-36 after-80;bentos head-wide head-before-80 head-after-36 before-36 after-80;book-end before-124;side-by-sides stack;speed-bump before-124 after-124;standalone-text ends-with after-32;standalone-text quote-display before-80 after-160;"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/content-supply-chain/index.html"
+    },
+    "creative-management-platform": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "bentos head-before-124 head-after-24 before-24 after-62;bentos head-before-62 head-after-24 before-24 after-96;bentos head-mid head-after-24 before-24;bentos head-mid head-before-124 head-after-24 before-24 after-80;bentos head-mid head-before-80 head-after-24 before-24;book-end before-124;book-end plain;hero middle covered;pothole-v4 last;"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/creative-management-platform/index.html"
+    },
+    "drive": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "book-end before-24;faq before-124;hero-gradient screen;standalone-media covered revealed playable;touts three head-center revealed head-after-24 before-24 after-124;"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/drive/index.html"
+    },
+    "transfer": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "book-end before-124;hero-gradient screen covered;pothole dim;touts three head-center head-before-124 head-after-24 before-24 after-124;"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/transfer/index.html"
+    },
+    "centralized-platform": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "side-by-sides-bleed"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/centralized-platform/index.html"
+    },
+    "capture-review-deliver": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "pothole-dim side-by-sides-bleed"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/capture-review-deliver/index.html"
+    },
+    "photo-cloud-workflow": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "pothole-dim"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/photo-cloud-workflow/index.html"
+    },
+    "capture-to-campaign": {
+      "archetype": "creative-cloud",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/capture-to-campaign/index.html"
+    },
+    "security": {
+      "archetype": "creative-cloud",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/security/index.html"
+    },
+    "stamp-enterprise": {
+      "archetype": "creative-cloud",
+      "variants": [
+        "speed-bump-quote standalone-text-center standalone-text-covered standalone-text-revealed"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/stamp-enterprise/index.html"
+    }
+  }
+}

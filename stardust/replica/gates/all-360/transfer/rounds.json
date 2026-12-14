@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached (3 rounds): 10.48% aligned — HeroScreen phone media crop, pothole phone layout",
+          "at": "2026-12-10T14:17:22.131Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

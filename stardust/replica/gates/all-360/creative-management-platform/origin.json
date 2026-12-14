@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/creative-management-platform",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/creative-management-platform",
+    "capturedAt": "2026-12-10T14:05:46.570Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.13,
+    "variableRows": 196,
+    "maskArg": "10912:196"
+  },
+  "note": "reused stardust/replica/gates/all-360/creative-management-platform/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T14:14:17.598Z"
+}

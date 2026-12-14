@@ -1,0 +1,1562 @@
+{
+ "url": "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/launch-5dd5dd2177e6.min.js",
+ "pages": 6,
+ "build": "buildInfo:{minified:!0,buildDate:\"2026-12-07T21:17:46Z\",turbineBuildDate:\"2026-06-04T21:23:22Z\",turbineVersion:\"29.1.0\"}",
+ "orgId": "9E1005A551ED61CA0A490D45@AdobeOrg",
+ "extensions": [
+  "Simple Custom Code Action",
+  "Core",
+  "Gainsight PX",
+  "Adobe Content Analytics"
+ ],
+ "webSdk": null,
+ "target": null,
+ "dataElements": [
+  {
+   "name": "alloy_configure",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.adobe.experienceCloud.helpxVisit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "xdm._adcloud.advertisingStitchID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "adobe_Locale",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.adobe.experienceCloud.adobeVisit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.campaign.external.affiliate.campaignInfo.uid.uidInfo",
+   "type": "customCode",
+   "source": "/",
+   "selectors": []
+  },
+  {
+   "name": "otherConsents",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "max_url",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.primaryEvent.eventInfo.interaction",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "[id=",
+    "[daa-im] [daa-ll],[daa-im][daa-ll],[data-daa-im] [data-daa-ll],[data-daa-im][data-daa-ll]"
+   ]
+  },
+  {
+   "name": "mediaAnalyticsUpdateTopFrame",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "productListItems",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_onBeforeEventSend",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "acrobatEngagedVisit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_beforeUnload",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "cmp.state",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_setRedditEngagementFlags",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "engagedVisit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.adobe.experienceCloud.dxVisits",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_all",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.adobe.experienceCloud.acrobatSecondVisits",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_unload",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.adobe.experienceCloud.secondVisits",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_pageView",
+   "type": "customCode",
+   "source": "/",
+   "selectors": [
+    "meta[name="
+   ]
+  },
+  {
+   "name": "data.productListitems",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "enableIMS",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_explicitConsentCountries",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "isNewSchemaDomains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "SophiaLogic",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_onProfile",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.page.pageInfo.language",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "adobe_processedPageNameLogic",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_loadScript",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_privacy",
+   "type": "customCode",
+   "source": "adobe:privacyConsent",
+   "selectors": []
+  },
+  {
+   "name": "engagedUser",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_setFireflyMarketingFlags",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "gainsight_prodKey",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "feds.entitlements",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "demandbase",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "adobe_ecid",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.page.category",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_rs_overrides",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "enableFeds",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "#feds-script"
+   ]
+  },
+  {
+   "name": "removeAccessToken",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "adobe_parseQueryParams",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "enableDemandbase",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dnb",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_handleResponse",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_getDomain",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "percentPageViewed",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "consent",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "serverTiming",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "fireflyGenerate",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "languageMapper",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_loadImageTag",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "mbox_parameter_entityId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.adobe.experienceCloud.agiCampaign",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "sha256",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_getNewRepeat",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_copyLocation",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "locationHintData",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "adobe_urlRegions",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_event",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "meta[name="
+   ]
+  },
+  {
+   "name": "hasGnav",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "is_404",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.organization.bombora",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "bcIncludedPages",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "isStudent",
+   "type": "customCode",
+   "source": "/",
+   "selectors": []
+  },
+  {
+   "name": "_deepMerge",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "mbox_parameter_feds_aud",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "isFirstVisit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.search.filters",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pageload_abort",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "adobe_domains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_setAcrobatMarketingFlags",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_trimEmptyObjects",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_at_property_overrides",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_alloy_sendEventStateless",
+   "type": "customCode",
+   "source": "https://ns.adobe.com/experience/alloy",
+   "selectors": []
+  },
+  {
+   "name": "isMilo",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_loadIFrame",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alloy_target",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "digitalData.primaryUser.primaryProfile.profileInfo",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_getQueryParam",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "adobe_pageNameLogic",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "RL061ca3b285704eef96f89ff235007140",
+   "name": "C4-73-Demandscience",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RCb9ba7628ac124f88b80cb7710d269e83-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "cdn.webexperiences.com",
+    "wec-assets.terminus.services"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL10e5253598ad47dab43470e76c99fabb",
+   "name": "C4-68-Integrate",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1d34116468c648b6b080b1403c94ae4a",
+   "name": "C4-57-TTD-Cookie",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1f79b7b73664437c9dd3eed38808aae1",
+   "name": "DC-66-evaluateRulesets",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL211edacbe0bb4403b5fd1c240166199a",
+   "name": "C2-56-AttributionCookies",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL24cc61fecf6f49cba86d977c85a4f0a6",
+   "name": "C2-61-PushNotification",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RCd1fcb50f92bb40bca106c46de99e6704-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "express-stage.adobe.com",
+    "express.adobe.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2a91ad01e5b54745b46339e5b81afb0b",
+   "name": "C4-82-Kakao",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2c8adf50687d4d97ac3c971a7c39d04d",
+   "name": "C4-62-LinkedIn_Custom",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL343ef184cf9b462ebd3c7ef0359a83a5",
+   "name": "DC-propositionDismiss",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL361b63a689dc4723bbbd93ee61b7c226",
+   "name": "C4-71-Amazon",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC6dd6e6ce540e4a2392378ee4e4453b8e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "c.amazon-adsystem.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL39ca9ec2d60045a99270b79563139197",
+   "name": "C4-59-Mobon",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3a3bbc26a4f24059ba22f6320fa1ed11",
+   "name": "DC-propositionDisplay",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3a3f3f4b20454262a2e8cac2f9e7dcf6",
+   "name": "C4-62-LinkedIn",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3b06e946f7ca4288a6923ca99dd42645",
+   "name": "Register Service Worker - Web Push(poc)",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL45664a49a1d24fff9327d512d5bd6695",
+   "name": "DC-66-subscribeRulesetItems",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL475dfbf42fc54bf6aaacf604b820f4f0",
+   "name": "C4-99-AlloyPrivacy",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL497e7769137f44b1b9132c63b214463d",
+   "name": "C4-102-Quantcast",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4ac02b467f1e4b77ad40d974d52a6c24",
+   "name": "DC-PropositionInteract",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4dfacdc266e74f498d07beee8c96670a",
+   "name": "C4-69-Dentsu",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4e248dafe9584678a1a92bfbb30712b7",
+   "name": "C4-67-Mathtag",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6171b68c60c44a26b47f7ebdf77c2132",
+   "name": "C4-103-DigitalZone",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6464fbb0f78d473e84a5dbf1736ce625",
+   "name": "C2-50-Zoominfo",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6b14e39cd3bc4c8983e453809a212177",
+   "name": "C4-Zeta",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6bb545f917ff454d847640df2e7c627d",
+   "name": "C3-61-MunchkinTag",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RCcaaaa703d1b749fcb52fc1472297526c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "munchkin.marketo.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6c9a9aeaa11848b38a3bbe422d5476d1",
+   "name": "C4-61-Bing",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL767f64eef2044ebda2d5942b889d3b1f",
+   "name": "WL-01-MAU",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL77b411c1066b4c96b693ab056041886b",
+   "name": "C4-84-Snapchat",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7ea2cdcc911e457783f282b7cd2e6259",
+   "name": "PV-10-Interaction",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7ec7a9897b724d488c0409913cbaf326",
+   "name": "c4-72-Pinterest",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RCc210f14f5cf0400584c6dc4974316873-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "s.pinimg.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL86ea52f33d404714b8c05208f2f78e7e",
+   "name": "DC-propositionFetch",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL890621e46de141a794c46fa0c9edfca4",
+   "name": "WL-04-initMediaTrack",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8a306ce17bcb4c18a5c7126263dc1be9",
+   "name": "AEP Web SDK",
+   "events": [
+    "customCode",
+    "directCall",
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC82aa037cd7954140bbd0158fb1473dbc-source.min.js"
+   ],
+   "consentGroups": [
+    "C0004",
+    "C0002",
+    "C0003"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8d2c5fd177d64f1dbea5c6843df43960",
+   "name": "C4-97-Quora",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8df083aa28b142419bc31c5c996fac87",
+   "name": "C2-52-ContentSquare",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9422502576b64711802f27cc61f480d1",
+   "name": "C4-63-TikTok",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL992cd8d804e548a8974e98091bb83408",
+   "name": "C4-99-GoogleGtag",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9a16df68128f4b778e402529d6e1c9a0",
+   "name": "C4-64-Yahoo",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9c4689a72d6e47a693ee994e1f13f078",
+   "name": "2-trigger-C2C4",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002",
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9c9008414dc94ff4b07d065f714208dc",
+   "name": "DC-55-event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9efb8e50598143ea92591388a1d1b128",
+   "name": "C4-MAX-Conversion",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa09ed74db3d7464d8f1d5b75286d8177",
+   "name": "C4-Firefly-Generate",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa714a7f03f454623bb625cc58c43ca24",
+   "name": "C2-51-DynamicChat",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaa04758c2d744282bddd7239d4a338e5",
+   "name": "C4-60-Facebook",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLadd0c0f67488433186db63ac4bb80432",
+   "name": "C4-73-Gainsight Ext",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/d4d114c60e50/a0e989131fd5/185b2427bb04/RC82aa037cd7954140bbd0158fb1473dbc-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaf3fcb45639947ae874f201d4c94ce45",
+   "name": "DC-50-bootstrapConversationalExperience",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb0632645d0c141e884961ce28e0fba95",
+   "name": "DC-04-pageView",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc1494c1005a54194b8528c5573692028",
+   "name": "Instantiate ACA Library",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc924e791fa434cbd9a312637e8068fc7",
+   "name": "C2-55-Qualtrics",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd0fb885106174a8ca7483996c3a61d78",
+   "name": "Direct Call | 60 | Trial Form Download",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd6037ca3a3e94978ae0776d2d207b6e2",
+   "name": "C2-50-DemandBase",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd9375b40adc7468ab13285f3b44e8d87",
+   "name": "C4-70-SizmekPixel",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdd1a9c71716a47c39c8c2dc321968013",
+   "name": "C4-83-ISpot",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe2b8fdf0f6504fe0a399f668907653fb",
+   "name": "DC-55-unload",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe341393c83564aacaa62cc79d7bb8942",
+   "name": "C4-80-AMO",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe774b852d92349358f98a9b2f7eab88f",
+   "name": "C4-65-RedditPixel",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe7c4b31f88f84e8a8066eac51b5b8b63",
+   "name": "AT-50-TriggerViewPlansPage",
+   "events": [
+    "customCode"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLefd5e9cd48ba4520b0d7113f9b860bce",
+   "name": "DomReady-70-pageloadVideo",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf03e2b6b210d4f1f82f89f2e0c14faf4",
+   "name": "C4-57-TTD",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf0716aa613674d68a200d031b1ff727a",
+   "name": "C4-91-Flashtalking",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf260370747724632b9ba598fdb9e5653",
+   "name": "C4-58-Naver",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf80379a705cb4514be5ef2fb8ebd8871",
+   "name": "C4-95-Podsight",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLff4d8a6fe5d34059a41cd6c4eba5fd2a",
+   "name": "C4-66-Teads",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  }
+ ]
+}

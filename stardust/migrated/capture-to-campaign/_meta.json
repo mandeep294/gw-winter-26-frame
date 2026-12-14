@@ -1,0 +1,367 @@
+{
+  "slug": "capture-to-campaign",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "creative-cloud",
+  "modules": [
+    "book-end",
+    "faq",
+    "hero",
+    "side-by-sides",
+    "speed-bump",
+    "text-over-image",
+    "touts"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "div",
+    "div",
+    "div"
+  ],
+  "canonShas": {
+    "header": "955ee3cee144",
+    "footer": "792d6f547daf",
+    "css": "2852cc75540c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frame.io | From Capture to Campaign",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "canonical": "https://frame.io/capture-to-campaign",
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frame.io | From Capture to Campaign",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "url": "https://frame.io/capture-to-campaign"
+  },
+  "migratedAt": "2026-12-10T12:06:42Z",
+  "designSha": "f93a55369a11",
+  "migrationJsonSha": "98b541000f9f",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e1c2cbe2444e",
+  "sourceProposedSha": "f7850197a7e1",
+  "fidelityTier": "sibling",
+  "archetypeSource": "creative-cloud",
+  "archetypeSha": "272794ed787b",
+  "variants": [],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /capture-to-campaign)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "cta-href",
+      "source": "button \"Watch the Video\" (videoModal)",
+      "target": "/media/capture-to-campaign/watch-the-video.mp4",
+      "reason": "video modal trigger authored as a link to the rehosted mp4; hero opens it in a dialog"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/drive",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/drive",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/ios-ipad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/transfer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/live",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy#my-personal-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de-de/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/es-es/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr-fr/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it-it/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ja-jp/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ko-kr/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pt-br/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ru-ru/capture-to-campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/zh-cn/capture-to-campaign",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "capture-to-campaign/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "capture-to-campaign/_meta.json",
+  "driverVersion": "1"
+}

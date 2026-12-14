@@ -1,0 +1,1859 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-10T19:35:57.942Z"
+  },
+  "pages": [
+    {
+      "path": "/ai",
+      "slug": "ai",
+      "file": "content/ai.html",
+      "blocks": [
+        {
+          "name": "hero-gradient",
+          "variants": [
+            "screen",
+            "after-24"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "covered",
+            "before-24",
+            "mobile-small"
+          ]
+        },
+        {
+          "name": "standalone-text",
+          "variants": [
+            "cols-10",
+            "title-2",
+            "body-medium",
+            "before-124",
+            "after-24"
+          ]
+        },
+        {
+          "name": "standalone-media",
+          "variants": [
+            "before-24",
+            "after-24"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "three",
+            "before-24",
+            "after-80",
+            "mobile-small"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "lockup",
+            "text-5",
+            "body-medium",
+            "after-80",
+            "before-124"
+          ]
+        },
+        {
+          "name": "text-over-image",
+          "variants": [
+            "revealed",
+            "covered"
+          ]
+        },
+        {
+          "name": "hero-transition-v4",
+          "variants": [
+            "head-wide",
+            "head-before-124",
+            "head-after-24",
+            "before-24"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-mid",
+            "head-before-124",
+            "head-after-24",
+            "before-24",
+            "after-124",
+            "text-cap"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "lockup",
+            "text-5",
+            "glass-square",
+            "body-medium",
+            "after-124",
+            "before-124"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-124"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/capture-review-deliver",
+      "slug": "capture-review-deliver",
+      "file": "content/capture-review-deliver.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "cols-10"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "revealed",
+            "head-after-24",
+            "before-24",
+            "after-62",
+            "mobile-small"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "before-62",
+            "title5"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "bleed",
+            "joined",
+            "after-124",
+            "title5"
+          ]
+        },
+        {
+          "name": "pothole",
+          "variants": [
+            "dim"
+          ]
+        },
+        {
+          "name": "faq",
+          "variants": [
+            "before-124"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/capture-to-campaign",
+      "slug": "capture-to-campaign",
+      "file": "content/capture-to-campaign.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "cols-10"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "revealed",
+            "head-after-32",
+            "before-32",
+            "after-48",
+            "mobile-small"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "before-48",
+            "after-48"
+          ]
+        },
+        {
+          "name": "speed-bump",
+          "variants": [
+            "before-48",
+            "cols-9",
+            "covered"
+          ]
+        },
+        {
+          "name": "text-over-image",
+          "variants": [
+            "cols-10",
+            "after-48",
+            "ctas"
+          ]
+        },
+        {
+          "name": "faq",
+          "variants": [
+            "before-48",
+            "after-80"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-80"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/centralized-platform",
+      "slug": "centralized-platform",
+      "file": "content/centralized-platform.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "cols-9"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "revealed",
+            "head-after-32",
+            "before-32",
+            "after-32",
+            "mobile-small"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "before-32"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "bleed",
+            "joined",
+            "after-80"
+          ]
+        },
+        {
+          "name": "speed-bump",
+          "variants": [
+            "before-80",
+            "cols-9",
+            "covered"
+          ]
+        },
+        {
+          "name": "text-over-image",
+          "variants": [
+            "cols-9",
+            "after-32"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "before-32",
+            "after-80"
+          ]
+        },
+        {
+          "name": "faq",
+          "variants": [
+            "before-80",
+            "after-80"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-80"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/content-supply-chain",
+      "slug": "content-supply-chain",
+      "file": "content/content-supply-chain.html",
+      "blocks": [
+        {
+          "name": "hero-tube",
+          "variants": []
+        },
+        {
+          "name": "floating-video",
+          "variants": []
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-center8",
+            "head-after-24",
+            "before-24",
+            "after-80"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-wide",
+            "head-before-80",
+            "head-after-36",
+            "before-36",
+            "after-80"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-mid",
+            "head-before-80",
+            "head-after-36",
+            "before-36",
+            "after-80"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-before-80",
+            "head-after-36",
+            "before-36",
+            "after-124"
+          ]
+        },
+        {
+          "name": "standalone-text",
+          "variants": [
+            "ends-with",
+            "after-32"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "stack"
+          ]
+        },
+        {
+          "name": "standalone-text",
+          "variants": [
+            "quote-display",
+            "before-80",
+            "after-160"
+          ]
+        },
+        {
+          "name": "speed-bump",
+          "variants": [
+            "before-124",
+            "after-124"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-124"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/creative-cloud",
+      "slug": "creative-cloud",
+      "file": "content/creative-cloud.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left"
+          ]
+        },
+        {
+          "name": "logo-wall",
+          "variants": []
+        },
+        {
+          "name": "touts",
+          "variants": []
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "bleed",
+            "covered"
+          ]
+        },
+        {
+          "name": "text-over-image",
+          "variants": []
+        },
+        {
+          "name": "touts",
+          "variants": []
+        },
+        {
+          "name": "side-by-sides",
+          "variants": []
+        },
+        {
+          "name": "faq",
+          "variants": []
+        },
+        {
+          "name": "speed-bump",
+          "variants": []
+        },
+        {
+          "name": "book-end",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/creative-management-platform",
+      "slug": "creative-management-platform",
+      "file": "content/creative-management-platform.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "middle",
+            "covered",
+            "video-inside"
+          ]
+        },
+        {
+          "name": "floating-video",
+          "variants": []
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-mid",
+            "head-before-124",
+            "head-after-24",
+            "before-24",
+            "after-80"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-mid",
+            "head-before-80",
+            "head-after-24",
+            "before-24",
+            "after-0",
+            "text-cap"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "plain"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-mid",
+            "head-before-0",
+            "head-after-24",
+            "before-24",
+            "after-0",
+            "text-cap"
+          ]
+        },
+        {
+          "name": "pothole-v4",
+          "variants": [
+            "last",
+            "wide"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-nine",
+            "head-before-124",
+            "head-after-24",
+            "before-24",
+            "after-62"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "head-before-62",
+            "head-after-24",
+            "before-24",
+            "after-96",
+            "text-cap"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-124",
+            "sm-before-212"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/customers",
+      "slug": "customers",
+      "file": "content/customers.html",
+      "blocks": [
+        {
+          "name": "hero-image-wall",
+          "variants": []
+        },
+        {
+          "name": "logo-wall",
+          "variants": [
+            "under-wall"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": [
+            "stats",
+            "revealed",
+            "head-five",
+            "head-after-24",
+            "before-24",
+            "after-62"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "title4",
+            "head-before-62",
+            "head-after-32",
+            "before-32",
+            "after-62"
+          ]
+        },
+        {
+          "name": "card-grid",
+          "variants": [
+            "logos",
+            "before-62"
+          ]
+        },
+        {
+          "name": "stories-carousel",
+          "variants": [
+            "one-card"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-80",
+            "sm-before-80"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/drive",
+      "slug": "drive",
+      "file": "content/drive.html",
+      "blocks": [
+        {
+          "name": "hero-gradient",
+          "variants": [
+            "screen",
+            "cols-10",
+            "glass-mobile"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "three",
+            "head-center",
+            "revealed",
+            "head-after-24",
+            "before-24",
+            "after-124"
+          ]
+        },
+        {
+          "name": "standalone-media",
+          "variants": [
+            "covered",
+            "revealed",
+            "playable"
+          ]
+        },
+        {
+          "name": "faq",
+          "variants": [
+            "before-124"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-24"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "slug": "index",
+      "file": "content/index.html",
+      "blocks": [
+        {
+          "name": "hero-gradient",
+          "variants": []
+        },
+        {
+          "name": "logo-wall",
+          "variants": [
+            "compact"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "covered",
+            "head-wide"
+          ]
+        },
+        {
+          "name": "hero-transition-v4",
+          "variants": []
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "three"
+          ]
+        },
+        {
+          "name": "pothole-v4",
+          "variants": [
+            "last"
+          ]
+        },
+        {
+          "name": "bentos",
+          "variants": []
+        },
+        {
+          "name": "pothole-v4",
+          "variants": [
+            "first"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "multi"
+          ]
+        },
+        {
+          "name": "pothole-v4",
+          "variants": [
+            "last",
+            "blue",
+            "wide"
+          ]
+        },
+        {
+          "name": "carousel-touts",
+          "variants": []
+        },
+        {
+          "name": "standout-mosaic",
+          "variants": []
+        },
+        {
+          "name": "pricing-overview",
+          "variants": []
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "compact"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/photo-cloud-workflow",
+      "slug": "photo-cloud-workflow",
+      "file": "content/photo-cloud-workflow.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "cols-9"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "revealed",
+            "head-after-32",
+            "before-32",
+            "after-32",
+            "mobile-small"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "before-32",
+            "after-124"
+          ]
+        },
+        {
+          "name": "pothole",
+          "variants": [
+            "dim",
+            "dim-medium",
+            "cols-5"
+          ]
+        },
+        {
+          "name": "faq",
+          "variants": [
+            "before-124",
+            "after-80",
+            "sm-after-80"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-80",
+            "sm-before-80"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/pricing",
+      "slug": "pricing",
+      "file": "content/pricing.html",
+      "blocks": [
+        {
+          "name": "pricing-overview",
+          "variants": [
+            "full"
+          ]
+        },
+        {
+          "name": "logo-wall",
+          "variants": [
+            "covered"
+          ]
+        },
+        {
+          "name": "pricing-table",
+          "variants": []
+        },
+        {
+          "name": "pothole",
+          "variants": [
+            "graphic-gap-24"
+          ]
+        },
+        {
+          "name": "faq",
+          "variants": [
+            "before-124"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "glow-only",
+            "narrow"
+          ]
+        },
+        {
+          "name": "calendly",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/resources",
+      "slug": "resources",
+      "file": "content/resources.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "organic"
+          ]
+        },
+        {
+          "name": "tile-table",
+          "variants": []
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/security",
+      "slug": "security",
+      "file": "content/security.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "cols-10"
+          ]
+        },
+        {
+          "name": "logo-wall",
+          "variants": [
+            "after-80",
+            "no-inset"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "head-before-80",
+            "head-after-32",
+            "before-32",
+            "after-80"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "three",
+            "head-before-80",
+            "head-after-32",
+            "before-32",
+            "after-124"
+          ]
+        },
+        {
+          "name": "text-over-image",
+          "variants": [
+            "revealed",
+            "after-24"
+          ]
+        },
+        {
+          "name": "side-by-sides",
+          "variants": [
+            "before-24",
+            "after-124"
+          ]
+        },
+        {
+          "name": "text-over-image",
+          "variants": [
+            "revealed",
+            "after-24"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "three",
+            "before-24",
+            "after-80",
+            "sm-after-62"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-80",
+            "sm-before-62"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/stamp-enterprise",
+      "slug": "stamp-enterprise",
+      "file": "content/stamp-enterprise.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "cols-10"
+          ]
+        },
+        {
+          "name": "standalone-text",
+          "variants": [
+            "center",
+            "covered",
+            "revealed"
+          ]
+        },
+        {
+          "name": "text-over-image",
+          "variants": [
+            "cols-10"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "four",
+            "after-80"
+          ]
+        },
+        {
+          "name": "speed-bump",
+          "variants": [
+            "quote",
+            "before-80"
+          ]
+        },
+        {
+          "name": "speed-bump",
+          "variants": [
+            "quote",
+            "head-left",
+            "head-after-80",
+            "before-80"
+          ]
+        },
+        {
+          "name": "speed-bump",
+          "variants": [
+            "quote",
+            "head-left",
+            "head-wide"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "three",
+            "head-wide",
+            "head-after-32"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/transfer",
+      "slug": "transfer",
+      "file": "content/transfer.html",
+      "blocks": [
+        {
+          "name": "hero-gradient",
+          "variants": [
+            "screen",
+            "covered",
+            "cols-10"
+          ]
+        },
+        {
+          "name": "touts",
+          "variants": [
+            "three",
+            "head-center",
+            "head-before-124",
+            "head-after-24",
+            "before-24",
+            "after-124"
+          ]
+        },
+        {
+          "name": "pothole",
+          "variants": [
+            "dim"
+          ]
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "before-124"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/whats-new",
+      "slug": "whats-new",
+      "file": "content/whats-new.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "left",
+            "listing"
+          ]
+        },
+        {
+          "name": "card-grid",
+          "variants": [
+            "head-wide",
+            "revealed"
+          ]
+        },
+        {
+          "name": "pothole-v4",
+          "variants": [
+            "last"
+          ]
+        },
+        {
+          "name": "stories-carousel",
+          "variants": []
+        },
+        {
+          "name": "book-end",
+          "variants": [
+            "listing"
+          ]
+        }
+      ]
+    }
+  ],
+  "other": [],
+  "blocks": {
+    "bentos": {
+      "pages": [
+        "/ai",
+        "/content-supply-chain",
+        "/creative-management-platform",
+        "/customers",
+        "/"
+      ],
+      "variants": {
+        "head-mid": 5,
+        "head-before-124": 3,
+        "head-after-24": 8,
+        "before-24": 8,
+        "after-124": 2,
+        "text-cap": 4,
+        "head-center8": 1,
+        "after-80": 4,
+        "head-wide": 1,
+        "head-before-80": 4,
+        "head-after-36": 3,
+        "before-36": 3,
+        "after-0": 2,
+        "head-before-0": 1,
+        "head-nine": 1,
+        "after-62": 2,
+        "head-before-62": 1,
+        "after-96": 1,
+        "stats": 1,
+        "revealed": 1,
+        "head-five": 1
+      },
+      "undocumented": [
+        "after-0",
+        "after-124",
+        "after-62",
+        "after-80",
+        "after-96",
+        "before-24",
+        "before-36",
+        "head-after-24",
+        "head-after-36",
+        "head-before-0",
+        "head-before-124",
+        "head-before-62",
+        "head-before-80",
+        "head-center8",
+        "head-five",
+        "head-mid",
+        "head-nine",
+        "head-wide",
+        "revealed",
+        "stats",
+        "text-cap"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "book-end": {
+      "pages": [
+        "/ai",
+        "/capture-review-deliver",
+        "/capture-to-campaign",
+        "/centralized-platform",
+        "/content-supply-chain",
+        "/creative-cloud",
+        "/creative-management-platform",
+        "/customers",
+        "/drive",
+        "/",
+        "/photo-cloud-workflow",
+        "/pricing",
+        "/resources",
+        "/security",
+        "/stamp-enterprise",
+        "/transfer",
+        "/whats-new"
+      ],
+      "variants": {
+        "before-124": 4,
+        "before-80": 5,
+        "plain": 1,
+        "sm-before-212": 1,
+        "sm-before-80": 2,
+        "before-24": 1,
+        "compact": 1,
+        "glow-only": 1,
+        "narrow": 1,
+        "revealed": 1,
+        "sm-before-62": 1,
+        "listing": 1
+      },
+      "undocumented": [
+        "before-124",
+        "before-24",
+        "before-80",
+        "compact",
+        "glow-only",
+        "listing",
+        "narrow",
+        "plain",
+        "revealed",
+        "sm-before-212",
+        "sm-before-62",
+        "sm-before-80"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "calendly": {
+      "pages": [
+        "/pricing"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "card-grid": {
+      "pages": [
+        "/customers",
+        "/whats-new"
+      ],
+      "variants": {
+        "logos": 1,
+        "before-62": 1,
+        "head-wide": 1,
+        "revealed": 1
+      },
+      "undocumented": [
+        "before-62",
+        "head-wide",
+        "logos",
+        "revealed"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "cards": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "carousel-touts": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "columns": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "faq": {
+      "pages": [
+        "/capture-review-deliver",
+        "/capture-to-campaign",
+        "/centralized-platform",
+        "/creative-cloud",
+        "/drive",
+        "/photo-cloud-workflow",
+        "/pricing"
+      ],
+      "variants": {
+        "before-124": 4,
+        "before-48": 1,
+        "after-80": 3,
+        "before-80": 1,
+        "sm-after-80": 1
+      },
+      "undocumented": [
+        "after-80",
+        "before-124",
+        "before-48",
+        "before-80",
+        "sm-after-80"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "feature-card": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "floating-video": {
+      "pages": [
+        "/content-supply-chain",
+        "/creative-management-platform"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [
+        "/capture-review-deliver",
+        "/capture-to-campaign",
+        "/centralized-platform",
+        "/creative-cloud",
+        "/creative-management-platform",
+        "/photo-cloud-workflow",
+        "/resources",
+        "/security",
+        "/stamp-enterprise",
+        "/whats-new"
+      ],
+      "variants": {
+        "left": 9,
+        "cols-10": 4,
+        "cols-9": 2,
+        "middle": 1,
+        "covered": 1,
+        "video-inside": 1,
+        "organic": 1,
+        "listing": 1
+      },
+      "undocumented": [
+        "cols-10",
+        "cols-9",
+        "covered",
+        "listing",
+        "middle",
+        "organic",
+        "video-inside"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero-gradient": {
+      "pages": [
+        "/ai",
+        "/drive",
+        "/",
+        "/transfer"
+      ],
+      "variants": {
+        "screen": 3,
+        "after-24": 1,
+        "cols-10": 2,
+        "glass-mobile": 1,
+        "covered": 1
+      },
+      "undocumented": [
+        "after-24",
+        "cols-10",
+        "covered",
+        "glass-mobile",
+        "screen"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "hero-image-wall": {
+      "pages": [
+        "/customers"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero-transition-v4": {
+      "pages": [
+        "/ai",
+        "/"
+      ],
+      "variants": {
+        "head-wide": 1,
+        "head-before-124": 1,
+        "head-after-24": 1,
+        "before-24": 1
+      },
+      "undocumented": [
+        "before-24",
+        "head-after-24",
+        "head-before-124",
+        "head-wide"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "hero-tube": {
+      "pages": [
+        "/content-supply-chain"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "logo-wall": {
+      "pages": [
+        "/creative-cloud",
+        "/customers",
+        "/",
+        "/pricing",
+        "/security"
+      ],
+      "variants": {
+        "under-wall": 1,
+        "compact": 1,
+        "covered": 1,
+        "after-80": 1,
+        "no-inset": 1
+      },
+      "undocumented": [
+        "after-80",
+        "compact",
+        "covered",
+        "no-inset",
+        "under-wall"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "pothole": {
+      "pages": [
+        "/capture-review-deliver",
+        "/photo-cloud-workflow",
+        "/pricing",
+        "/transfer"
+      ],
+      "variants": {
+        "dim": 3,
+        "dim-medium": 1,
+        "cols-5": 1,
+        "graphic-gap-24": 1
+      },
+      "undocumented": [
+        "cols-5",
+        "dim",
+        "dim-medium",
+        "graphic-gap-24"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "pothole-v4": {
+      "pages": [
+        "/creative-management-platform",
+        "/",
+        "/whats-new"
+      ],
+      "variants": {
+        "last": 4,
+        "wide": 2,
+        "first": 1,
+        "blue": 1
+      },
+      "undocumented": [
+        "blue",
+        "first",
+        "last",
+        "wide"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "pricing-card": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "pricing-overview": {
+      "pages": [
+        "/",
+        "/pricing"
+      ],
+      "variants": {
+        "full": 1
+      },
+      "undocumented": [
+        "full"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "pricing-table": {
+      "pages": [
+        "/pricing"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "side-by-sides": {
+      "pages": [
+        "/ai",
+        "/capture-review-deliver",
+        "/capture-to-campaign",
+        "/centralized-platform",
+        "/content-supply-chain",
+        "/creative-cloud",
+        "/customers",
+        "/",
+        "/photo-cloud-workflow",
+        "/security"
+      ],
+      "variants": {
+        "lockup": 2,
+        "text-5": 2,
+        "body-medium": 2,
+        "after-80": 2,
+        "before-124": 2,
+        "glass-square": 1,
+        "after-124": 4,
+        "before-62": 1,
+        "title5": 2,
+        "bleed": 3,
+        "joined": 2,
+        "before-48": 1,
+        "after-48": 1,
+        "before-32": 3,
+        "stack": 1,
+        "covered": 1,
+        "title4": 1,
+        "head-before-62": 1,
+        "head-after-32": 1,
+        "after-62": 1,
+        "multi": 1,
+        "before-24": 1
+      },
+      "undocumented": [
+        "after-124",
+        "after-48",
+        "after-62",
+        "after-80",
+        "before-124",
+        "before-24",
+        "before-32",
+        "before-48",
+        "before-62",
+        "body-medium",
+        "glass-square",
+        "head-after-32",
+        "head-before-62",
+        "joined",
+        "lockup",
+        "multi",
+        "stack",
+        "text-5",
+        "title4",
+        "title5"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "speed-bump": {
+      "pages": [
+        "/capture-to-campaign",
+        "/centralized-platform",
+        "/content-supply-chain",
+        "/creative-cloud",
+        "/stamp-enterprise"
+      ],
+      "variants": {
+        "before-48": 1,
+        "cols-9": 2,
+        "covered": 2,
+        "before-80": 3,
+        "before-124": 1,
+        "after-124": 1,
+        "quote": 3,
+        "head-left": 2,
+        "head-after-80": 1,
+        "head-wide": 1
+      },
+      "undocumented": [
+        "after-124",
+        "before-124",
+        "before-48",
+        "before-80",
+        "cols-9",
+        "covered",
+        "head-after-80",
+        "head-wide",
+        "quote"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "standalone-media": {
+      "pages": [
+        "/ai",
+        "/drive"
+      ],
+      "variants": {
+        "before-24": 1,
+        "after-24": 1,
+        "covered": 1,
+        "revealed": 1,
+        "playable": 1
+      },
+      "undocumented": [
+        "after-24",
+        "before-24",
+        "covered",
+        "playable",
+        "revealed"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "standalone-text": {
+      "pages": [
+        "/ai",
+        "/content-supply-chain",
+        "/stamp-enterprise"
+      ],
+      "variants": {
+        "cols-10": 1,
+        "title-2": 1,
+        "body-medium": 1,
+        "before-124": 1,
+        "after-24": 1,
+        "ends-with": 1,
+        "after-32": 1,
+        "quote-display": 1,
+        "before-80": 1,
+        "after-160": 1,
+        "center": 1,
+        "covered": 1,
+        "revealed": 1
+      },
+      "undocumented": [
+        "after-160",
+        "after-24",
+        "after-32",
+        "before-124",
+        "before-80",
+        "body-medium",
+        "center",
+        "cols-10",
+        "covered",
+        "ends-with",
+        "quote-display",
+        "revealed",
+        "title-2"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "standout-mosaic": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "stories-carousel": {
+      "pages": [
+        "/customers",
+        "/whats-new"
+      ],
+      "variants": {
+        "one-card": 1
+      },
+      "undocumented": [
+        "one-card"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "text-over-image": {
+      "pages": [
+        "/ai",
+        "/capture-to-campaign",
+        "/centralized-platform",
+        "/creative-cloud",
+        "/security",
+        "/stamp-enterprise"
+      ],
+      "variants": {
+        "revealed": 3,
+        "covered": 1,
+        "cols-10": 2,
+        "after-48": 1,
+        "ctas": 1,
+        "cols-9": 1,
+        "after-32": 1,
+        "after-24": 2
+      },
+      "undocumented": [
+        "after-24",
+        "after-32",
+        "after-48",
+        "cols-10",
+        "cols-9",
+        "covered",
+        "ctas",
+        "revealed"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "tile-table": {
+      "pages": [
+        "/resources"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "touts": {
+      "pages": [
+        "/ai",
+        "/capture-review-deliver",
+        "/capture-to-campaign",
+        "/centralized-platform",
+        "/creative-cloud",
+        "/drive",
+        "/",
+        "/photo-cloud-workflow",
+        "/security",
+        "/stamp-enterprise",
+        "/transfer"
+      ],
+      "variants": {
+        "four": 9,
+        "covered": 2,
+        "before-24": 6,
+        "mobile-small": 6,
+        "three": 7,
+        "after-80": 5,
+        "revealed": 5,
+        "head-after-24": 3,
+        "after-62": 1,
+        "head-after-32": 6,
+        "before-32": 6,
+        "after-48": 1,
+        "after-32": 2,
+        "head-center": 2,
+        "after-124": 3,
+        "head-wide": 2,
+        "head-before-80": 2,
+        "sm-after-62": 1,
+        "head-before-124": 1
+      },
+      "undocumented": [
+        "after-124",
+        "after-32",
+        "after-48",
+        "after-62",
+        "after-80",
+        "before-24",
+        "before-32",
+        "covered",
+        "head-after-24",
+        "head-after-32",
+        "head-before-124",
+        "head-before-80",
+        "head-wide",
+        "mobile-small",
+        "revealed",
+        "sm-after-62"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      },
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      }
+    ],
+    "workflows": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frame.io/pricing",
+  "width": 360,
+  "vh": 900,
+  "height": 12932,
+  "chunks": 15,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 11,
+    "late": 1
+  },
+  "heightChange": {
+    "initial": 12892,
+    "final": 12932
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 23,
+    "intervals": 13,
+    "chains": 10,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      4000,
+      5000,
+      30000,
+      180000,
+      86400000
+    ]
+  },
+  "at": "2026-12-10T09:36:24.131Z"
+}

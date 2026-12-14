@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T13-52-32-286Z",
+          "at": "2026-12-10T14:05:30.299Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T14-10-22-019Z",
+          "at": "2026-12-10T14:13:33.385Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T14-15-13-501Z",
+          "at": "2026-12-10T14:18:19.090Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T17-11-31-936Z",
+          "at": "2026-12-10T17:21:59.022Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T18-27-13-994Z",
+          "at": "2026-12-10T18:30:50.811Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "round 3 at 360: pixel/height/clip/content pass; units rows left are the side-by-sides Shadow slices clipped by the frozen foundation main overflow-x: clip (hidden 15) ; waived in gates/all-360/overrides.json",
+          "at": "2026-12-10T14:18:42.395Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

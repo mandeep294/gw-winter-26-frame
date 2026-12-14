@@ -1,0 +1,240 @@
+/* Card grid, editorial (source CardGridEditorial_* / CardEditorial_*) + its section head */
+
+/* the section that holds the grid (source wn-s1: revealed under the hero, pulled under the
+   covering section below by the parallax offset) */
+main > .section.card-grid-container {
+  margin-bottom: calc(var(--parallax-start-y) * -1);
+  background: linear-gradient(129deg, #090a18 43.61%, #000 58.1%, #000 86.12%);
+}
+
+/* customers (`logos`): the section is a plain module stack (source section gradient) */
+main > .section.card-grid-container:has(.card-grid.logos) {
+  margin-bottom: 0;
+  background: linear-gradient(169deg, rgb(106 107 131 / 27%) 0.31%, rgb(0 0 0 / 0%) 20.18%), #000;
+}
+
+/* section head (source StandaloneText, allLockup split title) */
+.card-grid .card-grid-head {
+  padding-bottom: 2.4rem;
+}
+
+.card-grid.revealed .card-grid-head {
+  padding-top: calc(8.4rem + var(--corner-radius));
+}
+
+.card-grid .lockup-title-split {
+  color: var(--color-alpha-light-50);
+}
+
+.card-grid .lockup-title em {
+  font-style: normal;
+  color: var(--color-grey-100);
+}
+
+.card-grid .lockup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.card-grid a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+}
+
+.card-grid a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+/* shadow slices sit in <picture> (as on the source); the picture fills its slice */
+.card-grid .shadow picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* the grid */
+.card-grid .card-grid-module {
+  padding-top: 2.4rem;
+}
+
+/* spacer before the grid (source decorations spacer: the 1240px value, laddered) */
+.card-grid.before-62 .card-grid-module {
+  padding-top: 4.2rem;
+}
+
+.card-grid .card-grid-list {
+  row-gap: 8.4rem;
+  align-content: start;
+}
+
+.card-grid .card-grid-card {
+  display: block;
+  grid-column: 1 / -1;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-grid .card-grid-card.is-hidden {
+  display: none;
+}
+
+.card-grid.is-expanded .card-grid-card.is-hidden {
+  display: block;
+}
+
+.card-grid .card-grid-media {
+  position: relative;
+  margin-bottom: 3.2rem;
+}
+
+.card-grid .card-grid-media > .shadow {
+  z-index: 0;
+}
+
+.card-grid .card-grid-image {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  mask-image: var(--mask-5px);
+}
+
+.card-grid .card-grid-image :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.card-grid .card-grid-text {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 1.6rem;
+}
+
+.card-grid .card-grid-title {
+  text-wrap: balance;
+}
+
+.card-grid .card-grid-cta {
+  display: flex;
+  width: fit-content;
+  padding-left: 0;
+}
+
+.card-grid .card-grid-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12.4rem;
+}
+
+.card-grid .card-grid-more {
+  gap: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.card-grid .card-grid-caret {
+  display: inline-block;
+  width: 8.5px;
+  height: 8.5px;
+  margin-left: 1.6rem;
+  fill: var(--color-grey-100);
+  transition: transform 0.06s var(--ease-micro-bounce, ease);
+}
+
+.card-grid .card-grid-more[aria-expanded='true'] .card-grid-caret {
+  transform: rotate(180deg);
+}
+
+/* customer logo over the image's bottom-left corner (source CardGridEditorial_logo) */
+.card-grid .card-grid-image .card-grid-logo {
+  position: absolute;
+  bottom: 2.4rem;
+  left: 2.4rem;
+  display: flex;
+  align-items: flex-end;
+}
+
+.card-grid .card-grid-image .card-grid-logo :is(picture, img) {
+  width: auto;
+  max-width: none;
+  height: auto;
+}
+
+@media (width >= 768px) {
+  .card-grid .card-grid-image .card-grid-logo {
+    bottom: 4rem;
+    left: 4rem;
+  }
+}
+
+/* image load fade (source Image_animated) */
+.card-grid .card-grid-image img.img-fade {
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.card-grid .card-grid-image img.img-fade.is-loaded {
+  opacity: 1;
+}
+
+@media (width >= 768px) {
+  .card-grid .lockup-cols-8 {
+    grid-column: 1 / span 8;
+  }
+
+  .card-grid .lockup-wide {
+    grid-column: 1 / span 10;
+  }
+
+  .card-grid.revealed .card-grid-head {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+
+  .card-grid .card-grid-list {
+    row-gap: 9.6rem;
+  }
+
+  .card-grid .card-grid-card {
+    grid-column: auto / span 6;
+  }
+
+  .card-grid .card-grid-text {
+    margin-bottom: 2rem;
+    padding-right: 1.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .card-grid.revealed .card-grid-head {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+
+  .card-grid .card-grid-list {
+    row-gap: 12.4rem;
+  }
+
+  .card-grid .card-grid-text {
+    margin-bottom: 2.4rem;
+    padding-right: 6rem;
+  }
+}
+
+@media (width >= 768px) {
+  .card-grid.before-62 .card-grid-module {
+    padding-top: 4.8rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .card-grid.before-62 .card-grid-module {
+    padding-top: 6.2rem;
+  }
+}

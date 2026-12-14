@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T13-05-44-379Z",
+          "at": "2026-12-10T13:09:30.103Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T13-35-21-094Z",
+          "at": "2026-12-10T13:38:54.673Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T13-43-37-695Z",
+          "at": "2026-12-10T13:47:49.002Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T13-49-09-489Z",
+          "at": "2026-12-10T13:52:19.916Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-29-35-153Z",
+          "at": "2026-12-10T15:35:06.758Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-35-31-572Z",
+          "at": "2026-12-10T15:40:25.709Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T16-51-07-053Z",
+          "at": "2026-12-10T17:01:05.195Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "round 3: pixel 0.93 %, Δh -1, clip 0, content 0, units off 0; only hidden 5 = side-by-sides Shadow right slices clipped by the frozen foundation main overflow-x: clip (foundation request by archetype-program); waived in gates/all-1440/overrides.json",
+          "at": "2026-12-10T13:48:53.644Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

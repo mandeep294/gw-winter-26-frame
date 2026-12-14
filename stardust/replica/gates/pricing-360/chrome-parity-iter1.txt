@@ -1,0 +1,16 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://frame.io/pricing (live side from cache stardust/replica/gates/pricing-360/chrome-live.json, probed 2026-12-10T09:22:11.246Z — delete the file to re-probe)
+  build: http://localhost:8795/pricing-proposed.html
+
+■ header: ✓ parity — 3 paired of 3/3 texts, 2/2 icons
+  region live:  div.Navigation_navigationWrapper__rCBDL — auto-detected (no usable <header> landmark), box 0,0 360×108; selector body > header > div
+  region build: div.site-header__wrapper — auto-detected (no usable <header> landmark), box 0,0 360×108; selector body > header > div
+  advisory     REST STATE: 0 live / 31 build text(s) inside panels not shown at rest left out (live: none; build: opacity:0 31) — --strict-names counts them
+
+■ footer: ✓ parity — 38 paired of 38/38 texts, 8/8 icons
+  region live:  footer.Footer_footer__1e_Nd — outermost <footer>, box 0,11254 360×1637; selector body > div:nth-of-type(2) > footer
+  region build: footer.site-footer — outermost <footer>, box 0,11251 360×1636; selector body > div > footer
+  advisory     REGION OFFSET: page Δy -3px (11254→11251) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  advisory     REST STATE: 0 live / 11 build text(s) inside panels not shown at rest left out (live: none; build: opacity:0 11) — --strict-names counts them
+
+✓ chrome parity within tolerance, 3 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

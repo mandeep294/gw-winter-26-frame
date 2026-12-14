@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/whats-new",
+  "reference": {
+    "dir": "stardust/replica/gates/whats-new-360",
+    "capturedAt": "2026-12-10T09:06:09.736Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.64,
+    "variableRows": 528,
+    "maskArg": "3672:276,3992:76,5492:176"
+  },
+  "note": "reused stardust/replica/gates/whats-new-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T10:01:27.621Z"
+}

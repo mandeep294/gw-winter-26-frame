@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-bentos",
+  "title": "Candidate bentos",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "cards-title",
+      "type": "text"
+    },
+    {
+      "name": "cards-body",
+      "type": "text"
+    },
+    {
+      "name": "cards-media",
+      "type": "image"
+    }
+  ]
+}

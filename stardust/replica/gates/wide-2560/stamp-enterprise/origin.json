@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/stamp-enterprise",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/stamp-enterprise",
+    "capturedAt": "2026-12-10T17:52:48.421Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.7,
+    "variableRows": 236,
+    "maskArg": "5712:236"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/stamp-enterprise/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:53:52.826Z"
+}

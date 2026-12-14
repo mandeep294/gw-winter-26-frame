@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T13-05-44-379Z",
+          "at": "2026-12-10T13:09:30.104Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T13-35-21-094Z",
+          "at": "2026-12-10T13:38:54.675Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T13-43-37-695Z",
+          "at": "2026-12-10T13:47:49.003Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T13-49-09-489Z",
+          "at": "2026-12-10T13:51:25.947Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T14-19-01-432Z",
+          "at": "2026-12-10T14:21:40.066Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T15-29-35-153Z",
+          "at": "2026-12-10T15:34:19.524Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T16-51-07-053Z",
+          "at": "2026-12-10T17:00:17.555Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "round 3 spent on an instrument/config defect: unit-family selector errors (faq-rows declared for the whole program template, absent on this page) — evidence units-selector-error-r3.json; families now scoped by page in stardust/replica/units.json",
+          "at": "2026-12-10T13:48:57.726Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

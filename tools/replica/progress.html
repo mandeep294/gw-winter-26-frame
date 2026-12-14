@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-4:checked ~ table .bp-page-4 { display: table-row-group; }
+  #bp-4:checked ~ .pager .bp-range-4 { display: inline; }
+  #bp-4:checked ~ .pager label[for="bp-4"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-5:checked ~ table .bp-page-5 { display: table-row-group; }
+  #bp-5:checked ~ .pager .bp-range-5 { display: inline; }
+  #bp-5:checked ~ .pager label[for="bp-5"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-6:checked ~ table .bp-page-6 { display: table-row-group; }
+  #bp-6:checked ~ .pager .bp-range-6 { display: inline; }
+  #bp-6:checked ~ .pager label[for="bp-6"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://frame.io/" target="_blank" rel="noopener">https://frame.io/</a><br>Preview site: <a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--d4c5a3af--aemcoder.aem.page/</a><br>Finished: 2026-12-10 19:37 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>Your seventeen pages are live on the new platform, match your current design on desktop and mobile, and passed our quality, link and interaction checks. Your authors&#39; block library is in the editor, and your analytics and consent setup is carried over, switched off until your team turns it on.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>The delivery report lists the few decisions left for your team, starting with when to switch on analytics and consent.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+        <li><strong>Switch on analytics and tags</strong> when you are ready: see <em>Before you switch them on</em> under Analytics and tags.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 17 pages. 17 of 17 are published on the preview site; 17 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>17 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://frame.io/" target="_blank" rel="noopener">https://frame.io/</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/pricing" target="_blank" rel="noopener">https://frame.io/pricing</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/customers" target="_blank" rel="noopener">https://frame.io/customers</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/drive" target="_blank" rel="noopener">https://frame.io/drive</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/drive" target="_blank" rel="noopener">Frame.io | Frame.io Drive</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/ai" target="_blank" rel="noopener">https://frame.io/ai</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/whats-new" target="_blank" rel="noopener">https://frame.io/whats-new</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/whats-new" target="_blank" rel="noopener">Frame.io | What’s New</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/creative-cloud" target="_blank" rel="noopener">https://frame.io/creative-cloud</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/capture-to-campaign" target="_blank" rel="noopener">https://frame.io/capture-to-campaign</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/capture-review-deliver" target="_blank" rel="noopener">https://frame.io/capture-review-deliver</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/centralized-platform" target="_blank" rel="noopener">https://frame.io/centralized-platform</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/resources" target="_blank" rel="noopener">https://frame.io/resources</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/resources" target="_blank" rel="noopener">Frame.io | Resources</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/photo-cloud-workflow" target="_blank" rel="noopener">https://frame.io/photo-cloud-workflow</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow" target="_blank" rel="noopener">Frame.io | Welcome to Cloud Photography</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/creative-management-platform" target="_blank" rel="noopener">https://frame.io/creative-management-platform</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/transfer" target="_blank" rel="noopener">https://frame.io/transfer</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/transfer" target="_blank" rel="noopener">Frame.io | Transfer App</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/content-supply-chain" target="_blank" rel="noopener">https://frame.io/content-supply-chain</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/security" target="_blank" rel="noopener">https://frame.io/security</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frame.io/stamp-enterprise" target="_blank" rel="noopener">https://frame.io/stamp-enterprise</a></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Home page</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Stories and resource hubs</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Solution and product pages</td><td>12</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Pricing page</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>26 blocks in 116 variants across 17 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-4" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-5" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-6" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block" rowspan="12">book-end<span class="block-pages">17 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr><td><span class="variant">before-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/transfer" target="_blank" rel="noopener">Frame.io | Transfer App</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">before-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td></tr>
+          <tr><td><span class="variant">before-80</span><span class="variant">sm-before-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow" target="_blank" rel="noopener">Frame.io | Welcome to Cloud Photography</a></td></tr>
+          <tr><td><span class="variant">before-124</span><span class="variant">sm-before-212</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr><td><span class="variant">before-24</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/drive" target="_blank" rel="noopener">Frame.io | Frame.io Drive</a></td></tr>
+          <tr><td><span class="variant">before-80</span><span class="variant">sm-before-62</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></td></tr>
+          <tr><td><span class="variant">compact</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">glow-only</span><span class="variant">narrow</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a></td></tr>
+          <tr><td><span class="variant">listing</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/whats-new" target="_blank" rel="noopener">Frame.io | What’s New</a></td></tr>
+          <tr><td><span class="variant">plain</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr><td><span class="variant">revealed</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/resources" target="_blank" rel="noopener">Frame.io | Resources</a></td></tr>
+          <tr class="group"><td class="block" rowspan="16">touts<span class="block-pages">11 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">revealed</span><span class="variant">head-after-32</span><span class="variant">before-32</span><span class="variant">after-32</span><span class="variant">mobile-small</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow" target="_blank" rel="noopener">Frame.io | Welcome to Cloud Photography</a></td></tr>
+          <tr><td><span class="variant">three</span><span class="variant">head-center</span><span class="variant">head-before-124</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/transfer" target="_blank" rel="noopener">Frame.io | Transfer App</a></td></tr>
+          <tr><td><span class="variant">three</span><span class="variant">head-center</span><span class="variant">revealed</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/drive" target="_blank" rel="noopener">Frame.io | Frame.io Drive</a></td></tr>
+          <tr><td><span class="variant">three</span><span class="variant">head-before-80</span><span class="variant">head-after-32</span><span class="variant">before-32</span><span class="variant">after-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">revealed</span><span class="variant">head-after-32</span><span class="variant">before-32</span><span class="variant">after-48</span><span class="variant">mobile-small</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">revealed</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-62</span><span class="variant">mobile-small</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a></td></tr>
+          <tr><td><span class="variant">three</span><span class="variant">before-24</span><span class="variant">after-80</span><span class="variant">mobile-small</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">three</span><span class="variant">before-24</span><span class="variant">after-80</span><span class="variant">sm-after-62</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">before-32</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">head-before-80</span><span class="variant">head-after-32</span><span class="variant">before-32</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">covered</span><span class="variant">before-24</span><span class="variant">mobile-small</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">four</span><span class="variant">covered</span><span class="variant">head-wide</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">three</span><span class="variant">head-wide</span><span class="variant">head-after-32</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr><td><span class="variant">three</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr class="group"><td class="block" rowspan="6">hero<span class="block-pages">10 pages</span></td><td><span class="variant">left</span><span class="variant">cols-10</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">cols-9</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow" target="_blank" rel="noopener">Frame.io | Welcome to Cloud Photography</a></td></tr>
+          <tr><td><span class="variant">middle</span><span class="variant">covered</span><span class="variant">video-inside</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr><td><span class="variant">left</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">listing</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/whats-new" target="_blank" rel="noopener">Frame.io | What’s New</a></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">organic</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/resources" target="_blank" rel="noopener">Frame.io | Resources</a></td></tr>
+          <tr class="group"><td class="block" rowspan="14">side-by-sides<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td></tr>
+          <tr><td><span class="variant">lockup</span><span class="variant">text-5</span><span class="variant">glass-square</span><span class="variant">body-medium</span><span class="variant">after-124</span><span class="variant">before-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">before-24</span><span class="variant">after-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></td></tr>
+          <tr><td><span class="variant">before-32</span><span class="variant">after-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow" target="_blank" rel="noopener">Frame.io | Welcome to Cloud Photography</a></td></tr>
+          <tr><td><span class="variant">bleed</span><span class="variant">joined</span><span class="variant">after-124</span><span class="variant">title5</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a></td></tr>
+          <tr><td><span class="variant">before-48</span><span class="variant">after-48</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a></td></tr>
+          <tr><td><span class="variant">title4</span><span class="variant">head-before-62</span><span class="variant">head-after-32</span><span class="variant">before-32</span><span class="variant">after-62</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a></td></tr>
+          <tr><td><span class="variant">lockup</span><span class="variant">text-5</span><span class="variant">body-medium</span><span class="variant">after-80</span><span class="variant">before-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">bleed</span><span class="variant">joined</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td></tr>
+          <tr><td><span class="variant">before-32</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td></tr>
+          <tr><td><span class="variant">before-62</span><span class="variant">title5</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a></td></tr>
+          <tr><td><span class="variant">bleed</span><span class="variant">covered</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td></tr>
+          <tr><td><span class="variant">multi</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">stack</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr class="group"><td class="block" rowspan="5">faq<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td></tr>
+          <tr><td><span class="variant">before-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/drive" target="_blank" rel="noopener">Frame.io | Frame.io Drive</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a></td></tr>
+          <tr><td><span class="variant">before-124</span><span class="variant">after-80</span><span class="variant">sm-after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow" target="_blank" rel="noopener">Frame.io | Welcome to Cloud Photography</a></td></tr>
+          <tr><td><span class="variant">before-48</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a></td></tr>
+          <tr><td><span class="variant">before-80</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block" rowspan="6">text-over-image<span class="block-pages">6 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td></tr>
+          <tr><td><span class="variant">revealed</span><span class="variant">after-24</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">cols-9</span><span class="variant">after-32</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td></tr>
+          <tr><td><span class="variant">cols-10</span><span class="variant">after-48</span><span class="variant">ctas</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a></td></tr>
+          <tr><td><span class="variant">cols-10</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr><td><span class="variant">revealed</span><span class="variant">covered</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr class="group"><td class="block" rowspan="12">bentos<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">head-mid</span><span class="variant">head-before-0</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-0</span><span class="variant">text-cap</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr><td><span class="variant">head-mid</span><span class="variant">head-before-80</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-0</span><span class="variant">text-cap</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr><td><span class="variant">head-mid</span><span class="variant">head-before-124</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-124</span><span class="variant">text-cap</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">head-before-80</span><span class="variant">head-after-36</span><span class="variant">before-36</span><span class="variant">after-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">head-nine</span><span class="variant">head-before-124</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-62</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr><td><span class="variant">stats</span><span class="variant">revealed</span><span class="variant">head-five</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-62</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a></td></tr>
+          <tr><td><span class="variant">head-mid</span><span class="variant">head-before-124</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr><td><span class="variant">head-center8</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">head-mid</span><span class="variant">head-before-80</span><span class="variant">head-after-36</span><span class="variant">before-36</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">head-wide</span><span class="variant">head-before-80</span><span class="variant">head-after-36</span><span class="variant">before-36</span><span class="variant">after-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">head-before-62</span><span class="variant">head-after-24</span><span class="variant">before-24</span><span class="variant">after-96</span><span class="variant">text-cap</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr class="group"><td class="block" rowspan="5">logo-wall<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td></tr>
+          <tr><td><span class="variant">after-80</span><span class="variant">no-inset</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></td></tr>
+          <tr><td><span class="variant">compact</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">covered</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a></td></tr>
+          <tr><td><span class="variant">under-wall</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a></td></tr>
+          <tr class="group"><td class="block" rowspan="7">speed-bump<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-cloud" target="_blank" rel="noopener">Frame.io | Adobe Creative Cloud</a></td></tr>
+          <tr><td><span class="variant">before-124</span><span class="variant">after-124</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">before-48</span><span class="variant">cols-9</span><span class="variant">covered</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a></td></tr>
+          <tr><td><span class="variant">before-80</span><span class="variant">cols-9</span><span class="variant">covered</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/centralized-platform" target="_blank" rel="noopener">Frame.io | Centralized Platform</a></td></tr>
+          <tr><td><span class="variant">quote</span><span class="variant">head-left</span><span class="variant">head-after-80</span><span class="variant">before-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr><td><span class="variant">quote</span><span class="variant">before-80</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr><td><span class="variant">quote</span><span class="variant">head-left</span><span class="variant">head-wide</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">hero-gradient<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">screen</span><span class="variant">after-24</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">screen</span><span class="variant">covered</span><span class="variant">cols-10</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/transfer" target="_blank" rel="noopener">Frame.io | Transfer App</a></td></tr>
+          <tr><td><span class="variant">screen</span><span class="variant">cols-10</span><span class="variant">glass-mobile</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/drive" target="_blank" rel="noopener">Frame.io | Frame.io Drive</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block" rowspan="3">pothole<span class="block-pages">4 pages</span></td><td><span class="variant">dim</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/transfer" target="_blank" rel="noopener">Frame.io | Transfer App</a></td></tr>
+          <tr><td><span class="variant">dim</span><span class="variant">dim-medium</span><span class="variant">cols-5</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow" target="_blank" rel="noopener">Frame.io | Welcome to Cloud Photography</a></td></tr>
+          <tr><td><span class="variant">graphic-gap-24</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">pothole-v4<span class="block-pages">3 pages</span></td><td><span class="variant">last</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/whats-new" target="_blank" rel="noopener">Frame.io | What’s New</a></td></tr>
+          <tr><td><span class="variant">last</span><span class="variant">blue</span><span class="variant">wide</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">first</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">last</span><span class="variant">wide</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">standalone-text<span class="block-pages">3 pages</span></td><td><span class="variant">quote-display</span><span class="variant">before-80</span><span class="variant">after-160</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">cols-10</span><span class="variant">title-2</span><span class="variant">body-medium</span><span class="variant">before-124</span><span class="variant">after-24</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">ends-with</span><span class="variant">after-32</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr><td><span class="variant">center</span><span class="variant">covered</span><span class="variant">revealed</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">card-grid<span class="block-pages">2 pages</span></td><td><span class="variant">logos</span><span class="variant">before-62</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a></td></tr>
+          <tr><td><span class="variant">head-wide</span><span class="variant">revealed</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/whats-new" target="_blank" rel="noopener">Frame.io | What’s New</a></td></tr>
+          <tr class="group"><td class="block">floating-video<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform" target="_blank" rel="noopener">Frame.io | What is Frame.io?</a>, <a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-4">
+          <tr class="group"><td class="block" rowspan="2">hero-transition-v4<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">head-wide</span><span class="variant">head-before-124</span><span class="variant">head-after-24</span><span class="variant">before-24</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">pricing-overview<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr><td><span class="variant">full</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">standalone-media<span class="block-pages">2 pages</span></td><td><span class="variant">before-24</span><span class="variant">after-24</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/ai" target="_blank" rel="noopener">Frame.io | Frame.io Ai</a></td></tr>
+          <tr><td><span class="variant">covered</span><span class="variant">revealed</span><span class="variant">playable</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/drive" target="_blank" rel="noopener">Frame.io | Frame.io Drive</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">stories-carousel<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/whats-new" target="_blank" rel="noopener">Frame.io | What’s New</a></td></tr>
+          <tr><td><span class="variant">one-card</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a></td></tr>
+          <tr class="group"><td class="block">calendly<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-5">
+          <tr class="group"><td class="block">carousel-touts<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+          <tr class="group"><td class="block">hero-image-wall<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/customers" target="_blank" rel="noopener">Frame.io | Customers</a></td></tr>
+          <tr class="group"><td class="block">hero-tube<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/content-supply-chain" target="_blank" rel="noopener">Frame.io | Content Supply Chain</a></td></tr>
+          <tr class="group"><td class="block">pricing-table<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/pricing" target="_blank" rel="noopener">Frame.io | Pricing</a></td></tr>
+          <tr class="group"><td class="block">standout-mosaic<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/" target="_blank" rel="noopener">Frame.io | Home</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-6">
+          <tr class="group"><td class="block">tile-table<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d4c5a3af--aemcoder.aem.page/resources" target="_blank" rel="noopener">Frame.io | Resources</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 26</span><span class="bp-range bp-range-2">Blocks 6–10 of 26</span><span class="bp-range bp-range-3">Blocks 11–15 of 26</span><span class="bp-range bp-range-4">Blocks 16–20 of 26</span><span class="bp-range bp-range-5">Blocks 21–25 of 26</span><span class="bp-range bp-range-6">Block 26 of 26</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label><label for="bp-4" class="spectrum-button spectrum-button--quiet">4</label><label for="bp-5" class="spectrum-button spectrum-button--quiet">5</label><label for="bp-6" class="spectrum-button spectrum-button--quiet">6</label></div></nav>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">hero <span class="variant-inline">left cols-10</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign" target="_blank" rel="noopener">Frame.io | From Capture to Campaign</a></li>
+          <li><a href="https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver" target="_blank" rel="noopener">Frame.io | Capture, Review, Deliver</a></li>
+          <li><a href="https://main--d4c5a3af--aemcoder.aem.page/security" target="_blank" rel="noopener">Frame.io | Security</a></li>
+          <li><a href="https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise" target="_blank" rel="noopener">Frame.io | STAMP Enterprise Growth</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Analytics and tags</h2><span class="spectrum-badge">Switched off</span></summary>
+    <div class="panel-body">
+      <p>We carried over 2 tags and OneTrust, <strong>switched off</strong>: nothing loads on the new site until you turn it on.</p>
+      <table>
+        <thead><tr><th>Found on frame.io</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Adobe Launch</td><td><code>launch-5dd5dd2177e6.min.js</code></td></tr>
+          <tr><td>Google Tag Manager</td><td><code>GTM-T2RZSWS</code></td></tr>
+          <tr><td>Consent manager</td><td>OneTrust, 0 cookie categories</td></tr>
+          <tr><td>Data layers</td><td><code>dataLayer</code>, <code>digitalData</code></td></tr>
+          <tr><td>Loaded by your tags</td><td>Google Analytics / Ads, ad / retargeting pixel</td></tr>
+        </tbody>
+      </table>
+      <p>We read the Adobe Launch library (0 data-layer fields used).</p>
+      <h3>Before you switch them on</h3>
+      <ol class="todo">
+        <li><strong>Switch on OneTrust together with the tags.</strong></li>
+        <li><strong>Share the setup of Google Tag Manager.</strong> We could not read its rules.</li>
+      </ol>
+      <p class="meta">Full details for your developers: <code>stardust/martech-handoff.md</code> in the repository.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

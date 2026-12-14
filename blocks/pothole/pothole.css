@@ -1,0 +1,197 @@
+/* Pothole (source Pothole_* + bodyXLBlock_*): full-bleed media, lockup at the bottom */
+.pothole {
+  --pothole-ratio: 0.56;
+
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  align-items: flex-end;
+  min-height: calc(85vw / var(--pothole-ratio));
+}
+
+.section:is([data-overlap='top'], [data-overlap='bottom']) .pothole {
+  min-height: calc(85vw / var(--pothole-ratio) + var(--corner-radius));
+}
+
+.section[data-overlap='both'] .pothole {
+  min-height: calc(85vw / var(--pothole-ratio) + 2 * var(--corner-radius));
+}
+
+.pothole .pothole-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.pothole .pothole-media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 114%;
+  transform-origin: top;
+}
+
+.pothole .pothole-image,
+.pothole .pothole-image :is(p, picture) {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.pothole .pothole-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pothole .pothole-image-desktop {
+  display: none;
+}
+
+.pothole .pothole-dim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: var(--overlay-light);
+}
+
+.pothole .pothole-content {
+  position: relative;
+  z-index: 4;
+  padding-top: 48rem;
+  padding-bottom: 3.2rem;
+  margin-bottom: 12.4rem;
+}
+
+.pothole .pothole-lockup {
+  grid-column: 1 / -1;
+}
+
+.pothole .pothole-graphic {
+  margin-bottom: 1.2rem;
+}
+
+.pothole .pothole-graphic :is(p, picture) {
+  display: block;
+}
+
+.pothole .pothole-graphic img {
+  width: auto;
+  max-width: 100%;
+  height: 4.6rem;
+}
+
+.pothole .pothole-title {
+  color: var(--color-grey-100);
+}
+
+.pothole .pothole-hanging {
+  text-indent: -1rem;
+}
+
+.pothole .pothole-label {
+  margin-top: 2.4rem;
+  color: var(--color-grey-100);
+}
+
+.pothole .pothole-label em {
+  display: block;
+  font-style: normal;
+  color: var(--color-alpha-light-50);
+}
+
+.pothole .pothole-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+/* plain CTA link = the source's ghost button (transparent, hairline border) */
+.pothole .pothole-ctas p > a:only-child:not(.button) {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--button-height);
+  padding: 0 2.4rem;
+  border-radius: 100px;
+  white-space: nowrap;
+  color: var(--btn-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 0.96;
+}
+
+.pothole .pothole-ctas p > a:only-child:not(.button)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid var(--btn-border);
+  border-radius: inherit;
+  background: var(--btn-bg);
+}
+
+@media (width >= 768px) {
+  .pothole {
+    --pothole-ratio: 1.6;
+  }
+
+  .pothole .pothole-image-desktop {
+    display: block;
+  }
+
+  .pothole .pothole-image-mobile {
+    display: none;
+  }
+
+  .pothole .pothole-lockup {
+    grid-column: 1 / span 6;
+  }
+
+  .pothole .pothole-label em {
+    display: inline;
+  }
+
+  .pothole .pothole-label em::before {
+    content: '—';
+    margin: 0 calc(1rem - 0.2em);
+    color: var(--color-grey-100);
+  }
+}
+
+@media (width >= 1240px) {
+  .pothole {
+    --pothole-ratio: 1.8;
+  }
+
+  .pothole .pothole-label {
+    margin-top: 3.2rem;
+  }
+}
+
+/* cols-5 (source textLockupColumns5): the lockup spans five columns; dim-medium (source
+   Dim_medium): the heavier overlay */
+@media (width >= 768px) {
+  .pothole.cols-5 .pothole-lockup {
+    grid-column: 1 / span 5;
+  }
+}
+
+.pothole.dim-medium .pothole-dim {
+  background: var(--overlay-medium);
+}
+
+/* `graphic-gap-24` (the pricing quote: 2.4rem between the logo and the quote) */
+.pothole.graphic-gap-24 .pothole-graphic {
+  margin-bottom: 2.4rem;
+}

@@ -1,0 +1,103 @@
+/* Hero image wall (source HeroImageWall_*): centred lockup over a scattered tile wall */
+.hero-image-wall.block {
+  position: relative;
+  height: 74.3rem;
+  padding-top: 7.2rem;
+}
+
+.hero-image-wall .hero-image-wall-inner {
+  position: relative;
+  height: 75.6rem;
+}
+
+.hero-image-wall .hero-image-wall-wall {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* phones: 157 × 118 tiles; the source shows images 7–19 only */
+.hero-image-wall .hero-image-wall-tile {
+  position: absolute;
+  top: calc(var(--my, 0) * 1px - 7.2rem);
+  left: calc(50% + var(--mx, 0) * 1px);
+  display: none;
+  overflow: hidden;
+  width: 15.7rem;
+  aspect-ratio: 4 / 3;
+  border-radius: 1rem;
+}
+
+.hero-image-wall .hero-image-wall-tile.on-phone {
+  display: block;
+}
+
+.hero-image-wall .hero-image-wall-tile picture,
+.hero-image-wall .hero-image-wall-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-image-wall .hero-image-wall-content {
+  position: relative;
+  height: 100%;
+  align-items: center;
+}
+
+.hero-image-wall .hero-image-wall-lockup {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.hero-image-wall .hero-image-wall-title {
+  color: var(--color-grey-100);
+  text-wrap: balance;
+}
+
+.hero-image-wall .hero-image-wall-body {
+  margin-top: 1.2rem;
+  color: var(--color-alpha-light-50);
+}
+
+/* 768px+: the full wall on 24.4rem tiles (source --hero-image-width), placed by the
+   1440px table scaled to the tile */
+@media (width >= 768px) {
+  .hero-image-wall.block {
+    --wall-scale: calc(244 / 344);
+
+    height: auto;
+    padding: 8rem 0 36.5rem;
+  }
+
+  .hero-image-wall .hero-image-wall-inner {
+    height: 74rem;
+  }
+
+  .hero-image-wall .hero-image-wall-tile {
+    top: calc(var(--y) * var(--wall-scale) * 1px - 8rem);
+    left: calc(50% + var(--x) * var(--wall-scale) * 1px);
+    display: block;
+    width: 24.4rem;
+  }
+
+  .hero-image-wall .hero-image-wall-lockup {
+    grid-column: 3 / span 8;
+  }
+
+}
+
+@media (width >= 1240px) {
+  .hero-image-wall.block {
+    --wall-scale: 1;
+  }
+
+  .hero-image-wall .hero-image-wall-tile {
+    width: 34.4rem;
+  }
+
+  .hero-image-wall .hero-image-wall-lockup {
+    grid-column: 4 / span 6;
+  }
+}

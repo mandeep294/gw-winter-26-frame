@@ -1,0 +1,310 @@
+{
+  "slug": "resources",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "whats-new",
+  "modules": [
+    "hero",
+    "tile-table",
+    "book-end"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "div",
+    "div",
+    "div"
+  ],
+  "canonShas": {
+    "header": "c40e346ab844",
+    "footer": "26fc50768b66",
+    "css": "2852cc75540c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frame.io | Resources",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "canonical": "https://frame.io/resources",
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frame.io | Resources",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "url": "https://frame.io/resources"
+  },
+  "migratedAt": "2026-12-10T14:44:00Z",
+  "designSha": "f93a55369a11",
+  "migrationJsonSha": "98b541000f9f",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "a0fe01100ae3",
+  "sourceProposedSha": "cbbede4f715c",
+  "fidelityTier": "sibling",
+  "archetypeSource": "whats-new",
+  "archetypeSha": "dc71bbabe795",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint",
+    "content-count",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "variance-probe": "exit 2 vs https://frame.io/whats-new @1440 (stardust/.work/rollout/cluster-listing/variance.json): hero h 900→663 (pad-bottom 20), no CardGridEditorial — TileTable of LogoTextItem rows with ToggleButton filter; new block tile-table, hero variant",
+    "content-fidelity": "encoder input = verbatim hydrated capture stardust/current/pages/resources.html (Path A′, as cluster-program-1/2); deviations in contentDeviations[]",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /resources)",
+    "content-count": "gate-all content-presence 1440+360: MISSING 0 / HIDDEN 0 on the published page",
+    "media-reconcile": "media-reconcile --apply: all hosted (content.da.live, media ledger)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/ios-ipad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/live",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy#my-personal-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de-de/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/es-es/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr-fr/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it-it/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ja-jp/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ko-kr/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pt-br/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ru-ru/resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/zh-cn/resources",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "resources/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "resources/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,368 @@
+/* Book end (source BookEnd_* + page_footerVideo / footerGlow) */
+
+.book-end {
+  position: relative;
+  padding-bottom: 24.2rem;
+}
+
+.book-end .book-end-module {
+  position: relative;
+  z-index: 2;
+  padding-top: 16rem;
+}
+
+.book-end .book-end-inner {
+  padding-bottom: 16rem;
+}
+
+.book-end .book-end-content {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.book-end .book-end-title {
+  text-wrap: balance;
+}
+
+.book-end .book-end-title + .book-end-body {
+  margin-top: 1.2rem;
+}
+
+.book-end .book-end-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.book-end .footer-video {
+  position: absolute;
+  z-index: -2;
+  top: calc(100% - 1px);
+  left: 50%;
+  width: 1200px;
+  height: 600px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.book-end .footer-video :is(picture, img, video) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+
+.book-end .footer-video img {
+  object-fit: fill;
+}
+
+.book-end .footer-video video {
+  object-fit: cover;
+}
+
+.book-end .footer-glow-clip {
+  position: absolute;
+  inset: -120rem 0 calc((var(--footer-height, 163.7rem) - var(--corner-radius)) * -1);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.book-end .footer-glow {
+  position: absolute;
+  z-index: 3;
+  bottom: calc(-75rem + var(--footer-height, 163.7rem) - var(--corner-radius));
+  left: -100%;
+  width: 300%;
+  height: 150rem;
+  background: var(--footer-background-glow);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+@media (width >= 768px) {
+  .book-end {
+    padding-bottom: 24.1rem;
+  }
+
+  .book-end .book-end-module {
+    padding-top: 15rem;
+  }
+
+  .book-end .book-end-inner {
+    padding-bottom: 11.6rem;
+  }
+
+  .book-end .book-end-content {
+    grid-column: 3 / span 8;
+  }
+
+  .book-end .book-end-body {
+    max-width: calc((100% - 7 * var(--grid-gutter)) / 8 * 6 + 5 * var(--grid-gutter));
+    margin-inline: auto;
+  }
+
+  .book-end .footer-video {
+    width: 1000px;
+    height: 500px;
+  }
+
+  .book-end .footer-glow-clip {
+    --footer-height: 838px;
+  }
+}
+
+@media (width >= 1240px) {
+  .book-end {
+    padding-bottom: 29.6rem;
+  }
+
+  .book-end .book-end-module {
+    padding-top: 26rem;
+  }
+
+  .book-end .book-end-inner {
+    padding-bottom: 16rem;
+  }
+
+  .book-end .book-end-body {
+    max-width: 52.8rem;
+  }
+
+  .book-end .footer-video {
+    width: 1400px;
+    height: 700px;
+  }
+
+  .book-end .footer-glow {
+    bottom: calc(-90rem + var(--footer-height) - var(--corner-radius));
+    left: -15%;
+    width: 130%;
+  }
+}
+
+@media (width >= 1921px) {
+  .book-end .footer-video {
+    width: 2000px;
+    height: 1000px;
+  }
+}
+
+/* plain CTA link = the source's ghost button (transparent, hairline border) */
+.book-end .book-end-buttons p > a:only-child:not(.button) {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--button-height);
+  padding: 0 2.4rem;
+  border-radius: 100px;
+  white-space: nowrap;
+  color: var(--btn-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 0.96;
+}
+
+.book-end .book-end-buttons p > a:only-child:not(.button)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid var(--btn-border);
+  border-radius: inherit;
+  background: var(--btn-bg);
+}
+
+/* compact (the landing book end, source hp-book-end + in-flow footer video) */
+.book-end.compact {
+  padding-bottom: 20rem;
+}
+
+.book-end.compact .book-end-module {
+  padding-top: 8rem;
+}
+
+.book-end.compact .book-end-inner {
+  padding-bottom: 16rem;
+}
+
+.book-end.compact .footer-video {
+  background: #000;
+}
+
+@media (width >= 768px) {
+  .book-end.compact {
+    padding-bottom: calc(50rem / 3);
+  }
+
+  .book-end.compact .book-end-module {
+    padding-top: 8rem;
+  }
+
+  .book-end.compact .book-end-inner {
+    padding-bottom: 16rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .book-end.compact {
+    padding-bottom: calc(70rem / 3);
+  }
+
+  .book-end.compact .book-end-module {
+    padding-top: 8rem;
+  }
+}
+
+@media (width >= 1921px) {
+  .book-end.compact {
+    padding-bottom: calc(100rem / 3);
+  }
+}
+
+/* spacing variant (source decorations spacer before, replacing the book end top padding;
+   1240px rem x10, laddered down): before-N */
+.book-end.before-24 .book-end-module,
+.book-end.before-32 .book-end-module,
+.book-end.before-48 .book-end-module {
+  padding-top: 2.4rem;
+}
+
+.book-end.before-62 .book-end-module,
+.book-end.before-80 .book-end-module {
+  padding-top: 4.2rem;
+}
+
+.book-end.before-124 .book-end-module {
+  padding-top: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .book-end.before-32 .book-end-module,
+  .book-end.before-48 .book-end-module {
+    padding-top: 3.2rem;
+  }
+
+  .book-end.before-62 .book-end-module {
+    padding-top: 4.8rem;
+  }
+
+  .book-end.before-80 .book-end-module {
+    padding-top: 6.2rem;
+  }
+
+  .book-end.before-124 .book-end-module {
+    padding-top: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .book-end.before-48 .book-end-module {
+    padding-top: 4.8rem;
+  }
+
+  .book-end.before-62 .book-end-module {
+    padding-top: 6.2rem;
+  }
+
+  .book-end.before-80 .book-end-module {
+    padding-top: 8rem;
+  }
+
+  .book-end.before-124 .book-end-module {
+    padding-top: 12.4rem;
+  }
+}
+
+/* `plain` (a book end mid-page, no footer video: no glow, no room kept for the footer) */
+.book-end.plain {
+  padding-bottom: 0;
+}
+
+.book-end.plain .footer-glow-clip {
+  display: none;
+}
+
+/* phone spacer exceptions (source sp-h-b-sm larger than the ladder): sm-before-N */
+@media (width < 768px) {
+  .book-end.sm-before-62 .book-end-module {
+    padding-top: 6.2rem;
+  }
+
+  .book-end.sm-before-80 .book-end-module {
+    padding-top: 8rem;
+  }
+
+  .book-end.sm-before-212 .book-end-module {
+    padding-top: 21.2rem;
+  }
+}
+
+/* phones: more CTAs than fit one row stack, centred (source ButtonGroup wraps) */
+@media (width < 768px) {
+  .book-end .book-end-buttons {
+    flex-wrap: wrap;
+  }
+}
+
+/* `listing` (source whats-new book end: spacer 16rem before at every width, ghost + arrow,
+   the title's line break shows from 1240px only) */
+.book-end.listing .book-end-module {
+  padding-top: 16rem;
+}
+
+.book-end.listing .book-end-buttons {
+  flex-wrap: wrap;
+}
+
+.book-end.listing .book-end-buttons a.has-arrow {
+  gap: 0.6rem;
+}
+
+.book-end.listing .book-end-title br {
+  display: none;
+}
+
+@media (width >= 1240px) {
+  .book-end.listing .book-end-title br {
+    display: inline;
+  }
+}
+
+/* `glow-only` (the pricing book end: no footer video, the glow kept, no room kept for a video)
+   and `narrow` (lockup on 6 columns from 1240px) */
+.book-end.glow-only {
+  padding-bottom: 0;
+}
+
+@media (width >= 1240px) {
+  .book-end.narrow .book-end-content {
+    grid-column: 4 / span 6;
+  }
+}
+
+/* `revealed` (source isRevealedModule, resources): the lockup clears the section that slides
+   out from under the one above */
+.book-end.revealed .book-end-module {
+  padding-top: calc(8.4rem + var(--corner-radius));
+}
+
+@media (width >= 768px) {
+  .book-end.revealed .book-end-module {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+}
+
+@media (width >= 1240px) {
+  .book-end.revealed .book-end-module {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+}

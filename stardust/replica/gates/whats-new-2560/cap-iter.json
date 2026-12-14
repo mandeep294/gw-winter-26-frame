@@ -1,0 +1,151 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T09:18:05.761Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frame.io/whats-new",
+      "http://localhost:8793/whats-new-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frame.io/whats-new",
+    "http://localhost:8793/whats-new-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#page-wrapper",
+      "isBody": false,
+      "leaves": 54,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 2000,
+        "via": "other",
+        "selector": "div > section.PageSection_above__h92aO.PageSection_default__0Qk13 > div.PageSection_pageSection__8v9It > div.Video_wrapper__powM1.page_footerVideo__5M22d",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 1400,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#page-wrapper > div",
+        "px": 2000,
+        "capSelector": "div > section.PageSection_above__h92aO.PageSection_default__0Qk13 > div.PageSection_pageSection__8v9It > div.Video_wrapper__powM1.page_footerVideo__5M22d"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 2000,
+    "contentFrom": "module",
+    "maxCap": 2000,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 483
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#page-wrapper",
+      "isBody": false,
+      "leaves": 54,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 2000,
+        "via": "other",
+        "selector": "section.page-section.page-section--covering > div.page-section__inner > article.book-end.module > div.footer-video",
+        "tier": 4,
+        "share": 0,
+        "section": 2,
+        "w1": 1400,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#page-wrapper > section.page-section.page-section--rounded-bottom",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#page-wrapper > section.page-section.page-section--overlap-top",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#page-wrapper > section.page-section.page-section--covering",
+        "px": 2000,
+        "capSelector": "section.page-section.page-section--covering > div.page-section__inner > article.book-end.module > div.footer-video"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 2000,
+    "contentFrom": "module",
+    "maxCap": 2000,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 414
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 2000px = build 2000px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "2000px = 2000px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/whats-new-2560/cap-iter.json"
+}

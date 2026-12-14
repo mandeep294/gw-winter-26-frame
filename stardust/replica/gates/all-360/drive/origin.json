@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/drive",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/drive",
+    "capturedAt": "2026-12-10T13:58:47.580Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.86,
+    "variableRows": 176,
+    "maskArg": "3232:176"
+  },
+  "note": "reused stardust/replica/gates/all-360/drive/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T18:30:58.135Z"
+}

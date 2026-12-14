@@ -1,0 +1,166 @@
+/* Standout mosaic (source StandoutMosaic_*) */
+
+.standout-mosaic .lockup-title-split {
+  color: var(--color-alpha-light-50);
+}
+
+.standout-mosaic .lockup-title em {
+  font-style: normal;
+  color: var(--color-grey-100);
+}
+
+.standout-mosaic .lockup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.standout-mosaic a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+}
+
+.standout-mosaic a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+.standout-mosaic .standout-mosaic-module {
+  position: relative;
+  z-index: 1;
+  padding-top: 4.2rem;
+  padding-bottom: 6.4rem;
+}
+
+.standout-mosaic .standout-mosaic-title {
+  position: relative;
+  z-index: 3;
+}
+
+.standout-mosaic .standout-mosaic-wrap {
+  position: relative;
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(4, 15.2rem);
+  gap: 1rem;
+  width: max-content;
+  margin-left: -16.2rem;
+}
+
+.standout-mosaic .standout-mosaic-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 16rem;
+}
+
+.standout-mosaic .standout-mosaic-card {
+  overflow: hidden;
+  width: 15.2rem;
+  height: 15.2rem;
+  border-radius: 1.2rem;
+}
+
+.standout-mosaic .standout-mosaic-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.standout-mosaic .standout-mosaic-col-2 {
+  transform: translateY(-4rem);
+}
+
+.standout-mosaic .standout-mosaic-col-3 {
+  transform: translateY(-6rem);
+}
+
+.standout-mosaic .standout-mosaic-col-4 {
+  transform: translateY(-2rem);
+}
+
+.standout-mosaic .standout-mosaic-device {
+  position: absolute;
+  z-index: 2;
+  top: 5rem;
+  left: 50%;
+  width: 18rem;
+  transform: translateX(-50%);
+}
+
+.standout-mosaic .standout-mosaic-device img {
+  width: 100%;
+  height: auto;
+}
+
+.standout-mosaic .img-fade {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.standout-mosaic .img-fade.is-loaded {
+  opacity: 1;
+}
+
+@media (width >= 768px) {
+  .standout-mosaic .standout-mosaic-module {
+    padding-top: 4.8rem;
+    padding-bottom: 0;
+    margin-bottom: 3.2rem;
+  }
+
+  .standout-mosaic .lockup-center-wide {
+    grid-column: 3 / span 8;
+    text-align: center;
+  }
+
+  .standout-mosaic .lockup-center-wide .lockup-buttons {
+    justify-content: center;
+  }
+
+  .standout-mosaic .standout-mosaic-wrap {
+    grid-template-columns: repeat(4, 35.4rem);
+    gap: 1.6rem;
+    margin-left: calc(var(--grid-margin-computed) * -1 - 1.2rem);
+  }
+
+  .standout-mosaic .standout-mosaic-col {
+    gap: 1.6rem;
+  }
+
+  .standout-mosaic .standout-mosaic-card {
+    width: 35.4rem;
+    height: 35.4rem;
+    border-radius: 2.4rem;
+  }
+
+  .standout-mosaic .standout-mosaic-device {
+    top: 18.5rem;
+    width: 33.3rem;
+  }
+
+  .standout-mosaic .standout-mosaic-device img {
+    filter: drop-shadow(20px 14px 38px rgb(0 0 0 / 45%))
+      drop-shadow(52px 75px 125px rgb(0 0 0 / 85%));
+  }
+
+  .standout-mosaic .standout-mosaic-col-2 {
+    transform: translateY(-7.5rem);
+  }
+
+  .standout-mosaic .standout-mosaic-col-3 {
+    transform: translateY(-10.8rem);
+  }
+
+  .standout-mosaic .standout-mosaic-col-4 {
+    transform: translateY(-3.3rem);
+  }
+}
+
+@media (width >= 1240px) {
+  .standout-mosaic .standout-mosaic-module {
+    padding-top: 6.2rem;
+  }
+}

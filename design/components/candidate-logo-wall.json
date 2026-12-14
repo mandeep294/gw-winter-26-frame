@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-logo-wall",
+  "title": "Candidate logo wall",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "logos",
+      "type": "image"
+    }
+  ]
+}

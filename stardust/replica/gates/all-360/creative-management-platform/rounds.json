@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached (3 rounds): 16.54% aligned, 678px offsets — hero/floating video phone layout, bentos card heights",
+          "at": "2026-12-10T14:17:22.227Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

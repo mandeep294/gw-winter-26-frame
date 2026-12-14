@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/drive",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/drive",
+    "capturedAt": "2026-12-10T17:43:42.035Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.04,
+    "variableRows": 436,
+    "maskArg": "0:48,1792:56,2592:116,4972:216"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/drive/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:44:54.965Z"
+}

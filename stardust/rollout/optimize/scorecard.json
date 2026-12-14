@@ -1,0 +1,105 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/findings",
+    "writtenAt": "2026-12-10T18:53:47.300Z",
+    "stardustVersion": "0.0.0"
+  },
+  "current": {
+    "runId": "run-3",
+    "at": "2026-12-10T18:53:47.300Z",
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "fixed": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 2
+    }
+  },
+  "history": [
+    {
+      "runId": "run-1",
+      "at": "2026-12-10T18:52:47.165Z",
+      "overall": 98,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": null,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 96
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 1
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "run-2",
+      "at": "2026-12-10T18:52:54.541Z",
+      "overall": 97,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 96,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 96
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 2
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 1
+      }
+    },
+    {
+      "runId": "run-3",
+      "at": "2026-12-10T18:53:41.103Z",
+      "overall": 99,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 100,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 96
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 1
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://frame.io/creative-cloud (live side from cache stardust/replica/gates/creative-cloud-360/chrome-live.json, probed 2026-12-10T06:45:32.174Z — delete the file to re-probe)
+  build: http://localhost:8791/creative-cloud-proposed.html
+
+■ header: ✓ parity — 2 paired of 2/2 texts, 2/2 icons
+  region live:  div.Navigation_navigationWrapper__rCBDL — auto-detected (no usable <header> landmark), box 0,0 360×120; selector body > header > div
+  region build: div.site-header__wrapper — auto-detected (no usable <header> landmark), box 0,0 360×120; selector body > header > div
+
+■ footer: ✓ parity — 38 paired of 38/38 texts, 8/8 icons
+  region live:  footer.Footer_footer__1e_Nd — outermost <footer>, box 0,8804 360×1637; selector body > div:nth-of-type(2) > footer
+  region build: footer.site-footer — outermost <footer>, box 0,8804 360×1636; selector body > div > footer
+  advisory     REST STATE: 0 live / 11 build text(s) inside panels not shown at rest left out (live: none; build: opacity:0 11) — --strict-names counts them
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

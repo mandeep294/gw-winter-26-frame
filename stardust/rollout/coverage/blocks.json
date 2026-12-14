@@ -1,0 +1,391 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-10T10:58:32.077Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T18:54:18.634Z",
+  "blocks": [
+    {
+      "id": "bentos",
+      "label": "bentos",
+      "kind": "module",
+      "signature": "module:bentos",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "bentos",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "calendly",
+      "label": "calendly",
+      "kind": "module",
+      "signature": "module:calendly",
+      "source": null,
+      "usedByTemplates": [
+        "pricing"
+      ],
+      "usedByPages": [
+        "pricing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "calendly",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "card-grid-editorial",
+      "label": "card-grid-editorial",
+      "kind": "module",
+      "signature": "module:card-grid-editorial",
+      "source": null,
+      "usedByTemplates": [
+        "whats-new"
+      ],
+      "usedByPages": [
+        "whats-new"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "card-grid",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "carousel",
+      "label": "carousel",
+      "kind": "module",
+      "signature": "module:carousel",
+      "source": null,
+      "usedByTemplates": [
+        "whats-new"
+      ],
+      "usedByPages": [
+        "whats-new"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "stories-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "faq",
+      "label": "faq",
+      "kind": "module",
+      "signature": "module:faq",
+      "source": null,
+      "usedByTemplates": [
+        "creative-cloud",
+        "pricing"
+      ],
+      "usedByPages": [
+        "creative-cloud",
+        "pricing"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "faq",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "feature-card",
+      "label": "feature-card",
+      "kind": "module",
+      "signature": "module:feature-card",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "feature-card",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero",
+      "label": "hero",
+      "kind": "module",
+      "signature": "module:hero",
+      "source": null,
+      "usedByTemplates": [
+        "creative-cloud",
+        "whats-new"
+      ],
+      "usedByPages": [
+        "creative-cloud",
+        "whats-new"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero-gradient",
+      "label": "hero-gradient",
+      "kind": "module",
+      "signature": "module:hero-gradient",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "hero-gradient",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero-transition-v4",
+      "label": "hero-transition-v4",
+      "kind": "module",
+      "signature": "module:hero-transition-v4",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "hero-transition-v4",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "logo-wall",
+      "label": "logo-wall",
+      "kind": "module",
+      "signature": "module:logo-wall",
+      "source": null,
+      "usedByTemplates": [
+        "creative-cloud",
+        "index",
+        "pricing"
+      ],
+      "usedByPages": [
+        "creative-cloud",
+        "index",
+        "pricing"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "logo-wall",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pothole",
+      "label": "pothole",
+      "kind": "module",
+      "signature": "module:pothole",
+      "source": null,
+      "usedByTemplates": [
+        "pricing"
+      ],
+      "usedByPages": [
+        "pricing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pothole",
+        "blockPath": null,
+        "convertedAt": "2026-12-10T12:27:11.242Z"
+      }
+    },
+    {
+      "id": "pothole-v4",
+      "label": "pothole-v4",
+      "kind": "module",
+      "signature": "module:pothole-v4",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "whats-new"
+      ],
+      "usedByPages": [
+        "index",
+        "whats-new"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pothole-v4",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pricing-card",
+      "label": "pricing-card",
+      "kind": "module",
+      "signature": "module:pricing-card",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "pricing"
+      ],
+      "usedByPages": [
+        "index",
+        "pricing"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pricing-card",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pricing-overview",
+      "label": "pricing-overview",
+      "kind": "module",
+      "signature": "module:pricing-overview",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "pricing"
+      ],
+      "usedByPages": [
+        "index",
+        "pricing"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pricing-overview",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "side-by-sides",
+      "label": "side-by-sides",
+      "kind": "module",
+      "signature": "module:side-by-sides",
+      "source": null,
+      "usedByTemplates": [
+        "creative-cloud",
+        "index"
+      ],
+      "usedByPages": [
+        "creative-cloud",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "side-by-sides",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "speed-bump",
+      "label": "speed-bump",
+      "kind": "module",
+      "signature": "module:speed-bump",
+      "source": null,
+      "usedByTemplates": [
+        "creative-cloud"
+      ],
+      "usedByPages": [
+        "creative-cloud"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "speed-bump",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "text-over-image",
+      "label": "text-over-image",
+      "kind": "module",
+      "signature": "module:text-over-image",
+      "source": null,
+      "usedByTemplates": [
+        "creative-cloud"
+      ],
+      "usedByPages": [
+        "creative-cloud"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "text-over-image",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "touts",
+      "label": "touts",
+      "kind": "module",
+      "signature": "module:touts",
+      "source": null,
+      "usedByTemplates": [
+        "creative-cloud",
+        "index"
+      ],
+      "usedByPages": [
+        "creative-cloud",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "touts",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

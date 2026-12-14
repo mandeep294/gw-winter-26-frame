@@ -1,0 +1,83 @@
+{
+  "/capture-review-deliver": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:30.965Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/capture-to-campaign": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:30.965Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/centralized-platform": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:37.583Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content-supply-chain": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:37.766Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/creative-management-platform": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:43.786Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/customers": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:45.012Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:51.013Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/photo-cloud-workflow": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:54.232Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/whats-new": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T18:51:59.479Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

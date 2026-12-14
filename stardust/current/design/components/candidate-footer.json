@@ -1,0 +1,19 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-footer",
+  "title": "Candidate footer",
+  "properties": [
+    {
+      "name": "groups-title",
+      "type": "text"
+    },
+    {
+      "name": "groups-links",
+      "type": "link"
+    },
+    {
+      "name": "legal",
+      "type": "text"
+    }
+  ]
+}

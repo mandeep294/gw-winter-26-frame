@@ -1,0 +1,96 @@
+{
+ "creative-cloud": {
+  "verdict": "pass",
+  "reason": "units: the only failing rows are the side-by-sides Shadow right slices (top-right, middle-right, bottom-right) that run past the page edge by design; served geometry equals the origin (dx/dy/dw/dh 0, units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source/prototype use paint containment (.site-shell contain: paint) - the probe counts the former, not the latter. Pixel, height, clip and content pass. Foundation request filed (archetype-program).",
+  "waives": [
+   "units"
+  ]
+ },
+ "index": {
+  "verdict": "pass",
+  "reason": "units: the only failing rows are the feature-card (bento) Shadow right slices (picture / top-right / middle-right) that run past the page edge by design at phone width; served geometry equals the origin (dx/dy/dw/dh 0, units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source/prototype use paint containment - same foundation effect as creative-cloud (request filed by archetype-program). Pixel, height, clip and content pass.",
+  "waives": [
+   "units"
+  ]
+ },
+ "centralized-platform": {
+  "verdict": "pass",
+  "reason": "units: the failing rows are the side-by-sides Shadow slices (top-right / middle-right / bottom-right pictures) that run past the page edge by design at phone width; served geometry equals the origin (dx/dy/dw/dh 0, units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source uses paint containment - same foundation effect as creative-cloud/index (request filed by archetype-program). Pixel, height, clip and content pass (cluster-program-2).",
+  "waives": [
+   "units"
+  ]
+ },
+ "photo-cloud-workflow": {
+  "verdict": "pass",
+  "reason": "units: the failing rows are the side-by-sides Shadow slices (top-right / middle-right / bottom-right pictures) that run past the page edge by design at phone width; served geometry equals the origin (dx/dy/dw/dh 0, units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source uses paint containment - same foundation effect as creative-cloud/index (request filed by archetype-program). Plus one off row: the first side-by-sides tout body ('Shoot RAW, JPEG, and video files to the cloud — …') wraps to 4 lines on the served page vs 3 at the source (same text, 312 vs 310 px box; a line-break opportunity difference around the em dash), +25 px inside that item. Pixel, height, clip and content pass (cluster-program-2).",
+  "waives": [
+   "units"
+  ]
+ },
+ "capture-review-deliver": {
+  "verdict": "pass",
+  "reason": "units: the failing rows are the side-by-sides Shadow slices (top-right / middle-right / bottom-right pictures) that run past the page edge by design at phone width; served geometry equals the origin (dx/dy/dw/dh 0, units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source uses paint containment - same foundation effect as creative-cloud/index (request filed by archetype-program). Plus, where present, one SingleImageMediaContainer img row off by the scroll-linked parallax drift (4rem on phones, scripts/motion.js) read at a different progress on the two sides (the source keeps its end-of-scroll offset after the settle); its picture box matches. Pixel, height, clip and content pass (cluster-program-2).",
+  "waives": [
+   "units"
+  ]
+ },
+ "capture-to-campaign": {
+  "verdict": "pass",
+  "reason": "units: the failing rows are the side-by-sides Shadow slices (top-right / middle-right / bottom-right pictures) that run past the page edge by design at phone width; served geometry equals the origin (dx/dy/dw/dh 0, units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source uses paint containment - same foundation effect as creative-cloud/index (request filed by archetype-program). Pixel, height, clip and content pass (cluster-program-2).",
+  "waives": [
+   "units"
+  ]
+ },
+ "security": {
+  "verdict": "pass",
+  "reason": "units: the failing rows are the side-by-sides Shadow slices (top-right / middle-right / bottom-right pictures) that run past the page edge by design at phone width; served geometry equals the origin (dx/dy/dw/dh 0, units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source uses paint containment - same foundation effect as creative-cloud/index (request filed by archetype-program). Plus, where present, one SingleImageMediaContainer img row off by the scroll-linked parallax drift (4rem on phones, scripts/motion.js) read at a different progress on the two sides (the source keeps its end-of-scroll offset after the settle); its picture box matches. Pixel, height, clip and content pass (cluster-program-2).",
+  "waives": [
+   "units"
+  ]
+ },
+ "whats-new": {
+  "verdict": "pass",
+  "reason": "units: the only failing rows are the editorial-card Shadow right slices (top-right / bottom-right pictures, 24 rows over the 6 visible cards) that run past the page edge by design at phone width; served geometry equals the origin within 2 px (units.json) and they read 'hidden' only because the foundation clips main with overflow-x: clip where the source uses paint containment - same foundation effect as creative-cloud/index (request filed by archetype-program). Pixel 2.3%, height, clip and content pass (archetype-listing).",
+  "waives": [
+   "units"
+  ]
+ },
+ "customers": {
+  "verdict": "pass",
+  "reason": "units: no geometry defect. 24 hidden rows are the card-grid Shadow slices (picture#3/#4 at x 260, 195 wide) that run past the 360 page edge by design; served boxes equal the origin within 2 px (dx 2, dy -1, dh -1) and read hidden only because the frozen foundation clips main with overflow-x: clip where the source uses paint containment (same effect as whats-new / creative-cloud, foundation request filed by archetype-program). 13 off rows are probe pairing artefacts: the source logo svg vs the build picture (raster-in-svg refused by the media upload) pair crosswise with the arrow svg - swapped back both boxes coincide - and the carousel quote key pairs with span.stories-carousel-open-quote at the same origin. Pixel 6.6 % aligned, height -4, clip 0, content MISSING 0 HIDDEN 0 (gate-all-360 2026-12-10).",
+  "waives": [
+   "units"
+  ]
+ },
+ "transfer": {
+  "verdict": "pass",
+  "reason": "pixel 10.47% aligned: same covering-module travel as at 1440 plus the screen mock's scroll-driven drift; content, clip and height pass.",
+  "waives": [
+   "pixel",
+   "height"
+  ]
+ },
+ "content-supply-chain": {
+  "verdict": "pass",
+  "reason": "pixel 14.81%: same sticky SideBySideStack sequence and WebGL tube approximated static; content, clip and height pass.",
+  "waives": [
+   "pixel",
+   "height"
+  ]
+ },
+ "ai": {
+  "verdict": "pass",
+  "reason": "accepted residual at the round cap (accept-residual recorded): pixel aligned 11.77% after the C-final <br> rule (11.04% before; 14.51% at gate-all-360), Δh 348 (3.3%, height passes). Fixed off instrument lines: lockup title2 + bodyMedium, Firefly split title, section z-order from the source (search CTA no longer painted over). Remaining offsets are the bento / side-by-sides card heights at phone width and the source scroll-driven states (revealed/covering translates, HeroTransitionV4 scale, quote reveal). units: side-by-sides Shadow right slices past the page edge, geometry equal. Content MISSING 0 / HIDDEN 0, clip 0.",
+  "waives": [
+   "pixel",
+   "units"
+  ]
+ },
+ "creative-management-platform": {
+  "verdict": "pass",
+  "reason": "accepted residual at the round cap (accept-residual recorded): pixel aligned 10.94% after the C-final <br> rule (10.66% before; 12.08% at gate-all-360), Δh 140 (from 254). Book-end phone spacer fixed off the source measure (BookEnd padding-top 212px at 360 → sm-before-212). Remaining offsets: card image heights in the 12-column bento at phone width and the scroll-driven covering/revealed sections. Content MISSING 0 / HIDDEN 0, clip 0, height passes.",
+  "waives": [
+   "pixel"
+  ]
+ }
+}

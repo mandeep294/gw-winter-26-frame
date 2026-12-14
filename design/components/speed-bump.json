@@ -1,0 +1,86 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "speed-bump",
+  "title": "Speed bump (source SpeedBump_* / bodyXLBlock)",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "head-left",
+      "class": "head-left",
+      "description": "Section head on 8 columns (default centred)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".standalone-text"
+    },
+    {
+      "part": "card",
+      "selector": ".speed-bump-link",
+      "description": "The whole card links to the CTA href"
+    },
+    {
+      "part": "background",
+      "selector": ".speed-bump-bg"
+    },
+    {
+      "part": "graphic",
+      "selector": ".speed-bump-graphic"
+    },
+    {
+      "part": "title",
+      "selector": ".speed-bump-title"
+    },
+    {
+      "part": "cta",
+      "selector": ".speed-bump-ctas"
+    }
+  ],
+  "properties": [
+    {
+      "name": "head-eyebrow",
+      "type": "text",
+      "part": "head",
+      "description": "Default content before the block: paragraph above the heading"
+    },
+    {
+      "name": "head-title",
+      "type": "text",
+      "part": "head",
+      "description": "Default content before the block: the section heading (h2)"
+    },
+    {
+      "name": "head-body",
+      "type": "richtext",
+      "part": "head",
+      "description": "Default content before the block: lede paragraph(s)"
+    },
+    {
+      "name": "background",
+      "type": "image",
+      "required": true,
+      "part": "background"
+    },
+    {
+      "name": "graphic",
+      "type": "image",
+      "part": "graphic",
+      "description": "Wordmark (SVG)"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": true,
+      "part": "cta"
+    }
+  ]
+}

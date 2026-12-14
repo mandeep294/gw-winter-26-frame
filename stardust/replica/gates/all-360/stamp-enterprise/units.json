@@ -1,0 +1,576 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T18:34:12.814Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/stamp-enterprise",
+  "at": "2026-12-10T14:00:32.929Z",
+  "docH": 7831
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise",
+  "at": "2026-12-10T18:34:12.718Z",
+  "docH": 7812
+ },
+ "results": [
+  {
+   "sel": "[class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout, .touts.touts-4 .touts-grid > .tout",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:digital rights management",
+       "role": "heading",
+       "text": "digital rights management",
+       "edsText": "digital rights management",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20,
+        "sel": "h6#digital-rights-management",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:protect your ip with encrypted access th",
+       "role": "text",
+       "text": "protect your ip with encrypted access that stops unauthorize",
+       "edsText": "protect your ip with encrypted access that stops unauthorize",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65
+       },
+       "eds": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2007,
+       "w": 312,
+       "h": 115
+      },
+      "eds": {
+       "x": 24,
+       "y": 2013,
+       "w": 312,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:two-factor authentication",
+       "role": "heading",
+       "text": "two-factor authentication",
+       "edsText": "two-factor authentication",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20,
+        "sel": "h6#two-factor-authentication",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:add an extra layer of defense to user lo",
+       "role": "text",
+       "text": "add an extra layer of defense to user logins to prevent weak",
+       "edsText": "add an extra layer of defense to user logins to prevent weak",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65
+       },
+       "eds": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2154,
+       "w": 312,
+       "h": 115
+      },
+      "eds": {
+       "x": 24,
+       "y": 2159,
+       "w": 312,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 5,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:single sign-on (sso)",
+       "role": "heading",
+       "text": "single sign-on (sso)",
+       "edsText": "single sign-on (sso)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20,
+        "sel": "h6#single-sign-on-sso",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:authenticate account members using your ",
+       "role": "text",
+       "text": "authenticate account members using your existing saml 2.0 ba",
+       "edsText": "authenticate account members using your existing saml 2.0 ba",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65
+       },
+       "eds": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2301,
+       "w": 312,
+       "h": 115
+      },
+      "eds": {
+       "x": 24,
+       "y": 2306,
+       "w": 312,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 5,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:audits and compliances",
+       "role": "heading",
+       "text": "audits and compliances",
+       "edsText": "audits and compliances",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 312,
+        "h": 20,
+        "sel": "h6#audits-and-compliances",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:review takes as they’re happening and ma",
+       "role": "text",
+       "text": "review takes as they’re happening and make adjustments in th",
+       "edsText": "review takes as they’re happening and make adjustments in th",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65
+       },
+       "eds": {
+        "x": 0,
+        "y": 50,
+        "w": 312,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 2448,
+       "w": 312,
+       "h": 115
+      },
+      "eds": {
+       "x": 24,
+       "y": 2453,
+       "w": 312,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": 5,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

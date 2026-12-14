@@ -1,0 +1,146 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T10:58:25.374Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T18:54:18.634Z",
+  "templates": [
+    {
+      "id": "creative-cloud",
+      "representativeSlug": "creative-cloud",
+      "pages": [
+        "creative-cloud"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "faq",
+        "hero",
+        "logo-wall",
+        "side-by-sides",
+        "speed-bump",
+        "text-over-image",
+        "touts"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "bentos",
+        "feature-card",
+        "hero-gradient",
+        "hero-transition-v4",
+        "logo-wall",
+        "pothole-v4",
+        "pricing-card",
+        "pricing-overview",
+        "side-by-sides",
+        "touts"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "listing",
+      "representativeSlug": "customers",
+      "pages": [
+        "customers",
+        "resources"
+      ],
+      "pageCount": 2,
+      "blocks": [],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "pricing",
+      "representativeSlug": "pricing",
+      "pages": [
+        "pricing"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "calendly",
+        "faq",
+        "logo-wall",
+        "pothole",
+        "pricing-card",
+        "pricing-overview"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "program",
+      "representativeSlug": "ai",
+      "pages": [
+        "ai",
+        "capture-review-deliver",
+        "capture-to-campaign",
+        "centralized-platform",
+        "content-supply-chain",
+        "creative-management-platform",
+        "drive",
+        "photo-cloud-workflow",
+        "security",
+        "stamp-enterprise",
+        "transfer"
+      ],
+      "pageCount": 11,
+      "blocks": [],
+      "delivery": {
+        "verified": 11,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "whats-new",
+      "representativeSlug": "whats-new",
+      "pages": [
+        "whats-new"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-grid-editorial",
+        "carousel",
+        "hero",
+        "pothole-v4"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/capture-to-campaign",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/capture-to-campaign",
+    "capturedAt": "2026-12-10T17:30:18.224Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.13,
+    "variableRows": 216,
+    "maskArg": "6752:216"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/capture-to-campaign/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:31:31.005Z"
+}

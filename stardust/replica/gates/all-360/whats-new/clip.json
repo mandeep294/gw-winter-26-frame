@@ -1,0 +1,47 @@
+{
+ "url": "https://main--d4c5a3af--aemcoder.aem.page/whats-new",
+ "at": "2026-12-10T18:27:03.254Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 1,
+  "offPage": 10,
+  "textNodes": 71,
+  "controls": 79,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "main",
+   "path": "div.stories-carousel-module > div.stories-carousel-grid.fio-grid > div.stories-carousel-track > div.stories-carousel-slide",
+   "text": "vmware - white adobe’s integrated supply chain saves vmware ",
+   "cutMin": 262,
+   "cutMax": 262
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 10,
+   "textNodes": 70,
+   "controls": 77,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,4513 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T18:34:55.593Z",
+  "tol": 4,
+  "n": 6,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/customers",
+  "at": "2026-12-10T15:38:47.450Z",
+  "docH": 9525
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/customers",
+  "at": "2026-12-10T18:34:55.358Z",
+  "docH": 9499
+ },
+ "results": [
+  {
+   "sel": "a[class*=CardGridEditorial_card___]=.card-grid__list > .card-ed, .card-grid .card-grid-list > .card-grid-card",
+   "family": null,
+   "required": true,
+   "originMatches": 13,
+   "edsMatches": 13,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.CardGridEditorial_cardGridEditorial__7PSiC.global_grid__4e_JW > div.CardGridEditorial_content___bM1_.global_subgrid__ZRhT6 > a.CardGridEditorial_card___kkiR.global_cardHover__VD7I6"
+     },
+     "eds": {
+      "path": "div.card-grid-module > div.card-grid-list.fio-grid > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 353
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 354,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:streetscape in a snowy town at night.",
+       "role": "image",
+       "text": "streetscape in a snowy town at night.",
+       "edsText": "streetscape in a snowy town at night.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 353
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 354,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 210,
+        "w": 195,
+        "h": 112
+       },
+       "eds": {
+        "x": 478,
+        "y": 210,
+        "w": 195,
+        "h": 111,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 262,
+        "w": 90,
+        "h": 51
+       },
+       "eds": {
+        "x": 118,
+        "y": 462,
+        "w": 4,
+        "h": 8,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 78,
+       "dy": 200,
+       "dw": -86,
+       "dh": -43,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 322,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 321,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 322,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 321,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 322,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 321,
+        "w": 282,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 322,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 321,
+        "w": 282,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 322,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 321,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 322,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 321,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:sundance used frame.io c2c to make this ",
+       "role": "heading",
+       "text": "sundance used frame.io c2c to make this the most inclusive a",
+       "edsText": "sundance used frame.io c2c to make this the most inclusive a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 385,
+        "w": 468,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 386,
+        "w": 468,
+        "h": 49,
+        "sel": "h5#sundance-used-frameio-c2c-to-make-this-the-most-inclusive-and-accessible-festival-ever",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/600",
+        "eds": "20/25/600"
+       }
+      },
+      {
+       "key": "text:see their story",
+       "role": "text",
+       "text": "see their story",
+       "edsText": "see their story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 459,
+        "w": 105,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 459,
+        "w": 105,
+        "h": 14,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 462,
+        "w": 4,
+        "h": 8
+       },
+       "eds": {
+        "x": 40,
+        "y": 263,
+        "w": 90,
+        "h": 51,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -78,
+       "dy": -199,
+       "dw": 86,
+       "dh": 43,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "sundance 2023 - white",
+       "boxed": false,
+       "x": 40,
+       "y": 263,
+       "w": 90,
+       "h": 51,
+       "absY": 5388,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:sundance 2023 - white"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.arrow-tail",
+       "text": "",
+       "boxed": true,
+       "x": 112,
+       "y": 465,
+       "w": 10,
+       "h": 2,
+       "absY": 5590,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "600",
+       "color": "rgb(245, 245, 248)",
+       "bg": "rgb(245, 245, 248)",
+       "position": "absolute",
+       "key": "box:span.arrow-tail#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 180,
+       "y": 5089,
+       "w": 528,
+       "h": 473
+      },
+      "eds": {
+       "x": 180,
+       "y": 5125,
+       "w": 528,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 36,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 15,
+      "within": 13,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.CardGridEditorial_cardGridEditorial__7PSiC.global_grid__4e_JW > div.CardGridEditorial_content___bM1_.global_subgrid__ZRhT6 > a.CardGridEditorial_card___kkiR.global_cardHover__VD7I6"
+     },
+     "eds": {
+      "path": "div.card-grid-module > div.card-grid-list.fio-grid > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:glass facade of a building.",
+       "role": "image",
+       "text": "glass facade of a building.",
+       "edsText": "glass facade of a building.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 210,
+        "w": 195,
+        "h": 108
+       },
+       "eds": {
+        "x": 478,
+        "y": 210,
+        "w": 195,
+        "h": 107,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 286,
+        "w": 157,
+        "h": 24
+       },
+       "eds": {
+        "x": 118,
+        "y": 458,
+        "w": 4,
+        "h": 8,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 78,
+       "dy": 172,
+       "dw": -153,
+       "dh": -16,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 318,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 318,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:xfinity's virtual agency uses frame.io t",
+       "role": "heading",
+       "text": "xfinity's virtual agency uses frame.io to increase content v",
+       "edsText": "xfinity's virtual agency uses frame.io to increase content v",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49,
+        "sel": "h5#xfinitys-virtual-agency-usesframeioto-increase-content-velocity-and-creativity",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/600",
+        "eds": "20/25/600"
+       }
+      },
+      {
+       "key": "text:see their story",
+       "role": "text",
+       "text": "see their story",
+       "edsText": "see their story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 455,
+        "w": 105,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 455,
+        "w": 105,
+        "h": 14,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 458,
+        "w": 4,
+        "h": 8
+       },
+       "eds": {
+        "x": 40,
+        "y": 286,
+        "w": 157,
+        "h": 24,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -78,
+       "dy": -172,
+       "dw": 153,
+       "dh": 16,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "xfinity creative - white (svg)",
+       "boxed": false,
+       "x": 40,
+       "y": 286,
+       "w": 157,
+       "h": 24,
+       "absY": 5411,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:xfinity creative - white (svg)"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.arrow-tail",
+       "text": "",
+       "boxed": true,
+       "x": 112,
+       "y": 461,
+       "w": 10,
+       "h": 2,
+       "absY": 5587,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "600",
+       "color": "rgb(245, 245, 248)",
+       "bg": "rgb(245, 245, 248)",
+       "position": "absolute",
+       "key": "box:span.arrow-tail#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 732,
+       "y": 5089,
+       "w": 528,
+       "h": 473
+      },
+      "eds": {
+       "x": 732,
+       "y": 5125,
+       "w": 528,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 36,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 15,
+      "within": 13,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.CardGridEditorial_cardGridEditorial__7PSiC.global_grid__4e_JW > div.CardGridEditorial_content___bM1_.global_subgrid__ZRhT6 > a.CardGridEditorial_card___kkiR.global_cardHover__VD7I6"
+     },
+     "eds": {
+      "path": "div.card-grid-module > div.card-grid-list.fio-grid > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:athlete being interviewed in locker room",
+       "role": "image",
+       "text": "athlete being interviewed in locker room.",
+       "edsText": "athlete being interviewed in locker room.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 210,
+        "w": 195,
+        "h": 108
+       },
+       "eds": {
+        "x": 478,
+        "y": 210,
+        "w": 195,
+        "h": 107,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 278,
+        "w": 45,
+        "h": 32
+       },
+       "eds": {
+        "x": 118,
+        "y": 458,
+        "w": 4,
+        "h": 8,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 78,
+       "dy": 180,
+       "dw": -41,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 318,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 318,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:the los angeles rams up their social med",
+       "role": "heading",
+       "text": "the los angeles rams up their social media game by using fra",
+       "edsText": "the los angeles rams up their social media game by using fra",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49,
+        "sel": "h5#the-los-angeles-rams-up-their-social-media-game-by-usingframeioto-speed-delivery",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/600",
+        "eds": "20/25/600"
+       }
+      },
+      {
+       "key": "text:see their story",
+       "role": "text",
+       "text": "see their story",
+       "edsText": "see their story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 455,
+        "w": 105,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 455,
+        "w": 105,
+        "h": 14,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 458,
+        "w": 4,
+        "h": 8
+       },
+       "eds": {
+        "x": 40,
+        "y": 278,
+        "w": 45,
+        "h": 32,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -78,
+       "dy": -180,
+       "dw": 41,
+       "dh": 24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "la rams",
+       "boxed": false,
+       "x": 40,
+       "y": 278,
+       "w": 45,
+       "h": 32,
+       "absY": 6000,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:la rams"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.arrow-tail",
+       "text": "",
+       "boxed": true,
+       "x": 112,
+       "y": 461,
+       "w": 10,
+       "h": 2,
+       "absY": 6183,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "600",
+       "color": "rgb(245, 245, 248)",
+       "bg": "rgb(245, 245, 248)",
+       "position": "absolute",
+       "key": "box:span.arrow-tail#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 180,
+       "y": 5686,
+       "w": 528,
+       "h": 470
+      },
+      "eds": {
+       "x": 180,
+       "y": 5722,
+       "w": 528,
+       "h": 470
+      },
+      "dx": 0,
+      "dy": 36,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 15,
+      "within": 13,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.CardGridEditorial_cardGridEditorial__7PSiC.global_grid__4e_JW > div.CardGridEditorial_content___bM1_.global_subgrid__ZRhT6 > a.CardGridEditorial_card___kkiR.global_cardHover__VD7I6"
+     },
+     "eds": {
+      "path": "div.card-grid-module > div.card-grid-list.fio-grid > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 351
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 351,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:airplane above the clouds.",
+       "role": "image",
+       "text": "airplane above the clouds.",
+       "edsText": "airplane above the clouds.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 351
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 351,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 210,
+        "w": 195,
+        "h": 109
+       },
+       "eds": {
+        "x": 478,
+        "y": 210,
+        "w": 195,
+        "h": 108,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 287,
+        "w": 89,
+        "h": 24
+       },
+       "eds": {
+        "x": 118,
+        "y": 459,
+        "w": 4,
+        "h": 8,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 78,
+       "dy": 172,
+       "dw": -85,
+       "dh": -16,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 319,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 318,
+        "w": 282,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 319,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 318,
+        "w": 282,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 318,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 318,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:frame.io helped v/speed show how up clos",
+       "role": "heading",
+       "text": "frame.io helped v/speed show how up close and personal they ",
+       "edsText": "frame.io helped v/speed show how up close and personal they ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 383,
+        "w": 468,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 383,
+        "w": 468,
+        "h": 49,
+        "sel": "h5#frameio-helped-vspeed-show-how-up-close-and-personal-they-got-with-a-tornado",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/600",
+        "eds": "20/25/600"
+       }
+      },
+      {
+       "key": "text:see their story",
+       "role": "text",
+       "text": "see their story",
+       "edsText": "see their story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 456,
+        "w": 105,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 456,
+        "w": 105,
+        "h": 14,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 459,
+        "w": 4,
+        "h": 8
+       },
+       "eds": {
+        "x": 40,
+        "y": 287,
+        "w": 89,
+        "h": 24,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -78,
+       "dy": -172,
+       "dw": 85,
+       "dh": 16,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "v-speed - white",
+       "boxed": false,
+       "x": 40,
+       "y": 287,
+       "w": 89,
+       "h": 24,
+       "absY": 6008,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:v-speed - white"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.arrow-tail",
+       "text": "",
+       "boxed": true,
+       "x": 112,
+       "y": 462,
+       "w": 10,
+       "h": 2,
+       "absY": 6184,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "600",
+       "color": "rgb(245, 245, 248)",
+       "bg": "rgb(245, 245, 248)",
+       "position": "absolute",
+       "key": "box:span.arrow-tail#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 732,
+       "y": 5686,
+       "w": 528,
+       "h": 470
+      },
+      "eds": {
+       "x": 732,
+       "y": 5722,
+       "w": 528,
+       "h": 470
+      },
+      "dx": 0,
+      "dy": 36,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 15,
+      "within": 13,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.CardGridEditorial_cardGridEditorial__7PSiC.global_grid__4e_JW > div.CardGridEditorial_content___bM1_.global_subgrid__ZRhT6 > a.CardGridEditorial_card___kkiR.global_cardHover__VD7I6"
+     },
+     "eds": {
+      "path": "div.card-grid-module > div.card-grid-list.fio-grid > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:person being interviewed.",
+       "role": "image",
+       "text": "person being interviewed.",
+       "edsText": "person being interviewed.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 210,
+        "w": 195,
+        "h": 109
+       },
+       "eds": {
+        "x": 478,
+        "y": 210,
+        "w": 195,
+        "h": 107,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": -2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 278,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 118,
+        "y": 459,
+        "w": 4,
+        "h": 8,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 78,
+       "dy": 181,
+       "dw": -28,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 319,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 319,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 319,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:sandwich uses frame.io c2c as the specia",
+       "role": "heading",
+       "text": "sandwich uses frame.io c2c as the special sauce in their end",
+       "edsText": "sandwich uses frame.io c2c as the special sauce in their end",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49,
+        "sel": "h5#sandwich-uses-frameio-c2c-as-the-special-sauce-in-their-end-to-end-workflow",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/600",
+        "eds": "20/25/600"
+       }
+      },
+      {
+       "key": "text:see their story",
+       "role": "text",
+       "text": "see their story",
+       "edsText": "see their story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 456,
+        "w": 105,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 456,
+        "w": 105,
+        "h": 14,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 459,
+        "w": 4,
+        "h": 8
+       },
+       "eds": {
+        "x": 40,
+        "y": 278,
+        "w": 32,
+        "h": 32,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -78,
+       "dy": -181,
+       "dw": 28,
+       "dh": 24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "sandwich - white",
+       "boxed": false,
+       "x": 40,
+       "y": 278,
+       "w": 32,
+       "h": 32,
+       "absY": 6594,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:sandwich - white"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.arrow-tail",
+       "text": "",
+       "boxed": true,
+       "x": 112,
+       "y": 462,
+       "w": 10,
+       "h": 2,
+       "absY": 6777,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "600",
+       "color": "rgb(245, 245, 248)",
+       "bg": "rgb(245, 245, 248)",
+       "position": "absolute",
+       "key": "box:span.arrow-tail#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 180,
+       "y": 6280,
+       "w": 528,
+       "h": 470
+      },
+      "eds": {
+       "x": 180,
+       "y": 6316,
+       "w": 528,
+       "h": 470
+      },
+      "dx": 0,
+      "dy": 36,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 15,
+      "within": 13,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.CardGridEditorial_cardGridEditorial__7PSiC.global_grid__4e_JW > div.CardGridEditorial_content___bM1_.global_subgrid__ZRhT6 > a.CardGridEditorial_card___kkiR.global_cardHover__VD7I6"
+     },
+     "eds": {
+      "path": "div.card-grid-module > div.card-grid-list.fio-grid > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:car on display surrounded by balloons.",
+       "role": "image",
+       "text": "car on display surrounded by balloons.",
+       "edsText": "car on display surrounded by balloons.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 528,
+        "h": 350,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 478,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 210,
+        "w": 195,
+        "h": 108
+       },
+       "eds": {
+        "x": 478,
+        "y": 210,
+        "w": 195,
+        "h": 107,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 274,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 118,
+        "y": 458,
+        "w": 4,
+        "h": 8,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 78,
+       "dy": 184,
+       "dw": -32,
+       "dh": -28,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 318,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 318,
+        "w": 280,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 317,
+        "w": 282,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 476,
+        "y": 318,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 478,
+        "y": 317,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 2,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:elastique. used frame.io to securely sha",
+       "role": "heading",
+       "text": "elastique. used frame.io to securely share bmw’s new designs",
+       "edsText": "elastique. used frame.io to securely share bmw’s new designs",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 382,
+        "w": 468,
+        "h": 49,
+        "sel": "h5#elastique-used-frameio-to-securely-share-bmws-new-designs-from-pre-vis-to-final",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/600",
+        "eds": "20/25/600"
+       }
+      },
+      {
+       "key": "text:see their story",
+       "role": "text",
+       "text": "see their story",
+       "edsText": "see their story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 455,
+        "w": 105,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 455,
+        "w": 105,
+        "h": 14,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 458,
+        "w": 4,
+        "h": 8
+       },
+       "eds": {
+        "x": 40,
+        "y": 274,
+        "w": 36,
+        "h": 36,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -78,
+       "dy": -184,
+       "dw": 32,
+       "dh": 28,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "bmw - white",
+       "boxed": false,
+       "x": 40,
+       "y": 274,
+       "w": 36,
+       "h": 36,
+       "absY": 6590,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "image:bmw - white"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.arrow-tail",
+       "text": "",
+       "boxed": true,
+       "x": 112,
+       "y": 461,
+       "w": 10,
+       "h": 2,
+       "absY": 6777,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "600",
+       "color": "rgb(245, 245, 248)",
+       "bg": "rgb(245, 245, 248)",
+       "position": "absolute",
+       "key": "box:span.arrow-tail#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 732,
+       "y": 6280,
+       "w": 528,
+       "h": 470
+      },
+      "eds": {
+       "x": 732,
+       "y": 6316,
+       "w": 528,
+       "h": 470
+      },
+      "dx": 0,
+      "dy": 36,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 15,
+      "within": 13,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=CarouselSlide_slide__]=.cs-carousel__track > .cs-slide, .stories-carousel .stories-carousel-track > .stories-carousel-slide",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Carousel_oneCard__3w6zQ > div.Carousel_slidesContainer__6pWO8 > div.CarouselSlide_slide__tyuuF.CarouselSlide_oneCard__MQDrG"
+     },
+     "eds": {
+      "path": "div.stories-carousel-grid.fio-grid > div.stories-carousel-track > div.stories-carousel-slide.is-active"
+     },
+     "rows": [
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:landscape of a rugged, high plains terra",
+       "role": "image",
+       "text": "landscape of a rugged, high plains terrain with few green tr",
+       "edsText": "landscape of a rugged, high plains terrain with few green tr",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "box:div.Dim_dim40__x7eKT.EnhancedMedia_overlay__tOaD_#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556,
+        "sel": "div.stories-carousel-overlay",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 210,
+        "w": 195,
+        "h": 309
+       },
+       "eds": {
+        "x": 1045,
+        "y": 210,
+        "w": 195,
+        "h": 309,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 93,
+        "y": 310,
+        "w": 64,
+        "h": 18
+       },
+       "eds": {
+        "x": 93,
+        "y": 310,
+        "w": 64,
+        "h": 18,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "text:the impact frame.io has on our workflow ",
+       "role": "text",
+       "text": "the impact frame.io has on our workflow is in time. our team",
+       "edsText": "“",
+       "byPosition": true,
+       "origin": {
+        "x": 93,
+        "y": 343,
+        "w": 503,
+        "h": 114
+       },
+       "eds": {
+        "x": 83,
+        "y": 343,
+        "w": 15,
+        "h": 30,
+        "sel": "span.stories-carousel-open-quote",
+        "role": "text"
+       },
+       "dx": -10,
+       "dy": 0,
+       "dw": -488,
+       "dh": -84,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "25/28/600",
+        "eds": "25/28/600"
+       }
+      },
+      {
+       "key": "heading:“ the impact frame.io has on our workflo",
+       "role": "heading",
+       "text": "“ the impact frame.io has on our workflow is in time. our te",
+       "edsText": "“ the impact frame.io has on our workflow is in time. our te",
+       "byPosition": false,
+       "origin": {
+        "x": 93,
+        "y": 344,
+        "w": 533,
+        "h": 112
+       },
+       "eds": {
+        "x": 93,
+        "y": 344,
+        "w": 533,
+        "h": 112,
+        "sel": "h2#-the-impact-frameio-has-on-our-workflow-is-in-time-our-team-is-used-to-seeing-reviews-in-a-unified-way-we-didnt-have-even-a-few-years-ago",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/28/600",
+        "eds": "25/28/600"
+       }
+      },
+      {
+       "key": "text:arlo rosner",
+       "role": "text",
+       "text": "arlo rosner",
+       "edsText": "arlo rosner",
+       "byPosition": false,
+       "origin": {
+        "x": 93,
+        "y": 472,
+        "w": 425,
+        "h": 19
+       },
+       "eds": {
+        "x": 93,
+        "y": 472,
+        "w": 533,
+        "h": 20,
+        "sel": "p.stories-carousel-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 108,
+       "dh": 1,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "text:exec. producer & sr. manager of content",
+       "role": "text",
+       "text": "exec. producer & sr. manager of content",
+       "edsText": "exec. producer & sr. manager of content",
+       "byPosition": false,
+       "origin": {
+        "x": 183,
+        "y": 472,
+        "w": 335,
+        "h": 19
+       },
+       "eds": {
+        "x": 183,
+        "y": 472,
+        "w": 342,
+        "h": 19,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 175,
+       "y": 7135,
+       "w": 1090,
+       "h": 556
+      },
+      "eds": {
+       "x": 175,
+       "y": 7047,
+       "w": 1090,
+       "h": 556
+      },
+      "dx": 0,
+      "dy": -88,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 17,
+      "within": 14,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Carousel_oneCard__3w6zQ > div.Carousel_slidesContainer__6pWO8 > div.CarouselSlide_slide__tyuuF.CarouselSlide_oneCard__MQDrG"
+     },
+     "eds": {
+      "path": "div.stories-carousel-grid.fio-grid > div.stories-carousel-track > div.stories-carousel-slide"
+     },
+     "rows": [
+      {
+       "key": "box:div.Dim_dim80__DASdq.CarouselSlide_inactiveOverlayLayerDim__R0zPr#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556,
+        "sel": "div.stories-carousel-overlay",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:david lowery, director of the movie the ",
+       "role": "image",
+       "text": "david lowery, director of the movie the green knight, workin",
+       "edsText": "david lowery, director of the movie the green knight, workin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "box:div.Dim_dim__D0axE.EnhancedMedia_overlay__tOaD_#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 556,
+        "sel": "div.stories-carousel-dim",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1045,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 210,
+        "w": 195,
+        "h": 309
+       },
+       "eds": {
+        "x": 1045,
+        "y": 210,
+        "w": 195,
+        "h": 309,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 93,
+        "y": 280,
+        "w": 146,
+        "h": 20
+       },
+       "eds": {
+        "x": 93,
+        "y": 280,
+        "w": 146,
+        "h": 20,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "text:whether i’m in new york or london or ire",
+       "role": "text",
+       "text": "whether i’m in new york or london or ireland, the way we’ve ",
+       "edsText": "“",
+       "byPosition": true,
+       "origin": {
+        "x": 93,
+        "y": 315,
+        "w": 521,
+        "h": 142
+       },
+       "eds": {
+        "x": 83,
+        "y": 315,
+        "w": 15,
+        "h": 30,
+        "sel": "span.stories-carousel-open-quote",
+        "role": "text"
+       },
+       "dx": -10,
+       "dy": 0,
+       "dw": -506,
+       "dh": -112,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "25/28/600",
+        "eds": "25/28/600"
+       }
+      },
+      {
+       "key": "heading:“ whether i’m in new york or london or i",
+       "role": "heading",
+       "text": "“ whether i’m in new york or london or ireland, the way we’v",
+       "edsText": "“ whether i’m in new york or london or ireland, the way we’v",
+       "byPosition": false,
+       "origin": {
+        "x": 93,
+        "y": 316,
+        "w": 533,
+        "h": 140
+       },
+       "eds": {
+        "x": 93,
+        "y": 316,
+        "w": 533,
+        "h": 140,
+        "sel": "h2#-whether-im-in-new-york-or-london-or-ireland-the-way-weve-set-up-adobe-premiere-to-function-between-us-were-able-to-deal-with-the-same-footage-in-real-time-and-frameio-was-a-big-part-of-that",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "25/28/600",
+        "eds": "25/28/600"
+       }
+      },
+      {
+       "key": "text:david lowery",
+       "role": "text",
+       "text": "david lowery",
+       "edsText": "david lowery",
+       "byPosition": false,
+       "origin": {
+        "x": 93,
+        "y": 472,
+        "w": 328,
+        "h": 19
+       },
+       "eds": {
+        "x": 93,
+        "y": 472,
+        "w": 533,
+        "h": 20,
+        "sel": "p.stories-carousel-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 205,
+       "dh": 1,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "text:director, the green knight",
+       "role": "text",
+       "text": "director, the green knight",
+       "edsText": "director, the green knight",
+       "byPosition": false,
+       "origin": {
+        "x": 194,
+        "y": 472,
+        "w": 227,
+        "h": 19
+       },
+       "eds": {
+        "x": 197,
+        "y": 472,
+        "w": 234,
+        "h": 19,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 519,
+        "w": 849,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1045,
+        "y": 519,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1329,
+       "y": 7135,
+       "w": 1090,
+       "h": 556
+      },
+      "eds": {
+       "x": 1329,
+       "y": 7047,
+       "w": 1090,
+       "h": 556
+      },
+      "dx": 0,
+      "dy": -88,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 18,
+      "within": 15,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 107,
+  "off": 18,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 18
+ }
+}

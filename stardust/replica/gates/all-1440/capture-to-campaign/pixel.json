@@ -1,0 +1,333 @@
+{
+  "a": "stardust/replica/gates/all-1440/capture-to-campaign/origin.png",
+  "b": "stardust/replica/gates/all-1440/capture-to-campaign/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6903,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 315704,
+  "pct": 3.29,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/capture-to-campaign/diff.png",
+  "masks": [
+    {
+      "yA": 5852,
+      "h": 236,
+      "yB": 5852
+    }
+  ],
+  "maskedRows": 236,
+  "textPct": 0.97,
+  "textBoxes": 132,
+  "textPixels": 784843,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 19.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 19.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.8
+    },
+    {
+      "y0": 6500,
+      "y1": 6903,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.6,
+    "differingPixels": 251134,
+    "compared": {
+      "width": 1440,
+      "height": 6716,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3841,
+        "shift": -46,
+        "cumulative": -46
+      },
+      {
+        "y": 4414,
+        "shift": 48,
+        "cumulative": 2
+      },
+      {
+        "y": 4498,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 6159,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6511,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 46,
+    "totalShift": 98,
+    "insertedRows": 49,
+    "deletedRows": 49,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 20.2,
+        "unaligned": 19.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 9.5,
+        "unaligned": 19.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.3,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 6500,
+        "y1": 6903,
+        "pct": 0.3,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/capture-to-campaign/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 69,
+    "totalShift": 98,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 98px total — −46px at y=3841, +48px at y=4414, −2px at y=4498, +1px at y=6159, −1px at y=6511 (bound 69px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.99%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/capture-to-campaign",
+      "source": "https://frame.io/capture-to-campaign",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "2ac722474088f025",
+      "options": "8a9d0203c520c6bb",
+      "reference": "12f3179ed8881fc4",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "77d381f2f5bc41fa",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "a89a8afb3eec2a3b",
+      "shared code": "9c7ff04194a2ed43",
+      "block book-end": "b7e36f3b064bc6d3",
+      "block faq": "05787afa1c2d83d4",
+      "block hero": "0346cb3c418d5f52",
+      "block side-by-sides": "00963f707d5abca2",
+      "block speed-bump": "189f2ce943839b0e",
+      "block text-over-image": "bed7c59e02023905",
+      "block touts": "78ee0322a42c8e20"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 6,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 111,
+          "controls": 65,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 112,
+          "controls": 65,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 13,
+          "within": 82,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T16:53:47.387Z"
+  }
+}

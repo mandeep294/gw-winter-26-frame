@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T07:24:38.902Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T07:42:52.950Z",
+          "verdict": "fail",
+          "kind": "fix",
+          "overflow": true
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T07:46:32.189Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-10T07:56:18.294Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T11-54-31-402Z",
+          "at": "2026-12-10T11:56:05.211Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T11-57-27-620Z",
+          "at": "2026-12-10T11:58:27.085Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T17-11-31-936Z",
+          "at": "2026-12-10T17:21:59.023Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T18-23-48-908Z",
+          "at": "2026-12-10T18:27:06.435Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.78% / dh +1 / clip 0 / content 0; residual = 20 Shadow right slices read hidden by main overflow-x: clip (dx/dy/dw/dh 0), waived by name in gates/all-360/overrides.json, foundation request filed",
+          "at": "2026-12-10T12:01:28.468Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

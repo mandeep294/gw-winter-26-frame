@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached (3 rounds): 21.78%, dh -529 — round-3 hero covered room pushed the page 228px (reverted after the cap, dec991f) + bentos card layouts",
+          "at": "2026-12-10T14:17:21.993Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

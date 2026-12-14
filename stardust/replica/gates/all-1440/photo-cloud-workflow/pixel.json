@@ -1,0 +1,317 @@
+{
+  "a": "stardust/replica/gates/all-1440/photo-cloud-workflow/origin.png",
+  "b": "stardust/replica/gates/all-1440/photo-cloud-workflow/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6781,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 118682,
+  "pct": 1.27,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/photo-cloud-workflow/diff.png",
+  "masks": [
+    {
+      "yA": 3572,
+      "h": 36,
+      "yB": 3572
+    },
+    {
+      "yA": 5732,
+      "h": 236,
+      "yB": 5732
+    }
+  ],
+  "maskedRows": 272,
+  "textPct": 1.21,
+  "textBoxes": 135,
+  "textPixels": 795017,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.3
+    },
+    {
+      "y0": 6500,
+      "y1": 6781,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.26,
+    "differingPixels": 117873,
+    "compared": {
+      "width": 1440,
+      "height": 6510,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6391,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 1,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 12.4,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.4,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 6500,
+        "y1": 6781,
+        "pct": 0,
+        "unaligned": 0.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/photo-cloud-workflow/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 68,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.99%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/photo-cloud-workflow",
+      "source": "https://frame.io/photo-cloud-workflow",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "2ac722474088f025",
+      "options": "8a9d0203c520c6bb",
+      "reference": "39ceca6b3f9b47fc",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "5a923633bad3f0ea",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "79d30a011ac6497a",
+      "shared code": "9c7ff04194a2ed43",
+      "block book-end": "b7e36f3b064bc6d3",
+      "block faq": "05787afa1c2d83d4",
+      "block hero": "0346cb3c418d5f52",
+      "block pothole": "ea0900c6e9fd7926",
+      "block side-by-sides": "00963f707d5abca2",
+      "block touts": "78ee0322a42c8e20"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 6,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 8,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 116,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 116,
+          "controls": 64,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 13,
+          "within": 82,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T16:58:44.934Z"
+  }
+}

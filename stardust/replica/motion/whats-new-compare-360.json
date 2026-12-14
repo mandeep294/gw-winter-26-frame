@@ -1,0 +1,99 @@
+{
+  "live": "stardust/replica/motion/whats-new-live-360.json",
+  "build": "stardust/replica/motion/whats-new-proto-360.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 3,
+  "counts": {
+    "behaviors": 11,
+    "parity": 2,
+    "missing": 2,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 2,
+    "advisory": 4
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 0px, restore on first upward sample, n/a",
+      "line": "motion header scroll-morph: parity (Δheight 0px, restore on first upward sample, n/a)"
+    },
+    {
+      "cls": "widget",
+      "name": "[class*=CardGridEditorial_triggerWrapper] button → .card-grid__more",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [class*=CardGridEditorial_triggerWrapper] button → .card-grid__more: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "[class*=PaginationDots_dotItem]:nth-child(2) button → .cs-dots__item:nth-child(2) button",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [class*=PaginationDots_dotItem]:nth-child(2) button → .cs-dots__item:nth-child(2) button: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "400 event(s) on live, 31 on build, 600ms",
+      "line": "motion transition opacity: parity (400 event(s) on live, 31 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "tolerance",
+      "deltas": [
+        "timing delta 540ms > 150ms [longest duration: live 60ms, build 600ms]"
+      ],
+      "note": "1 event(s) on live, 5 on build",
+      "line": "motion transition transform: timing delta 540ms > 150ms [longest duration: live 60ms, build 600ms] (1 event(s) on live, 5 on build)"
+    },
+    {
+      "cls": "class",
+      "name": "CarouselSlide_isActive__5KXhn",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class CarouselSlide_isActive__5KXhn: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "PaginationDots_active__EviL0",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class PaginationDots_active__EviL0: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active-m",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active-m: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-expanded",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-expanded: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-loaded",
+      "state": "advisory",
+      "note": "added 11× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-loaded: extra on build — advisory (added 11× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

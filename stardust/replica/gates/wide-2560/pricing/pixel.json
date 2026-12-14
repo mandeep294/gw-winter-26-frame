@@ -1,0 +1,431 @@
+{
+  "a": "stardust/replica/gates/wide-2560/pricing/origin.png",
+  "b": "stardust/replica/gates/wide-2560/pricing/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 12550,
+    "mode": "overlap"
+  },
+  "heightDelta": 6,
+  "differingPixels": 509215,
+  "pct": 1.75,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/pricing/diff.png",
+  "masks": [
+    {
+      "yA": 0,
+      "h": 128,
+      "yB": 0
+    },
+    {
+      "yA": 1612,
+      "h": 76,
+      "yB": 1612
+    },
+    {
+      "yA": 1872,
+      "h": 36,
+      "yB": 1872
+    },
+    {
+      "yA": 8092,
+      "h": 916,
+      "yB": 8092
+    }
+  ],
+  "maskedRows": 1156,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 0
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 0
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 3.4
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 0.7
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 0.8
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 0.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 1.2
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 1
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0.5
+    },
+    {
+      "y0": 12500,
+      "y1": 12550,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.51,
+    "differingPixels": 148145,
+    "compared": {
+      "width": 2560,
+      "height": 11394,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1908,
+        "shift": -9,
+        "cumulative": -9
+      },
+      {
+        "y": 11690,
+        "shift": 3,
+        "cumulative": -6
+      }
+    ],
+    "maxOffset": 9,
+    "totalShift": 12,
+    "insertedRows": 3,
+    "deletedRows": 9,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.2,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.2,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.3,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.1,
+        "unaligned": 2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.3,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.1,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0.8,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.9,
+        "unaligned": 1
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 12500,
+        "y1": 12556,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/pricing/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 126,
+    "totalShift": 12,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 5.45%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/pricing",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/pricing",
+      "source": "https://frame.io/pricing",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "fd5d6af2bbf0b346",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "e3922a2caa6a2a5d",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d4aa0339957dd715",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "8b6932b92a755bb5",
+      "shared code": "9c7ff04194a2ed43",
+      "block book-end": "b7e36f3b064bc6d3",
+      "block calendly": "ccfd20cf8fce8083",
+      "block faq": "05787afa1c2d83d4",
+      "block logo-wall": "6daa271b302a7a23",
+      "block pothole": "ea0900c6e9fd7926",
+      "block pricing-card": "9a6e4984f73740e9",
+      "block pricing-overview": "efe79d30595762e9",
+      "block pricing-table": "123b548c994c26d1"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 351,
+          "controls": 111,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 17,
+          "within": 137,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T17:51:34.414Z"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T09:57:27.254Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frame.io/pricing",
+      "http://localhost:8795/pricing-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frame.io/pricing",
+    "http://localhost:8795/pricing-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#page-wrapper",
+      "isBody": false,
+      "leaves": 323,
+      "w2": 2560
+    },
+    "origins": [],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 0,
+    "fluid": true,
+    "probeNote": "pinned",
+    "candidates": 492
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#page-wrapper",
+      "isBody": false,
+      "leaves": 323,
+      "w2": 2560
+    },
+    "origins": [],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#page-wrapper > section.page-section.pr-overlap-bottom",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#page-wrapper > section.page-section.page-section--covering",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#page-wrapper > section.page-section.pr-overlap-top",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#page-wrapper > section.page-section.page-section--rounded-top",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 0,
+    "fluid": true,
+    "probeNote": "pinned",
+    "candidates": 464
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "fluid on both sides — no wrapper, no shared module cap",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/pricing-2560/cap-iter.json"
+}

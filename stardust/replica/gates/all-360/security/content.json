@@ -1,0 +1,6504 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T17:20:35.327Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/security",
+  "at": "2026-12-10T17:20:35.214Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9818,
+  "root": "main#page-wrapper",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p#4bacc6d9d19d > span.PortableText_link__0_w3U.typography_inlineLink__40h2E > a",
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 26,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationWrapper__rCBDL > div.AnnouncementBanner_announcementBanner__g9QLM.Navigation_navigationBannerEl__zSvOh > button.AnnouncementBanner_closeButton__jZGzk",
+    "x": 326,
+    "y": 12,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationInner__zlXmn.global_grid__4e_JW > div.Navigation_left__dy5ft > a.Navigation_logoLeft__Nk3b3",
+    "x": 24,
+    "y": 67,
+    "w": 30,
+    "h": 34,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > a.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 246,
+    "y": 77,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > button.ToggleButton_navMobileButton__WW3qe",
+    "x": 314,
+    "y": 74,
+    "w": 25,
+    "h": 20,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > h1#32f33868d30f",
+    "x": 24,
+    "y": 345,
+    "w": 312,
+    "h": 194,
+    "level": 1,
+    "text": "full protection for your organization’s creative work."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > p#c2fc53203872",
+    "x": 24,
+    "y": 550,
+    "w": 312,
+    "h": 170,
+    "text": "Frame.io security extends far beyond encrypting your media. From the creation of"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Hero_content___5zob > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 745,
+    "w": 312,
+    "h": 38,
+    "text": "chat with an expert"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Hero_content___5zob > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > a.Button_ghost__ohs7M.Button_base__1G9eD",
+    "x": 24,
+    "y": 798,
+    "w": 312,
+    "h": 38,
+    "text": "visit the adobe trust center",
+    "href": "/trust/resources.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.Hero_backgroundWrapper__s1VpK > picture > img.Hero_backgroundImageContainer__LCVoC.Image_image__4HGeB",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 900,
+    "text": "",
+    "file": "e8028b0b80fec875a500b401898967eb26ae0dcc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 865,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#4cc1654547f3",
+    "x": 24,
+    "y": 1124,
+    "w": 312,
+    "h": 11,
+    "text": "Audits and Certifications"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#54ac186fc186",
+    "x": 24,
+    "y": 1146,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "held to the highest of industry standards."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#5a2da920b5bf",
+    "x": 24,
+    "y": 1289,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "tpn gold shield"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#e8db3e90f53c",
+    "x": 24,
+    "y": 1313,
+    "w": 312,
+    "h": 109,
+    "text": "A global content protection initiative, created by the MPAA and CDSA, TPN provid"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#5a2da920b5bf",
+    "x": 24,
+    "y": 1480,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "soc 2 type 2"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#e8db3e90f53c",
+    "x": 24,
+    "y": 1503,
+    "w": 312,
+    "h": 87,
+    "text": "Performed in accordance with AICPA standards, the SOC 2 Type 2 Audit ensures Fra"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#5a2da920b5bf",
+    "x": 24,
+    "y": 1648,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "iso 27001"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#e8db3e90f53c",
+    "x": 24,
+    "y": 1672,
+    "w": 312,
+    "h": 109,
+    "text": "Frame.io is included in Adobe's ISMS International Organization for Standardizat"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#5a2da920b5bf",
+    "x": 24,
+    "y": 1838,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "privacy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#e8db3e90f53c",
+    "x": 24,
+    "y": 1862,
+    "w": 312,
+    "h": 109,
+    "text": "Frame.io is self-certified with US–EU Privacy Shield Frameworks. Privacy Shield "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#4cc1654547f3",
+    "x": 24,
+    "y": 2067,
+    "w": 312,
+    "h": 11,
+    "text": "Extended Security for Enterprise"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#54ac186fc186",
+    "x": 24,
+    "y": 2089,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "taken to the next level."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#90c3cd8064c5",
+    "x": 24,
+    "y": 2136,
+    "w": 312,
+    "h": 73,
+    "text": "Frame.io Enterprise includes features that guard global corporate IP."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#7f9c589b6529",
+    "x": 24,
+    "y": 2283,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "watermarking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#6ec01b186ff4",
+    "x": 24,
+    "y": 2306,
+    "w": 312,
+    "h": 65,
+    "text": "Deter leaks using a real-time watermark that contains personally identifiable in"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#3cfbd9de1a01",
+    "x": 24,
+    "y": 2429,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "secure sharing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#6b7b0bc32ed5",
+    "x": 24,
+    "y": 2453,
+    "w": 312,
+    "h": 65,
+    "text": "From passphrase protection to domain-restricted access, share with peace of mind"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#5a2da920b5bf",
+    "x": 24,
+    "y": 2576,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "secure login"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#216004ee4c62",
+    "x": 24,
+    "y": 2600,
+    "w": 312,
+    "h": 65,
+    "text": "Control access with Single Sign-on (SSO) and user provisioning and entitlement —"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 2694,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 2694,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 2694,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > span#b020e995a24b",
+    "x": 24,
+    "y": 3213,
+    "w": 312,
+    "h": 11,
+    "text": "A 360º Approach to Security"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > h2#321df23a12c7",
+    "x": 24,
+    "y": 3236,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "your team can feel safe on all sides."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > p#f75a85651b27",
+    "x": 24,
+    "y": 3317,
+    "w": 312,
+    "h": 121,
+    "text": "Threats can be creative. So Frame.io takes this into consideration, with measure"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.TextOverImage_backgroundWrapper__Wp4I8 > picture > img.TextOverImage_backgroundImage___gzIo.Image_image__4HGeB",
+    "x": 0,
+    "y": 2709,
+    "w": 360,
+    "h": 749,
+    "text": "",
+    "file": "93dbd5db013502e524b1a7c56de2ba9c5154bb97"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 3796,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 3796,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 3796,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 3478,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 3688,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 3478,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "102cbcf0aa1626c2e87cf663747e5416dacae1c0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_touts__tzgjP.SideBySideItem_touts__FcLGL > div.PortableText_portableText__iCL6x.title4Tout_content__5NQct > h3#84e84adeb43d",
+    "x": 24,
+    "y": 3870,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "an iron-clad cloud"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#8eb7462f81db",
+    "x": 24,
+    "y": 3926,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "secure from the start"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#1be675e7d669",
+    "x": 24,
+    "y": 3949,
+    "w": 312,
+    "h": 65,
+    "text": "Hosted on Amazon Web Services (AWS), Frame.io is built on a rock-solid foundatio"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#5c15f14ebd6b",
+    "x": 24,
+    "y": 4046,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "best practices that never sleep"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#ee66350aa11e",
+    "x": 24,
+    "y": 4070,
+    "w": 312,
+    "h": 87,
+    "text": "We implement all AWS best practices including MFA, robust password protection, p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#b9d0ffa867eb",
+    "x": 24,
+    "y": 4189,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "and so much more"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#8d9912855f49",
+    "x": 24,
+    "y": 4212,
+    "w": 312,
+    "h": 109,
+    "text": "Virtual private cloud, identity and access management, stateful & stateless fire"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 4723,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 4723,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 4723,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 4405,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 4615,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 4405,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "ae05f362010d82c0a4b7891f00dc4ae4845ec0f8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_touts__tzgjP.SideBySideItem_touts__FcLGL > div.PortableText_portableText__iCL6x.title4Tout_content__5NQct > h3#ead44c5f8e9c",
+    "x": 24,
+    "y": 4796,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "protecting your sensitive media"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#c3dfdb5eddd5",
+    "x": 24,
+    "y": 4852,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "custom watermark id"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#65a4d33f665b",
+    "x": 24,
+    "y": 4876,
+    "w": 312,
+    "h": 87,
+    "text": "Deter leaks of sensitive content with real-time and on-demand watermarks display"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#c121b092e7a8",
+    "x": 24,
+    "y": 4995,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "amazon s3 server-side encryption"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#ea0b95b98ede",
+    "x": 24,
+    "y": 5018,
+    "w": 312,
+    "h": 65,
+    "text": "Your uploaded media is guarded with Amazon S3 server-side AES-256 bit key encryp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#131ad8c8df7f",
+    "x": 24,
+    "y": 5116,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "privacy compliance that’s built in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#7232807cead3",
+    "x": 24,
+    "y": 5139,
+    "w": 312,
+    "h": 131,
+    "text": "Frame.io follows applicable law when it comes to the cross-border transfer of pe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 5672,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 5672,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 5672,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 286,
+    "y": 5354,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 286,
+    "y": 5564,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SingleImageMediaContainer_mediaWrapper__0Ofgz > picture > img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB",
+    "x": 24,
+    "y": 5354,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "6463660a07b9f65fee950332af331cda52b6bd10"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_touts__tzgjP.SideBySideItem_touts__FcLGL > div.PortableText_portableText__iCL6x.title4Tout_content__5NQct > h3#37a235e79a1c",
+    "x": 24,
+    "y": 5745,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "defending your data"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#6200481ca6b8",
+    "x": 24,
+    "y": 5801,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "ssl/https"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#1b90eb496660",
+    "x": 24,
+    "y": 5825,
+    "w": 312,
+    "h": 44,
+    "text": "All interactions with Frame.io use secure sockets and Transport Layer Security."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#5d76385b2ea6",
+    "x": 24,
+    "y": 5900,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "aes-256 bit key encryption"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#eec0ef728923",
+    "x": 24,
+    "y": 5924,
+    "w": 312,
+    "h": 87,
+    "text": "User data in Frame.io is guarded by one of the strongest block ciphers available"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h4#e8d7f74b2c84",
+    "x": 24,
+    "y": 6043,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "visibility and accountability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#d56f59efa05f",
+    "x": 24,
+    "y": 6066,
+    "w": 312,
+    "h": 87,
+    "text": "Maintain granular control and visibility over access permissions and usage — inc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 6182,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 6182,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 6182,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > span#e41cd6bf7190",
+    "x": 24,
+    "y": 6701,
+    "w": 312,
+    "h": 11,
+    "text": "Secure Inside and Out"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > h2#fb8766c9417c",
+    "x": 24,
+    "y": 6724,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "security starts with us."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > p#973a6b3f782b",
+    "x": 24,
+    "y": 6770,
+    "w": 312,
+    "h": 243,
+    "text": "From design phase reviews for early risk identification, to integrating security"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.TextOverImage_backgroundWrapper__Wp4I8 > picture > img.TextOverImage_backgroundImage___gzIo.Image_image__4HGeB",
+    "x": 0,
+    "y": 6197,
+    "w": 360,
+    "h": 836,
+    "text": "",
+    "file": "7ffcb63df777522e20b872c4069391f728311600"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#520ad7c35b74",
+    "x": 24,
+    "y": 7079,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "protocols and devices"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#5583d0ffab7b",
+    "x": 24,
+    "y": 7103,
+    "w": 312,
+    "h": 87,
+    "text": "Frame.io maintains comprehensive employee device management solutions for all la"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#f1b8ab9e7c0d",
+    "x": 24,
+    "y": 7248,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "securing our personnel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#e86e8e43c38a",
+    "x": 24,
+    "y": 7271,
+    "w": 312,
+    "h": 87,
+    "text": "All new Frame.io hires are subject to extensive pre-employment background checks"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#445172bb4142",
+    "x": 24,
+    "y": 7416,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "a culture of security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#7656cd444948",
+    "x": 24,
+    "y": 7440,
+    "w": 312,
+    "h": 87,
+    "text": "All new Frame.io employees must complete a comprehensive security awareness trai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BookEnd_container__ubcoM.global_grid__4e_JW > div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > h3#c0535f88d301",
+    "x": 24,
+    "y": 7651,
+    "w": 312,
+    "h": 86,
+    "level": 3,
+    "text": "join the 2,985,943 creators who place their trust in frame.io"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_ghost__ohs7M.Button_base__1G9eD",
+    "x": 112,
+    "y": 7761,
+    "w": 137,
+    "h": 38,
+    "text": "book a demo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img.Video_thumbnail__SvFQE.Video_shown__Hhp71",
+    "x": -420,
+    "y": 7959,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowPrimary__ofbyn.global_grid__4e_JW > div.Footer_columnLogo__ZmOOW > a",
+    "x": 24,
+    "y": 8229,
+    "w": 312,
+    "h": 34,
+    "text": "",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 8311,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8338,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8373,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8407,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8442,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8477,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8512,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8546,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8581,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8616,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 8683,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8709,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8744,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8779,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8814,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8848,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8883,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8918,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 8953,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 9019,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9046,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9081,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9116,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9150,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 9217,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9244,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9279,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9313,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 9380,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > button.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 24,
+    "y": 9407,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9438,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 9473,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > a.AdobeLogo_adobeLogo__DGZYd",
+    "x": 24,
+    "y": 9581,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > span.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U",
+    "x": 55,
+    "y": 9583,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 9609,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 9637,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > button#manage-cookies",
+    "x": 24,
+    "y": 9665,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 9693,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 9721,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 9721,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 24,
+    "y": 9777,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 50,
+    "y": 9777,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 76,
+    "y": 9777,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 102,
+    "y": 9777,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 98,
+    "controls": 46,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/security",
+  "at": "2026-12-10T17:20:30.678Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9822,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > span.announcement-link > a",
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 26,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-wrapper > div.announcement > button.announcement-close",
+    "x": 326,
+    "y": 12,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo > p > a",
+    "x": 24,
+    "y": 67,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > a.text-link",
+    "x": 246,
+    "y": 77,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "label": "toggle mobile navigation",
+    "value": "toggle mobile navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-title.t-title1 > h1#full-protection-for-your-organizations-creative-work",
+    "x": 24,
+    "y": 345,
+    "w": 312,
+    "h": 194,
+    "level": 1,
+    "text": "full protection for your organization’s creative work."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-body > p",
+    "x": 24,
+    "y": 550,
+    "w": 312,
+    "h": 170,
+    "text": "Frame.io security extends far beyond encrypting your media. From the creation of"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 745,
+    "w": 312,
+    "h": 38,
+    "text": "chat with an expert",
+    "href": "/d/csgd-cpz-y3d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p > a",
+    "x": 24,
+    "y": 798,
+    "w": 312,
+    "h": 38,
+    "text": "visit the adobe trust center",
+    "href": "/trust/resources.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image.hero-image-mobile > picture > img",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 900,
+    "text": "",
+    "file": "media_150bf1148a6964de1742c5609593678dce"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 196,
+    "y": 865,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 305,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.logo-wall-logo > picture > img",
+    "x": 39,
+    "y": 984,
+    "w": 65,
+    "h": 44,
+    "text": "",
+    "file": "media_121e65707086e30db022b1935ac0fb89ea"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.logo-wall-logo > picture > img",
+    "x": 188,
+    "y": 990,
+    "w": 61,
+    "h": 31,
+    "text": "",
+    "file": "media_13b368d488a64bab7c95ed158af0655262"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.logo-wall-logo > picture > img",
+    "x": 333,
+    "y": 989,
+    "w": 158,
+    "h": 33,
+    "text": "",
+    "file": "media_179b9589114743a423a42555d5f068247a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 1112,
+    "w": 312,
+    "h": 11,
+    "text": "Audits and Certifications"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#held-to-the-highest-of-industry-standards",
+    "x": 24,
+    "y": 1134,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "held to the highest of industry standards."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1251,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#tpn-gold-shield",
+    "x": 24,
+    "y": 1277,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "tpn gold shield"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1301,
+    "w": 312,
+    "h": 109,
+    "text": "A global content protection initiative, created by the MPAA and CDSA, TPN provid"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1442,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#soc-2-type-2",
+    "x": 24,
+    "y": 1468,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "soc 2 type 2"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1491,
+    "w": 312,
+    "h": 87,
+    "text": "Performed in accordance with AICPA standards, the SOC 2 Type 2 Audit ensures Fra"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1610,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#iso-27001",
+    "x": 24,
+    "y": 1636,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "iso 27001"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1660,
+    "w": 312,
+    "h": 109,
+    "text": "Frame.io is included in Adobe's ISMS International Organization for Standardizat"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1800,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#privacy",
+    "x": 24,
+    "y": 1826,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "privacy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1850,
+    "w": 312,
+    "h": 109,
+    "text": "Frame.io is self-certified with US–EU Privacy Shield Frameworks. Privacy Shield "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 2043,
+    "w": 312,
+    "h": 11,
+    "text": "Extended Security for Enterprise"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#taken-to-the-next-level",
+    "x": 24,
+    "y": 2065,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "taken to the next level."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 24,
+    "y": 2112,
+    "w": 312,
+    "h": 73,
+    "text": "Frame.io Enterprise includes features that guard global corporate IP."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 2233,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#watermarking",
+    "x": 24,
+    "y": 2259,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "watermarking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2282,
+    "w": 312,
+    "h": 65,
+    "text": "Deter leaks using a real-time watermark that contains personally identifiable in"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 2379,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#secure-sharing",
+    "x": 24,
+    "y": 2405,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "secure sharing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2429,
+    "w": 312,
+    "h": 65,
+    "text": "From passphrase protection to domain-restricted access, share with peace of mind"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 2526,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#secure-login",
+    "x": 24,
+    "y": 2552,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "secure login"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 2576,
+    "w": 312,
+    "h": 65,
+    "text": "Control access with Single Sign-on (SSO) and user provisioning and entitlement —"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 3189,
+    "w": 312,
+    "h": 11,
+    "text": "A 360º Approach to Security"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#your-team-can-feel-safe-on-all-sides",
+    "x": 24,
+    "y": 3212,
+    "w": 312,
+    "h": 69,
+    "level": 2,
+    "text": "your team can feel safe on all sides."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 24,
+    "y": 3293,
+    "w": 312,
+    "h": 121,
+    "text": "Threats can be creative. So Frame.io takes this into consideration, with measure"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-over-image-image.text-over-image-mobile > picture > img",
+    "x": 0,
+    "y": 2685,
+    "w": 360,
+    "h": 601,
+    "text": "",
+    "file": "media_12877fa478f7231d44b3a78088e9808050"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 3781,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 3781,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 3781,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 3462,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 3672,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 3462,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_157461803f09db5db23c4ba62802675740"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-touts.sbs-touts-mobile > div.sbs-title.sbs-title-small > h3",
+    "x": 24,
+    "y": 3854,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "an iron-clad cloud"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 3914,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "secure from the start"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 3937,
+    "w": 312,
+    "h": 65,
+    "text": "Hosted on Amazon Web Services (AWS), Frame.io is built on a rock-solid foundatio"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 4034,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "best practices that never sleep"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 4058,
+    "w": 312,
+    "h": 87,
+    "text": "We implement all AWS best practices including MFA, robust password protection, p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 4177,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "and so much more"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 4200,
+    "w": 312,
+    "h": 109,
+    "text": "Virtual private cloud, identity and access management, stateful & stateless fire"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 4711,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 4711,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 4711,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 4393,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 4603,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 4393,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_11dc9c2ddbb751024cc35a69c1672b0f3f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-touts.sbs-touts-mobile > div.sbs-title.sbs-title-small > h3",
+    "x": 24,
+    "y": 4784,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "protecting your sensitive media"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 4844,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "custom watermark id"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 4868,
+    "w": 312,
+    "h": 87,
+    "text": "Deter leaks of sensitive content with real-time and on-demand watermarks display"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 4987,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "amazon s3 server-side encryption"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 5010,
+    "w": 312,
+    "h": 65,
+    "text": "Your uploaded media is guarded with Amazon S3 server-side AES-256 bit key encryp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 5108,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "privacy compliance that’s built in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 5131,
+    "w": 312,
+    "h": 131,
+    "text": "Frame.io follows applicable law when it comes to the cross-border transfer of pe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 25,
+    "y": 5664,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 220,
+    "y": 5664,
+    "w": 66,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 286,
+    "y": 5664,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 286,
+    "y": 5346,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 286,
+    "y": 5556,
+    "w": 195,
+    "h": 108,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-frame-clip > picture > img",
+    "x": 24,
+    "y": 5346,
+    "w": 312,
+    "h": 391,
+    "text": "",
+    "file": "media_11be464809000f65d4c6abd508bf8087dc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sbs-touts.sbs-touts-mobile > div.sbs-title.sbs-title-small > h3",
+    "x": 24,
+    "y": 5737,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "defending your data"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 5797,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "ssl/https"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 5821,
+    "w": 312,
+    "h": 44,
+    "text": "All interactions with Frame.io use secure sockets and Transport Layer Security."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 5896,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "aes-256 bit key encryption"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 5920,
+    "w": 312,
+    "h": 87,
+    "text": "User data in Frame.io is guarded by one of the strongest block ciphers available"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h4",
+    "x": 24,
+    "y": 6039,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "visibility and accountability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 6062,
+    "w": 312,
+    "h": 87,
+    "text": "Maintain granular control and visibility over access permissions and usage — inc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 6697,
+    "w": 312,
+    "h": 11,
+    "text": "Secure Inside and Out"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#security-starts-with-us",
+    "x": 24,
+    "y": 6720,
+    "w": 312,
+    "h": 35,
+    "level": 2,
+    "text": "security starts with us."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 24,
+    "y": 6766,
+    "w": 312,
+    "h": 243,
+    "text": "From design phase reviews for early risk identification, to integrating security"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-over-image-image.text-over-image-mobile > picture > img",
+    "x": 0,
+    "y": 6193,
+    "w": 360,
+    "h": 601,
+    "text": "",
+    "file": "media_16c5035650aace891fb6e8de9afa176105"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 7057,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#protocols-and-devices",
+    "x": 24,
+    "y": 7083,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "protocols and devices"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 7107,
+    "w": 312,
+    "h": 87,
+    "text": "Frame.io maintains comprehensive employee device management solutions for all la"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 7226,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#securing-our-personnel",
+    "x": 24,
+    "y": 7252,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "securing our personnel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 7275,
+    "w": 312,
+    "h": 87,
+    "text": "All new Frame.io hires are subject to extensive pre-employment background checks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 7394,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#a-culture-of-security",
+    "x": 24,
+    "y": 7420,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "a culture of security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 7444,
+    "w": 312,
+    "h": 87,
+    "text": "All new Frame.io employees must complete a comprehensive security awareness trai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-content > div.book-end-title.t-title3 > h3#join-the-2985943-creators-who-place-their-trust-in-frameio",
+    "x": 24,
+    "y": 7655,
+    "w": 312,
+    "h": 86,
+    "level": 3,
+    "text": "join the 2,985,943 creators who place their trust in frame.io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-buttons > p > a",
+    "x": 112,
+    "y": 7765,
+    "w": 137,
+    "h": 38,
+    "text": "book a demo",
+    "href": "/d/csgd-cpz-y3d"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.footer-video > picture > img",
+    "x": -420,
+    "y": 7962,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "media_1123a592a25f967a645eccf43ecc2fd90d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 8233,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logotype",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 8315,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8342,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8377,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8411,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8446,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8481,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8516,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8550,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8585,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8620,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 8687,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8713,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8748,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8783,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8818,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8852,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8887,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8922,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8957,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 9023,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9050,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9085,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9120,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9154,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 9221,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9248,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9283,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9317,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 9384,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9411,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales",
+    "href": "/security"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9442,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9477,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > a",
+    "x": 24,
+    "y": 9585,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > span.site-footer-copyright-text",
+    "x": 55,
+    "y": 9587,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9613,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9641,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9669,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences",
+    "href": "/security"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9697,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 9725,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 9725,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 24,
+    "y": 9781,
+    "w": 16,
+    "h": 16,
+    "text": "instagram",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 50,
+    "y": 9781,
+    "w": 16,
+    "h": 16,
+    "text": "youtube",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 76,
+    "y": 9781,
+    "w": 16,
+    "h": 16,
+    "text": "facebook",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 102,
+    "y": 9781,
+    "w": 16,
+    "h": 16,
+    "text": "twitter",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 98,
+    "controls": 46,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "full protection for your organization’s creative work.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 2,
+    "image": 3
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 2
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "held to the highest of industry standards.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "taken to the next level.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 4
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "your team can feel safe on all sides.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "an iron-clad cloud",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "protecting your sensitive media",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 3
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 7,
+   "heading": "defending your data",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 4
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 8,
+   "heading": "security starts with us.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 9,
+   "heading": "join the 2,985,943 creators who place their trust in frame.io",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 1
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"held to the highest of industry standards.\": 0 origin → 4 served visible",
+   "band": 2,
+   "origin": 0,
+   "eds": 4,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"your team can feel safe on all sides.\": 6 origin → 3 served visible (+3 clipped away)",
+   "band": 4,
+   "origin": 6,
+   "eds": 3,
+   "hidden": 3
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"an iron-clad cloud\": 6 origin → 3 served visible (+3 clipped away)",
+   "band": 5,
+   "origin": 6,
+   "eds": 3,
+   "hidden": 3
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"protecting your sensitive media\": 6 origin → 3 served visible (+3 clipped away)",
+   "band": 6,
+   "origin": 6,
+   "eds": 3,
+   "hidden": 3
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"defending your data\": 4 origin → 1 served visible",
+   "band": 7,
+   "origin": 4,
+   "eds": 1,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"security starts with us.\": 0 origin → 3 served visible",
+   "band": 8,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 6,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 23,
+    "w": 114,
+    "h": 14
+   },
+   {
+    "x": 246,
+    "y": 76,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 342,
+    "w": 281,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 153,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 439,
+    "w": 271,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 487,
+    "w": 275,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 551,
+    "w": 256,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 576,
+    "w": 273,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 600,
+    "w": 309,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 649,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 673,
+    "w": 311,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 697,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 113,
+    "y": 755,
+    "w": 133,
+    "h": 16
+   },
+   {
+    "x": 84,
+    "y": 808,
+    "w": 191,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 1123,
+    "w": 206,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 1145,
+    "w": 284,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1180,
+    "w": 258,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1289,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1314,
+    "w": 255,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1336,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1357,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1379,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1401,
+    "w": 213,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1480,
+    "w": 95,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1504,
+    "w": 258,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1526,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1548,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1569,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1648,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1673,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1694,
+    "w": 202,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1716,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1738,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1760,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1838,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1863,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1885,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1906,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1928,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1950,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2066,
+    "w": 263,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 2088,
+    "w": 300,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2137,
+    "w": 249,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2161,
+    "w": 227,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2185,
+    "w": 111,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2283,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2307,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2329,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2351,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2429,
+    "w": 108,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2454,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2476,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2497,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2576,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2601,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2622,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2644,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3212,
+    "w": 218,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3235,
+    "w": 248,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3269,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3318,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3342,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3366,
+    "w": 296,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3391,
+    "w": 259,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3415,
+    "w": 53,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3870,
+    "w": 169,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3926,
+    "w": 150,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3950,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3972,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3994,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4046,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4071,
+    "w": 260,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4093,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4114,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4136,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4189,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4213,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4235,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4257,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4279,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4300,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4796,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4852,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4877,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4899,
+    "w": 306,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4920,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4942,
+    "w": 153,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4995,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5019,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5041,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5063,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5116,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5140,
+    "w": 266,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5162,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5184,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5205,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5227,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5249,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5745,
+    "w": 187,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5801,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5826,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5847,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5900,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5925,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5946,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5968,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5990,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6043,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6067,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6089,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6111,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6132,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6700,
+    "w": 172,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 6723,
+    "w": 302,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 6771,
+    "w": 266,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6796,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6820,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6844,
+    "w": 219,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6869,
+    "w": 278,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6893,
+    "w": 212,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6917,
+    "w": 236,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6941,
+    "w": 279,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6966,
+    "w": 307,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6990,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7079,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7104,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7126,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7147,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7169,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7248,
+    "w": 163,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7272,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7294,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7316,
+    "w": 300,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7338,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7416,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7441,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7463,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7484,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7506,
+    "w": 151,
+    "h": 18
+   },
+   {
+    "x": 78,
+    "y": 7650,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 75,
+    "y": 7679,
+    "w": 210,
+    "h": 29
+   },
+   {
+    "x": 63,
+    "y": 7707,
+    "w": 234,
+    "h": 29
+   },
+   {
+    "x": 136,
+    "y": 7771,
+    "w": 89,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 8310,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8338,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8373,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8407,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8442,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8477,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8512,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8546,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8581,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8616,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8682,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8709,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8744,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8779,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8814,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8848,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8883,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8918,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8953,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9018,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9046,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9081,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9116,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9150,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9216,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9244,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9279,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9313,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9379,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9405,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9438,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9473,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 9583,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9609,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9637,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9665,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9693,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 9731,
+    "w": 56,
+    "h": 12
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 23,
+    "w": 114,
+    "h": 14
+   },
+   {
+    "x": 246,
+    "y": 76,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 342,
+    "w": 281,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 390,
+    "w": 153,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 439,
+    "w": 271,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 487,
+    "w": 275,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 551,
+    "w": 256,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 576,
+    "w": 273,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 600,
+    "w": 309,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 624,
+    "w": 260,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 649,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 673,
+    "w": 311,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 697,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "x": 113,
+    "y": 755,
+    "w": 133,
+    "h": 16
+   },
+   {
+    "x": 84,
+    "y": 808,
+    "w": 191,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 1111,
+    "w": 206,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 1133,
+    "w": 284,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1168,
+    "w": 258,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1277,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1302,
+    "w": 255,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1324,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1345,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1367,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1389,
+    "w": 213,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1468,
+    "w": 95,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1492,
+    "w": 258,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1514,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1536,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1557,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1636,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1661,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1682,
+    "w": 202,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1704,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1726,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1748,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1826,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1851,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1873,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1894,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1916,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1938,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2042,
+    "w": 263,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 2064,
+    "w": 300,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 2113,
+    "w": 249,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2137,
+    "w": 227,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2161,
+    "w": 111,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 2259,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2283,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2305,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2327,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2405,
+    "w": 108,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2430,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2452,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2473,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2552,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2577,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2598,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2620,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3188,
+    "w": 220,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3211,
+    "w": 248,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3245,
+    "w": 213,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 3294,
+    "w": 240,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3318,
+    "w": 203,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3342,
+    "w": 296,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3367,
+    "w": 259,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3391,
+    "w": 53,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 3854,
+    "w": 169,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3914,
+    "w": 150,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3938,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3960,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3982,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4034,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4059,
+    "w": 260,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4081,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4102,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4124,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4177,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4201,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4223,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4245,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4267,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4288,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4784,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4844,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4869,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4891,
+    "w": 306,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4912,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4934,
+    "w": 153,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4987,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5011,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5033,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5055,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5108,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5132,
+    "w": 266,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5154,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5176,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5197,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5219,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5241,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5737,
+    "w": 187,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5797,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5822,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5843,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5896,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5921,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5942,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5964,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5986,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6039,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6063,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6085,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6107,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6128,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6696,
+    "w": 172,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 6719,
+    "w": 302,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 6767,
+    "w": 266,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6792,
+    "w": 226,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6816,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6840,
+    "w": 219,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6865,
+    "w": 278,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6889,
+    "w": 212,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6913,
+    "w": 236,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6937,
+    "w": 279,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6962,
+    "w": 307,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6986,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 7083,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7108,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7130,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7151,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7173,
+    "w": 124,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7252,
+    "w": 163,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7276,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7298,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7320,
+    "w": 300,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7342,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7420,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7445,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7467,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7488,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7510,
+    "w": 151,
+    "h": 18
+   },
+   {
+    "x": 78,
+    "y": 7654,
+    "w": 204,
+    "h": 29
+   },
+   {
+    "x": 75,
+    "y": 7683,
+    "w": 210,
+    "h": 29
+   },
+   {
+    "x": 63,
+    "y": 7711,
+    "w": 234,
+    "h": 29
+   },
+   {
+    "x": 136,
+    "y": 7775,
+    "w": 89,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 8314,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8342,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8377,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8411,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8446,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8481,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8516,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8550,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8585,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8620,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8686,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 8713,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8748,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8783,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8818,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8852,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8887,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8922,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 8957,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9022,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9050,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9085,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9120,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9154,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9220,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9248,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9283,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9317,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9383,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9409,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9442,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 9477,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 9587,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9613,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9641,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9669,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 9697,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 9735,
+    "w": 56,
+    "h": 12
+   }
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics",
+  "writtenAt": "2026-12-10T18:45:20.281Z",
+  "phase": "rollout D2 (dynamics Phases 4-5)",
+  "input": [
+   "stardust/dynamic-features.md",
+   "stardust/dynamics/dynamic-features.generated-plan.json",
+   "stardust/martech-contract.json"
+  ]
+ },
+ "method": "All 12 non-martech rows were delivered at capture/build time (document-first authored rows, media re-hosted on the media bus, native dialogs and header contract in blocks); martech carried as stardust/martech-contract.json + scripts/martech.js with every part disabled. No index-backed listing in the 17-page scope, so no /query-index.json is needed (it answers 404 and no helix-query.yaml is committed by design).",
+ "queryIndex": {
+  "needed": false,
+  "reason": "dynamic-features.md listings contract: none — carousels and card grids ship as authored rows; no search page in scope",
+  "status": "/query-index.json 404 (no helix-query.yaml) — not a gap for this scope"
+ },
+ "features": [
+  {
+   "id": "a-unknown-third-party-host-cdn-sanity-io",
+   "feature": "image CDN cdn.sanity.io",
+   "class": "A",
+   "pages": 2,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "images re-hosted on the media bus: / renders 112 main imgs (53 media_ before lazy scroll), 0 from cdn.sanity.io",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "main img",
+     "min": 100
+    },
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "main img[src*=\"media_\"]",
+     "min": 50
+    }
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-floatingvideopreview-modalplaceholde",
+   "feature": "client-rendered slot FloatingVideoPreview_modalPlaceholder",
+   "class": "CR",
+   "pages": 1,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "floating-video block builds the placeholder dialog on demand; overlay click opens dialog.floating-video-dialog",
+   "checks": [
+    {
+     "type": "click-dialog",
+     "path": "/content-supply-chain",
+     "trigger": ".floating-video .floating-video-overlay"
+    }
+   ]
+  },
+  {
+   "id": "i18n-locale-alternates",
+   "feature": "locale alternates (help.frame.io links, footer language selector)",
+   "class": "I18N",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "needs-business-decision",
+   "status": "interim",
+   "owner": "Locale scope: localized trees are not in this run; footer language selector keeps the source links (English only until the owner decides)",
+   "verifiedBy": "footer lang-trigger (aria-haspopup) present on all pages; English (US) marked aria-current",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "footer .lang-trigger[aria-controls=\"lang-panel\"]",
+     "min": 1
+    },
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "footer [aria-current=\"page\"]",
+     "min": 1
+    }
+   ]
+  },
+  {
+   "id": "l-listing-candidate-carousel-slidescontainer-6pwo8-12-cards",
+   "feature": "listing candidate Carousel_slidesContainer (12 cards)",
+   "class": "L",
+   "pages": 1,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "document-first authored rows: /whats-new stories-carousel 12 slides = source 12 cards; no index needed",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/whats-new",
+     "selector": ".stories-carousel .stories-carousel-slide",
+     "min": 12
+    }
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-div-content-button",
+   "feature": "modal trigger aria-haspopup (chrome only): language selector",
+   "class": "M",
+   "pages": 6,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "footer language selector button aria-haspopup=true, aria-expanded=false at rest",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "footer button.lang-trigger[aria-haspopup=\"true\"]",
+     "min": 1
+    }
+   ]
+  },
+  {
+   "id": "m-modal-trigger-floatingvideopreview-overlay-lxgkt-target-ou",
+   "feature": "modal trigger FloatingVideoPreview overlay",
+   "class": "M",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "overlay button opens native dialog with autoplaying /media mp4",
+   "checks": [
+    {
+     "type": "click-dialog",
+     "path": "/content-supply-chain",
+     "trigger": ".floating-video .floating-video-overlay"
+    },
+    {
+     "type": "video-plays",
+     "path": "/content-supply-chain",
+     "trigger": ".floating-video .floating-video-overlay",
+     "videoSelector": "dialog.floating-video-dialog video"
+    }
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-assets-calendly-com",
+   "feature": "Calendly scheduling (contact-sales CTA)",
+   "class": "T",
+   "pages": 6,
+   "disposition": "embed-passthrough",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "contact-sales CTAs link to https://calendly.com/d/csgd-cpz-y3d (HTTP 200 at D2); /pricing 3+ links",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/pricing",
+     "selector": "main a[href^=\"https://calendly.com/d/\"]",
+     "min": 3
+    },
+    {
+     "type": "dom-count",
+     "path": "/content-supply-chain",
+     "selector": "main a[href^=\"https://calendly.com/d/\"]",
+     "min": 1
+    }
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "feature": "OneTrust text-resize iframe (runtime-injected by the CMP)",
+   "class": "V",
+   "pages": 6,
+   "disposition": "embed-passthrough",
+   "reproducibility": "self",
+   "status": "scaffolded-awaiting-owner",
+   "owner": "arrives with consent.cmp when the owner enables it in stardust/martech-contract.json",
+   "verifiedBy": "CMP off: no cdn.cookielaw.org request on /",
+   "checks": [
+    {
+     "type": "consent-gate",
+     "path": "/",
+     "forbiddenHosts": [
+      "cdn.cookielaw.org"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v-video-hosted-player",
+   "feature": "video: hosted player (Wistia deliveries)",
+   "class": "V",
+   "pages": 5,
+   "disposition": "embed-passthrough",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "/drive standalone-media play opens dialog with native video from embed-ssl.wistia.com (HEAD 200)",
+   "checks": [
+    {
+     "type": "video-plays",
+     "path": "/drive",
+     "trigger": ".standalone-media .standalone-media-play",
+     "videoSelector": "dialog.standalone-media-dialog video",
+     "playbackHost": "embed-ssl.wistia.com"
+    }
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "feature": "sign-in / account links",
+   "class": "X",
+   "pages": 6,
+   "disposition": "embed-passthrough",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "/ carries 6 links to accounts.frame.io; /pricing 10",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "a[href*=\"accounts.frame.io\"]",
+     "min": 6
+    },
+    {
+     "type": "dom-count",
+     "path": "/pricing",
+     "selector": "a[href*=\"accounts.frame.io\"]",
+     "min": 10
+    }
+   ]
+  },
+  {
+   "id": "chrome-drawer",
+   "feature": "header drawer: Toggle mobile navigation",
+   "class": "M",
+   "pages": 17,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "header contract (stardust/chrome/header-contract.json); nav-toggle present; 17 pages no uncaught errors",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "header button.nav-toggle[aria-expanded]",
+     "min": 1
+    },
+    {
+     "type": "no-page-errors",
+     "paths": [
+      "/",
+      "/pricing",
+      "/customers",
+      "/drive",
+      "/ai",
+      "/whats-new",
+      "/creative-cloud",
+      "/capture-to-campaign",
+      "/capture-review-deliver",
+      "/centralized-platform",
+      "/resources",
+      "/photo-cloud-workflow",
+      "/creative-management-platform",
+      "/transfer",
+      "/content-supply-chain",
+      "/security",
+      "/stamp-enterprise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chrome-menu",
+   "feature": "header menu: Features, Enterprise, Resources",
+   "class": "M",
+   "pages": 17,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "3 main-nav-item buttons with aria-expanded, mega panels (21 links); open/close is a disclosure (role=region), not a dialog, so click-dialog does not apply — the interaction is verified by the frozen header contract stardust/chrome/header-contract.json",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "header button.main-nav-item[aria-expanded]",
+     "min": 3
+    },
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "header .mega a",
+     "min": 10
+    }
+   ]
+  },
+  {
+   "id": "martech-tag-stack",
+   "feature": "tag stack: Adobe Launch + GTM-T2RZSWS + OneTrust CMP",
+   "class": "T",
+   "pages": 17,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "owner": "enable consent.cmp (OneTrust 42bd8eaa-…) and the adobe-launch / google-tag-manager routes in stardust/martech-contract.json, re-run martech-scaffold, rewrite Launch rules per stardust/martech-handoff.md",
+   "verifiedBy": "scripts/martech.js shipped; contract parts all enabled:false; no tag/CMP host requested on /",
+   "checks": [
+    {
+     "type": "consent-gate",
+     "path": "/",
+     "forbiddenHosts": [
+      "assets.adobedtm.com",
+      "www.googletagmanager.com",
+      "cdn.cookielaw.org"
+     ]
+    }
+   ]
+  }
+ ]
+}

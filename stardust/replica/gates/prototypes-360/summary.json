@@ -1,0 +1,467 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-10T10:03:37.778Z",
+    "stage": "prototype",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "8px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": false
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance)",
+    "origin": "https://frame.io",
+    "eds": "http://localhost:8795",
+    "edsHostOverride": null,
+    "only": null
+  },
+  "totals": {
+    "pages": 4,
+    "pass": 3,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 4,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "index",
+      "path": "/index-proposed.html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.15,
+      "textPct": null,
+      "heightDelta": -2,
+      "originH": 15502,
+      "edsH": 15504,
+      "alignedPct": 1.45,
+      "alignedUsed": true,
+      "totalShift": 6,
+      "steps": [
+        {
+          "y": 3426,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 10312,
+          "shift": 1,
+          "cumulative": 2
+        },
+        {
+          "y": 12525,
+          "shift": 1,
+          "cumulative": 3
+        },
+        {
+          "y": 12659,
+          "shift": -1,
+          "cumulative": 2
+        },
+        {
+          "y": 15239,
+          "shift": 1,
+          "cumulative": 3
+        },
+        {
+          "y": 15501,
+          "shift": -1,
+          "cumulative": 2
+        }
+      ],
+      "offsetBound": 8,
+      "offsetTolerance": null,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 169,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 848,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.24%)",
+      "reference": "stardust/replica/gates/index-360",
+      "noiseFloor": 0.24,
+      "variableRows": 848,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing-proposed.html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.04,
+      "textPct": null,
+      "heightDelta": 1,
+      "originH": 12932,
+      "edsH": 12931,
+      "alignedPct": 0.74,
+      "alignedUsed": true,
+      "totalShift": 19,
+      "steps": [
+        {
+          "y": 3777,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 4132,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 4243,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 4455,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 4566,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 4674,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 4785,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 4893,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 5334,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 5579,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 5690,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 5798,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 8,
+      "offsetTolerance": null,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 19 step(s), 19px total — +1px at y=3777, −1px at y=4132, +1px at y=4243, −1px at y=4455, +1px at y=4566, −1px at y=4674, … 13 more (bound 8px)"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 137,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 292,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.12%)",
+      "reference": "stardust/replica/gates/pricing-360",
+      "noiseFloor": 0.12,
+      "variableRows": 292,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "whats-new",
+      "path": "/whats-new-proposed.html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.05,
+      "textPct": null,
+      "heightDelta": 0,
+      "originH": 7291,
+      "edsH": 7291,
+      "alignedPct": 1.01,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 7028,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 7290,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 8,
+      "offsetTolerance": null,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 107,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 528,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.64%)",
+      "reference": "stardust/replica/gates/whats-new-360",
+      "noiseFloor": 0.64,
+      "variableRows": 528,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "creative-cloud",
+      "path": "/creative-cloud-proposed.html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.79,
+      "textPct": null,
+      "heightDelta": 1,
+      "originH": 10442,
+      "edsH": 10441,
+      "alignedPct": 0.76,
+      "alignedUsed": true,
+      "totalShift": 3,
+      "steps": [
+        {
+          "y": 2774,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 3069,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 10441,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 8,
+      "offsetTolerance": null,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 15,
+        "within": 86,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 252,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.13%)",
+      "reference": "stardust/replica/gates/creative-cloud-360",
+      "noiseFloor": 0.13,
+      "variableRows": 252,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

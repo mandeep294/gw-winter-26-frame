@@ -1,0 +1,660 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T17:41:38.629Z",
+  "tol": 4,
+  "n": 7,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/drive",
+  "at": "2026-12-10T17:41:05.833Z",
+  "docH": 6236
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/drive",
+  "at": "2026-12-10T17:41:38.461Z",
+  "docH": 6067
+ },
+ "results": [
+  {
+   "sel": "[class*=AccordionItem_accordionItem]=.accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what is frame.io drive?",
+       "role": "button",
+       "text": "what is frame.io drive?",
+       "edsText": "what is frame.io drive?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-1-1-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 2,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 2,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#what-is-frameio-drive",
+       "text": "what is frame.io drive?",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 1299,
+       "h": 23,
+       "absY": 4216,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:what is frame.io drive?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 4105,
+       "w": 1299,
+       "h": 61
+      },
+      "eds": {
+       "x": 630,
+       "y": 4216,
+       "w": 1299,
+       "h": 61
+      },
+      "dx": 0,
+      "dy": 111,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:does frame.io drive replace the transfer",
+       "role": "button",
+       "text": "does frame.io drive replace the transfer app?",
+       "edsText": "does frame.io drive replace the transfer app?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-2-2-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#does-frameio-drive-replace-the-transfer-app",
+       "text": "does frame.io drive replace the transfer app?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 4314,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:does frame.io drive replace the transfer"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 4166,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 4277,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": 111,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:does frame.io drive replace frame.io?",
+       "role": "button",
+       "text": "does frame.io drive replace frame.io?",
+       "edsText": "does frame.io drive replace frame.io?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-3-3-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#does-frameio-drive-replace-frameio",
+       "text": "does frame.io drive replace frame.io?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 4412,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:does frame.io drive replace frame.io?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 4263,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 4375,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": 112,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:do i need frame.io drive to access mount",
+       "role": "button",
+       "text": "do i need frame.io drive to access mounted storage?",
+       "edsText": "do i need frame.io drive to access mounted storage?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-4-4-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#do-i-need-frameio-drive-to-access-mounted-storage",
+       "text": "do i need frame.io drive to access mounted storage?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 4510,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:do i need frame.io drive to access mount"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 4361,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 4473,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": 112,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:how much is frame.io drive? does mounted",
+       "role": "button",
+       "text": "how much is frame.io drive? does mounted storage cost extra?",
+       "edsText": "how much is frame.io drive? does mounted storage cost extra?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-5-5-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#how-much-is-frameio-drive-does-mounted-storage-cost-extra",
+       "text": "how much is frame.io drive? does mounted storage cost extra?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 4608,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:how much is frame.io drive? does mounted"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 4459,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 4571,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": 112,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 5,
+  "within": 10,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

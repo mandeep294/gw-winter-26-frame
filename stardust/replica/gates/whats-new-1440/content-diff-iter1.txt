@@ -1,0 +1,51 @@
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Content diff @ 1440px (profile "generic", roots: #page-wrapper, header, footer)
+root "#page-wrapper"
+  source: 106 text nodes — 39 headings, 3 eyebrows, 16 CTAs, 48 body; 236 img
+  build: 106 text nodes — 40 headings, 3 eyebrows, 42 CTAs, 21 body; 236 img
+  editable texts (outermost h*/p/ul/ol): source 44 / build 44
+  attributes (placeholder/aria-label/title): source 16 / build 15; icons: source 55 / build 55
+root "header"
+  source: 76 text nodes — 14 headings, 0 eyebrows, 50 CTAs, 12 body; 0 img
+  build: 76 text nodes — 14 headings, 0 eyebrows, 50 CTAs, 12 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 12 / build 12; icons: source 15 / build 15
+root "footer"
+  source: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  build: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 10
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 8 / build 8
+
+Findings: 30 (27 structural 🔴)
+Tiers: looks-same 🔴 27 · nothing-lost 🟡 1 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See the Announcement" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Post" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Guide" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What's New at Adobe MAX 2025" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released in August and Septembe" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What's New at IBC 2025" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Customer Story" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Article" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released in July" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released in June" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See All of May's Releases" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Frame.io Ecosystem and Integrations: Pow" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What's New with APIs and Integration" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What We Released in April" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Find Out About Frame.io Announcements at" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🟠 FONT FORK [#page-wrapper]: 12 matched line(s) render a DIFFERENT face: body "Princess Cruises - White": source Times New Roman vs build FrameGothic Fallback (16%); body "VMWare - White": source Times New Roman vs build FrameGothic Fallback (14%); body "V-Speed - White": source Times New Roman vs build FrameGothic Fallback (18%); body "The North Face - White": source Times New Roman vs build FrameGothic Fallback (16%); body "Stamp - White": source Times New Roman vs build FrameGothic Fallback (17%); body "Devotion - White": source Times New Roman vs build FrameGothic Fallback (14%); body "Sandwich - White": source Times New Roman vs build FrameGothic Fallback (14%); body "YETI - White": source Times New Roman vs build FrameGothic Fallback (12%) (+4 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING ARIA-LABEL [#page-wrapper]: source <h5> aria-label="Frame.io Ecosystem and Integrations: Powering Cr" has no build <h5> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 ICON MOVED [header]: source inline svg 0 0 30 34 / 1 shape(s) (30×34) at "/" is at "frame.io logo" in the build — same icon, paired by order within "features". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

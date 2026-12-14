@@ -1,0 +1,262 @@
+{
+ "pages": 6,
+ "vendors": [
+  {
+   "host": "www.googletagmanager.com",
+   "pages": 6,
+   "firstParty": false,
+   "role": "tag manager: Google Tag Manager",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "connect.facebook.net",
+   "pages": 6,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "www.googleadservices.com",
+   "pages": 6,
+   "firstParty": false,
+   "role": "analytics: Google Analytics / Ads",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "cdn.segment.com",
+   "pages": 6,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "frame.io",
+   "pages": 6,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "geo2.adobe.com",
+   "pages": 6,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "cdn.cookielaw.org",
+   "pages": 6,
+   "firstParty": false,
+   "role": "consent: OneTrust",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "assets.adobedtm.com",
+   "pages": 6,
+   "firstParty": false,
+   "role": "tag manager: Adobe Launch",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "googleads.g.doubleclick.net",
+   "pages": 6,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "www.adobe.com",
+   "pages": 6,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "assets.calendly.com",
+   "pages": 6,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "cdn.jsdelivr.net",
+   "pages": 5,
+   "firstParty": false,
+   "role": "library CDN (not dynamic by itself)",
+   "class": "-",
+   "inCsp": false
+  },
+  {
+   "host": "bat.bing.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "tr.snapchat.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "ct.pinterest.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "s.pinimg.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "x.clearbitjs.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "j.6sc.co",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "snap.licdn.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "t.contentsquare.net",
+   "pages": 4,
+   "firstParty": false,
+   "role": "analytics: session replay",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "dx.mountain.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "ga.clearbit.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "tag.clearbitscripts.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "px.mountain.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.everestjs.net",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "sc-static.net",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "pixel.everesttech.net",
+   "pages": 4,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "servedby.flashtalking.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "9212252.fls.doubleclick.net",
+   "pages": 4,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "analytics.tiktok.com",
+   "pages": 3,
+   "firstParty": false,
+   "role": "marketing: ad / retargeting pixel",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "gs.mountain.com",
+   "pages": 2,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "dataLayer": 6,
+  "OneTrust": 6,
+  "digitalData": 4,
+  "_satellite": 4,
+  "Munchkin": 4,
+  "mktoForm": 4
+ },
+ "cspHosts": []
+}

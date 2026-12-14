@@ -1,0 +1,22 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://frame.io/creative-cloud (live side from cache stardust/replica/gates/creative-cloud-1440/chrome-live.json, probed 2026-12-10T06:45:16.685Z — delete the file to re-probe)
+  build: http://localhost:8791/creative-cloud-proposed.html
+
+■ header: 7 delta(s) — 8 paired of 8/8 texts, 6/6 icons
+  region live:  div.Navigation_navigationWrapper__rCBDL — auto-detected (no usable <header> landmark), box 0,0 1440×116; selector body > header > div
+  region build: div.site-header__wrapper — auto-detected (no usable <header> landmark), box 0,0 1440×116; selector body > header > div
+  PAIR         "Introducing Upload Links: an easier way "  Δh -2px (14→12)
+  PAIR         "Pricing"  tag <span> → <a>; Δy -33px (69→36); Δh +67px (13→80)
+  PAIR         "Contact Us"  tag <span> → <a>; letterSpacing normal → 0.14px; Δx -182px (1020→838); Δw +2px (75→77)
+  PAIR         "Sign In"  tag <span> → <a>; Δx -180px (1123→943)
+  PAIR         "Start Free Trial"  tag <span> → <a>; paddingRight 0px → 24px; paddingLeft 0px → 24px; borderRadius 0px → 100px; Δx -204px (1221→1017); Δy -13px (69→56); Δw +48px (100→148); Δh +27px (13→40)
+  MISSING      "Mobile navigation bar"  live aria-label "Mobile navigation bar" on <div> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  EXTRA        "Frame.io"  build hidden text "Frame.io" on <span> has no live source in any channel
+  advisory     REST STATE: 28 live / 0 build text(s) inside panels not shown at rest left out (live: opacity:0 7, aria-hidden 21; build: none) — --strict-names counts them
+
+■ footer: 1 delta(s) — 38 paired of 38/38 texts, 8/8 icons
+  region live:  footer.Footer_footer__1e_Nd — outermost <footer>, box 0,8284 1440×838; selector body > div:nth-of-type(2) > footer
+  region build: footer.site-footer — outermost <footer>, box 0,8284 1440×838; selector body > div > footer
+  PAIR         "Talk with Sales"  tag <span> → <button>; paddingRight 0px → 24px; paddingBottom 0px → 16px; Δy +3px (474→477); Δw +24px (108→132); Δh +13px (19→32)
+
+✗ 8 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,0 +1,216 @@
+/* Logo wall (source LogoWall_*), lifted from the program archetype prototype */
+.logo-wall {
+  overflow: hidden;
+  padding-top: 8.4rem;
+  padding-bottom: 4.2rem;
+}
+
+/* first module of a section that slides under the previous one: clear the overlap */
+main > .section:is(.overlap-top, [data-overlap='top'], [data-overlap='both'])
+  > .logo-wall-wrapper:first-child .logo-wall {
+  padding-top: calc(8.4rem + var(--corner-radius));
+}
+
+.logo-wall .logo-wall-viewport {
+  position: relative;
+  grid-column: 1 / -1;
+}
+
+.logo-wall .logo-wall-track {
+  --logo-wall-duration: 7.34s;
+
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  width: max-content;
+  animation: logo-wall-marquee var(--logo-wall-duration) linear infinite;
+}
+
+@keyframes logo-wall-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% / 3));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-wall .logo-wall-track {
+    animation: none;
+  }
+}
+
+.logo-wall .logo-wall-set {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8.4rem;
+  margin: 0 8.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.logo-wall .logo-wall-logo {
+  flex: none;
+  width: calc(var(--w) * 0.75);
+  height: calc(var(--h) * 0.75);
+}
+
+.logo-wall .logo-wall-logo picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.logo-wall .logo-wall-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (width >= 768px) {
+  .logo-wall {
+    padding-top: 9.6rem;
+    padding-bottom: 4.8rem;
+  }
+
+  main > .section:is(.overlap-top, [data-overlap='top'], [data-overlap='both'])
+    > .logo-wall-wrapper:first-child .logo-wall {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+
+  .logo-wall .logo-wall-set {
+    gap: 9.6rem;
+    margin-right: 9.6rem;
+  }
+
+  .logo-wall .logo-wall-logo {
+    width: var(--w);
+    height: var(--h);
+  }
+}
+
+@media (width >= 1240px) {
+  .logo-wall {
+    padding-top: 12.4rem;
+    padding-bottom: 6.2rem;
+  }
+
+  main > .section:is(.overlap-top, [data-overlap='top'], [data-overlap='both'])
+    > .logo-wall-wrapper:first-child .logo-wall {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+
+  .logo-wall .logo-wall-viewport {
+    padding-top: 3.6rem;
+  }
+}
+
+/* compact (the landing hero section: plain module spacers, no viewport inset) */
+.logo-wall.compact {
+  padding-top: 3.2rem;
+  padding-bottom: 4.8rem;
+}
+
+@media (width >= 768px) {
+  .logo-wall.compact {
+    padding-top: 4.8rem;
+    padding-bottom: 4.8rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .logo-wall.compact {
+    padding-top: 6.2rem;
+    padding-bottom: 6.2rem;
+  }
+
+  .logo-wall.compact .logo-wall-viewport {
+    padding-top: 0;
+  }
+}
+
+/* spacing variant (source decorations spacer after; 1240px rem x10, laddered down):
+   after-N below the wall */
+.logo-wall.after-24,
+.logo-wall.after-32,
+.logo-wall.after-48 {
+  padding-bottom: 2.4rem;
+}
+
+.logo-wall.after-62,
+.logo-wall.after-80 {
+  padding-bottom: 4.2rem;
+}
+
+.logo-wall.after-124 {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .logo-wall.after-32,
+  .logo-wall.after-48 {
+    padding-bottom: 3.2rem;
+  }
+
+  .logo-wall.after-62 {
+    padding-bottom: 4.8rem;
+  }
+
+  .logo-wall.after-80 {
+    padding-bottom: 6.2rem;
+  }
+
+  .logo-wall.after-124 {
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .logo-wall.after-48 {
+    padding-bottom: 4.8rem;
+  }
+
+  .logo-wall.after-62 {
+    padding-bottom: 6.2rem;
+  }
+
+  .logo-wall.after-80 {
+    padding-bottom: 8rem;
+  }
+
+  .logo-wall.after-124 {
+    padding-bottom: 12.4rem;
+  }
+}
+
+/* no-inset (source revealed logo wall without a spacer before): no viewport inset on top */
+@media (width >= 1240px) {
+  .logo-wall.no-inset .logo-wall-viewport {
+    padding-top: 0;
+  }
+}
+
+/* `under-wall` (customers: the row under the hero image wall — source spacer after the
+   wall, then the rounded-bottom padding) */
+.logo-wall.under-wall {
+  padding-top: 24rem;
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .logo-wall.under-wall {
+    padding-top: 16rem;
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .logo-wall.under-wall {
+    padding-top: 12rem;
+    padding-bottom: 12.4rem;
+  }
+}

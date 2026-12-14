@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-text-over-image",
+  "title": "Candidate text over image",
+  "properties": [
+    {
+      "name": "headline",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "text"
+    },
+    {
+      "name": "media",
+      "type": "image"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

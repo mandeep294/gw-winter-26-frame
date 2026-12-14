@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-book-end",
+  "title": "Candidate book end",
+  "properties": [
+    {
+      "name": "headline",
+      "type": "text"
+    },
+    {
+      "name": "ctas",
+      "type": "link"
+    }
+  ]
+}

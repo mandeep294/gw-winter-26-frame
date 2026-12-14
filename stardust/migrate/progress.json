@@ -1,0 +1,73 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "unique",
+        "listing",
+        "program"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-10T10:57:45Z",
+      "endedAt": "2026-12-10T10:58:17Z",
+      "verdict": "rendered 4, unchanged 0, refused 0, passthrough 0 (archetypes index, pricing, whats-new, creative-cloud; Path A)"
+    },
+    "listing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "pages": 2,
+      "slugs": [
+        "customers",
+        "resources"
+      ],
+      "archetype": "whats-new",
+      "startedAt": "2026-12-10T14:42:11.023Z",
+      "endedAt": "2026-12-10T14:44:25.440Z",
+      "verdict": "rendered 2, unchanged 0, refused 0, passthrough 0 (Path A′ siblings of whats-new, from hydrated captures)"
+    },
+    "program-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 5,
+      "slugs": [
+        "ai",
+        "drive",
+        "transfer",
+        "content-supply-chain",
+        "creative-management-platform"
+      ],
+      "archetype": "creative-cloud",
+      "startedAt": "2026-12-10T13:06:08.971Z",
+      "endedAt": "2026-12-10T14:20:12.221Z",
+      "verdict": "rendered 5, unchanged 0, refused 0, passthrough 0 (Path A′ siblings of creative-cloud)"
+    },
+    "program-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 6,
+      "slugs": [
+        "capture-to-campaign",
+        "capture-review-deliver",
+        "centralized-platform",
+        "photo-cloud-workflow",
+        "security",
+        "stamp-enterprise"
+      ],
+      "archetype": "creative-cloud",
+      "startedAt": "2026-12-10T12:02:36.582Z",
+      "endedAt": "2026-12-10T12:48:36.477Z",
+      "verdict": "rendered 6 (Path A′ siblings of creative-cloud; recorded via migrate.mjs summary — driver line not captured)"
+    }
+  }
+}

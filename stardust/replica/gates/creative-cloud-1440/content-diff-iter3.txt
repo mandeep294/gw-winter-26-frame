@@ -1,0 +1,23 @@
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 366 ms
+
+Content diff @ 1440px (profile "generic", roots: #page-wrapper, header, footer)
+root "#page-wrapper"
+  source: 110 text nodes — 24 headings, 5 eyebrows, 3 CTAs, 78 body; 38 img
+  build: 110 text nodes — 24 headings, 5 eyebrows, 3 CTAs, 78 body; 38 img
+  editable texts (outermost h*/p/ul/ol): source 55 / build 65
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 47 / build 47
+root "header"
+  source: 77 text nodes — 14 headings, 0 eyebrows, 51 CTAs, 12 body; 0 img
+  build: 77 text nodes — 14 headings, 0 eyebrows, 51 CTAs, 12 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 13 / build 13; icons: source 16 / build 16
+root "footer"
+  source: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  build: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 10
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 8 / build 8
+
+Findings: 2 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🟠 FONT FORK [#page-wrapper]: 35 matched line(s) render a DIFFERENT face: body "Google Logo": source Times New Roman vs build FrameGothic Fallback (14%); body "MasterClass Logo": source Times New Roman vs build FrameGothic Fallback (18%); body "Fox Sports Logo": source Times New Roman vs build FrameGothic Fallback (14%); body "National Geographic Society ": source Times New Roman vs build FrameGothic Fallback (16%); body "MediaMonks Logo": source Times New Roman vs build FrameGothic Fallback (15%); body "Turner Logo": source Times New Roman vs build FrameGothic Fallback (15%); body "Vice Logo": source Times New Roman vs build FrameGothic Fallback (13%); body "Google Logo": source Times New Roman vs build FrameGothic Fallback (14%) (+27 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 ICON MOVED [header]: source inline svg 0 0 30 34 / 1 shape(s) (30×34) at "/" is at "frame.io logo" in the build — same icon, paired by order within "features". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

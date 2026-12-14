@@ -1,0 +1,374 @@
+/* Feature card (source FeatureCard_*, the bento card) */
+/* stylelint-disable no-descending-specificity -- source cascade order kept */
+.feature-card {
+  position: relative;
+  display: flex;
+}
+
+.feature-card > .feature-card-card {
+  flex: 1 1 auto;
+}
+
+/* card and foreground glows: the source Shadow runs 139px past the right edge, 30px up,
+   right column 55px in */
+.feature-card > .shadow .shadow-bottom,
+.feature-card .feature-card-fg > .shadow .shadow-bottom {
+  top: calc(100% - 30px);
+  width: calc(100% + 139px);
+}
+
+.feature-card > .shadow .shadow-right,
+.feature-card .feature-card-fg > .shadow .shadow-right {
+  left: calc(100% - 55px);
+  height: calc(100% - 30px);
+}
+
+/* the source Shadow's side slices shrink when the glow row is narrower than both */
+.feature-card .feature-card-fg > .shadow :is(.shadow-bottom-left, .shadow-bottom-right) {
+  flex: 0 1 195px;
+}
+
+.feature-card .feature-card-card {
+  position: relative;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(140deg, rgb(27 27 38) -41.97%, rgb(9 9 14) 100%);
+  text-align: center;
+}
+
+.feature-card .feature-card-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--color-alpha-light-5);
+  border-radius: 5px;
+  pointer-events: none;
+}
+
+.feature-card .feature-card-text {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 0 2.4rem;
+  margin: 4rem 0 4.8rem;
+}
+
+.feature-card .feature-card-title {
+  color: var(--color-grey-100);
+  text-wrap: balance;
+}
+
+.feature-card .feature-card-title + .feature-card-body {
+  margin-top: 0.4rem;
+}
+
+.feature-card .feature-card-media {
+  position: relative;
+  display: flex;
+  align-self: stretch;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.feature-card .feature-card-bg {
+  position: relative;
+  width: 100%;
+  min-height: 21.8rem;
+}
+
+.feature-card .feature-card-bg img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom;
+  transform: translateX(-50%);
+}
+
+.feature-card .bg-fg .feature-card-bg {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+}
+
+.feature-card .bg-fg .feature-card-bg img {
+  padding-bottom: 5.4rem;
+}
+
+.feature-card .bg .feature-card-bg img {
+  height: 155%;
+  object-position: 50% 0%;
+}
+
+.feature-card .feature-card-fg {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 33.6rem;
+  margin: 3.2rem 3.2rem 0;
+  border-radius: 10px;
+}
+
+.feature-card .feature-card-fg .glass {
+  padding: 0;
+}
+
+.feature-card .feature-card-fg .glass-content img {
+  height: auto;
+}
+
+.feature-card .fg-framed .feature-card-fg {
+  margin: 3.2rem 3.75rem 0;
+}
+
+.feature-card .feature-card-fg-clip {
+  padding: 4px;
+  border: 1px solid var(--color-alpha-light-5);
+  border-radius: 6px;
+  background: var(--color-alpha-light-5);
+}
+
+.feature-card .feature-card-fg-clip img {
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.feature-card .img-fade {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.feature-card .img-fade.is-loaded {
+  opacity: 1;
+}
+
+@media (width >= 768px) {
+  .feature-card .feature-card-bg {
+    min-height: 16.1rem;
+  }
+
+  .feature-card .feature-card-bg img {
+    object-position: center;
+  }
+
+  .feature-card .bg .feature-card-bg img {
+    object-position: 50% 0%;
+  }
+
+  .feature-card .feature-card-fg,
+  .feature-card .fg-framed .feature-card-fg {
+    margin: 1.6rem 1.6rem 0;
+  }
+
+  .feature-card .feature-card-text {
+    padding: 0 1.6rem;
+    margin: 2.4rem 0 3.2rem;
+  }
+
+  .feature-card .feature-card-fg-clip {
+    padding: 6px;
+    border-radius: 10px;
+  }
+
+  .feature-card .feature-card-fg-clip img {
+    border-radius: 5px;
+  }
+}
+
+@media (width >= 960px) {
+  .feature-card .feature-card-fg,
+  .feature-card .fg-framed .feature-card-fg {
+    margin: 3.2rem 3.2rem 0;
+  }
+
+  .feature-card .feature-card-text {
+    padding: 0 2.4rem;
+    margin: 3.2rem 0 4rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .feature-card .feature-card-bg {
+    min-height: 22.6rem;
+  }
+
+  .feature-card .feature-card-fg {
+    margin: 4rem 4rem 0;
+  }
+
+  .feature-card .fg-framed .feature-card-fg {
+    margin: 4rem 3.75rem 0;
+  }
+
+  .feature-card .feature-card-text {
+    margin: 4rem 0 4.8rem;
+  }
+}
+
+/* tout card (source ToutCard_*): icon + title + body on a flat card, text top-left */
+.feature-card .feature-card-card.tout {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  padding: 3.2rem;
+  background: rgb(9 9 16);
+  text-align: left;
+}
+
+.feature-card .tout .feature-card-text {
+  padding: 0;
+  margin: 0;
+}
+
+.feature-card .feature-card-icon {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 0.8rem;
+}
+
+.feature-card .feature-card-icon p {
+  margin: 0;
+}
+
+.feature-card .feature-card-icon .icon,
+.feature-card .feature-card-icon .icon img {
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+/* background-only sizes (source backgroundSizeDefault / Tall / Short): the screen fills
+   the media box above the text, anchored at its bottom */
+.feature-card .bg:is(.size-fit, .size-tall, .size-short) .feature-card-bg img {
+  height: 100%;
+  object-position: bottom;
+}
+
+.feature-card .bg.size-fit .feature-card-bg {
+  min-height: 21.8rem;
+}
+
+.feature-card .bg.size-tall .feature-card-bg {
+  min-height: 26.9rem;
+}
+
+.feature-card .bg.size-short .feature-card-bg {
+  min-height: 18.4rem;
+}
+
+.feature-card .bg:is(.size-fit, .size-tall, .size-short) .feature-card-media {
+  flex: 1 1 auto;
+}
+
+@media (width >= 768px) {
+  .feature-card .bg:is(.size-fit, .size-tall, .size-short) .feature-card-bg img {
+    object-position: center;
+  }
+
+  .feature-card .bg.size-fit .feature-card-bg {
+    min-height: 16.1rem;
+  }
+
+  .feature-card .bg.size-tall .feature-card-bg {
+    min-height: 19.6rem;
+  }
+
+  .feature-card .bg.size-short .feature-card-bg {
+    min-height: 13.8rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .feature-card .bg.size-fit .feature-card-bg {
+    min-height: 22.6rem;
+  }
+
+  .feature-card .bg.size-tall .feature-card-bg {
+    min-height: 27.7rem;
+  }
+
+  .feature-card .bg.size-short .feature-card-bg {
+    min-height: 19.2rem;
+  }
+}
+
+/* `stat` (source StatsCard + statisticTitleBlock): logo, statistic, label — top-aligned */
+.feature-card .feature-card-card.stat {
+  display: block;
+  min-height: 22rem;
+  padding: 2.4rem;
+  text-align: left;
+}
+
+.feature-card .stat .feature-card-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-card .stat .feature-card-logo :is(picture, img) {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: auto;
+}
+
+.feature-card .stat .feature-card-stat :is(h1, h2, h3, h4, h5, h6) {
+  font-size: 7.2rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 0.72;
+  color: var(--color-grey-100);
+  margin: 0;
+}
+
+.feature-card .stat .feature-card-label {
+  margin-top: 1.2rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  color: var(--color-alpha-light-50);
+}
+
+@media (width >= 768px) {
+  .feature-card .stat .feature-card-stat :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .feature-card .stat .feature-card-stat :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 8rem;
+  }
+
+  .feature-card .stat .feature-card-label {
+    font-size: 1.6rem;
+  }
+}
+
+/* `large`: a framed screen that fills its card less the source foregroundLarge margin */
+.feature-card .fg-framed.fg-large .feature-card-fg {
+  margin: 3.2rem 3.2rem 0;
+}
+
+@media (width >= 768px) {
+  .feature-card .fg-framed.fg-large .feature-card-fg {
+    max-width: 100%;
+    margin: 4.8rem 4.8rem 0;
+  }
+}
+
+@media (width >= 1240px) {
+  .feature-card .fg-framed.fg-large .feature-card-fg {
+    margin: 6rem 6rem 0;
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "book-end",
+  "title": "Book end (source BookEnd_* + page_footerVideo / footerGlow)",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "content",
+      "selector": ".book-end-content"
+    },
+    {
+      "part": "title",
+      "selector": ".book-end-title"
+    },
+    {
+      "part": "body",
+      "selector": ".book-end-body"
+    },
+    {
+      "part": "buttons",
+      "selector": ".book-end-buttons"
+    },
+    {
+      "part": "video",
+      "selector": ".footer-video",
+      "description": "Autoplay muted loop behind the footer"
+    },
+    {
+      "part": "glow",
+      "selector": ".footer-glow"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "body"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "buttons",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "poster",
+      "type": "image",
+      "part": "video"
+    },
+    {
+      "name": "video",
+      "type": "link",
+      "part": "video",
+      "description": "Root-relative .mp4 (DA media)"
+    }
+  ]
+}

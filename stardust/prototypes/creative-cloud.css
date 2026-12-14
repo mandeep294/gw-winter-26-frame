@@ -1,0 +1,55 @@
+/* ==========================================================================
+   Frame.io replica — creative-cloud (program archetype) page layer.
+   Imports nothing; loaded after shared.css. Holds the page's section stacking,
+   overlaps and the captured parallax / marquee rest-state values that are
+   specific to this page's section composition (measured from the source spec
+   stardust/replica/spec/creative-cloud-{1440,360}.json).
+   ========================================================================== */
+
+/* Section stacking order (source PageSection wrappers carry inline z-index) */
+.cc-s0 { z-index: 14; }
+.cc-s1, .cc-s2 { z-index: 12; }
+.cc-s3, .cc-s4, .cc-s5, .cc-s6 { z-index: 13; }
+main#page-wrapper { position: relative; z-index: 1; }
+
+/* Hero: 11-column lockup, body spans 7 of them */
+@media (min-width: 768px) {
+  .cc-s0 .hero__content { grid-column: 1 / span 11; }
+  .cc-s0 .hero__body { max-width: calc((100% - 10 * var(--grid-gutter)) / 11 * 7 + 6 * var(--grid-gutter)); }
+}
+.cc-s0 .hero-shadow { position: absolute; top: 100%; left: 0; width: 100%; height: 0; transform: translateY(-2px); }
+
+/* Logo wall marquee: frozen at the captured rest offset (captureState; the live
+   row scrolls continuously — restoreAtDelivery: marquee) */
+.cc-s1 .logo-wall__track { --logo-wall-offset: -886.25px; }
+@media (min-width: 768px) { .cc-s1 .logo-wall__track { --logo-wall-offset: -990px; } }
+
+/* Touts after the standalone text: 2.4rem spacer at every width */
+.cc-s1 .touts--spacer-before { padding-top: 2.4rem; }
+
+/* Section 2: the bleed side-by-side is a "covered" module — padded below and
+   pulled up so the covering text-over-image section overlaps it */
+.cc-s2 .cc-covered { padding-bottom: 10.4rem; }
+.cc-s2 { margin-bottom: -5.2rem; }
+@media (min-width: 768px) {
+  .cc-s2 .cc-covered { padding-bottom: 18.1rem; }
+  .cc-s2 { margin-bottom: -18.1rem; }
+  .cc-s2 .sbs--bleed .sbs__media { width: calc(100% + var(--grid-margin-computed)); }
+}
+@media (min-width: 1240px) {
+  .cc-s2 .cc-covered { padding-bottom: 22.8rem; }
+  .cc-s2 { margin-bottom: -22.8rem; }
+}
+
+
+/* Section 6 tail under the book end: the footer video arcs + glow */
+.cc-s6 > .page-section__inner { padding-bottom: 24.2rem; }
+.cc-s6 .footer-video { top: calc(100% - 1px); }
+/* glow anchored 750px (900px desktop) below the section's bottom edge, inside the clip box */
+.cc-s6 .footer-glow { bottom: calc(-75rem + var(--footer-height, 163.7rem) - var(--corner-radius)); }
+@media (min-width: 768px) { .cc-s6 > .page-section__inner { padding-bottom: 24.1rem; } }
+@media (min-width: 1240px) {
+  .cc-s6 > .page-section__inner { padding-bottom: 29.6rem; }
+  .cc-s6 .footer-glow { bottom: calc(-90rem + var(--footer-height) - var(--corner-radius)); }
+}
+

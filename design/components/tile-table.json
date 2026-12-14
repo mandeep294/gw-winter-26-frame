@@ -1,0 +1,30 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "tile-table",
+  "title": "Tile table (source TileTable_* + LogoTextItem_*)",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    { "part": "header", "selector": ".tile-table-header", "description": "The heading authored before the block, over a keyline" },
+    { "part": "nav", "selector": ".tile-table-nav", "description": "Sticky anchors to the groups, 768px+" },
+    { "part": "group", "selector": ".tile-table-group" },
+    { "part": "tile", "selector": ".tile-table-tile", "description": "Inert button: icon or logo + label" }
+  ],
+  "properties": [
+    { "name": "title", "type": "text", "part": "header", "description": "Heading before the block (default content)" },
+    {
+      "name": "groups",
+      "type": "list",
+      "part": "group",
+      "description": "A heading row opens a group; the rows after it are its tiles",
+      "of": [
+        { "name": "group-title", "type": "text", "required": true },
+        { "name": "tile-icon", "type": "image", "part": "tile" },
+        { "name": "tile-label", "type": "text", "part": "tile", "description": "Absent = logo-only tile" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/creative-cloud-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/creative-cloud-1440/pixel-iter2.json",
+    "pct": 3.44,
+    "alignedPct": 2.51,
+    "alignedUsed": true,
+    "totalShift": 103,
+    "steps": [
+      {
+        "y": 3917,
+        "shift": 32,
+        "cumulative": 32
+      },
+      {
+        "y": 4636,
+        "shift": 10,
+        "cumulative": 42
+      },
+      {
+        "y": 5400,
+        "shift": 9,
+        "cumulative": 51
+      },
+      {
+        "y": 5977,
+        "shift": -51,
+        "cumulative": 0
+      },
+      {
+        "y": 8509,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 312,
+    "noiseFloor": 0.47,
+    "reason": "offsets: 5 step(s), 103px total — +32px at y=3917, +10px at y=4636, +9px at y=5400, −51px at y=5977, +1px at y=8509 (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-10T07:05:09.037Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "1052:76,8172:236"
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-10T07:15:47.942Z"
+}

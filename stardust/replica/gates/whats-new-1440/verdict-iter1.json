@@ -1,0 +1,57 @@
+{
+  "round": "iter1",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/whats-new-1440/diff-iter1.png",
+    "json": "stardust/replica/gates/whats-new-1440/pixel-iter1.json",
+    "pct": 0.68,
+    "alignedPct": 0.57,
+    "alignedUsed": true,
+    "totalShift": 1,
+    "steps": [
+      {
+        "y": 4632,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 548,
+    "noiseFloor": 0.46,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-10T09:05:35.785Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "3352:216,4092:96,4892:236"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/whats-new-1440/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/whats-new-1440/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/whats-new-1440/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/whats-new-1440/clip-iter1.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/whats-new-1440/units-iter1.txt"
+    }
+  },
+  "structural": 27,
+  "nothingLost": 1,
+  "at": "2026-12-10T09:07:45.916Z"
+}

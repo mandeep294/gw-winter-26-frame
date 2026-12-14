@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T10:58:25.374Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://frame.io/",
+    "da": {
+      "org": "aemcoder",
+      "site": "d4c5a3af",
+      "ref": "main"
+    },
+    "liveHost": "main--d4c5a3af--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 17,
+    "discovered": 17,
+    "capped": false,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-10T18:54:18.634Z",
+    "pages": {
+      "total": 17,
+      "verified": 17,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 18,
+      "converted": 18,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}
