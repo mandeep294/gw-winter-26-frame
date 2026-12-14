@@ -1,0 +1,1260 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract --prep",
+    "writtenAt": "2026-12-10T06:22:07.994Z"
+  },
+  "modules": [
+    {
+      "id": "candidate-navigation",
+      "sourceComponent": "Navigation",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "resources",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"Navigation_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"Navigation_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-book-end",
+      "sourceComponent": "BookEnd",
+      "slots": [
+        {
+          "name": "headline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "resources",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"BookEnd_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"BookEnd_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-footer",
+      "sourceComponent": "Footer",
+      "slots": [
+        {
+          "name": "groups[].title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "groups[].links",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "legal",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "resources",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"Footer_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"Footer_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-standalone-text",
+      "sourceComponent": "StandaloneText",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"StandaloneText_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"StandaloneText_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-announcement-banner",
+      "sourceComponent": "AnnouncementBanner",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "resources",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"AnnouncementBanner_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-touts",
+      "sourceComponent": "Touts",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items[].icon",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "items[].title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items[].body",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"Touts_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"Touts_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-hero",
+      "sourceComponent": "Hero",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "headline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "resources",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"Hero_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"Hero_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-side-by-sides",
+      "sourceComponent": "SideBySides",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items[].title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items[].body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "items[].media",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "items[].cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"SideBySides_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"SideBySides_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-faq",
+      "sourceComponent": "Faq",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items[].question",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items[].answer",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"Faq_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"Faq_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"Faq_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"Faq_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"Faq_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"Faq_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"Faq_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-text-over-image",
+      "sourceComponent": "TextOverImage",
+      "slots": [
+        {
+          "name": "headline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"TextOverImage_\"]"
+        },
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"TextOverImage_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"TextOverImage_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"TextOverImage_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"TextOverImage_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"TextOverImage_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-bentos",
+      "sourceComponent": "Bentos",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards[].title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards[].body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards[].media",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"Bentos_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"Bentos_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"Bentos_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"Bentos_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"Bentos_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-speed-bump",
+      "sourceComponent": "SpeedBump",
+      "slots": [
+        {
+          "name": "quote",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "attribution",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"SpeedBump_\"]"
+        },
+        {
+          "slug": "centralized-platform",
+          "selector": "[class^=\"SpeedBump_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"SpeedBump_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"SpeedBump_\"]"
+        },
+        {
+          "slug": "stamp-enterprise",
+          "selector": "[class^=\"SpeedBump_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-logo-wall",
+      "sourceComponent": "LogoWall",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "logos[]",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"LogoWall_\"]"
+        },
+        {
+          "slug": "customers",
+          "selector": "[class^=\"LogoWall_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"LogoWall_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"LogoWall_\"]"
+        },
+        {
+          "slug": "security",
+          "selector": "[class^=\"LogoWall_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-hero-gradient",
+      "sourceComponent": "HeroGradient",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"HeroGradient_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"HeroGradient_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"HeroGradient_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"HeroGradient_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-feature-card",
+      "sourceComponent": "FeatureCard",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"FeatureCard_\"]"
+        },
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"FeatureCard_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"FeatureCard_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"FeatureCard_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-pothole",
+      "sourceComponent": "Pothole",
+      "slots": [
+        {
+          "name": "headline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "capture-review-deliver",
+          "selector": "[class^=\"Pothole_\"]"
+        },
+        {
+          "slug": "photo-cloud-workflow",
+          "selector": "[class^=\"Pothole_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"Pothole_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"Pothole_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-hero-screen",
+      "sourceComponent": "HeroScreen",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"HeroScreen_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"HeroScreen_\"]"
+        },
+        {
+          "slug": "transfer",
+          "selector": "[class^=\"HeroScreen_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-pothole-v4",
+      "sourceComponent": "PotholeV4",
+      "slots": [
+        {
+          "name": "headline",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"PotholeV4_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"PotholeV4_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"PotholeV4_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-standalone-media",
+      "sourceComponent": "StandaloneMedia",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"StandaloneMedia_\"]"
+        },
+        {
+          "slug": "drive",
+          "selector": "[class^=\"StandaloneMedia_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-hero-transition-v4",
+      "sourceComponent": "HeroTransitionV4",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "ai",
+          "selector": "[class^=\"HeroTransitionV4_\"]"
+        },
+        {
+          "slug": "index",
+          "selector": "[class^=\"HeroTransitionV4_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-modal-wrapper",
+      "sourceComponent": "ModalWrapper",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "capture-to-campaign",
+          "selector": "[class^=\"ModalWrapper_\"]"
+        },
+        {
+          "slug": "creative-cloud",
+          "selector": "[class^=\"ModalWrapper_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-floating-video-preview",
+      "sourceComponent": "FloatingVideoPreview",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "content-supply-chain",
+          "selector": "[class^=\"FloatingVideoPreview_\"]"
+        },
+        {
+          "slug": "creative-management-platform",
+          "selector": "[class^=\"FloatingVideoPreview_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-card-grid-editorial",
+      "sourceComponent": "CardGridEditorial",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "customers",
+          "selector": "[class^=\"CardGridEditorial_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"CardGridEditorial_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-carousel",
+      "sourceComponent": "Carousel",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "customers",
+          "selector": "[class^=\"Carousel_\"]"
+        },
+        {
+          "slug": "whats-new",
+          "selector": "[class^=\"Carousel_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-calendly",
+      "sourceComponent": "Calendly",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "customers",
+          "selector": "[class^=\"Calendly_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"Calendly_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-pricing-overview",
+      "sourceComponent": "PricingOverview",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "[class^=\"PricingOverview_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"PricingOverview_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    },
+    {
+      "id": "candidate-pricing-card",
+      "sourceComponent": "PricingCard",
+      "slots": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "[class^=\"PricingCard_\"]"
+        },
+        {
+          "slug": "pricing",
+          "selector": "[class^=\"PricingCard_\"]"
+        }
+      ],
+      "status": "candidate",
+      "signal": "css-module component name (rendered DOM), corroborated by headings/ctas"
+    }
+  ]
+}

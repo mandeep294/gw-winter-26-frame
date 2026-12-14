@@ -1,0 +1,323 @@
+{
+  "a": "stardust/replica/gates/all-360/resources/origin.png",
+  "b": "stardust/replica/gates/all-360/resources/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7353,
+    "mode": "overlap"
+  },
+  "heightDelta": -195,
+  "differingPixels": 201056,
+  "pct": 7.78,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/resources/diff.png",
+  "masks": [
+    {
+      "yA": 5552,
+      "h": 176,
+      "yB": 5552
+    }
+  ],
+  "maskedRows": 176,
+  "textPct": 17.44,
+  "textBoxes": 170,
+  "textPixels": 307490,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 12.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 19.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 37.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7353,
+      "pct": 2.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.32,
+    "differingPixels": 194226,
+    "compared": {
+      "width": 360,
+      "height": 7373,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 5728,
+        "shift": 196,
+        "cumulative": 196
+      },
+      {
+        "y": 7352,
+        "shift": -1,
+        "cumulative": 195
+      }
+    ],
+    "maxOffset": 196,
+    "totalShift": 197,
+    "insertedRows": 196,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 12.9,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 6.7,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.4,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.5,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.7,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 19.3,
+        "unaligned": 19.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 39.4,
+        "unaligned": 37.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7353,
+        "pct": 0.3,
+        "unaligned": 2.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/resources/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 197,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 197px total — +196px at y=5728, −1px at y=7352 (bound 74px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.23%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/resources",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/resources",
+      "source": "https://frame.io/resources",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "5ed3ce58ec849180",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9a1fb2b42619df1b",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "c254185d1d2201b5",
+      "shared code": "88e7f1bd6952be52",
+      "block book-end": "dca795d7d521c234",
+      "block hero": "0346cb3c418d5f52",
+      "block tile-table": "0ad886d327ac7dd1"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 16,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 17,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 44,
+          "offPage": 0,
+          "textNodes": 133,
+          "controls": 121,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 44,
+            "clipper": "p.tile-table-label",
+            "path": "div#tile-table-get-started-with-version-4 > div.tile-table-items > button.tile-table-tile > p.tile-table-label",
+            "text": "metadata & collections",
+            "cutMin": 2,
+            "cutMax": 54
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 44,
+          "offPage": 0,
+          "textNodes": 133,
+          "controls": 121,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-10T18:33:52.237Z"
+  }
+}

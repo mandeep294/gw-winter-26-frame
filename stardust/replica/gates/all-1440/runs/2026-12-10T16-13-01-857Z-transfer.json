@@ -1,0 +1,242 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-10T16:13:01.856Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://frame.io",
+    "eds": "https://main--d4c5a3af--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "transfer",
+      "content-supply-chain"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 2,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 2,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "content-supply-chain",
+      "path": "/content-supply-chain",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.55,
+      "textPct": 21.71,
+      "heightDelta": -389,
+      "originH": 15452,
+      "edsH": 15841,
+      "alignedPct": 12.55,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 12.55% > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "pixel 12.55%, Δh -389 (2.6%): the source's sticky SideBySideStack (scroll-driven, images collapse as the stack pins) and the WebGL tube / DistortedText quote are approximated as static rooms — the frozen reference stitches the stack mid-sequence. Content (MISSING 0), clip and height pass.",
+        "waives": [
+          "pixel",
+          "height"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 1008,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.59%)",
+      "reference": "stardust/replica/gates/all-1440/content-supply-chain",
+      "noiseFloor": 0.59,
+      "variableRows": 1008,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:15.3%",
+        "3500-4000:21.5%",
+        "9000-9500:32.8%",
+        "9500-10000:15.9%",
+        "10000-10500:25.1%",
+        "12500-13000:32.9%",
+        "13000-13500:28.9%",
+        "13500-14000:38.4%",
+        "14000-14500:16.9%",
+        "14500-15000:30.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "transfer",
+      "path": "/transfer",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.99,
+      "textPct": 31.61,
+      "heightDelta": -112,
+      "originH": 4596,
+      "edsH": 4708,
+      "alignedPct": 12.99,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 12.99% > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "pixel 12.99% aligned-off, Δh -112 (2.4%): the covering 'Speed and reliability' section is a scroll-driven covering module (source ModuleWrapper isCovering) delivered with its parallax start offset, so the static stitch catches it mid-travel; the source reference also has no promo banner on /transfer (frozen header shows it everywhere — foundation). Content, clip and height pass; heading previously occluded by the hero is now visible (layer fix).",
+        "waives": [
+          "pixel",
+          "height"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 288,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.46%)",
+      "reference": "stardust/replica/gates/all-1440/transfer",
+      "noiseFloor": 0.46,
+      "variableRows": 288,
+      "hint": null,
+      "hotBands": [
+        "0-500:17.5%",
+        "2000-2500:34.8%",
+        "3500-4000:17.5%"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-10T17:50:03.395Z",
+  "url": "https://frame.io/resources",
+  "width": 2560,
+  "vh": 900,
+  "height": 6908,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 8,
+    "intervals": 3,
+    "chains": 5,
+    "delays": [
+      4000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6908,
+    "pct": 0.81,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6908,
+    6908
+  ],
+  "noiseFloor": 0.8,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 5652,
+      "h": 236,
+      "pct": 28.7
+    }
+  ],
+  "variableShare": 3.42,
+  "maskArg": "5652:236",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-10T17:51:15.408Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

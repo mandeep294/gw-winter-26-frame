@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-announcement-banner",
+  "title": "Candidate announcement banner",
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext"
+    }
+  ]
+}

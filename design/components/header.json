@@ -1,0 +1,52 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "anatomy": [
+    { "part": "announcement", "selector": ".announcement", "description": "Cobalt bar above the nav; dismissible" },
+    { "part": "logo", "selector": ".main-nav-logo" },
+    { "part": "menu", "selector": ".main-nav-menu" },
+    { "part": "menu-item", "selector": ".main-nav-group", "repeats": true },
+    { "part": "mega-panel", "selector": ".mega", "repeats": true, "description": "Hover/click panel on desktop, accordion in the drawer" },
+    { "part": "mega-column", "selector": ".mega-col", "repeats": true },
+    { "part": "tools", "selector": ".main-nav-right" },
+    { "part": "cta", "selector": ".nav-tool-cta" },
+    { "part": "mobile-bar", "selector": ".nav-mobile-right" },
+    { "part": "drawer", "selector": ".nav-drawer" }
+  ],
+  "properties": [
+    { "name": "announcement", "type": "richtext", "part": "announcement", "description": "/nav section 1 (optional); page metadata `banner` = none or a fragment path overrides it" },
+    { "name": "logo-link", "type": "link", "required": true, "part": "logo", "description": "/nav brand section: link wrapping the :frameio-logo: icon" },
+    {
+      "name": "menu-items",
+      "type": "list",
+      "part": "menu",
+      "description": "/nav menu section: a list; an item with a nested list is a mega menu",
+      "of": [
+        { "name": "label", "type": "text", "required": true },
+        { "name": "link", "type": "link", "description": "Plain items only" },
+        {
+          "name": "columns",
+          "type": "list",
+          "part": "mega-column",
+          "of": [
+            { "name": "eyebrow", "type": "text" },
+            { "name": "links", "type": "list", "of": [{ "name": "link", "type": "link", "required": true }] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tools",
+      "type": "list",
+      "part": "tools",
+      "description": "/nav tools section: plain link paragraphs (the last is the account link), a bold CTA link, an icon link",
+      "of": [{ "name": "link", "type": "link", "required": true }]
+    }
+  ],
+  "looks": [
+    { "name": "default" },
+    { "name": "has-open-menu", "class": "has-open-menu", "description": "A desktop mega panel is open" },
+    { "name": "is-drawer-open", "class": "is-drawer-open", "description": "The mobile drawer is open" }
+  ]
+}

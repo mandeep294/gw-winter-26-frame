@@ -1,0 +1,50 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-10T19:29:31.546Z",
+ "source": "https://frame.io/",
+ "build": "https://main--d4c5a3af--aemcoder.aem.page/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-3",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 0,
+  "warn": 3,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": [
+  {
+   "key": "motion@390 Toggle mobile navigation [click]",
+   "width": 390,
+   "path": "Toggle mobile navigation",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates height; the build does not"
+  },
+  {
+   "key": "link-text@390 (header)",
+   "width": 390,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: / (\"Frame.io Logo\" on the build only)"
+  },
+  {
+   "key": "link-text@1440 (header)",
+   "width": 1440,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: / (\"Frame.io Logo\" on the build only)"
+  }
+ ]
+}

@@ -1,0 +1,2190 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://frame.io/",
+ "at": "2026-12-10T06:34:27.606Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "body>header>div>nav",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(1)>a",
+     "href": "https://frame.io/",
+     "expanded": null,
+     "rect": [
+      24,
+      67,
+      30,
+      34
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Sign In",
+     "key": "sign in",
+     "role": "link",
+     "kind": "account",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a",
+     "href": "https://app.frame.io/",
+     "expanded": null,
+     "rect": [
+      276,
+      77,
+      46,
+      14
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Toggle mobile navigation",
+     "key": "toggle mobile navigation",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      344,
+      74,
+      25,
+      20
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Pricing",
+          "href": "https://frame.io/pricing"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://frame.io/contact"
+         },
+         {
+          "text": "Start Free Trial",
+          "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Features",
+         "Enterprise",
+         "Resources"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         796
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "span.ToggleButton_navMobileButtonLineEl__IvuHL"
+        }
+       ],
+       "shot": "390-001-Toggle-mobile-navigation-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Pricing",
+          "href": "https://frame.io/pricing"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://frame.io/contact"
+         },
+         {
+          "text": "Start Free Trial",
+          "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Features",
+         "Enterprise",
+         "Resources"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         796
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "height",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "span.ToggleButton_navMobileButtonLineEl__IvuHL"
+        }
+       ],
+       "shot": "390-002-Toggle-mobile-navigation-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Features",
+       "key": "features",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>ul>li:nth-of-type(1)>div>button",
+       "expanded": null,
+       "rect": [
+        24,
+        152,
+        342,
+        35
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Workflow Management",
+            "href": "https://frame.io/features/workflow-management"
+           },
+           {
+            "text": "File Management",
+            "href": "https://frame.io/features/file-management"
+           },
+           {
+            "text": "Share & Present",
+            "href": "https://frame.io/features/present"
+           },
+           {
+            "text": "Review & Approvals",
+            "href": "https://frame.io/features/review-and-approval"
+           },
+           {
+            "text": "Camera to Cloud",
+            "href": "https://frame.io/features/c2c"
+           },
+           {
+            "text": "Integrations",
+            "href": "https://frame.io/integrations"
+           },
+           {
+            "text": "Mounted Storage",
+            "href": "https://frame.io/features/mounted-storage"
+           },
+           {
+            "text": "Frame.io Drive",
+            "href": "https://frame.io/drive"
+           }
+          ],
+          "headings": [
+           "Features",
+           "Product"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Features"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           120,
+           390,
+           700
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+           "target": "button.Navigation_navigationMainItem__pIZar"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+           "target": "a.Navigation_navigationMainItem__pIZar"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-left-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-right-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 600,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.Navigation_backgroundDim__e_f39"
+          }
+         ],
+         "shot": "390-003-Features-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Workflow Management",
+            "href": "https://frame.io/features/workflow-management"
+           },
+           {
+            "text": "File Management",
+            "href": "https://frame.io/features/file-management"
+           },
+           {
+            "text": "Share & Present",
+            "href": "https://frame.io/features/present"
+           },
+           {
+            "text": "Review & Approvals",
+            "href": "https://frame.io/features/review-and-approval"
+           },
+           {
+            "text": "Camera to Cloud",
+            "href": "https://frame.io/features/c2c"
+           },
+           {
+            "text": "Integrations",
+            "href": "https://frame.io/integrations"
+           },
+           {
+            "text": "Mounted Storage",
+            "href": "https://frame.io/features/mounted-storage"
+           },
+           {
+            "text": "Frame.io Drive",
+            "href": "https://frame.io/drive"
+           }
+          ],
+          "headings": [
+           "Features",
+           "Product"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Features"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           120,
+           390,
+           700
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "border-bottom-left-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-right-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 600,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.Navigation_backgroundDim__e_f39"
+          }
+         ],
+         "shot": "390-004-Features-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Features",
+         "key": "features",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>ul>li:nth-of-type(1)>div>div>div>h2:nth-of-type(1)>button",
+         "expanded": null,
+         "rect": [
+          24,
+          152,
+          158,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Pricing",
+              "href": "https://frame.io/pricing"
+             },
+             {
+              "text": "Contact Us",
+              "href": "https://frame.io/contact"
+             },
+             {
+              "text": "Start Free Trial",
+              "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Features",
+             "Enterprise",
+             "Resources"
+            ],
+            "options": 0,
+            "rect": [
+             24,
+             152,
+             342,
+             692
+            ]
+           },
+           "expanded": null,
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.Navigation_navigationMainItem__pIZar"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-left-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-right-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 600,
+             "delay": 0,
+             "easing": "ease-out",
+             "target": "div.Navigation_backgroundDim__e_f39"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "a.Navigation_navigationMainItem__pIZar"
+            }
+           ],
+           "shot": "390-005-Features-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Pricing",
+              "href": "https://frame.io/pricing"
+             },
+             {
+              "text": "Contact Us",
+              "href": "https://frame.io/contact"
+             },
+             {
+              "text": "Start Free Trial",
+              "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Features",
+             "Enterprise",
+             "Resources"
+            ],
+            "options": 0,
+            "rect": [
+             24,
+             152,
+             342,
+             692
+            ]
+           },
+           "expanded": null,
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "border-bottom-left-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-right-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 600,
+             "delay": 0,
+             "easing": "ease-out",
+             "target": "div.Navigation_backgroundDim__e_f39"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "button.Navigation_navigationMainItem__pIZar"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "a.Navigation_navigationMainItem__pIZar"
+            }
+           ],
+           "shot": "390-006-Features-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "returns": true
+        }
+       ]
+      },
+      {
+       "name": "Enterprise",
+       "key": "enterprise",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>ul>li:nth-of-type(2)>div>button",
+       "expanded": null,
+       "rect": [
+        24,
+        211,
+        342,
+        35
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Overview",
+            "href": "https://frame.io/enterprise"
+           },
+           {
+            "text": "Media and Entertainment",
+            "href": "https://frame.io/enterprise/media-and-entertainment"
+           },
+           {
+            "text": "Agencies",
+            "href": "https://frame.io/enterprise/agencies"
+           },
+           {
+            "text": "Brands",
+            "href": "https://frame.io/enterprise/brands"
+           },
+           {
+            "text": "Video",
+            "href": "https://frame.io/enterprise/video-workflows"
+           },
+           {
+            "text": "Photo",
+            "href": "https://frame.io/enterprise/photo-workflows"
+           },
+           {
+            "text": "Marketing Campaign",
+            "href": "https://frame.io/enterprise/campaign-workflows"
+           }
+          ],
+          "headings": [
+           "Enterprise",
+           "Industries",
+           "Use Cases"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Enterprise"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           120,
+           390,
+           700
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+           "target": "button.Navigation_navigationMainItem__pIZar"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+           "target": "a.Navigation_navigationMainItem__pIZar"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-left-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-right-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 600,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.Navigation_backgroundDim__e_f39"
+          }
+         ],
+         "shot": "390-007-Enterprise-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Overview",
+            "href": "https://frame.io/enterprise"
+           },
+           {
+            "text": "Media and Entertainment",
+            "href": "https://frame.io/enterprise/media-and-entertainment"
+           },
+           {
+            "text": "Agencies",
+            "href": "https://frame.io/enterprise/agencies"
+           },
+           {
+            "text": "Brands",
+            "href": "https://frame.io/enterprise/brands"
+           },
+           {
+            "text": "Video",
+            "href": "https://frame.io/enterprise/video-workflows"
+           },
+           {
+            "text": "Photo",
+            "href": "https://frame.io/enterprise/photo-workflows"
+           },
+           {
+            "text": "Marketing Campaign",
+            "href": "https://frame.io/enterprise/campaign-workflows"
+           }
+          ],
+          "headings": [
+           "Enterprise",
+           "Industries",
+           "Use Cases"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Enterprise"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           120,
+           390,
+           700
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "border-bottom-left-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-right-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 600,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.Navigation_backgroundDim__e_f39"
+          }
+         ],
+         "shot": "390-008-Enterprise-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Enterprise",
+         "key": "enterprise",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>ul>li:nth-of-type(2)>div>div>div>h2:nth-of-type(1)>button",
+         "expanded": null,
+         "rect": [
+          24,
+          152,
+          177,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Pricing",
+              "href": "https://frame.io/pricing"
+             },
+             {
+              "text": "Contact Us",
+              "href": "https://frame.io/contact"
+             },
+             {
+              "text": "Start Free Trial",
+              "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Features",
+             "Enterprise",
+             "Resources"
+            ],
+            "options": 0,
+            "rect": [
+             24,
+             152,
+             342,
+             692
+            ]
+           },
+           "expanded": null,
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.Navigation_navigationMainItem__pIZar"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-left-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-right-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 600,
+             "delay": 0,
+             "easing": "ease-out",
+             "target": "div.Navigation_backgroundDim__e_f39"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "a.Navigation_navigationMainItem__pIZar"
+            }
+           ],
+           "shot": "390-009-Enterprise-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "Pricing",
+              "href": "https://frame.io/pricing"
+             },
+             {
+              "text": "Contact Us",
+              "href": "https://frame.io/contact"
+             },
+             {
+              "text": "Start Free Trial",
+              "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Features",
+             "Enterprise",
+             "Resources"
+            ],
+            "options": 0,
+            "rect": [
+             24,
+             152,
+             342,
+             692
+            ]
+           },
+           "expanded": null,
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "border-bottom-left-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-right-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 600,
+             "delay": 0,
+             "easing": "ease-out",
+             "target": "div.Navigation_backgroundDim__e_f39"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "button.Navigation_navigationMainItem__pIZar"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "a.Navigation_navigationMainItem__pIZar"
+            }
+           ],
+           "shot": "390-010-Enterprise-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "returns": true
+        }
+       ]
+      },
+      {
+       "name": "Resources",
+       "key": "resources",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>ul>li:nth-of-type(3)>div>button",
+       "expanded": null,
+       "rect": [
+        24,
+        269,
+        342,
+        35
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Blog",
+            "href": "https://blog.frame.io/"
+           },
+           {
+            "text": "Customer Stories",
+            "href": "https://frame.io/customers"
+           },
+           {
+            "text": "Developer Resources",
+            "href": "https://next.developer.frame.io/platform/v4/welcome"
+           },
+           {
+            "text": "What's New",
+            "href": "https://frame.io/whats-new"
+           },
+           {
+            "text": "Support",
+            "href": "https://help.frame.io/en/"
+           },
+           {
+            "text": "Resource Hub",
+            "href": "https://frame.io/resources"
+           }
+          ],
+          "headings": [
+           "Resources",
+           "Insights & solutions"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Resources"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           120,
+           390,
+           700
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+           "target": "button.Navigation_navigationMainItem__pIZar"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+           "target": "a.Navigation_navigationMainItem__pIZar"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-left-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-right-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 600,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.Navigation_backgroundDim__e_f39"
+          }
+         ],
+         "shot": "390-011-Resources-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "Blog",
+            "href": "https://blog.frame.io/"
+           },
+           {
+            "text": "Customer Stories",
+            "href": "https://frame.io/customers"
+           },
+           {
+            "text": "Developer Resources",
+            "href": "https://next.developer.frame.io/platform/v4/welcome"
+           },
+           {
+            "text": "What's New",
+            "href": "https://frame.io/whats-new"
+           },
+           {
+            "text": "Support",
+            "href": "https://help.frame.io/en/"
+           },
+           {
+            "text": "Resource Hub",
+            "href": "https://frame.io/resources"
+           }
+          ],
+          "headings": [
+           "Resources",
+           "Insights & solutions"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Resources"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           120,
+           390,
+           700
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "border-bottom-left-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-right-radius",
+           "ms": 550,
+           "delay": 100,
+           "easing": "ease",
+           "target": "figure.Navigation_backdrop__xQNG2"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 600,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.Navigation_backgroundDim__e_f39"
+          }
+         ],
+         "shot": "390-012-Resources-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Resources",
+         "key": "resources",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>ul>li:nth-of-type(3)>div>div>div>h2:nth-of-type(1)>button",
+         "expanded": null,
+         "rect": [
+          24,
+          152,
+          181,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 9,
+           "panel": {
+            "links": [
+             {
+              "text": "Pricing",
+              "href": "https://frame.io/pricing"
+             },
+             {
+              "text": "Contact Us",
+              "href": "https://frame.io/contact"
+             },
+             {
+              "text": "Start Free Trial",
+              "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Features",
+             "Enterprise",
+             "Resources"
+            ],
+            "options": 0,
+            "rect": [
+             24,
+             152,
+             342,
+             692
+            ]
+           },
+           "expanded": null,
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.Navigation_navigationMainItem__pIZar"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-left-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-right-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 600,
+             "delay": 0,
+             "easing": "ease-out",
+             "target": "div.Navigation_backgroundDim__e_f39"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "a.Navigation_navigationMainItem__pIZar"
+            }
+           ],
+           "shot": "390-013-Resources-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 9,
+           "panel": {
+            "links": [
+             {
+              "text": "Pricing",
+              "href": "https://frame.io/pricing"
+             },
+             {
+              "text": "Contact Us",
+              "href": "https://frame.io/contact"
+             },
+             {
+              "text": "Start Free Trial",
+              "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Features",
+             "Enterprise",
+             "Resources"
+            ],
+            "options": 0,
+            "rect": [
+             24,
+             152,
+             342,
+             692
+            ]
+           },
+           "expanded": null,
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "border-bottom-left-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-right-radius",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "figure.Navigation_backdrop__xQNG2"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 600,
+             "delay": 0,
+             "easing": "ease-out",
+             "target": "div.Navigation_backgroundDim__e_f39"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "button.Navigation_navigationMainItem__pIZar"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 300,
+             "delay": 0,
+             "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+             "target": "a.Navigation_navigationMainItem__pIZar"
+            }
+           ],
+           "shot": "390-014-Resources-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "returns": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 48,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 48,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 48,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 14,
+   "truncated": null,
+   "loads": 1,
+   "requests": 101,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header>div>nav",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>div:nth-of-type(1)>a",
+     "href": "https://frame.io/",
+     "expanded": null,
+     "rect": [
+      48,
+      59,
+      30,
+      34
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Features",
+     "key": "features",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(1)>div>button",
+     "expanded": null,
+     "rect": [
+      180,
+      36,
+      78,
+      80
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Workflow Management",
+          "href": "https://frame.io/features/workflow-management"
+         },
+         {
+          "text": "File Management",
+          "href": "https://frame.io/features/file-management"
+         },
+         {
+          "text": "Share & Present",
+          "href": "https://frame.io/features/present"
+         },
+         {
+          "text": "Review & Approvals",
+          "href": "https://frame.io/features/review-and-approval"
+         },
+         {
+          "text": "Camera to Cloud",
+          "href": "https://frame.io/features/c2c"
+         },
+         {
+          "text": "Integrations",
+          "href": "https://frame.io/integrations"
+         },
+         {
+          "text": "Mounted Storage",
+          "href": "https://frame.io/features/mounted-storage"
+         },
+         {
+          "text": "Frame.io Drive",
+          "href": "https://frame.io/drive"
+         }
+        ],
+        "headings": [
+         "Features",
+         "Product"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         36,
+         1440,
+         605
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "button.Navigation_navigationMainItem__pIZar"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "a.Navigation_navigationMainItem__pIZar"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "a.NavItem_isReducedNavNavItem__kqUAm"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 600,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.Navigation_backgroundDim__e_f39"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.42, 0, 0.28, 0.99)",
+         "target": "svg.NavGroup_navGroupCaret__6nhGX"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        }
+       ],
+       "shot": "1440-001-Features-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Workflow Management",
+          "href": "https://frame.io/features/workflow-management"
+         },
+         {
+          "text": "File Management",
+          "href": "https://frame.io/features/file-management"
+         },
+         {
+          "text": "Share & Present",
+          "href": "https://frame.io/features/present"
+         },
+         {
+          "text": "Review & Approvals",
+          "href": "https://frame.io/features/review-and-approval"
+         },
+         {
+          "text": "Camera to Cloud",
+          "href": "https://frame.io/features/c2c"
+         },
+         {
+          "text": "Integrations",
+          "href": "https://frame.io/integrations"
+         },
+         {
+          "text": "Mounted Storage",
+          "href": "https://frame.io/features/mounted-storage"
+         },
+         {
+          "text": "Frame.io Drive",
+          "href": "https://frame.io/drive"
+         }
+        ],
+        "headings": [
+         "Features",
+         "Product"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         36,
+         1440,
+         605
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 600,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.Navigation_backgroundDim__e_f39"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.42, 0, 0.28, 0.99)",
+         "target": "svg.NavGroup_navGroupCaret__6nhGX"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        }
+       ],
+       "shot": "1440-002-Features-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "Enterprise",
+     "key": "enterprise",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(2)>div>button",
+     "expanded": null,
+     "rect": [
+      286,
+      36,
+      88,
+      80
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Overview",
+          "href": "https://frame.io/enterprise"
+         },
+         {
+          "text": "Media and Entertainment",
+          "href": "https://frame.io/enterprise/media-and-entertainment"
+         },
+         {
+          "text": "Agencies",
+          "href": "https://frame.io/enterprise/agencies"
+         },
+         {
+          "text": "Brands",
+          "href": "https://frame.io/enterprise/brands"
+         },
+         {
+          "text": "Video",
+          "href": "https://frame.io/enterprise/video-workflows"
+         },
+         {
+          "text": "Photo",
+          "href": "https://frame.io/enterprise/photo-workflows"
+         },
+         {
+          "text": "Marketing Campaign",
+          "href": "https://frame.io/enterprise/campaign-workflows"
+         }
+        ],
+        "headings": [
+         "Enterprise",
+         "Industries",
+         "Use Cases"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         36,
+         1440,
+         605
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "button.Navigation_navigationMainItem__pIZar"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "a.Navigation_navigationMainItem__pIZar"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "a.NavItem_isReducedNavNavItem__kqUAm"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 600,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.Navigation_backgroundDim__e_f39"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.42, 0, 0.28, 0.99)",
+         "target": "svg.NavGroup_navGroupCaret__6nhGX"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        }
+       ],
+       "shot": "1440-003-Enterprise-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Overview",
+          "href": "https://frame.io/enterprise"
+         },
+         {
+          "text": "Media and Entertainment",
+          "href": "https://frame.io/enterprise/media-and-entertainment"
+         },
+         {
+          "text": "Agencies",
+          "href": "https://frame.io/enterprise/agencies"
+         },
+         {
+          "text": "Brands",
+          "href": "https://frame.io/enterprise/brands"
+         },
+         {
+          "text": "Video",
+          "href": "https://frame.io/enterprise/video-workflows"
+         },
+         {
+          "text": "Photo",
+          "href": "https://frame.io/enterprise/photo-workflows"
+         },
+         {
+          "text": "Marketing Campaign",
+          "href": "https://frame.io/enterprise/campaign-workflows"
+         }
+        ],
+        "headings": [
+         "Enterprise",
+         "Industries",
+         "Use Cases"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         36,
+         1440,
+         605
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 600,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.Navigation_backgroundDim__e_f39"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.42, 0, 0.28, 0.99)",
+         "target": "svg.NavGroup_navGroupCaret__6nhGX"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        }
+       ],
+       "shot": "1440-004-Enterprise-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "Resources",
+     "key": "resources",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(3)>div>button",
+     "expanded": null,
+     "rect": [
+      401,
+      36,
+      89,
+      80
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Blog",
+          "href": "https://blog.frame.io/"
+         },
+         {
+          "text": "Customer Stories",
+          "href": "https://frame.io/customers"
+         },
+         {
+          "text": "Developer Resources",
+          "href": "https://next.developer.frame.io/platform/v4/welcome"
+         },
+         {
+          "text": "What's New",
+          "href": "https://frame.io/whats-new"
+         },
+         {
+          "text": "Support",
+          "href": "https://help.frame.io/en/"
+         },
+         {
+          "text": "Resource Hub",
+          "href": "https://frame.io/resources"
+         }
+        ],
+        "headings": [
+         "Resources",
+         "Insights & solutions"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         36,
+         1440,
+         605
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "button.Navigation_navigationMainItem__pIZar"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "a.Navigation_navigationMainItem__pIZar"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.28, 0.44, 0.49, 1)",
+         "target": "a.NavItem_isReducedNavNavItem__kqUAm"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 600,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.Navigation_backgroundDim__e_f39"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.42, 0, 0.28, 0.99)",
+         "target": "svg.NavGroup_navGroupCaret__6nhGX"
+        }
+       ],
+       "shot": "1440-005-Resources-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Blog",
+          "href": "https://blog.frame.io/"
+         },
+         {
+          "text": "Customer Stories",
+          "href": "https://frame.io/customers"
+         },
+         {
+          "text": "Developer Resources",
+          "href": "https://next.developer.frame.io/platform/v4/welcome"
+         },
+         {
+          "text": "What's New",
+          "href": "https://frame.io/whats-new"
+         },
+         {
+          "text": "Support",
+          "href": "https://help.frame.io/en/"
+         },
+         {
+          "text": "Resource Hub",
+          "href": "https://frame.io/resources"
+         }
+        ],
+        "headings": [
+         "Resources",
+         "Insights & solutions"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         36,
+         1440,
+         605
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 600,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.Navigation_backgroundDim__e_f39"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 550,
+         "delay": 100,
+         "easing": "ease",
+         "target": "figure.Navigation_backdrop__xQNG2"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "cubic-bezier(0.42, 0, 0.28, 0.99)",
+         "target": "svg.NavGroup_navGroupCaret__6nhGX"
+        }
+       ],
+       "shot": "1440-006-Resources-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "Pricing",
+     "key": "pricing",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(4)>a",
+     "href": "https://frame.io/pricing",
+     "expanded": null,
+     "rect": [
+      519,
+      36,
+      48,
+      80
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Contact Us",
+     "key": "contact us",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(2)>li:nth-of-type(1)>a",
+     "href": "https://frame.io/contact",
+     "expanded": null,
+     "rect": [
+      1020,
+      69,
+      75,
+      13
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Sign In",
+     "key": "sign in",
+     "role": "link",
+     "kind": "account",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(2)>li:nth-of-type(2)>a",
+     "href": "https://app.frame.io/",
+     "expanded": null,
+     "rect": [
+      1123,
+      69,
+      46,
+      13
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Start Free Trial",
+     "key": "start free trial",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(2)>li:nth-of-type(3)>a",
+     "href": "https://accounts.frame.io/welcome/?signup_as_v4_account=true",
+     "expanded": null,
+     "rect": [
+      1197,
+      56,
+      148,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Adobe",
+     "key": "adobe",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>div:nth-of-type(1)>ul:nth-of-type(2)>li:nth-of-type(4)>a",
+     "href": "https://www.adobe.com/",
+     "expanded": null,
+     "rect": [
+      1373,
+      67,
+      19,
+      16
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 36,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 36,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 36,
+     "height": 80,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": null,
+   "loads": 1,
+   "requests": 101,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

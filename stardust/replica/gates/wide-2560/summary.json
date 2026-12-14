@@ -1,0 +1,1507 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-10T17:57:27.094Z",
+    "stage": "published",
+    "breakpoint": 2560,
+    "wide": true,
+    "report": "not a delivery criterion — exit 0 whatever the rows say",
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": false
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance)",
+    "origin": "https://frame.io",
+    "eds": "https://main--d4c5a3af--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": null
+  },
+  "totals": {
+    "pages": 17,
+    "pass": 9,
+    "pixelOnlyPass": 15,
+    "overridePass": 0,
+    "fail": 8,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 6,
+    "unitsNotDeclared": 4,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 17,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 3,
+    "referenceUnstable": 0,
+    "overThreshold": 2,
+    "heightOff": 1,
+    "passWithOverrides": 9
+  },
+  "wide": {
+    "line": "wide 2560px: 2 page(s) over 10% or off in height — content-supply-chain 12.4% Δh -2798px, transfer 11.74% Δh -61px",
+    "pages": [
+      {
+        "slug": "content-supply-chain",
+        "pct": 12.4,
+        "heightDelta": -2798,
+        "overThreshold": true,
+        "heightOff": true
+      },
+      {
+        "slug": "transfer",
+        "pct": 11.74,
+        "heightDelta": -61,
+        "overThreshold": true,
+        "heightOff": false
+      }
+    ]
+  },
+  "rows": [
+    {
+      "slug": "ai",
+      "path": "/ai",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.95,
+      "textPct": null,
+      "heightDelta": -129,
+      "originH": 11540,
+      "edsH": 11669,
+      "alignedPct": 8.95,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 5 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 39,
+        "off": 1,
+        "hidden": 5,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 6
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 1436,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.87%)",
+      "reference": "stardust/replica/gates/wide-2560/ai",
+      "noiseFloor": 0.87,
+      "variableRows": 1436,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:15.1%",
+        "5500-6000:18.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "capture-review-deliver",
+      "path": "/capture-review-deliver",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.16,
+      "textPct": null,
+      "heightDelta": 58,
+      "originH": 8355,
+      "edsH": 8297,
+      "alignedPct": 1.16,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 5 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 73,
+        "off": 1,
+        "hidden": 5,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 6
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 404,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.1%)",
+      "reference": "stardust/replica/gates/wide-2560/capture-review-deliver",
+      "noiseFloor": 1.1,
+      "variableRows": 404,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "capture-to-campaign",
+      "path": "/capture-to-campaign",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.48,
+      "textPct": null,
+      "heightDelta": 59,
+      "originH": 8009,
+      "edsH": 7950,
+      "alignedPct": 3.48,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 82,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 216,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.13%)",
+      "reference": "stardust/replica/gates/wide-2560/capture-to-campaign",
+      "noiseFloor": 0.13,
+      "variableRows": 216,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:18.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "centralized-platform",
+      "path": "/centralized-platform",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.19,
+      "textPct": null,
+      "heightDelta": 59,
+      "originH": 8339,
+      "edsH": 8280,
+      "alignedPct": 2.19,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 15,
+        "within": 91,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 472,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.79%)",
+      "reference": "stardust/replica/gates/wide-2560/centralized-platform",
+      "noiseFloor": 0.79,
+      "variableRows": 472,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "content-supply-chain",
+      "path": "/content-supply-chain",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.4,
+      "textPct": null,
+      "heightDelta": -2798,
+      "originH": 17587,
+      "edsH": 20385,
+      "alignedPct": 12.4,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 12.4% > 10%",
+        "Δh -2798px > 5% of 17587"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 1260,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.93%)",
+      "reference": "stardust/replica/gates/wide-2560/content-supply-chain",
+      "noiseFloor": 0.93,
+      "variableRows": 1260,
+      "hint": null,
+      "hotBands": [
+        "10500-11000:27.1%",
+        "11000-11500:26%",
+        "12000-12500:20.5%",
+        "12500-13000:26.8%",
+        "13000-13500:19.4%",
+        "14000-14500:17.4%",
+        "14500-15000:29.5%",
+        "15000-15500:24.6%",
+        "15500-16000:27.3%",
+        "16000-16500:17.4%",
+        "16500-17000:35%",
+        "17000-17500:20.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "creative-cloud",
+      "path": "/creative-cloud",
+      "template": "creative-cloud",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.2,
+      "textPct": null,
+      "heightDelta": 68,
+      "originH": 10612,
+      "edsH": 10544,
+      "alignedPct": 1.38,
+      "alignedUsed": true,
+      "totalShift": 68,
+      "steps": [
+        {
+          "y": 1288,
+          "shift": -9,
+          "cumulative": -9
+        },
+        {
+          "y": 9653,
+          "shift": -59,
+          "cumulative": -68
+        }
+      ],
+      "offsetBound": 106,
+      "offsetTolerance": 530,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 3 hidden 5 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 15,
+        "within": 78,
+        "off": 3,
+        "hidden": 5,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 8
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 332,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.56%)",
+      "reference": "stardust/replica/gates/wide-2560/creative-cloud",
+      "noiseFloor": 0.56,
+      "variableRows": 332,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "creative-management-platform",
+      "path": "/creative-management-platform",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.89,
+      "textPct": null,
+      "heightDelta": 139,
+      "originH": 10373,
+      "edsH": 10234,
+      "alignedPct": 7.89,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 1580,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.96%)",
+      "reference": "stardust/replica/gates/wide-2560/creative-management-platform",
+      "noiseFloor": 0.96,
+      "variableRows": 1580,
+      "hint": null,
+      "hotBands": [
+        "8500-9000:27.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "customers",
+      "path": "/customers",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.87,
+      "textPct": null,
+      "heightDelta": 13,
+      "originH": 11212,
+      "edsH": 11199,
+      "alignedPct": 9.84,
+      "alignedUsed": true,
+      "totalShift": 287,
+      "steps": [
+        {
+          "y": 2787,
+          "shift": 109,
+          "cumulative": 109
+        },
+        {
+          "y": 5372,
+          "shift": 2,
+          "cumulative": 111
+        },
+        {
+          "y": 6220,
+          "shift": -6,
+          "cumulative": 105
+        },
+        {
+          "y": 8365,
+          "shift": -131,
+          "cumulative": -26
+        },
+        {
+          "y": 9952,
+          "shift": 26,
+          "cumulative": 0
+        },
+        {
+          "y": 11199,
+          "shift": -13,
+          "cumulative": -13
+        }
+      ],
+      "offsetBound": 112,
+      "offsetTolerance": 560,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 42 hidden 0 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "offsets within the roster tolerance: 287px total, largest step 131px (strict bound 112px, tolerance 560px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 78,
+        "off": 42,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 42
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 760,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.36%)",
+      "reference": "stardust/replica/gates/wide-2560/customers",
+      "noiseFloor": 1.36,
+      "variableRows": 760,
+      "hint": null,
+      "hotBands": [
+        "0-500:35.3%",
+        "500-1000:38.6%",
+        "1000-1500:40.4%",
+        "3000-3500:17%",
+        "4000-4500:18.3%",
+        "4500-5000:19.3%",
+        "5000-5500:17.7%",
+        "5500-6000:17.9%",
+        "6000-6500:25.8%",
+        "6500-7000:21.6%",
+        "7000-7500:26.9%",
+        "7500-8000:23.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "drive",
+      "path": "/drive",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.61,
+      "textPct": null,
+      "heightDelta": 169,
+      "originH": 6236,
+      "edsH": 6067,
+      "alignedPct": 8.32,
+      "alignedUsed": true,
+      "totalShift": 169,
+      "steps": [
+        {
+          "y": 2708,
+          "shift": -74,
+          "cumulative": -74
+        },
+        {
+          "y": 4712,
+          "shift": -11,
+          "cumulative": -85
+        },
+        {
+          "y": 5282,
+          "shift": -84,
+          "cumulative": -169
+        }
+      ],
+      "offsetBound": 62,
+      "offsetTolerance": 311,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "offsets within the roster tolerance: 169px total, largest step 84px (strict bound 62px, tolerance 311px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 10,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 436,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.04%)",
+      "reference": "stardust/replica/gates/wide-2560/drive",
+      "noiseFloor": 1.04,
+      "variableRows": 436,
+      "hint": null,
+      "hotBands": [
+        "0-500:25.6%",
+        "2500-3000:18.7%",
+        "3000-3500:20.7%",
+        "4500-5000:40.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "template": "index",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.65,
+      "textPct": null,
+      "heightDelta": 98,
+      "originH": 13994,
+      "edsH": 13896,
+      "alignedPct": 7.65,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 114,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 5240,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 4.29%)",
+      "reference": "stardust/replica/gates/wide-2560/index",
+      "noiseFloor": 4.29,
+      "variableRows": 5240,
+      "hint": null,
+      "hotBands": [
+        "10000-10500:18.3%",
+        "12500-13000:16.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "photo-cloud-workflow",
+      "path": "/photo-cloud-workflow",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.81,
+      "textPct": null,
+      "heightDelta": 58,
+      "originH": 8080,
+      "edsH": 8022,
+      "alignedPct": 3.81,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 3 hidden 0 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 79,
+        "off": 3,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 196,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.06%)",
+      "reference": "stardust/replica/gates/wide-2560/photo-cloud-workflow",
+      "noiseFloor": 0.06,
+      "variableRows": 196,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:38.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing",
+      "template": "pricing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.75,
+      "textPct": null,
+      "heightDelta": 6,
+      "originH": 12556,
+      "edsH": 12550,
+      "alignedPct": 0.51,
+      "alignedUsed": true,
+      "totalShift": 12,
+      "steps": [
+        {
+          "y": 1908,
+          "shift": -9,
+          "cumulative": -9
+        },
+        {
+          "y": 11690,
+          "shift": 3,
+          "cumulative": -6
+        }
+      ],
+      "offsetBound": 126,
+      "offsetTolerance": 627,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 137,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 1156,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 5.45%)",
+      "reference": "stardust/replica/gates/wide-2560/pricing",
+      "noiseFloor": 5.45,
+      "variableRows": 1156,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "resources",
+      "path": "/resources",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.61,
+      "textPct": null,
+      "heightDelta": -275,
+      "originH": 6908,
+      "edsH": 7183,
+      "alignedPct": 4.61,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 236,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.8%)",
+      "reference": "stardust/replica/gates/wide-2560/resources",
+      "noiseFloor": 0.8,
+      "variableRows": 236,
+      "hint": null,
+      "hotBands": [
+        "5500-6000:17%",
+        "6000-6500:15.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "security",
+      "path": "/security",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.76,
+      "textPct": null,
+      "heightDelta": 68,
+      "originH": 9164,
+      "edsH": 9096,
+      "alignedPct": 8.17,
+      "alignedUsed": true,
+      "totalShift": 70,
+      "steps": [
+        {
+          "y": 3220,
+          "shift": -10,
+          "cumulative": -10
+        },
+        {
+          "y": 7217,
+          "shift": 1,
+          "cumulative": -9
+        },
+        {
+          "y": 8197,
+          "shift": -59,
+          "cumulative": -68
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 458,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "NeueMachinaInktrap Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "font-dead-on-source:NeueMachinaInktrap Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 64,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 372,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.34%)",
+      "reference": "stardust/replica/gates/wide-2560/security",
+      "noiseFloor": 0.34,
+      "variableRows": 372,
+      "hint": null,
+      "hotBands": [
+        "0-500:22.5%",
+        "500-1000:24.3%",
+        "2500-3000:17%",
+        "6000-6500:37.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "stamp-enterprise",
+      "path": "/stamp-enterprise",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.98,
+      "textPct": null,
+      "heightDelta": 82,
+      "originH": 6982,
+      "edsH": 6900,
+      "alignedPct": 6.34,
+      "alignedUsed": true,
+      "totalShift": 92,
+      "steps": [
+        {
+          "y": 1707,
+          "shift": 5,
+          "cumulative": 5
+        },
+        {
+          "y": 3171,
+          "shift": -28,
+          "cumulative": -23
+        },
+        {
+          "y": 6009,
+          "shift": -59,
+          "cumulative": -82
+        }
+      ],
+      "offsetBound": 70,
+      "offsetTolerance": 349,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "offsets within the roster tolerance: 92px total, largest step 59px (strict bound 70px, tolerance 349px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 236,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.7%)",
+      "reference": "stardust/replica/gates/wide-2560/stamp-enterprise",
+      "noiseFloor": 0.7,
+      "variableRows": 236,
+      "hint": null,
+      "hotBands": [
+        "0-500:16.5%",
+        "1000-1500:15.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "transfer",
+      "path": "/transfer",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.74,
+      "textPct": null,
+      "heightDelta": -61,
+      "originH": 5572,
+      "edsH": 5633,
+      "alignedPct": 11.74,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 11.74% > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 928,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.88%)",
+      "reference": "stardust/replica/gates/wide-2560/transfer",
+      "noiseFloor": 1.88,
+      "variableRows": 928,
+      "hint": null,
+      "hotBands": [
+        "0-500:33.7%",
+        "2500-3000:30%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "whats-new",
+      "path": "/whats-new",
+      "template": "whats-new",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.82,
+      "textPct": null,
+      "heightDelta": 59,
+      "originH": 6881,
+      "edsH": 6822,
+      "alignedPct": 1.82,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "FrameGothic Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:FrameGothic Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 133,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 424,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.45%)",
+      "reference": "stardust/replica/gates/wide-2560/whats-new",
+      "noiseFloor": 0.45,
+      "variableRows": 424,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

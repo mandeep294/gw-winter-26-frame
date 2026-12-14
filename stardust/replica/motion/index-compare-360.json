@@ -1,0 +1,64 @@
+{
+  "live": "stardust/replica/motion/index-live-360.json",
+  "build": "stardust/replica/motion/index-proto-360.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 2,
+  "counts": {
+    "behaviors": 6,
+    "parity": 2,
+    "missing": 1,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 0,
+    "advisory": 2
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "tolerance",
+      "deltas": [
+        "magnitude delta 50px > 8px [restore threshold: live y≤200, build y≤150]"
+      ],
+      "note": "Δheight 0px, restore at y≤200, n/a",
+      "line": "motion header scroll-morph: magnitude delta 50px > 8px [restore threshold: live y≤200, build y≤150] (Δheight 0px, restore at y≤200, n/a)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "401 event(s) on live, 22 on build, 400ms",
+      "line": "motion transition opacity: parity (401 event(s) on live, 22 on build, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "advisory",
+      "note": "3 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion",
+      "line": "motion transition transform: extra on build — advisory (3 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion)"
+    },
+    {
+      "cls": "class",
+      "name": "is-loaded",
+      "state": "advisory",
+      "note": "added 22× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-loaded: extra on build — advisory (added 22× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "media",
+      "name": "video#1 2ddce15c-becc-4bee-911b-11f8b3ceba9b",
+      "state": "missing",
+      "note": "live playing, build paused (readyState 0) — the capture freeze is not the spec",
+      "line": "motion media video#1 2ddce15c-becc-4bee-911b-11f8b3ceba9b: MISSING on build (live playing, build paused (readyState 0) — the capture freeze is not the spec)"
+    },
+    {
+      "cls": "media",
+      "name": "video#2 e0278ace-cce0-44b0-8bf9-b796d89f166e",
+      "state": "parity",
+      "note": "paused on both",
+      "line": "motion media video#2 e0278ace-cce0-44b0-8bf9-b796d89f166e: parity (paused on both)"
+    }
+  ]
+}

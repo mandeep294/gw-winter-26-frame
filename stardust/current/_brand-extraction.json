@@ -1,0 +1,593 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-10T06:31:35.273Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/assets/css/",
+      "stardust/current/pages/index.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.55.0"
+  },
+  "site": {
+    "name": "Frame.io",
+    "tagline": "One platform for all your creative work.",
+    "originUrl": "https://frame.io"
+  },
+  "origins": [
+    {
+      "origin": "https://frame.io",
+      "role": "primary",
+      "pages": 17
+    }
+  ],
+  "logo": {
+    "type": "inline-svg",
+    "path": "stardust/current/assets/logo.svg",
+    "source": "header a[href=\"/home\"] svg (aria: Frame.io logotype)",
+    "sourceUrl": "https://frame.io/"
+  },
+  "favicon": {
+    "path": "stardust/current/assets/icons/favicon.svg",
+    "alt": [
+      "stardust/current/assets/icons/favicon.ico",
+      "stardust/current/assets/icons/favicon.png"
+    ],
+    "source": "link[rel=icon][href=/favicon.svg]"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#000000",
+      "occurrences": 401,
+      "sourceSelectors": [],
+      "sources": [
+        "https://frame.io/content-supply-chain",
+        "https://frame.io/",
+        "https://frame.io/creative-cloud"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#12131d",
+      "occurrences": 171,
+      "sourceSelectors": [
+        "#tile-table-get-started-with-version-4 > div > button:nth-of-type(1) > div",
+        "#page-wrapper > div:nth-of-type(5) > section > div:nth-of-type(2) > article:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "#page-wrapper > div:nth-of-type(2) > section > div:nth-of-type(2)"
+      ],
+      "sources": [
+        "https://frame.io/resources",
+        "https://frame.io/",
+        "https://frame.io/creative-management-platform"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "surface-translucent",
+      "value": "#0d0d18cc",
+      "occurrences": 34,
+      "sourceSelectors": [
+        "footer > div:nth-of-type(3)",
+        "footer > div:nth-of-type(3)",
+        "footer > div:nth-of-type(3)"
+      ],
+      "sources": [
+        "https://frame.io/",
+        "https://frame.io/ai",
+        "https://frame.io/capture-review-deliver"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#fcfcfc",
+      "occurrences": 3156,
+      "sourceSelectors": [
+        "header > div > div:nth-of-type(2) > div > p > span",
+        "header > div > div:nth-of-type(2) > div > p > span > a",
+        "header > div > div:nth-of-type(2) > div > p > span > a"
+      ],
+      "sources": [
+        "https://frame.io/pricing",
+        "https://frame.io/",
+        "https://frame.io/capture-to-campaign"
+      ],
+      "usedAs": [
+        "text",
+        "heading"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#eaeaff80",
+      "occurrences": 978,
+      "sourceSelectors": [
+        "article:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+        "div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(3) > div > div > h2 > span",
+        "article:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > p"
+      ],
+      "sources": [
+        "https://frame.io/pricing",
+        "https://frame.io/",
+        "https://frame.io/ai"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "text-tertiary",
+      "value": "#e9e9ffb3",
+      "occurrences": 322,
+      "sourceSelectors": [
+        "div:nth-of-type(2) > article:nth-of-type(5) > div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div",
+        "div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div",
+        "footer > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div > p"
+      ],
+      "sources": [
+        "https://frame.io/",
+        "https://frame.io/pricing",
+        "https://frame.io/ai"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "text-muted",
+      "value": "#a3a4bf",
+      "occurrences": 118,
+      "sourceSelectors": [
+        "#tile-table-get-started-with-version-4 > div > button:nth-of-type(1) > div > div:nth-of-type(2) > p"
+      ],
+      "sources": [
+        "https://frame.io/resources"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#5b53ff",
+      "occurrences": 58,
+      "sourceSelectors": [
+        "#page-wrapper > div:nth-of-type(2) > section > div:nth-of-type(2) > article:nth-of-type(1) > div > div > span",
+        "#page-wrapper > div:nth-of-type(2) > section > div:nth-of-type(2) > article:nth-of-type(1) > div > div > span",
+        "div:nth-of-type(1) > div:nth-of-type(3) > div > ul > li:nth-of-type(1) > button > span > span"
+      ],
+      "sources": [
+        "https://frame.io/customers",
+        "https://frame.io/centralized-platform",
+        "https://frame.io/pricing"
+      ],
+      "usedAs": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "accent",
+      "value": "#6199f6",
+      "occurrences": 58,
+      "sourceSelectors": [
+        "#f0dada03ec5a",
+        "#page-wrapper > div:nth-of-type(2) > section > div:nth-of-type(2) > article:nth-of-type(1) > div > div > span",
+        "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://frame.io/",
+        "https://frame.io/creative-management-platform",
+        "https://frame.io/pricing"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "accent-2",
+      "value": "#6369ff",
+      "occurrences": 24,
+      "sourceSelectors": [
+        "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(1) > div > div:nth-of-type(1) > span",
+        "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(2) > div > div > span"
+      ],
+      "sources": [
+        "https://frame.io/ai",
+        "https://frame.io/content-supply-chain"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "link-soft",
+      "value": "#d5d6ea",
+      "occurrences": 46,
+      "sourceSelectors": [
+        "div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > a",
+        "div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > a",
+        "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article > div:nth-of-type(1) > div > p"
+      ],
+      "sources": [
+        "https://frame.io/pricing",
+        "https://frame.io/resources"
+      ],
+      "usedAs": [
+        "link",
+        "text"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#2e2f40",
+      "occurrences": 345,
+      "sourceSelectors": [
+        "#pricing-table > div:nth-of-type(2) > ul > li:nth-of-type(1) > div:nth-of-type(1)",
+        "#pricing-table > div:nth-of-type(2) > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://frame.io/pricing"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "border-subtle",
+      "value": "#bdbdf41a",
+      "occurrences": 106,
+      "sourceSelectors": [
+        "#page-wrapper > div:nth-of-type(4) > section > div:nth-of-type(2) > article:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "#faq > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "#page-wrapper > div:nth-of-type(3) > section > div:nth-of-type(2) > article:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "https://frame.io/pricing",
+        "https://frame.io/creative-cloud",
+        "https://frame.io/capture-to-campaign"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "fill-subtle",
+      "value": "#9d9dff0d",
+      "occurrences": 278,
+      "sourceSelectors": [
+        "section > div:nth-of-type(2) > article > div:nth-of-type(1) > div > div > button > span:nth-of-type(2)",
+        "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(2) > div",
+        "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(2) > div"
+      ],
+      "sources": [
+        "https://frame.io/resources",
+        "https://frame.io/"
+      ],
+      "usedAs": [
+        "border",
+        "background"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": "FrameGothic",
+    "bodyFamily": "FrameGothic",
+    "displayFamily": "FrameGothic",
+    "families": [
+      {
+        "family": "FrameGothic",
+        "stack": "FrameGothic, \"FrameGothic Fallback\", sans-serif",
+        "weights": [
+          400,
+          500,
+          600
+        ],
+        "file": "stardust/current/assets/fonts/047e9a130b09a20c-s.p.woff2",
+        "license": "proprietary (Adobe/Frame.io brand face)"
+      },
+      {
+        "family": "NeueMachinaInktrap",
+        "stack": "NeueMachinaInktrap, sans-serif",
+        "weights": [
+          400
+        ],
+        "file": "stardust/current/assets/fonts/19874d4df76220a9-s.p.woff",
+        "license": "proprietary (Pangram Pangram)"
+      },
+      {
+        "family": "Inter",
+        "stack": "Inter, sans-serif",
+        "weights": [
+          "100 900"
+        ],
+        "license": "OFL"
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": "80px",
+        "fontWeight": 600
+      },
+      "h2": {
+        "fontSize": "48px",
+        "fontWeight": 600
+      },
+      "h3": {
+        "fontSize": "38px",
+        "fontWeight": 600
+      },
+      "h4": {
+        "fontSize": "32px",
+        "fontWeight": 600
+      },
+      "h5": {
+        "fontSize": "20px",
+        "fontWeight": 600
+      },
+      "h6": {
+        "fontSize": "15px",
+        "fontWeight": 500
+      },
+      "body": {
+        "fontSize": "18px",
+        "fontWeight": 400
+      },
+      "small": {
+        "fontSize": "15px",
+        "fontWeight": 400
+      }
+    },
+    "sizes": [
+      80,
+      72,
+      48,
+      44,
+      38,
+      32,
+      30,
+      25,
+      24,
+      20,
+      18,
+      15,
+      11,
+      10
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "note": "80/72/48/44/38/32/30/25/24/20/18/15/11/10 — no single ratio"
+    },
+    "source": "_computed-styles.json aggregate.type"
+  },
+  "spacing": {
+    "sectionPadding": "120px",
+    "gridGap": "24px",
+    "scale": [
+      "8px",
+      "16px",
+      "24px",
+      "32px",
+      "48px",
+      "64px",
+      "120px"
+    ],
+    "note": "approximate; measured per archetype in replica source-spec"
+  },
+  "motifs": {
+    "radius": {
+      "primary": "10px",
+      "pill": "100px"
+    },
+    "shadows": [],
+    "gradients": [
+      {
+        "value": "linear-gradient(140deg, rgb(27, 27, 38) -41.97%, rgb(9, 9, 13) 77.06%)",
+        "count": 66,
+        "area": 12089548,
+        "sources": [
+          {
+            "url": "https://frame.io/",
+            "selector": "div:nth-of-type(3) > section > div:nth-of-type(2) > article:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/",
+            "selector": "div:nth-of-type(3) > section > div:nth-of-type(2) > article:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/",
+            "selector": "div:nth-of-type(3) > section > div:nth-of-type(2) > article:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/ai",
+            "selector": "#enterprise > div > div:nth-of-type(1) > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/ai",
+            "selector": "#enterprise > div > div:nth-of-type(2) > div > div:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), linear-gradient(18.61deg, rgba(0, 0, 0, 0.67) 21.85%, rgba(0, 0, 0, 0) 73.55%)",
+        "count": 56,
+        "area": 22732865,
+        "sources": [
+          {
+            "url": "https://frame.io/capture-review-deliver",
+            "selector": "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frame.io/capture-to-campaign",
+            "selector": "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frame.io/centralized-platform",
+            "selector": "#page-wrapper > div:nth-of-type(1) > section > div:nth-of-type(2) > article > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frame.io/centralized-platform",
+            "selector": "div:nth-of-type(2) > article:nth-of-type(4) > a > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div"
+          },
+          {
+            "url": "https://frame.io/content-supply-chain",
+            "selector": "article:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > button:nth-of-type(2) > div:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "radial-gradient(47.08% 45.75%, rgb(78, 85, 168) 0%, rgba(69, 82, 158, 0.91) 33.36%, rgba(72, 42, 105, 0) 100%)",
+        "count": 34,
+        "area": 75276000,
+        "sources": [
+          {
+            "url": "https://frame.io/",
+            "selector": "#page-wrapper > div:nth-of-type(5) > section > div:nth-of-type(2) > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/ai",
+            "selector": "#page-wrapper > div:nth-of-type(8) > section > div:nth-of-type(2) > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/capture-review-deliver",
+            "selector": "#page-wrapper > div:nth-of-type(4) > section > div:nth-of-type(2) > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/capture-to-campaign",
+            "selector": "#page-wrapper > div:nth-of-type(3) > section > div:nth-of-type(2) > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/centralized-platform",
+            "selector": "#page-wrapper > div:nth-of-type(3) > section > div:nth-of-type(2) > div:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(355deg, rgba(255, 255, 255, 0.15) 4.03%, rgba(255, 255, 255, 0) 95.81%), none",
+        "count": 26,
+        "area": 894240,
+        "sources": [
+          {
+            "url": "https://frame.io/",
+            "selector": "header > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/ai",
+            "selector": "header > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/capture-review-deliver",
+            "selector": "header > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/capture-to-campaign",
+            "selector": "header > div > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/centralized-platform",
+            "selector": "header > div > div:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), linear-gradient(rgba(0, 0, 0, 0) 50%, rgb(0, 0, 0)), linear-gradient(7.96deg, rgb(0, 0, 0) 14.71%, rgba(0, 0, 0, 0) 78.17%)",
+        "count": 17,
+        "area": 10193402,
+        "sources": [
+          {
+            "url": "https://frame.io/capture-to-campaign",
+            "selector": "#page-wrapper > div:nth-of-type(3) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frame.io/centralized-platform",
+            "selector": "#page-wrapper > div:nth-of-type(3) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frame.io/creative-cloud",
+            "selector": "#page-wrapper > div:nth-of-type(4) > section > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frame.io/customers",
+            "selector": "div:nth-of-type(2) > article:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://frame.io/customers",
+            "selector": "div:nth-of-type(2) > article:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)"
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      "dark glass cards",
+      "pill buttons",
+      "purple announcement bar",
+      "purple arc glow (BookEnd)"
+    ]
+  },
+  "componentStyle": {
+    "button-primary": {
+      "background": "#fcfcfc",
+      "text": "#000000",
+      "radius": "100px"
+    },
+    "card": {
+      "background": "#12131d",
+      "radius": "10px",
+      "border": "#bdbdf41a"
+    }
+  },
+  "systemComponents": [
+    {
+      "id": "site-header",
+      "pages": "all",
+      "signal": "Navigation_ css module, ctas Features/Enterprise/Resources/Pricing/Contact Us/Sign In/Start Free Trial"
+    },
+    {
+      "id": "announcement-banner",
+      "pages": 13
+    },
+    {
+      "id": "book-end",
+      "pages": "all",
+      "signal": "BookEnd_ closing CTA band with purple arc"
+    },
+    {
+      "id": "site-footer",
+      "pages": "all",
+      "signal": "Footer_ + AdobeLogo + LanguageSelector"
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "One platform for all your creative work.",
+    "firstParagraph": "Upload creative files, manage projects, assign tasks, get precise feedback, and share your work — all in one easy-to-use platform built for creatives.",
+    "ctaSamples": [
+      "Start Free Trial",
+      "Take a Product Tour",
+      "Explore Plans"
+    ],
+    "linkSamples": [
+      "Features",
+      "Enterprise",
+      "Resources",
+      "Pricing"
+    ],
+    "heroImage": {
+      "src": "https://cdn.sanity.io/images/s6lu43cv/production-v4/7a478723f741b7c66f9f76ad116bc7d3fcfc05cd-3840x2160.jpg",
+      "alt": ""
+    },
+    "heroMedium": null
+  },
+  "voiceTable": {},
+  "crossPromo": {},
+  "register": "product"
+}

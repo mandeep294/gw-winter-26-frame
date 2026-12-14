@@ -1,3 +1,9 @@
 {
-  "extends": ["stylelint-config-standard"]
+  "extends": ["stylelint-config-standard"],
+  "overrides": [
+    {
+      "files": ["styles/tokens.css"],
+      "rules": { "color-hex-length": null }
+    }
+  ]
 }

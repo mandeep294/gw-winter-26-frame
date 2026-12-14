@@ -1,0 +1,11 @@
+{
+  "accepted": [
+    { "kind": "MISSING ARIA-LABEL", "root": "main", "reason": "source PortableText copies each block's own text into an aria-label on the element (hydration artifact); the build exposes the same words as the element's content - nothing lost for AT" },
+    { "kind": "ROLE SWAP", "root": "main", "text": "Schedule a Meeting", "reason": "source Calendly popup <button> authored as a link to its Calendly URL (contentDeviations cta-href)" },
+    { "kind": "ROLE SWAP", "root": "main", "text": "Chat with an Expert", "reason": "source Calendly popup <button> authored as a link to its Calendly URL (contentDeviations cta-href)" },
+    { "kind": "ROLE SWAP", "root": "main", "text": "Book a demo", "reason": "source Calendly popup <button> authored as a link to its Calendly URL (contentDeviations cta-href)" },
+    { "kind": "ROLE SWAP", "root": "main", "text": "Welcome to real-time collaboration.", "reason": "source h2 text sits in an aria-labelledby span the classifier reads as body; build keeps the h2 (same tag, same title2 type)" },
+    { "kind": "ROLE SWAP", "root": "main", "text": "Frame.io lets you upload photos directly", "reason": "source bodyXL h2 text sits in an aria-labelledby span the classifier reads as body; build keeps the h2" },
+    { "kind": "ROLE SWAP", "root": "main", "text": "Fewer revisions. Even better communication.", "reason": "source h2 text sits in an aria-labelledby span the classifier reads as body; build keeps the h2 (same tag, same title2 type)" }
+  ]
+}

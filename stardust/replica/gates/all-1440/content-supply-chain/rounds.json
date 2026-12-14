@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached (3 rounds): 13.06%, dh -423 — scroll-driven EndsWithModules sequence + sticky SideBySideStack approximated as static room; WebGL tube hero/DistortedText",
+          "at": "2026-12-10T14:17:21.950Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

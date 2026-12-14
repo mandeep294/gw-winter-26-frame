@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://frame.io/whats-new
+  modules  3 sections: capped 2000 ×1 · full-bleed ×2
+  contentMaxWidth 2000px (module) · shellMaxWidth fluid · root #page-wrapper
+build  http://localhost:8793/whats-new-proposed.html
+  modules  3 sections: capped 2000 ×1 · full-bleed ×2
+  contentMaxWidth 2000px (module) · shellMaxWidth fluid · root #page-wrapper
+rows
+  ✓ content cap: live 2000px = build 2000px (±20, shared module cap)
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: full-bleed on both
+  ✓ module 3/3: 2000px = 2000px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/whats-new-2560/cap-iter.json)

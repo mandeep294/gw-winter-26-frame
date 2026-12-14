@@ -1,0 +1,301 @@
+{
+  "a": "stardust/replica/gates/wide-2560/whats-new/origin.png",
+  "b": "stardust/replica/gates/wide-2560/whats-new/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6822,
+    "mode": "overlap"
+  },
+  "heightDelta": 59,
+  "differingPixels": 298743,
+  "pct": 1.82,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/whats-new/diff.png",
+  "masks": [
+    {
+      "yA": 12,
+      "h": 96,
+      "yB": 12
+    },
+    {
+      "yA": 3712,
+      "h": 56,
+      "yB": 3712
+    },
+    {
+      "yA": 5632,
+      "h": 236,
+      "yB": 5632
+    },
+    {
+      "yA": 5952,
+      "h": 36,
+      "yB": 5952
+    }
+  ],
+  "maskedRows": 424,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1
+    },
+    {
+      "y0": 6500,
+      "y1": 6822,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.82,
+    "differingPixels": 298743,
+    "compared": {
+      "width": 2560,
+      "height": 6822,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4,
+        "unaligned": 4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.9,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 6500,
+        "y1": 6822,
+        "pct": 0.5,
+        "unaligned": 0.5
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 2.66,
+      "steps": 2,
+      "totalShift": 61
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.45%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/whats-new",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/whats-new",
+      "source": "https://frame.io/whats-new",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "fdac91f0c8052378",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "027a0e5f4ff5beaf",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "1795b26d4b7c0b81",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "72ba0d77ea7cd181",
+      "shared code": "9c7ff04194a2ed43",
+      "block book-end": "b7e36f3b064bc6d3",
+      "block card-grid": "cd710966e8b84eca",
+      "block hero": "0346cb3c418d5f52",
+      "block pothole-v4": "c707c2477f54ceb6",
+      "block stories-carousel": "6211a7b6250f15e8"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 36,
+          "textNodes": 99,
+          "controls": 86,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "main",
+            "path": "div.stories-carousel-module > div.stories-carousel-grid.fio-grid > div.stories-carousel-track > div.stories-carousel-slide",
+            "text": "v-speed - white frame.io helped v/speed show how up close an",
+            "cutMin": 33,
+            "cutMax": 33
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 9,
+          "within": 133,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T17:57:27.089Z"
+  }
+}

@@ -1,0 +1,679 @@
+/* Bentos (source Bentos_*): a grid of feature cards + its section head */
+
+main > .section.bentos-container {
+  background: radial-gradient(157.51% 137.52% at 0% 5.54%, #0d0d18 0%, #0e0d19 9.25%,
+    #0e0d19 18.18%, #0f0e1c 22.9%, #100f1d 35.16%, #11101f 45.43%, #12111f 56.61%,
+    #0c0b16 79.4%, #0a0911 100%);
+}
+
+/* section head (source StandaloneText, rounded-top padding when it opens the section) */
+.bentos .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.bentos .standalone-text.rt {
+  padding-top: 6.4rem;
+}
+
+.bentos .lockup-title-split {
+  color: var(--color-alpha-light-50);
+}
+
+.bentos .lockup-title em {
+  font-style: normal;
+  color: var(--color-grey-100);
+}
+
+.bentos .lockup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.bentos a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+}
+
+.bentos a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+.bentos .bentos-module {
+  position: relative;
+  z-index: 1;
+  padding-top: 2.4rem;
+  padding-bottom: 6.4rem;
+}
+
+.bentos .bentos-grid {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.6rem;
+}
+
+.bentos .bentos-item {
+  display: flex;
+}
+
+.bentos .bentos-item > .feature-card {
+  flex: 1 1 auto;
+}
+
+@media (width >= 768px) {
+  .bentos .standalone-text.rt {
+    padding-top: 9.6rem;
+  }
+
+  .bentos :is(.lockup-narrow, .lockup-five) {
+    grid-column: 1 / span 7;
+  }
+
+  .bentos .lockup-mid {
+    grid-column: 1 / span 8;
+  }
+
+  .bentos .lockup-nine {
+    grid-column: 1 / span 9;
+  }
+
+  .bentos .lockup-wide {
+    grid-column: 1 / span 10;
+  }
+
+  .bentos .lockup-center {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  .bentos .lockup-center .lockup-buttons {
+    justify-content: center;
+  }
+
+  .bentos .lockup-center8 {
+    grid-column: 3 / span 8;
+    text-align: center;
+  }
+
+  .bentos .bentos-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos .bentos-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--grid-gutter);
+  }
+}
+
+@media (width >= 1240px) {
+  .bentos .standalone-text.rt {
+    padding-top: 12.4rem;
+  }
+
+  .bentos .bentos-module {
+    padding-bottom: 12.4rem;
+  }
+}
+
+/* grid placement per card (source --bento-column / --bento-row on 12 columns) */
+@media (width >= 768px) {
+  .bentos.spans .bentos-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .bentos.spans .bentos-item {
+    grid-column: span var(--bento-column, 4);
+    grid-row: span var(--bento-row, 1);
+  }
+}
+
+/* a partner-logo graphic heading the lockup (source bodyXL graphic in StandaloneText) */
+.bentos .lockup-eyebrow img {
+  display: block;
+  width: auto;
+  height: 3.2rem;
+  margin-bottom: 1.6rem;
+}
+
+/* `revealed`: the head's top padding clears the section that slides out from under the
+   one above (source isRevealedModule) */
+.bentos.revealed .standalone-text {
+  padding-top: calc(8.4rem + var(--corner-radius));
+}
+
+/* spacer variants (source decorations spacer before/after, per module: N = the 1240px
+   rem x10, laddered per breakpoint) */
+
+.bentos.head-before-24 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.bentos.head-before-32 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.bentos.head-before-36 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.bentos.head-before-48 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.bentos.head-before-62 .standalone-text {
+  padding-top: 4.2rem;
+}
+
+.bentos.head-before-80 .standalone-text {
+  padding-top: 4.2rem;
+}
+
+.bentos.head-before-96 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.bentos.head-before-120 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.bentos.head-before-124 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.bentos.head-before-160 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.bentos.head-before-192 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.bentos.head-after-24 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.head-after-32 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.head-after-36 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.head-after-48 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.head-after-62 .standalone-text {
+  padding-bottom: 4.2rem;
+}
+
+.bentos.head-after-80 .standalone-text {
+  padding-bottom: 4.2rem;
+}
+
+.bentos.head-after-96 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.head-after-120 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.head-after-124 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.head-after-160 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.head-after-192 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.before-24 .bentos-module {
+  padding-top: 2.4rem;
+}
+
+.bentos.before-32 .bentos-module {
+  padding-top: 2.4rem;
+}
+
+.bentos.before-36 .bentos-module {
+  padding-top: 2.4rem;
+}
+
+.bentos.before-48 .bentos-module {
+  padding-top: 2.4rem;
+}
+
+.bentos.before-62 .bentos-module {
+  padding-top: 4.2rem;
+}
+
+.bentos.before-80 .bentos-module {
+  padding-top: 4.2rem;
+}
+
+.bentos.before-96 .bentos-module {
+  padding-top: 6.4rem;
+}
+
+.bentos.before-120 .bentos-module {
+  padding-top: 6.4rem;
+}
+
+.bentos.before-124 .bentos-module {
+  padding-top: 6.4rem;
+}
+
+.bentos.before-160 .bentos-module {
+  padding-top: 6.4rem;
+}
+
+.bentos.before-192 .bentos-module {
+  padding-top: 6.4rem;
+}
+
+.bentos.after-24 .bentos-module {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.after-32 .bentos-module {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.after-36 .bentos-module {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.after-48 .bentos-module {
+  padding-bottom: 2.4rem;
+}
+
+.bentos.after-62 .bentos-module {
+  padding-bottom: 4.2rem;
+}
+
+.bentos.after-80 .bentos-module {
+  padding-bottom: 4.2rem;
+}
+
+.bentos.after-96 .bentos-module {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.after-120 .bentos-module {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.after-124 .bentos-module {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.after-160 .bentos-module {
+  padding-bottom: 6.4rem;
+}
+
+.bentos.after-192 .bentos-module {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .bentos.head-before-32 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .bentos.head-before-36 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .bentos.head-before-48 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .bentos.head-before-62 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .bentos.head-before-80 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .bentos.head-before-96 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.head-before-120 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.head-before-124 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.head-before-160 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.head-before-192 .standalone-text {
+    padding-top: 12.4rem;
+  }
+
+  .bentos.head-after-32 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .bentos.head-after-36 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .bentos.head-after-48 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .bentos.head-after-62 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .bentos.head-after-80 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .bentos.head-after-96 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.head-after-120 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.head-after-124 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.head-after-160 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.head-after-192 .standalone-text {
+    padding-bottom: 12.4rem;
+  }
+
+  .bentos.before-32 .bentos-module {
+    padding-top: 3.2rem;
+  }
+
+  .bentos.before-36 .bentos-module {
+    padding-top: 3.2rem;
+  }
+
+  .bentos.before-48 .bentos-module {
+    padding-top: 3.2rem;
+  }
+
+  .bentos.before-62 .bentos-module {
+    padding-top: 4.8rem;
+  }
+
+  .bentos.before-80 .bentos-module {
+    padding-top: 6.2rem;
+  }
+
+  .bentos.before-96 .bentos-module {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.before-120 .bentos-module {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.before-124 .bentos-module {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.before-160 .bentos-module {
+    padding-top: 9.6rem;
+  }
+
+  .bentos.before-192 .bentos-module {
+    padding-top: 12.4rem;
+  }
+
+  .bentos.after-32 .bentos-module {
+    padding-bottom: 3.2rem;
+  }
+
+  .bentos.after-36 .bentos-module {
+    padding-bottom: 3.2rem;
+  }
+
+  .bentos.after-48 .bentos-module {
+    padding-bottom: 3.2rem;
+  }
+
+  .bentos.after-62 .bentos-module {
+    padding-bottom: 4.8rem;
+  }
+
+  .bentos.after-80 .bentos-module {
+    padding-bottom: 6.2rem;
+  }
+
+  .bentos.after-96 .bentos-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.after-120 .bentos-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.after-124 .bentos-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.after-160 .bentos-module {
+    padding-bottom: 9.6rem;
+  }
+
+  .bentos.after-192 .bentos-module {
+    padding-bottom: 12.4rem;
+  }
+
+}
+
+@media (width >= 1240px) {
+  .bentos.head-before-36 .standalone-text {
+    padding-top: 3.6rem;
+  }
+
+  .bentos.head-before-48 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .bentos.head-before-62 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .bentos.head-before-80 .standalone-text {
+    padding-top: 8rem;
+  }
+
+  .bentos.head-before-120 .standalone-text {
+    padding-top: 12rem;
+  }
+
+  .bentos.head-before-124 .standalone-text {
+    padding-top: 12.4rem;
+  }
+
+  .bentos.head-before-160 .standalone-text {
+    padding-top: 16rem;
+  }
+
+  .bentos.head-before-192 .standalone-text {
+    padding-top: 19.2rem;
+  }
+
+  .bentos.head-after-36 .standalone-text {
+    padding-bottom: 3.6rem;
+  }
+
+  .bentos.head-after-48 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .bentos.head-after-62 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .bentos.head-after-80 .standalone-text {
+    padding-bottom: 8rem;
+  }
+
+  .bentos.head-after-120 .standalone-text {
+    padding-bottom: 12rem;
+  }
+
+  .bentos.head-after-124 .standalone-text {
+    padding-bottom: 12.4rem;
+  }
+
+  .bentos.head-after-160 .standalone-text {
+    padding-bottom: 16rem;
+  }
+
+  .bentos.head-after-192 .standalone-text {
+    padding-bottom: 19.2rem;
+  }
+
+  .bentos.before-36 .bentos-module {
+    padding-top: 3.6rem;
+  }
+
+  .bentos.before-48 .bentos-module {
+    padding-top: 4.8rem;
+  }
+
+  .bentos.before-62 .bentos-module {
+    padding-top: 6.2rem;
+  }
+
+  .bentos.before-80 .bentos-module {
+    padding-top: 8rem;
+  }
+
+  .bentos.before-120 .bentos-module {
+    padding-top: 12rem;
+  }
+
+  .bentos.before-124 .bentos-module {
+    padding-top: 12.4rem;
+  }
+
+  .bentos.before-160 .bentos-module {
+    padding-top: 16rem;
+  }
+
+  .bentos.before-192 .bentos-module {
+    padding-top: 19.2rem;
+  }
+
+  .bentos.after-36 .bentos-module {
+    padding-bottom: 3.6rem;
+  }
+
+  .bentos.after-48 .bentos-module {
+    padding-bottom: 4.8rem;
+  }
+
+  .bentos.after-62 .bentos-module {
+    padding-bottom: 6.2rem;
+  }
+
+  .bentos.after-80 .bentos-module {
+    padding-bottom: 8rem;
+  }
+
+  .bentos.after-120 .bentos-module {
+    padding-bottom: 12rem;
+  }
+
+  .bentos.after-124 .bentos-module {
+    padding-bottom: 12.4rem;
+  }
+
+  .bentos.after-160 .bentos-module {
+    padding-bottom: 16rem;
+  }
+
+  .bentos.after-192 .bentos-module {
+    padding-bottom: 19.2rem;
+  }
+
+}
+
+/* a framed foreground screen grows with its card's span (source bentoSize OneHalf /
+   TwoThird / Full) */
+@media (width >= 768px) {
+  .bentos .bentos-item.span-6 .feature-card .fg-framed .feature-card-fg {
+    max-width: 44rem;
+  }
+
+  .bentos .bentos-item.span-8 .feature-card .fg-framed .feature-card-fg {
+    max-width: 64rem;
+  }
+
+  .bentos .bentos-item.span-12 .feature-card .fg-framed .feature-card-fg {
+    max-width: 104rem;
+  }
+}
+
+@media (width >= 768px) {
+  .bentos.revealed .standalone-text {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+}
+
+@media (width >= 1240px) {
+  .bentos.revealed .standalone-text {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+}
+
+@media (width >= 1240px) {
+  .bentos .lockup-five {
+    grid-column: 1 / span 5;
+  }
+}
+
+/* no spacer on the module (source decorations without hasSpacerBefore / hasSpacerAfter):
+   the section's own same-level padding is the only gap (measured at 1440) */
+@media (width >= 1240px) {
+  .bentos.head-before-0 :is(.standalone-text, .standalone-text.rt) {
+    padding-top: 0;
+  }
+
+  .bentos.after-0 .bentos-module {
+    padding-bottom: 0;
+  }
+}
+
+/* `text-cap`: card text capped and centred by card size (source bentoSizeOneHalf 40rem,
+   TwoThird / Full 42rem, plus the text padding) */
+@media (width >= 768px) {
+  .bentos.text-cap .bentos-item:is(.span-8, .span-12) .feature-card-text {
+    max-width: calc(42rem + 4.8rem);
+    margin-inline: auto;
+  }
+
+  .bentos.text-cap .bentos-item.span-6 .feature-card-text {
+    max-width: calc(40rem + 4.8rem);
+    margin-inline: auto;
+  }
+}

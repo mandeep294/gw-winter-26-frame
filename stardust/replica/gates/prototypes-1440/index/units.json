@@ -1,0 +1,5901 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T09:59:43.973Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/",
+  "at": "2026-12-10T08:24:03.182Z",
+  "docH": 11892
+ },
+ "eds": {
+  "url": "http://localhost:8795/index-proposed.html",
+  "at": "2026-12-10T09:59:43.843Z",
+  "docH": 11891
+ },
+ "results": [
+  {
+   "sel": "[class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.touts.touts--4 > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 20,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 20,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:file management for creatives",
+       "role": "heading",
+       "text": "file management for creatives",
+       "edsText": "file management for creatives",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 20,
+        "sel": "h6.tout__title.t-title6",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:upload nearly any creative file lightnin",
+       "role": "text",
+       "text": "upload nearly any creative file lightning-fast to a cloud wo",
+       "edsText": "upload nearly any creative file lightning-fast to a cloud wo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 53,
+        "w": 252,
+        "h": 65
+       },
+       "eds": {
+        "x": 0,
+        "y": 53,
+        "w": 252,
+        "h": 65,
+        "sel": "p.tout__body.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 180,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "eds": {
+       "x": 180,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.touts.touts--4 > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 5,
+        "w": 18,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 5,
+        "w": 18,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:best-in-class review & approval",
+       "role": "heading",
+       "text": "best-in-class review & approval",
+       "edsText": "best-in-class review & approval",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 20,
+        "sel": "h6.tout__title.t-title6",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:get actionable feedback on videos, image",
+       "role": "text",
+       "text": "get actionable feedback on videos, images, and docs that’s e",
+       "edsText": "get actionable feedback on videos, images, and docs that’s e",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 53,
+        "w": 252,
+        "h": 87
+       },
+       "eds": {
+        "x": 0,
+        "y": 53,
+        "w": 252,
+        "h": 87,
+        "sel": "p.tout__body.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 456,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "eds": {
+       "x": 456,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.touts.touts--4 > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 7,
+        "w": 20,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 7,
+        "w": 20,
+        "h": 14,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:customized workflow management",
+       "role": "heading",
+       "text": "customized workflow management",
+       "edsText": "customized workflow management",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 39,
+        "sel": "h6.tout__title.t-title6",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:assign creative tasks, track milestones,",
+       "role": "text",
+       "text": "assign creative tasks, track milestones, and build unique wo",
+       "edsText": "assign creative tasks, track milestones, and build unique wo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 72,
+        "w": 252,
+        "h": 65
+       },
+       "eds": {
+        "x": 0,
+        "y": 72,
+        "w": 252,
+        "h": 65,
+        "sel": "p.tout__body.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 732,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "eds": {
+       "x": 732,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.touts.touts--4 > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:beautiful sharing & presentations",
+       "role": "heading",
+       "text": "beautiful sharing & presentations",
+       "edsText": "beautiful sharing & presentations",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 252,
+        "h": 20,
+        "sel": "h6.tout__title.t-title6",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:showcase your work with custom-branded s",
+       "role": "text",
+       "text": "showcase your work with custom-branded shares and presentati",
+       "edsText": "showcase your work with custom-branded shares and presentati",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 53,
+        "w": 252,
+        "h": 65
+       },
+       "eds": {
+        "x": 0,
+        "y": 53,
+        "w": 252,
+        "h": 65,
+        "sel": "p.tout__body.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1008,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "eds": {
+       "x": 1008,
+       "y": 1337,
+       "w": 252,
+       "h": 140
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=Bentos_bentoCardWrapper]=.bentos__grid > .bento-wrap",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "article.Bentos_bentos___7ocP.global_grid__4e_JW > div.Bentos_cardsGrid__hpMT8 > div.Bentos_bentoCardWrapper__JOqaj"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.bentos__grid > div.bento-wrap"
+     },
+     "rows": [
+      {
+       "key": "box:div.FeatureCard_bentoCard___SlXN.global_cardHover__VD7I6#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 411
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 411,
+        "sel": "div.bento.bento--bg-fg",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.FeatureCard_backgroundMedia__YYqrl.FeatureCard_fullWidth__NvBaw#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 226
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 227,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#9",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 40,
+        "w": 264,
+        "h": 186
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 262,
+        "h": 185,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 1,
+       "dy": 1,
+       "dw": -2,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:frame.io interface screenshot",
+       "role": "image",
+       "text": "frame.io interface screenshot",
+       "edsText": "frame.io interface screenshot",
+       "byPosition": false,
+       "origin": {
+        "x": 40,
+        "y": 40,
+        "w": 264,
+        "h": 186
+       },
+       "eds": {
+        "x": 41,
+        "y": 41,
+        "w": 262,
+        "h": 185,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 1,
+       "dy": 1,
+       "dw": -2,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#8",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 249,
+        "y": 40,
+        "w": 195,
+        "h": 156
+       },
+       "eds": {
+        "x": 249,
+        "y": 40,
+        "w": 195,
+        "h": 157,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#8",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 249,
+        "y": 40,
+        "w": 195,
+        "h": 156
+       },
+       "eds": {
+        "x": 249,
+        "y": 40,
+        "w": 195,
+        "h": 157,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 196,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 41,
+        "y": 197,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 41,
+        "y": 196,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 41,
+        "y": 197,
+        "w": 195,
+        "h": 250,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#6",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 236,
+        "y": 196,
+        "w": 13,
+        "h": 250
+       },
+       "eds": {
+        "x": 236,
+        "y": 197,
+        "w": 13,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#6",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 236,
+        "y": 196,
+        "w": 13,
+        "h": 250
+       },
+       "eds": {
+        "x": 236,
+        "y": 197,
+        "w": 13,
+        "h": 250,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#7",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 249,
+        "y": 196,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 249,
+        "y": 197,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#7",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 249,
+        "y": 196,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 249,
+        "y": 197,
+        "w": 195,
+        "h": 250,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 210,
+        "w": 195,
+        "h": 171
+       },
+       "eds": {
+        "x": 289,
+        "y": 210,
+        "w": 195,
+        "h": 171,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:organize and prioritize",
+       "role": "heading",
+       "text": "organize and prioritize",
+       "edsText": "organize and prioritize",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 266,
+        "w": 296,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 267,
+        "w": 296,
+        "h": 20,
+        "sel": "h6.tout__title.t-title6",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:tag, sort, and group assets into collect",
+       "role": "text",
+       "text": "tag, sort, and group assets into collections your way, using",
+       "edsText": "tag, sort, and group assets into collections your way, using",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 290,
+        "w": 296,
+        "h": 65
+       },
+       "eds": {
+        "x": 24,
+        "y": 290,
+        "w": 296,
+        "h": 65,
+        "sel": "p.tout__body.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.glass",
+       "text": "",
+       "boxed": true,
+       "x": 40,
+       "y": 40,
+       "w": 264,
+       "h": 187,
+       "absY": 3804,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "400",
+       "color": "rgb(252, 252, 252)",
+       "bg": "rgba(157, 157, 255, 0.05)",
+       "position": "static",
+       "key": "box:div.glass#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 180,
+       "y": 3764,
+       "w": 344,
+       "h": 411
+      },
+      "eds": {
+       "x": 180,
+       "y": 3764,
+       "w": 344,
+       "h": 411
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 23,
+      "within": 23,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "article.Bentos_bentos___7ocP.global_grid__4e_JW > div.Bentos_cardsGrid__hpMT8 > div.Bentos_bentoCardWrapper__JOqaj"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.bentos__grid > div.bento-wrap"
+     },
+     "rows": [
+      {
+       "key": "box:div.FeatureCard_bentoCard___SlXN.global_cardHover__VD7I6#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 411
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 411,
+        "sel": "div.bento.bento--fg-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "box:div.GlassWrapper_glassWrapper__v7ny9.FeatureCard_withBorder__uuGPA#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 40,
+        "w": 269,
+        "h": 216
+       },
+       "eds": {
+        "x": 38,
+        "y": 40,
+        "w": 269,
+        "h": 216,
+        "sel": "div.bento__fg-clip",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#8",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 252,
+        "y": 40,
+        "w": 195,
+        "h": 186
+       },
+       "eds": {
+        "x": 252,
+        "y": 40,
+        "w": 195,
+        "h": 186,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#8",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 252,
+        "y": 40,
+        "w": 195,
+        "h": 186
+       },
+       "eds": {
+        "x": 252,
+        "y": 40,
+        "w": 195,
+        "h": 186,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#9",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 45,
+        "y": 47,
+        "w": 255,
+        "h": 202
+       },
+       "eds": {
+        "x": 45,
+        "y": 47,
+        "w": 255,
+        "h": 202,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.FeatureCard_foregroundMedia__tm6bi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 45,
+        "y": 47,
+        "w": 255,
+        "h": 202
+       },
+       "eds": {
+        "x": 45,
+        "y": 47,
+        "w": 255,
+        "h": 202,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 210,
+        "w": 195,
+        "h": 171
+       },
+       "eds": {
+        "x": 289,
+        "y": 210,
+        "w": 195,
+        "h": 171,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 39,
+        "y": 226,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 39,
+        "y": 226,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 39,
+        "y": 226,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 39,
+        "y": 226,
+        "w": 195,
+        "h": 250,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#6",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 234,
+        "y": 226,
+        "w": 18,
+        "h": 250
+       },
+       "eds": {
+        "x": 234,
+        "y": 226,
+        "w": 18,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#6",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 234,
+        "y": 226,
+        "w": 18,
+        "h": 250
+       },
+       "eds": {
+        "x": 234,
+        "y": 226,
+        "w": 18,
+        "h": 250,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#7",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 252,
+        "y": 226,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 252,
+        "y": 226,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#7",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 252,
+        "y": 226,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 252,
+        "y": 226,
+        "w": 195,
+        "h": 250,
+        "sel": "img.img-fade.is-loaded",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:work without the wait",
+       "role": "heading",
+       "text": "work without the wait",
+       "edsText": "work without the wait",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 296,
+        "w": 296,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 296,
+        "w": 296,
+        "h": 20,
+        "sel": "h6.tout__title.t-title6",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:stream files directly into creative apps",
+       "role": "text",
+       "text": "stream files directly into creative apps and work as if they",
+       "edsText": "stream files directly into creative apps and work as if they",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 319,
+        "w": 296,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 319,
+        "w": 296,
+        "h": 44,
+        "sel": "p.tout__body.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 548,
+       "y": 3764,
+       "w": 344,
+       "h": 411
+      },
+      "eds": {
+       "x": 548,
+       "y": 3764,
+       "w": 344,
+       "h": 411
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 23,
+      "within": 23,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "article.Bentos_bentos___7ocP.global_grid__4e_JW > div.Bentos_cardsGrid__hpMT8 > div.Bentos_bentoCardWrapper__JOqaj"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.bentos__grid > div.bento-wrap"
+     },
+     "rows": [
+      {
+       "key": "box:div.FeatureCard_bentoCard___SlXN.global_cardHover__VD7I6#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 411
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 411,
+        "sel": "div.bento.bento--bg-shadows",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:frame.io interface screenshot",
+       "role": "image",
+       "text": "frame.io interface screenshot",
+       "edsText": "frame.io interface screenshot",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 350
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 289,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 210,
+        "w": 195,
+        "h": 171
+       },
+       "eds": {
+        "x": 289,
+        "y": 210,
+        "w": 195,
+        "h": 171,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:navigate easily",
+       "role": "heading",
+       "text": "navigate easily",
+       "edsText": "navigate easily",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 266,
+        "w": 296,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 266,
+        "w": 296,
+        "h": 20,
+        "sel": "h6.tout__title.t-title6",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:panel-based workspaces and nested folder",
+       "role": "text",
+       "text": "panel-based workspaces and nested folder trees make finding ",
+       "edsText": "panel-based workspaces and nested folder trees make finding ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 290,
+        "w": 296,
+        "h": 65
+       },
+       "eds": {
+        "x": 24,
+        "y": 290,
+        "w": 296,
+        "h": 65,
+        "sel": "p.tout__body.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250
+       },
+       "eds": {
+        "x": 196,
+        "y": 381,
+        "w": 93,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 289,
+        "y": 381,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 916,
+       "y": 3764,
+       "w": 344,
+       "h": 411
+      },
+      "eds": {
+       "x": 916,
+       "y": 3764,
+       "w": 344,
+       "h": 411
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 13,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=PricingCard_pricingCard__]=.pricing__cards > .pricing-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.pricing__cards > div.pricing-card"
+     },
+     "rows": [
+      {
+       "key": "text:for basic use",
+       "role": "text",
+       "text": "for basic use",
+       "edsText": "for basic use",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__eyebrow.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:free",
+       "role": "text",
+       "text": "free",
+       "edsText": "free",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31
+       },
+       "eds": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31,
+        "sel": "div.pricing-card__title.t-card-price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "text:$0",
+       "role": "text",
+       "text": "$0",
+       "edsText": "$0",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 82,
+        "w": 37,
+        "h": 31
+       },
+       "eds": {
+        "x": 25,
+        "y": 82,
+        "w": 37,
+        "h": 31,
+        "sel": "div.pricing-card__price.t-card-price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115
+       },
+       "eds": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115,
+        "sel": "div.pricing-card__desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:start experiencing frame.io right now. n",
+       "role": "text",
+       "text": "start experiencing frame.io right now. no credit card requir",
+       "edsText": "start experiencing frame.io right now. no credit card requir",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65
+       },
+       "eds": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:free plan includes",
+       "role": "text",
+       "text": "free plan includes",
+       "edsText": "free plan includes",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__details-title.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:up to 2 members",
+       "role": "text",
+       "text": "up to 2 members",
+       "edsText": "up to 2 members",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 320,
+        "w": 105,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 320,
+        "w": 105,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:2gb storage",
+       "role": "text",
+       "text": "2gb storage",
+       "edsText": "2gb storage",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 347,
+        "w": 76,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 347,
+        "w": 76,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 372,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 372,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:2gb mounted storage",
+       "role": "text",
+       "text": "2gb mounted storage",
+       "edsText": "2gb mounted storage",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 374,
+        "w": 136,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 374,
+        "w": 136,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 374,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 373,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:up to 2 projects",
+       "role": "text",
+       "text": "up to 2 projects",
+       "edsText": "up to 2 projects",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 401,
+        "w": 96,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 401,
+        "w": 96,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 426,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 426,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:camera to cloud",
+       "role": "text",
+       "text": "camera to cloud",
+       "edsText": "camera to cloud",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 427,
+        "w": 104,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 427,
+        "w": 104,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 428,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 426,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:transcription and captions",
+       "role": "text",
+       "text": "transcription and captions",
+       "edsText": "transcription and captions",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 454,
+        "w": 162,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 454,
+        "w": 162,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "link:sign up now",
+       "role": "link",
+       "text": "sign up now",
+       "edsText": "sign up now",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40,
+        "sel": "a.btn.btn--white",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/600",
+        "eds": "14/13/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 180,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "eds": {
+       "x": 180,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 17,
+      "within": 17,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.pricing__cards > div.pricing-card"
+     },
+     "rows": [
+      {
+       "key": "text:for professionals",
+       "role": "text",
+       "text": "for professionals",
+       "edsText": "for professionals",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__eyebrow.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:pro",
+       "role": "text",
+       "text": "pro",
+       "edsText": "pro",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31
+       },
+       "eds": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31,
+        "sel": "div.pricing-card__title.t-card-price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "text:$ 15",
+       "role": "text",
+       "text": "$ 15",
+       "edsText": "$ 15",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 79,
+        "w": 46,
+        "h": 36
+       },
+       "eds": {
+        "x": 25,
+        "y": 79,
+        "w": 46,
+        "h": 36,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "text:per member",
+       "role": "text",
+       "text": "per member",
+       "edsText": "per member",
+       "byPosition": false,
+       "origin": {
+        "x": 79,
+        "y": 82,
+        "w": 81,
+        "h": 17
+       },
+       "eds": {
+        "x": 79,
+        "y": 82,
+        "w": 81,
+        "h": 17,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/500",
+        "eds": "11/17/500"
+       }
+      },
+      {
+       "key": "text:per month + tax",
+       "role": "text",
+       "text": "per month + tax",
+       "edsText": "per month + tax",
+       "byPosition": false,
+       "origin": {
+        "x": 79,
+        "y": 95,
+        "w": 81,
+        "h": 17
+       },
+       "eds": {
+        "x": 79,
+        "y": 95,
+        "w": 81,
+        "h": 17,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/500",
+        "eds": "11/17/500"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115
+       },
+       "eds": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115,
+        "sel": "div.pricing-card__desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:share and present securely, easily, and ",
+       "role": "text",
+       "text": "share and present securely, easily, and beautifully.",
+       "edsText": "share and present securely, easily, and beautifully.",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65
+       },
+       "eds": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:everything in free, plus",
+       "role": "text",
+       "text": "everything in free, plus",
+       "edsText": "everything in free, plus",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__details-title.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:up to 5 members",
+       "role": "text",
+       "text": "up to 5 members",
+       "edsText": "up to 5 members",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 320,
+        "w": 105,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 320,
+        "w": 105,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:2 tb included + 2tb per additional membe",
+       "role": "text",
+       "text": "2 tb included + 2tb per additional member",
+       "edsText": "2 tb included + 2tb per additional member",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 347,
+        "w": 143,
+        "h": 34
+       },
+       "eds": {
+        "x": 25,
+        "y": 347,
+        "w": 143,
+        "h": 34,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 391,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 391,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:250gb mounted storage",
+       "role": "text",
+       "text": "250gb mounted storage",
+       "edsText": "250gb mounted storage",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 393,
+        "w": 152,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 393,
+        "w": 152,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 393,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 392,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:unlimited projects",
+       "role": "text",
+       "text": "unlimited projects",
+       "edsText": "unlimited projects",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 419,
+        "w": 111,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 419,
+        "w": 111,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:custom-branded shares",
+       "role": "text",
+       "text": "custom-branded shares",
+       "edsText": "custom-branded shares",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 446,
+        "w": 150,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 446,
+        "w": 150,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 472,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 472,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:passphrase-protected shares",
+       "role": "text",
+       "text": "passphrase-protected shares",
+       "edsText": "passphrase-protected shares",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 473,
+        "w": 181,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 473,
+        "w": 181,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 474,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 472,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#3",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 498,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 498,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:share link expiration",
+       "role": "text",
+       "text": "share link expiration",
+       "edsText": "share link expiration",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 500,
+        "w": 123,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 500,
+        "w": 123,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 500,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 499,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#4",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 525,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 525,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:share permissions",
+       "role": "text",
+       "text": "share permissions",
+       "edsText": "share permissions",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 527,
+        "w": 112,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 527,
+        "w": 112,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 527,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 526,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:comment attachments",
+       "role": "text",
+       "text": "comment attachments",
+       "edsText": "comment attachments",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 554,
+        "w": 143,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 554,
+        "w": 143,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:one static watermark template",
+       "role": "text",
+       "text": "one static watermark template",
+       "edsText": "one static watermark template",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 580,
+        "w": 190,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 580,
+        "w": 190,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#5",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 606,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 606,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:upload links‡",
+       "role": "text",
+       "text": "upload links‡",
+       "edsText": "upload links‡",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 607,
+        "w": 84,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 607,
+        "w": 84,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 608,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 606,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "link:start free trial",
+       "role": "link",
+       "text": "start free trial",
+       "edsText": "start free trial",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40,
+        "sel": "a.btn.btn--white",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/600",
+        "eds": "14/13/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 456,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "eds": {
+       "x": 456,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 30,
+      "within": 30,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.pricing__cards > div.pricing-card.pricing-card--highlight"
+     },
+     "rows": [
+      {
+       "key": "text:most popular",
+       "role": "text",
+       "text": "most popular",
+       "edsText": "most popular",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__eyebrow.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:team",
+       "role": "text",
+       "text": "team",
+       "edsText": "team",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31
+       },
+       "eds": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31,
+        "sel": "div.pricing-card__title.t-card-price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "text:$ 25",
+       "role": "text",
+       "text": "$ 25",
+       "edsText": "$ 25",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 79,
+        "w": 52,
+        "h": 36
+       },
+       "eds": {
+        "x": 25,
+        "y": 79,
+        "w": 52,
+        "h": 36,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "text:per member",
+       "role": "text",
+       "text": "per member",
+       "edsText": "per member",
+       "byPosition": false,
+       "origin": {
+        "x": 85,
+        "y": 82,
+        "w": 81,
+        "h": 17
+       },
+       "eds": {
+        "x": 85,
+        "y": 82,
+        "w": 81,
+        "h": 17,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/500",
+        "eds": "11/17/500"
+       }
+      },
+      {
+       "key": "text:per month + tax",
+       "role": "text",
+       "text": "per month + tax",
+       "edsText": "per month + tax",
+       "byPosition": false,
+       "origin": {
+        "x": 85,
+        "y": 95,
+        "w": 81,
+        "h": 17
+       },
+       "eds": {
+        "x": 85,
+        "y": 95,
+        "w": 81,
+        "h": 17,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/500",
+        "eds": "11/17/500"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115
+       },
+       "eds": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115,
+        "sel": "div.pricing-card__desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:remove blockers to create and deliver hi",
+       "role": "text",
+       "text": "remove blockers to create and deliver high-quality content f",
+       "edsText": "remove blockers to create and deliver high-quality content f",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65
+       },
+       "eds": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:everything in pro, plus",
+       "role": "text",
+       "text": "everything in pro, plus",
+       "edsText": "everything in pro, plus",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__details-title.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:up to 15 members",
+       "role": "text",
+       "text": "up to 15 members",
+       "edsText": "up to 15 members",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 320,
+        "w": 110,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 320,
+        "w": 110,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:3tb included + 2tb per additional member",
+       "role": "text",
+       "text": "3tb included + 2tb per additional member",
+       "edsText": "3tb included + 2tb per additional member",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 347,
+        "w": 141,
+        "h": 34
+       },
+       "eds": {
+        "x": 25,
+        "y": 347,
+        "w": 141,
+        "h": 34,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 391,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 391,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:500gb mounted storage †",
+       "role": "text",
+       "text": "500gb mounted storage †",
+       "edsText": "500gb mounted storage †",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 393,
+        "w": 161,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 393,
+        "w": 161,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 393,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 392,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:restricted projects & folders",
+       "role": "text",
+       "text": "restricted projects & folders",
+       "edsText": "restricted projects & folders",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 419,
+        "w": 174,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 419,
+        "w": 174,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 445,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 445,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:internal comments",
+       "role": "text",
+       "text": "internal comments",
+       "edsText": "internal comments",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 446,
+        "w": 115,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 446,
+        "w": 115,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 447,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 445,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "link:start free trial",
+       "role": "link",
+       "text": "start free trial",
+       "edsText": "start free trial",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40,
+        "sel": "a.btn.btn--white",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/600",
+        "eds": "14/13/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 732,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "eds": {
+       "x": 732,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 18,
+      "within": 18,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "article.PricingOverview_pricingOverview__qEvba.global_grid__4e_JW > div.PricingOverview_pricingCardsWrapper__BzM5_ > div.PricingCard_pricingCard__iX2Cv.PricingCard_pricingCardVariantReduced__75Dmz"
+     },
+     "eds": {
+      "path": "div.fio-grid > div.pricing__cards > div.pricing-card"
+     },
+     "rows": [
+      {
+       "key": "text:for multiple teams",
+       "role": "text",
+       "text": "for multiple teams",
+       "edsText": "for multiple teams",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__eyebrow.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:enterprise",
+       "role": "text",
+       "text": "enterprise",
+       "edsText": "enterprise",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31
+       },
+       "eds": {
+        "x": 25,
+        "y": 52,
+        "w": 194,
+        "h": 31,
+        "sel": "div.pricing-card__title.t-card-price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "text:custom",
+       "role": "text",
+       "text": "custom",
+       "edsText": "custom",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 82,
+        "w": 108,
+        "h": 31
+       },
+       "eds": {
+        "x": 25,
+        "y": 82,
+        "w": 108,
+        "h": 31,
+        "sel": "div.pricing-card__price.t-card-price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/31/600",
+        "eds": "30/31/600"
+       }
+      },
+      {
+       "key": "box:div.PricingCard_cardDescription__l9bxj.typography_body__vVxn5#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115
+       },
+       "eds": {
+        "x": 25,
+        "y": 137,
+        "w": 202,
+        "h": 115,
+        "sel": "div.pricing-card__desc.t-body",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:industry-leading security, scalability, ",
+       "role": "text",
+       "text": "industry-leading security, scalability, and admin controls.",
+       "edsText": "industry-leading security, scalability, and admin controls.",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65
+       },
+       "eds": {
+        "x": 25,
+        "y": 162,
+        "w": 202,
+        "h": 65,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:everything in team, plus",
+       "role": "text",
+       "text": "everything in team, plus",
+       "edsText": "everything in team, plus",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11
+       },
+       "eds": {
+        "x": 25,
+        "y": 292,
+        "w": 202,
+        "h": 11,
+        "sel": "div.pricing-card__details-title.t-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/11/400",
+        "eds": "12/11/400"
+       }
+      },
+      {
+       "key": "text:custom members and storage",
+       "role": "text",
+       "text": "custom members and storage",
+       "edsText": "custom members and storage",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 320,
+        "w": 186,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 320,
+        "w": 186,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:single sign-on",
+       "role": "text",
+       "text": "single sign-on",
+       "edsText": "single sign-on",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 347,
+        "w": 87,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 347,
+        "w": 87,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 372,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 372,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:multiple team workspaces",
+       "role": "text",
+       "text": "multiple team workspaces",
+       "edsText": "multiple team workspaces",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 374,
+        "w": 159,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 374,
+        "w": 159,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 374,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 373,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 399,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 399,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:2tb mounted storage",
+       "role": "text",
+       "text": "2tb mounted storage",
+       "edsText": "2tb mounted storage",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 401,
+        "w": 134,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 401,
+        "w": 134,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 401,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 400,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#3",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 426,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 426,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:session-based watermarking**",
+       "role": "text",
+       "text": "session-based watermarking**",
+       "edsText": "session-based watermarking**",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 427,
+        "w": 192,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 427,
+        "w": 192,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 428,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 426,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:unlimited watermarking templates",
+       "role": "text",
+       "text": "unlimited watermarking templates",
+       "edsText": "unlimited watermarking templates",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 454,
+        "w": 146,
+        "h": 34
+       },
+       "eds": {
+        "x": 25,
+        "y": 454,
+        "w": 146,
+        "h": 34,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#4",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 498,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 498,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:asset lifecycle management",
+       "role": "text",
+       "text": "asset lifecycle management",
+       "edsText": "asset lifecycle management",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 500,
+        "w": 177,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 500,
+        "w": 177,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 500,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 499,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#5",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 525,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 525,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:secure sharing*",
+       "role": "text",
+       "text": "secure sharing*",
+       "edsText": "secure sharing*",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 527,
+        "w": 100,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 527,
+        "w": 100,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 527,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 526,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#6",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 552,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 552,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:priority in-app support",
+       "role": "text",
+       "text": "priority in-app support",
+       "edsText": "priority in-app support",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 554,
+        "w": 139,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 554,
+        "w": 139,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#6",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 554,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 553,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#7",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 579,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 579,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:storage connect*",
+       "role": "text",
+       "text": "storage connect*",
+       "edsText": "storage connect*",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 580,
+        "w": 111,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 580,
+        "w": 111,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#7",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 581,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 579,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#8",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 606,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 606,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:forensic watermarking*",
+       "role": "text",
+       "text": "forensic watermarking*",
+       "edsText": "forensic watermarking*",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 607,
+        "w": 149,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 607,
+        "w": 149,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#8",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 608,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 606,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "button:button.PricingCard_cardDetailBulletSvgButton__zRjIu#9",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 208,
+        "y": 633,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 208,
+        "y": 633,
+        "w": 24,
+        "h": 24,
+        "sel": "button.pricing-card__info",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "text:digital rights management*",
+       "role": "text",
+       "text": "digital rights management*",
+       "edsText": "digital rights management*",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 634,
+        "w": 171,
+        "h": 15
+       },
+       "eds": {
+        "x": 25,
+        "y": 634,
+        "w": 171,
+        "h": 15,
+        "sel": "span.pricing-card__item-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/19/500",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "image:svg#9",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 216,
+        "y": 635,
+        "w": 16,
+        "h": 17
+       },
+       "eds": {
+        "x": 216,
+        "y": 633,
+        "w": 16,
+        "h": 17,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/400",
+        "eds": "13/19/500"
+       }
+      },
+      {
+       "key": "link:book a meeting",
+       "role": "link",
+       "text": "book a meeting",
+       "edsText": "book a meeting",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 700,
+        "w": 202,
+        "h": 40,
+        "sel": "button.btn.btn--white",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/13/600",
+        "eds": "14/13/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1008,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "eds": {
+       "x": 1008,
+       "y": 9765,
+       "w": 252,
+       "h": 765
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 37,
+      "within": 37,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 173,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

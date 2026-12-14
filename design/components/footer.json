@@ -1,0 +1,35 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "anatomy": [
+    { "part": "logo", "selector": ".site-footer-logo" },
+    { "part": "groups", "selector": ".site-footer-groups" },
+    { "part": "group", "selector": ".footer-group", "repeats": true },
+    { "part": "legal", "selector": ".site-footer-legal" },
+    { "part": "language", "selector": ".site-footer-lang", "description": "Trigger plus locale panel (bottom sheet on phones)" },
+    { "part": "socials", "selector": ".site-footer-socials" },
+    { "part": "backdrop", "selector": ".site-footer-backdrop" }
+  ],
+  "properties": [
+    { "name": "logo-link", "type": "link", "required": true, "part": "logo" },
+    {
+      "name": "groups",
+      "type": "list",
+      "part": "groups",
+      "description": "Label paragraph + list of links, repeated",
+      "of": [
+        { "name": "label", "type": "text", "required": true },
+        { "name": "links", "type": "list", "of": [{ "name": "link", "type": "link", "required": true }] }
+      ]
+    },
+    { "name": "copyright", "type": "richtext", "part": "legal", "description": ":adobe: icon link + copyright line" },
+    { "name": "legal-links", "type": "list", "part": "legal", "of": [{ "name": "link", "type": "link", "required": true }] },
+    { "name": "language-label", "type": "text", "part": "language" },
+    { "name": "locales", "type": "list", "part": "language", "description": "Locale root links (/ , /de-de/ …), re-pointed at the current page", "of": [{ "name": "link", "type": "link", "required": true }] },
+    { "name": "socials", "type": "list", "part": "socials", "of": [{ "name": "link", "type": "link", "required": true }] }
+  ],
+  "looks": [
+    { "name": "default" }
+  ]
+}

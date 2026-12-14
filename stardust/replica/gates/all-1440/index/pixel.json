@@ -1,0 +1,499 @@
+{
+  "a": "stardust/replica/gates/all-1440/index/origin.png",
+  "b": "stardust/replica/gates/all-1440/index/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 11867,
+    "mode": "overlap"
+  },
+  "heightDelta": 25,
+  "differingPixels": 695436,
+  "pct": 6.58,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/index/diff.png",
+  "masks": [
+    {
+      "yA": 0,
+      "h": 268,
+      "yB": 0
+    },
+    {
+      "yA": 792,
+      "h": 216,
+      "yB": 792
+    },
+    {
+      "yA": 2692,
+      "h": 536,
+      "yB": 2692
+    },
+    {
+      "yA": 3772,
+      "h": 116,
+      "yB": 3772
+    },
+    {
+      "yA": 4052,
+      "h": 696,
+      "yB": 4052
+    },
+    {
+      "yA": 4772,
+      "h": 616,
+      "yB": 4772
+    },
+    {
+      "yA": 5652,
+      "h": 656,
+      "yB": 5652
+    },
+    {
+      "yA": 6572,
+      "h": 356,
+      "yB": 6572
+    },
+    {
+      "yA": 8172,
+      "h": 216,
+      "yB": 8172
+    },
+    {
+      "yA": 8412,
+      "h": 616,
+      "yB": 8412
+    },
+    {
+      "yA": 10832,
+      "h": 236,
+      "yB": 10832
+    }
+  ],
+  "maskedRows": 4528,
+  "textPct": 10.64,
+  "textBoxes": 233,
+  "textPixels": 972904,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 31.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 1.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 6.1
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 5.4
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.4
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 0
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 10.6
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 5.6
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 6.3
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 1.1
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 1.7
+    },
+    {
+      "y0": 11500,
+      "y1": 11867,
+      "pct": 0.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.82,
+    "differingPixels": 617130,
+    "compared": {
+      "width": 1440,
+      "height": 7366,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6928,
+        "shift": -25,
+        "cumulative": -25
+      },
+      {
+        "y": 8172,
+        "shift": 25,
+        "cumulative": 0
+      },
+      {
+        "y": 9234,
+        "shift": -25,
+        "cumulative": -25
+      },
+      {
+        "y": 10607,
+        "shift": 1,
+        "cumulative": -24
+      },
+      {
+        "y": 11500,
+        "shift": -1,
+        "cumulative": -25
+      }
+    ],
+    "maxOffset": 25,
+    "totalShift": 77,
+    "insertedRows": 26,
+    "deletedRows": 51,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.1,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.3,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.6,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.3,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 31.5,
+        "unaligned": 31.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.8,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.9,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8.1,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 23.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.1,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 20.5,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.1,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 11.3,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 15.6,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.6,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.3,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.3,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0.1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 11500,
+        "y1": 11892,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/index/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 119,
+    "totalShift": 77,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 6.97%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/",
+      "source": "https://frame.io/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "a4fc937e9a7f9738",
+      "options": "8a9d0203c520c6bb",
+      "reference": "0f7477bae3fe43da",
+      "archetype": "1d4ef5b0ac2e1cf7",
+      "captures": "cdcfcdd9d0027d73",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "68aa937882cd5a43",
+      "shared code": "eb9a1af6881155c1",
+      "block bentos": "4213e4b1395afdc9",
+      "block book-end": "dca795d7d521c234",
+      "block carousel-touts": "9742b36861bd9dc0",
+      "block feature-card": "7583ea282504da29",
+      "block hero-gradient": "8ce9bfb1495afd87",
+      "block hero-transition-v4": "2f384766a82ccd6b",
+      "block logo-wall": "6daa271b302a7a23",
+      "block pothole-v4": "c707c2477f54ceb6",
+      "block pricing-card": "9a6e4984f73740e9",
+      "block pricing-overview": "15b648cb61a3a671",
+      "block side-by-sides": "00963f707d5abca2",
+      "block standout-mosaic": "d81da0f875fd45a2",
+      "block touts": "1f70514ec4b830e0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 13,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 6,
+          "findings": 19,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 183,
+          "controls": 87,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 179,
+          "controls": 87,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 11,
+          "within": 173,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T19:31:14.287Z"
+  }
+}

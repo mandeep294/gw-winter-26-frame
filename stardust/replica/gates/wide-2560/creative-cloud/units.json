@@ -1,0 +1,3486 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T17:38:01.495Z",
+  "tol": 4,
+  "n": 7,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/creative-cloud",
+  "at": "2026-12-10T17:37:31.435Z",
+  "docH": 10612
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/creative-cloud",
+  "at": "2026-12-10T17:38:01.226Z",
+  "docH": 10544
+ },
+ "results": [
+  {
+   "sel": "[class*=AccordionItem_accordionItem]=.accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what is frame.io for adobe creative clou",
+       "role": "button",
+       "text": "what is frame.io for adobe creative cloud?",
+       "edsText": "what is frame.io for adobe creative cloud?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-1-1-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 2,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 2,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#what-is-frameio-for-adobe-creative-cloud",
+       "text": "what is frame.io for adobe creative cloud?",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 1299,
+       "h": 23,
+       "absY": 7066,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:what is frame.io for adobe creative clou"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 7075,
+       "w": 1299,
+       "h": 61
+      },
+      "eds": {
+       "x": 630,
+       "y": 7066,
+       "w": 1299,
+       "h": 61
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what’s included in frame.io for creative",
+       "role": "button",
+       "text": "what’s included in frame.io for creative cloud?",
+       "edsText": "what’s included in frame.io for creative cloud?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-2-2-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#whats-included-in-frameio-for-creative-cloud",
+       "text": "what’s included in frame.io for creative cloud?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 7163,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:what’s included in frame.io for creative"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 7136,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 7126,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": -10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:how do i begin using frame.io for creati",
+       "role": "button",
+       "text": "how do i begin using frame.io for creative cloud?",
+       "edsText": "how do i begin using frame.io for creative cloud?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-3-3-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#how-do-i-begin-using-frameio-for-creative-cloud",
+       "text": "how do i begin using frame.io for creative cloud?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 7261,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:how do i begin using frame.io for creati"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 7233,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 7224,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:i have an existing frame.io account. can",
+       "role": "button",
+       "text": "i have an existing frame.io account. can i log in with my ad",
+       "edsText": "i have an existing frame.io account. can i log in with my ad",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-4-4-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#i-have-an-existing-frameio-account-can-i-log-in-with-my-adobe-id-to-use-this-trial",
+       "text": "i have an existing frame.io account. can i log in with my ad",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 7359,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:i have an existing frame.io account. can"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 7331,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 7322,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:am i charged when i sign in to frame.io ",
+       "role": "button",
+       "text": "am i charged when i sign in to frame.io with my adobe id?",
+       "edsText": "am i charged when i sign in to frame.io with my adobe id?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-5-5-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#am-i-charged-when-i-sign-in-to-frameio-with-my-adobe-id",
+       "text": "am i charged when i sign in to frame.io with my adobe id?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 7457,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:am i charged when i sign in to frame.io "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 7429,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 7420,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what creative cloud accounts include a f",
+       "role": "button",
+       "text": "what creative cloud accounts include a frame.io account?",
+       "edsText": "what creative cloud accounts include a frame.io account?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-6-6-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#what-creative-cloud-accounts-include-a-frameio-account",
+       "text": "what creative cloud accounts include a frame.io account?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 7555,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:what creative cloud accounts include a f"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 7527,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 7518,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:do i need to update premiere to get star",
+       "role": "button",
+       "text": "do i need to update premiere to get started?",
+       "edsText": "do i need to update premiere to get started?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 37,
+        "w": 1299,
+        "h": 23,
+        "sel": "span#faq-7-7-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 1281,
+        "y": 39,
+        "w": 19,
+        "h": 19,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#do-i-need-to-update-premiere-to-get-started",
+       "text": "do i need to update premiere to get started?",
+       "boxed": false,
+       "x": 0,
+       "y": 37,
+       "w": 1299,
+       "h": 23,
+       "absY": 7653,
+       "hidden": false,
+       "fs": 17,
+       "lh": 23,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:do i need to update premiere to get star"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 7625,
+       "w": 1299,
+       "h": 98
+      },
+      "eds": {
+       "x": 630,
+       "y": 7616,
+       "w": 1299,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout, .touts.touts-4 .touts-grid > .tout",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:two frame.io users",
+       "role": "heading",
+       "text": "two frame.io users",
+       "edsText": "two frame.io users",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#two-frameio-users",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:share your frame.io account with another",
+       "role": "text",
+       "text": "share your frame.io account with another user to stay connec",
+       "edsText": "share your frame.io account with another user to stay connec",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 630,
+       "y": 1253,
+       "w": 307,
+       "h": 133
+      },
+      "eds": {
+       "x": 630,
+       "y": 1243,
+       "w": 307,
+       "h": 133
+      },
+      "dx": 0,
+      "dy": -10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:five concurrent projects",
+       "role": "heading",
+       "text": "five concurrent projects",
+       "edsText": "five concurrent projects",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#five-concurrent-projects",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:keep your work for multiple clients orga",
+       "role": "text",
+       "text": "keep your work for multiple clients organized with support f",
+       "edsText": "keep your work for multiple clients organized with support f",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 961,
+       "y": 1253,
+       "w": 307,
+       "h": 133
+      },
+      "eds": {
+       "x": 961,
+       "y": 1243,
+       "w": 307,
+       "h": 133
+      },
+      "dx": 0,
+      "dy": -10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:100gb frame.io storage",
+       "role": "heading",
+       "text": "100gb frame.io storage",
+       "edsText": "100gb frame.io storage",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#100gb-frameio-storage",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:enough footage to host multiple 4k hdr p",
+       "role": "text",
+       "text": "enough footage to host multiple 4k hdr projects, audio files",
+       "edsText": "enough footage to host multiple 4k hdr projects, audio files",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1292,
+       "y": 1253,
+       "w": 307,
+       "h": 133
+      },
+      "eds": {
+       "x": 1292,
+       "y": 1243,
+       "w": 307,
+       "h": 133
+      },
+      "dx": 0,
+      "dy": -10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:camera to cloud",
+       "role": "heading",
+       "text": "camera to cloud",
+       "edsText": "camera to cloud",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 30,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#camera-to-cloud",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:send media right from your camera into y",
+       "role": "text",
+       "text": "send media right from your camera into your frame.io account",
+       "edsText": "send media right from your camera into your frame.io account",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76
+       },
+       "eds": {
+        "x": 0,
+        "y": 57,
+        "w": 307,
+        "h": 76,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1623,
+       "y": 1253,
+       "w": 307,
+       "h": 133
+      },
+      "eds": {
+       "x": 1623,
+       "y": 1243,
+       "w": 307,
+       "h": 133
+      },
+      "dx": 0,
+      "dy": -10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=SideBySides_sideBySideItem]=.side-by-sides > .sbs, .side-by-sides .side-by-sides-items > .sbs",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.PageSection_pageSection__8v9It.PageSection_isSameLevelSection__pBwzj > article.SideBySides_sideBySides__HSWLZ.ModuleWrapper_moduleWrapper__BCXKK > div.SideBySideItem_sideBySide__d0KmA.global_grid__4e_JW"
+     },
+     "eds": {
+      "path": "div.side-by-sides.bleed > div.side-by-sides-items > div.sbs.fio-grid"
+     },
+     "rows": [
+      {
+       "key": "box:div.GlassWrapper_glassWrapper__v7ny9.SingleImageMediaContainer_mediaWrapper__0Ofgz#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1292,
+        "y": 0,
+        "w": 1579,
+        "h": 890
+       },
+       "eds": {
+        "x": 1292,
+        "y": 0,
+        "w": 1579,
+        "h": 890,
+        "sel": "div.glass",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2511,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 2510,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2511,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 2510,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1300,
+        "y": 8,
+        "w": 1563,
+        "h": 874
+       },
+       "eds": {
+        "x": 1300,
+        "y": 8,
+        "w": 1563,
+        "h": 874,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1300,
+        "y": 8,
+        "w": 1563,
+        "h": 874
+       },
+       "eds": {
+        "x": 1300,
+        "y": 8,
+        "w": 1563,
+        "h": 874,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 170,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 630,
+        "y": 170,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:centralize feedback",
+       "role": "heading",
+       "text": "centralize feedback",
+       "edsText": "centralize feedback",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 200,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 630,
+        "y": 200,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#centralize-feedback",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2511,
+        "y": 210,
+        "w": 195,
+        "h": 646
+       },
+       "eds": {
+        "x": 2510,
+        "y": 210,
+        "w": 195,
+        "h": 647,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "text:get rid of email chains and sticky notes",
+       "role": "text",
+       "text": "get rid of email chains and sticky notes. see all the feedba",
+       "edsText": "get rid of email chains and sticky notes. see all the feedba",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 228,
+        "w": 307,
+        "h": 101
+       },
+       "eds": {
+        "x": 630,
+        "y": 228,
+        "w": 307,
+        "h": 101,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 366,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 630,
+        "y": 366,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:render directly to frame.io",
+       "role": "heading",
+       "text": "render directly to frame.io",
+       "edsText": "render directly to frame.io",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 396,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 630,
+        "y": 396,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#render-directly-to-frameio",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:render and automatically upload your seq",
+       "role": "text",
+       "text": "render and automatically upload your sequence or entire rend",
+       "edsText": "render and automatically upload your sequence or entire rend",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 423,
+        "w": 307,
+        "h": 101
+       },
+       "eds": {
+        "x": 630,
+        "y": 423,
+        "w": 307,
+        "h": 101,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "image:svg#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 561,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 630,
+        "y": 561,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:easily post versions",
+       "role": "heading",
+       "text": "easily post versions",
+       "edsText": "easily post versions",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 591,
+        "w": 307,
+        "h": 23
+       },
+       "eds": {
+        "x": 630,
+        "y": 591,
+        "w": 307,
+        "h": 23,
+        "sel": "h3#easily-post-versions",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/23/500",
+        "eds": "17/23/500"
+       }
+      },
+      {
+       "key": "text:automatically stack versions of a sequen",
+       "role": "text",
+       "text": "automatically stack versions of a sequence or comp in frame.",
+       "edsText": "automatically stack versions of a sequence or comp in frame.",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 619,
+        "w": 307,
+        "h": 101
+       },
+       "eds": {
+        "x": 630,
+        "y": 619,
+        "w": 307,
+        "h": 101,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1293,
+        "y": 856,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1293,
+        "y": 857,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1293,
+        "y": 856,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1293,
+        "y": 857,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1488,
+        "y": 856,
+        "w": 1023,
+        "h": 250
+       },
+       "eds": {
+        "x": 1488,
+        "y": 857,
+        "w": 1022,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1488,
+        "y": 856,
+        "w": 1023,
+        "h": 250
+       },
+       "eds": {
+        "x": 1488,
+        "y": 857,
+        "w": 1022,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2511,
+        "y": 856,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 2510,
+        "y": 857,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2511,
+        "y": 856,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 2510,
+        "y": 857,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 2049,
+       "w": 2560,
+       "h": 890
+      },
+      "eds": {
+       "x": 0,
+       "y": 2040,
+       "w": 2560,
+       "h": 890
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 21,
+      "within": 16,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 5,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.PageSection_pageSection__8v9It.PageSection_isSameLevelSection__pBwzj > article.SideBySides_sideBySides__HSWLZ.ModuleWrapper_moduleWrapper__BCXKK > div.SideBySideItem_sideBySide__d0KmA.global_grid__4e_JW"
+     },
+     "eds": {
+      "path": "div.side-by-sides.block > div.side-by-sides-items > div.sbs.fio-grid"
+     },
+     "rows": [
+      {
+       "key": "image:img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": -93,
+        "w": 638,
+        "h": 811
+       },
+       "eds": {
+        "x": 630,
+        "y": 0,
+        "w": 638,
+        "h": 811,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 93,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 0,
+        "w": 638,
+        "h": 811
+       },
+       "eds": {
+        "x": 630,
+        "y": 0,
+        "w": 638,
+        "h": 811,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1218,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1218,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 210,
+        "w": 195,
+        "h": 474
+       },
+       "eds": {
+        "x": 1218,
+        "y": 210,
+        "w": 195,
+        "h": 475,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:do more with a team plan",
+       "role": "heading",
+       "text": "do more with a team plan",
+       "edsText": "do more with a team plan",
+       "byPosition": false,
+       "origin": {
+        "x": 1402,
+        "y": 275,
+        "w": 417,
+        "h": 29
+       },
+       "eds": {
+        "x": 1402,
+        "y": 275,
+        "w": 417,
+        "h": 29,
+        "sel": "h3#do-more-with-a-team-plan",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "23/29/600",
+        "eds": "23/29/600"
+       }
+      },
+      {
+       "key": "text:get access to custom metadata to build w",
+       "role": "text",
+       "text": "get access to custom metadata to build workflows that fit an",
+       "edsText": "get access to custom metadata to build workflows that fit an",
+       "byPosition": false,
+       "origin": {
+        "x": 1402,
+        "y": 317,
+        "w": 417,
+        "h": 126
+       },
+       "eds": {
+        "x": 1402,
+        "y": 317,
+        "w": 417,
+        "h": 126,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 631,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 631,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 631,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 631,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 826,
+        "y": 684,
+        "w": 392,
+        "h": 250
+       },
+       "eds": {
+        "x": 826,
+        "y": 685,
+        "w": 392,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 826,
+        "y": 684,
+        "w": 392,
+        "h": 250
+       },
+       "eds": {
+        "x": 826,
+        "y": 685,
+        "w": 392,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1218,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1218,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 4313,
+       "w": 2560,
+       "h": 718
+      },
+      "eds": {
+       "x": 0,
+       "y": 4304,
+       "w": 2560,
+       "h": 718
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 12,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.PageSection_pageSection__8v9It.PageSection_isSameLevelSection__pBwzj > article.SideBySides_sideBySides__HSWLZ.ModuleWrapper_moduleWrapper__BCXKK > div.SideBySideItem_sideBySide__d0KmA.global_grid__4e_JW"
+     },
+     "eds": {
+      "path": "div.side-by-sides.block > div.side-by-sides-items > div.sbs.fio-grid"
+     },
+     "rows": [
+      {
+       "key": "image:img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1292,
+        "y": -93,
+        "w": 638,
+        "h": 811
+       },
+       "eds": {
+        "x": 1292,
+        "y": 0,
+        "w": 638,
+        "h": 811,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 93,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1292,
+        "y": 0,
+        "w": 638,
+        "h": 811
+       },
+       "eds": {
+        "x": 1292,
+        "y": 0,
+        "w": 638,
+        "h": 811,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1880,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1880,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1880,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1880,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1880,
+        "y": 210,
+        "w": 195,
+        "h": 474
+       },
+       "eds": {
+        "x": 1880,
+        "y": 210,
+        "w": 195,
+        "h": 475,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:more storage and more users",
+       "role": "heading",
+       "text": "more storage and more users",
+       "edsText": "more storage and more users",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 287,
+        "w": 417,
+        "h": 29
+       },
+       "eds": {
+        "x": 630,
+        "y": 287,
+        "w": 417,
+        "h": 29,
+        "sel": "h3#more-storage-and-more-users",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "23/29/600",
+        "eds": "23/29/600"
+       }
+      },
+      {
+       "key": "text:life’s easier when projects and team mem",
+       "role": "text",
+       "text": "life’s easier when projects and team members are all in one ",
+       "edsText": "life’s easier when projects and team members are all in one ",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 330,
+        "w": 417,
+        "h": 101
+       },
+       "eds": {
+        "x": 630,
+        "y": 330,
+        "w": 417,
+        "h": 101,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1293,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1293,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1293,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1293,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1488,
+        "y": 684,
+        "w": 392,
+        "h": 250
+       },
+       "eds": {
+        "x": 1488,
+        "y": 685,
+        "w": 392,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1488,
+        "y": 684,
+        "w": 392,
+        "h": 250
+       },
+       "eds": {
+        "x": 1488,
+        "y": 685,
+        "w": 392,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1880,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1880,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1880,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1880,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 5175,
+       "w": 2560,
+       "h": 718
+      },
+      "eds": {
+       "x": 0,
+       "y": 5165,
+       "w": 2560,
+       "h": 718
+      },
+      "dx": 0,
+      "dy": -10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 12,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.PageSection_pageSection__8v9It.PageSection_isSameLevelSection__pBwzj > article.SideBySides_sideBySides__HSWLZ.ModuleWrapper_moduleWrapper__BCXKK > div.SideBySideItem_sideBySide__d0KmA.global_grid__4e_JW"
+     },
+     "eds": {
+      "path": "div.side-by-sides.block > div.side-by-sides-items > div.sbs.fio-grid"
+     },
+     "rows": [
+      {
+       "key": "image:img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": -93,
+        "w": 638,
+        "h": 811
+       },
+       "eds": {
+        "x": 630,
+        "y": 0,
+        "w": 638,
+        "h": 811,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 93,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 630,
+        "y": 0,
+        "w": 638,
+        "h": 811
+       },
+       "eds": {
+        "x": 630,
+        "y": 0,
+        "w": 638,
+        "h": 811,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1218,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 0,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 1218,
+        "y": 0,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 210,
+        "w": 195,
+        "h": 474
+       },
+       "eds": {
+        "x": 1218,
+        "y": 210,
+        "w": 195,
+        "h": 475,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "heading:industry-leading security & compliance",
+       "role": "heading",
+       "text": "industry-leading security & compliance",
+       "edsText": "industry-leading security & compliance",
+       "byPosition": false,
+       "origin": {
+        "x": 1402,
+        "y": 275,
+        "w": 417,
+        "h": 29
+       },
+       "eds": {
+        "x": 1402,
+        "y": 275,
+        "w": 417,
+        "h": 29,
+        "sel": "h3#industry-leading-security--compliance",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "23/29/600",
+        "eds": "23/29/600"
+       }
+      },
+      {
+       "key": "text:frame.io is designed and certified to me",
+       "role": "text",
+       "text": "frame.io is designed and certified to meet industry privacy ",
+       "edsText": "frame.io is designed and certified to meet industry privacy ",
+       "byPosition": false,
+       "origin": {
+        "x": 1402,
+        "y": 317,
+        "w": 417,
+        "h": 126
+       },
+       "eds": {
+        "x": 1402,
+        "y": 317,
+        "w": 417,
+        "h": 126,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/25/400",
+        "eds": "17/25/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 631,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 631,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 631,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 631,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 826,
+        "y": 684,
+        "w": 392,
+        "h": 250
+       },
+       "eds": {
+        "x": 826,
+        "y": 685,
+        "w": 392,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 826,
+        "y": 684,
+        "w": 392,
+        "h": 250
+       },
+       "eds": {
+        "x": 826,
+        "y": 685,
+        "w": 392,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1218,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1219,
+        "y": 684,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 1218,
+        "y": 685,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "19/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 6037,
+       "w": 2560,
+       "h": 718
+      },
+      "eds": {
+       "x": 0,
+       "y": 6027,
+       "w": 2560,
+       "h": 718
+      },
+      "dx": 0,
+      "dy": -10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 12,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 15,
+  "within": 78,
+  "off": 3,
+  "hidden": 5,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 8
+ }
+}

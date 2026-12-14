@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-floating-video-preview",
+  "title": "Candidate floating video preview",
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext"
+    }
+  ]
+}

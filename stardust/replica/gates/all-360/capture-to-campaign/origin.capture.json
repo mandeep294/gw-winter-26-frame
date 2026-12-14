@@ -1,0 +1,31 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-360/capture-to-campaign/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 24,
+    "intervals": 14,
+    "chains": 10,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      4000,
+      5000,
+      30000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ]
+}

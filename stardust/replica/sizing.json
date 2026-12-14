@@ -1,0 +1,261 @@
+{
+  "containerMaxWidth": "2000px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 2000,
+      "via": "other",
+      "selector": "div > section.PageSection_above__h92aO.PageSection_default__0Qk13 > div.PageSection_pageSection__8v9It > div.Video_wrapper__powM1.page_footerVideo__5M22d",
+      "pages": [
+        "https://frame.io/",
+        "https://frame.io/creative-cloud",
+        "https://frame.io/ai",
+        "https://frame.io/creative-management-platform",
+        "https://frame.io/whats-new"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 333,
+      "via": "fixed",
+      "selector": "div.PageSection_pageSection__8v9It > article.StandoutMosaic_container__rvD8F.global_grid__4e_JW > div > div",
+      "pages": [
+        "https://frame.io/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 254,
+      "via": "fixed",
+      "selector": "div.Shadow_shadowWrapper__FvkWr.Shadow_standalone__fAE5Q > div.Shadow_shadow__JmEBL > div.Shadow_bottom__VBXQX > div.Shadow_bottomLeft__hh9nY",
+      "pages": [
+        "https://frame.io/",
+        "https://frame.io/ai"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://frame.io/",
+      "section": 0,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/",
+      "section": 1,
+      "selector": "#page-wrapper > div",
+      "px": 254
+    },
+    {
+      "url": "https://frame.io/",
+      "section": 2,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/",
+      "section": 3,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/",
+      "section": 4,
+      "selector": "#page-wrapper > div",
+      "px": 2000
+    },
+    {
+      "url": "https://frame.io/creative-cloud",
+      "section": 0,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-cloud",
+      "section": 1,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-cloud",
+      "section": 2,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-cloud",
+      "section": 3,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-cloud",
+      "section": 4,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-cloud",
+      "section": 5,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-cloud",
+      "section": 6,
+      "selector": "#page-wrapper > div",
+      "px": 2000
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 0,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 1,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 2,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 3,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 4,
+      "selector": "#page-wrapper > div",
+      "px": 254
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 5,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 6,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/ai",
+      "section": 7,
+      "selector": "#page-wrapper > div",
+      "px": 2000
+    },
+    {
+      "url": "https://frame.io/creative-management-platform",
+      "section": 0,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-management-platform",
+      "section": 1,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-management-platform",
+      "section": 2,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-management-platform",
+      "section": 3,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-management-platform",
+      "section": 4,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-management-platform",
+      "section": 5,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/creative-management-platform",
+      "section": 6,
+      "selector": "#page-wrapper > div",
+      "px": 2000
+    },
+    {
+      "url": "https://frame.io/whats-new",
+      "section": 0,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/whats-new",
+      "section": 1,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/whats-new",
+      "section": 2,
+      "selector": "#page-wrapper > div",
+      "px": 2000
+    },
+    {
+      "url": "https://frame.io/pricing",
+      "section": 0,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/pricing",
+      "section": 1,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/pricing",
+      "section": 2,
+      "selector": "#page-wrapper > div",
+      "px": null
+    },
+    {
+      "url": "https://frame.io/pricing",
+      "section": 3,
+      "selector": "#page-wrapper > div",
+      "px": null
+    }
+  ],
+  "capRegister": [
+    "contentMaxWidth differs between archetypes: 2000 (https://frame.io/), 2000 (https://frame.io/creative-cloud), 2000 (https://frame.io/ai), 2000 (https://frame.io/creative-management-platform), 2000 (https://frame.io/whats-new), fluid (https://frame.io/pricing) — decide per template in the inconsistency register"
+  ],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T06:31:40.741Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frame.io/",
+      "https://frame.io/creative-cloud",
+      "https://frame.io/ai",
+      "https://frame.io/creative-management-platform",
+      "https://frame.io/whats-new",
+      "https://frame.io/pricing"
+    ]
+  }
+}

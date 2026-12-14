@@ -1,0 +1,660 @@
+{
+  "url": "http://localhost:8793/whats-new-proposed.html",
+  "width": 360,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, -72)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, -72)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3600,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, -72)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4800,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, -72)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 6000,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, -72)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 5291,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, -10.7118)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3791,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "transform 0.3s cubic-bezier(0.42, 0, 0.28, 0.99)",
+      "mainPadTop": "0px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".card-grid__more",
+      "frames": [
+        {
+          "t": 11797.40000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 12006,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 12208.70000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 12412.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".cs-dots__item:nth-child(2) button",
+      "frames": [
+        {
+          "t": 13427.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 13637.70000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 13841.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 14045.10000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [],
+  "media": {
+    "videos": [
+      {
+        "src": "",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 0,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "html > body.page-listing.page-whats-new > header.site-header",
+        "y": 400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 400,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 800,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 1200,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.page-listing.page-whats-new > header.site-header",
+        "y": 5291,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 800,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 500,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 300,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 200,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 150,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 120,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 90,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 60,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 30,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 0,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "transform",
+        "el": "html > body.page-listing.page-whats-new > header.site-header",
+        "y": 3233,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "main.page_pageWrapper > section.page-section.page-section--rounded-bottom.wn-s0 > div.page-section__inner > article.hero.hero--left > div.hero__scroll-dim",
+        "y": 3233,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.page-section__inner > article.card-grid.module.is-expanded > div.card-grid__trigger > button.text-link.card-grid__more > svg.card-grid__caret",
+        "y": 3233,
+        "dur": "0.06s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 10720,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 10720,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.cs-carousel__grid.fio-grid > div.cs-carousel__track > div.cs-slide.is-active.is-active-m > div.cs-slide__inner > div.cs-slide__lockup",
+        "y": 10720,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.cs-carousel__grid.fio-grid > div.cs-carousel__track > div.cs-slide > div.cs-slide__inner > div.cs-slide__lockup",
+        "y": 10720,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-carousel__track > div.cs-slide.is-active.is-active-m > div.cs-slide__dim",
+        "y": 10720,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-dots > ul.cs-dots__list > li.cs-dots__item",
+        "y": 10720,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "transform",
+        "el": "section.page-section.page-section--covering.page-section--rounded-top > div.page-section__inner > article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-carousel__track",
+        "y": 10720,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "opacity",
+        "el": "article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-carousel__track > div.cs-slide > div.cs-slide__dim",
+        "y": 10720,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-dots > ul.cs-dots__list > li.cs-dots__item.is-active",
+        "y": 10720,
+        "dur": "0.6s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "is-expanded"
+        ],
+        "el": "div.site-shell > main.page_pageWrapper > section.page-section.page-section--overlap-top.page-section--revealed > div.page-section__inner > article.card-grid.module.is-expanded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 3233
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 10720
+      },
+      {
+        "added": [
+          "is-loaded"
+        ],
+        "el": "a.card-ed.card-ed--hidden > div.card-ed__media > div.card-ed__image > picture > img.img-fade.is-loaded",
+        "y": 10720
+      },
+      {
+        "added": [
+          "is-active-m"
+        ],
+        "el": "div.page-section__inner > article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-carousel__track > div.cs-slide.is-active.is-active-m",
+        "y": 10720
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div.page-section__inner > article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-carousel__track > div.cs-slide.is-active",
+        "y": 10720
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "article.cs-carousel.module > div.cs-carousel__grid.fio-grid > div.cs-dots > ul.cs-dots__list > li.cs-dots__item.is-active",
+        "y": 10720
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-hero-gradient",
+  "title": "Candidate hero gradient",
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext"
+    }
+  ]
+}

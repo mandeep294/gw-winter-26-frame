@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T08:24:58.837Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T08:34:01.521Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T08:43:11.414Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3 (--full): pixel aligned 4.21%/unaligned 4.22% PASS, dh +1 (A 11892 / B 11891), clipped 0, overflow ok, chrome-parity quiet, unit-geometry PASS (11 units), chrome crops header 0.21% / footer 1.80%; only FAIL = content-diff 2 ROLE SWAP reds ('Book a Meeting', 'Talk with Sales' source cta vs build body) — a live-side hydration flake: iter1 at 1440 had none, and the out-of-round content-diff re-run after iter3 classifies both as body on BOTH sides, 0 red / 0 nothing-lost (evidence content-diff-post.txt). Band 2000-2500 31.5% = live reference captures section 1's upper modules unrevealed (black) under the timer hold — capture-state, logged; cap-probe PASS at 2560.",
+          "at": "2026-12-10T08:50:23.953Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T12-22-27-680Z",
+          "at": "2026-12-10T12:24:38.993Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T12-28-18-745Z",
+          "at": "2026-12-10T12:30:22.912Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T12-30-38-250Z",
+          "at": "2026-12-10T12:32:01.676Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T12-37-26-361Z",
+          "at": "2026-12-10T12:39:44.022Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T12-43-29-111Z",
+          "at": "2026-12-10T12:45:41.440Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-29-35-153Z",
+          "at": "2026-12-10T15:33:32.596Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T16-51-07-053Z",
+          "at": "2026-12-10T16:58:26.322Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T18-10-10-082Z",
+          "at": "2026-12-10T18:12:08.920Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T18-20-23-329Z",
+          "at": "2026-12-10T18:22:51.093Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T19-29-40-462Z",
+          "at": "2026-12-10T19:31:14.257Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "units-selector-defect.json: units.json bento-cards / pricing-cards selectors matched no EDS unit (selector errors); the all-2026-12-10T12-32-01 round only re-scored the same capture after widening them",
+          "at": "2026-12-10T12:40:11.385Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

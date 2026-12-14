@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-hero-transition-v4",
+  "title": "Candidate hero transition v4",
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext"
+    }
+  ]
+}

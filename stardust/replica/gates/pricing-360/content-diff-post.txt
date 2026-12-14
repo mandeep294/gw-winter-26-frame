@@ -1,0 +1,32 @@
+content-diff (out-of-round re-run after iter3, 2026-12-10T09:57:26Z) https://frame.io/pricing vs http://localhost:8795/pricing-proposed.html @360 --main #page-wrapper
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 874 ms
+
+Content diff @ 360px (profile "generic", roots: #page-wrapper, header, footer)
+root "#page-wrapper"
+  source: 1193 text nodes — 2 headings, 9 eyebrows, 12 CTAs, 1170 body; 7 img
+  build: 1193 text nodes — 2 headings, 9 eyebrows, 12 CTAs, 1170 body; 7 img
+  editable texts (outermost h*/p/ul/ol): source 33 / build 49
+  attributes (placeholder/aria-label/title): source 1406 / build 1406; icons: source 1254 / build 1256
+root "header"
+  source: 78 text nodes — 14 headings, 0 eyebrows, 51 CTAs, 13 body; 0 img
+  build: 78 text nodes — 14 headings, 0 eyebrows, 51 CTAs, 13 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 14 / build 14; icons: source 16 / build 16
+root "footer"
+  source: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  build: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 10
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 8 / build 8
+
+Findings: 10 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 10
+  🟠 FONT FORK [#page-wrapper]: 22 matched line(s) render a DIFFERENT face: body "Google Logo": source Times New Roman vs build FrameGothic Fallback (14%); body "MasterClass Logo": source Times New Roman vs build FrameGothic Fallback (18%); body "Fox Sports Logo": source Times New Roman vs build FrameGothic Fallback (14%); body "National Geographic Society ": source Times New Roman vs build FrameGothic Fallback (16%); body "MediaMonks Logo": source Times New Roman vs build FrameGothic Fallback (15%); body "Turner Logo": source Times New Roman vs build FrameGothic Fallback (15%); body "Vice Logo": source Times New Roman vs build FrameGothic Fallback (13%); body "Google Logo": source Times New Roman vs build FrameGothic Fallback (14%) (+14 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING BODY [#page-wrapper]: source body "$ 0"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#page-wrapper]: source body "$ 15"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#page-wrapper]: source body "$ 25"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#page-wrapper]: build body "$0" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#page-wrapper]: build body "$15" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#page-wrapper]: build body "$25" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ICON [#page-wrapper]: build empty icon box (24×24) at "monthly" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#page-wrapper]: build empty icon box (24×24) at "annually save 13%" has no source source. Build-only icon — confirm it is intended.
+  🟡 ICON MOVED [header]: source inline svg 0 0 30 34 / 1 shape(s) (30×34) at "/" is at "frame.io logo" in the build — same icon, paired by order within "features". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

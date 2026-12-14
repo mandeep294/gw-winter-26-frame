@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-pricing-card",
+  "title": "Candidate pricing card",
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext"
+    }
+  ]
+}

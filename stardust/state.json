@@ -1,0 +1,756 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:prototype",
+    "writtenAt": "2026-12-10T09:59:09Z",
+    "stardustVersion": "0.55.0"
+  },
+  "site": {
+    "originUrl": "https://frame.io",
+    "deployUrl": null,
+    "extractedAt": "2026-12-10T06:21:25.349Z",
+    "pageCap": null,
+    "totalDiscovered": 17,
+    "crawled": 17,
+    "captureGaps": [
+      {
+        "root": "/ai",
+        "slug": "ai",
+        "linked": 0,
+        "uncaptured": []
+      }
+    ],
+    "headerContract": {
+      "path": "stardust/chrome/header-contract.json",
+      "root": "nav[class*=Navigation_mainNavigation]",
+      "summary": "1440: 3 hover menus, 6 states, 21 links; 390: 1 drawer, 14 states, depth 3"
+    }
+  },
+  "direction": {
+    "resolvedAt": "2026-12-10T06:39:12.950Z",
+    "phrase": "replica --hands-off (keep the design, change the platform)",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-10T06:21:25.349Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://frame.io/",
+      "title": "Frame.io | Home",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:02.255Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T08:51:53Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "pricing",
+      "url": "https://frame.io/pricing",
+      "title": "Frame.io | Pricing",
+      "type": "unique",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:02.280Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T09:59:09Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/pricing.json",
+      "prototypePath": "stardust/prototypes/pricing-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "customers",
+      "url": "https://frame.io/customers",
+      "title": "Frame.io | Customers",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:05.662Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/customers.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "drive",
+      "url": "https://frame.io/drive",
+      "title": "Frame.io | Frame.io Drive",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:21.873Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/drive.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "ai",
+      "url": "https://frame.io/ai",
+      "title": "Frame.io | Frame.io Ai",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:27.493Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/ai.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "whats-new",
+      "url": "https://frame.io/whats-new",
+      "title": "Frame.io | What's New",
+      "type": "listing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:27.491Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T09:19:17Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/whats-new.json",
+      "prototypePath": "stardust/prototypes/whats-new-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "creative-cloud",
+      "url": "https://frame.io/creative-cloud",
+      "title": "Frame.io | Adobe Creative Cloud",
+      "type": "program",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:40.426Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T07:58:20Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T07:58:20Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/creative-cloud.json",
+      "prototypePath": "stardust/prototypes/creative-cloud-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "capture-to-campaign",
+      "url": "https://frame.io/capture-to-campaign",
+      "title": "Frame.io | From Capture to Campaign",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:43.365Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/capture-to-campaign.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "capture-review-deliver",
+      "url": "https://frame.io/capture-review-deliver",
+      "title": "Frame.io | Capture, Review, Deliver",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:43.367Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/capture-review-deliver.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "centralized-platform",
+      "url": "https://frame.io/centralized-platform",
+      "title": "Frame.io | Centralized Platform",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:57.092Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/centralized-platform.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "resources",
+      "url": "https://frame.io/resources",
+      "title": "Frame.io | Resources",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:19:58.719Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/resources.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "photo-cloud-workflow",
+      "url": "https://frame.io/photo-cloud-workflow",
+      "title": "Frame.io | Welcome to Cloud Photography",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:20:01.245Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/photo-cloud-workflow.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "creative-management-platform",
+      "url": "https://frame.io/creative-management-platform",
+      "title": "Frame.io | What is Frame.io?",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:20:18.934Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/creative-management-platform.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "transfer",
+      "url": "https://frame.io/transfer",
+      "title": "Frame.io | Transfer App",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:20:16.748Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/transfer.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "content-supply-chain",
+      "url": "https://frame.io/content-supply-chain",
+      "title": "Frame.io | Content Supply Chain",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:20:22.616Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-supply-chain.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "security",
+      "url": "https://frame.io/security",
+      "title": "Frame.io | Security",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:20:35.100Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/security.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "stamp-enterprise",
+      "url": "https://frame.io/stamp-enterprise",
+      "title": "Frame.io | STAMP Enterprise Growth",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:20:32.608Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T06:39:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/stamp-enterprise.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-10T14:44:00Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/pricing",
+        "outputPath": "pricing/index.html",
+        "slug": "pricing",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/customers",
+        "outputPath": "customers/index.html",
+        "slug": "customers",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/drive",
+        "outputPath": "drive/index.html",
+        "slug": "drive",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/ai",
+        "outputPath": "ai/index.html",
+        "slug": "ai",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/whats-new",
+        "outputPath": "whats-new/index.html",
+        "slug": "whats-new",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/creative-cloud",
+        "outputPath": "creative-cloud/index.html",
+        "slug": "creative-cloud",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/capture-to-campaign",
+        "outputPath": "capture-to-campaign/index.html",
+        "slug": "capture-to-campaign",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/capture-review-deliver",
+        "outputPath": "capture-review-deliver/index.html",
+        "slug": "capture-review-deliver",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/centralized-platform",
+        "outputPath": "centralized-platform/index.html",
+        "slug": "centralized-platform",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/resources",
+        "outputPath": "resources/index.html",
+        "slug": "resources",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/photo-cloud-workflow",
+        "outputPath": "photo-cloud-workflow/index.html",
+        "slug": "photo-cloud-workflow",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/creative-management-platform",
+        "outputPath": "creative-management-platform/index.html",
+        "slug": "creative-management-platform",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/transfer",
+        "outputPath": "transfer/index.html",
+        "slug": "transfer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content-supply-chain",
+        "outputPath": "content-supply-chain/index.html",
+        "slug": "content-supply-chain",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/security",
+        "outputPath": "security/index.html",
+        "slug": "security",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/stamp-enterprise",
+        "outputPath": "stamp-enterprise/index.html",
+        "slug": "stamp-enterprise",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 107,
+    "bundledAssets": [
+      "creative-cloud.css",
+      "favicon.svg",
+      "fonts/047e9a130b09a20c-s.p.woff2",
+      "fonts/19874d4df76220a9-s.p.woff",
+      "img/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png",
+      "img/108f51ef93a6ae8415dd9970e911fc7776724983-528x594.jpg",
+      "img/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png",
+      "img/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png",
+      "img/4ed83aaf69587110c245dfd7e73d17e911a2dd45-3836x2162.jpg",
+      "img/5cea347ce6e3adf2aa75a8eb9f74d9ca2b247829-5760x3276-mobile.jpg",
+      "img/5cea347ce6e3adf2aa75a8eb9f74d9ca2b247829-5760x3276.jpg",
+      "img/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png",
+      "img/9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg",
+      "img/ca9795f0c5c0faa8bd08fa43fcf31c4308c4938d-5760x3840-mobile.jpg",
+      "img/ca9795f0c5c0faa8bd08fa43fcf31c4308c4938d-5760x3840.jpg",
+      "img/d2210d891d52ad696eaa760c7aa249bae5152fb9-528x594.jpg",
+      "img/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png",
+      "img/dc3d0cd29626902cc7493917d91c1f28e2749eca-528x594.jpg",
+      "img/f6c6609c01c4d945503edd7449ffcabde3926d45-1280x960.jpg",
+      "img/home/07440803e1ef48dc0ff2fc7fedebdfddaf4d7a8a-4261x2397.png",
+      "img/home/129f876481e332fc2eb2983b06a38ad6965b3219-1581x1577.jpg",
+      "img/home/13b6177b537aee0fc311a867ea938f16416e8670-3840x2160.jpg",
+      "img/home/193b7c17d0b9ba9832aa837088d6073df290c9db-1573x1577.jpg",
+      "img/home/22ea826ac886ac1bb600eb8d002ccc4cac025c94-1577x1577.jpg",
+      "img/home/3096111ca85f843d3166ab639118d2a4bf49ee68-667x1366.png",
+      "img/home/32b1bd536119dd0dc0d169dd92a94d48e1873e4f-2000x2000.jpg",
+      "img/home/4cd32b7ed6b779c6ad0b7cfb7c28ca7e23590f27-1376x745.png",
+      "img/home/4e0d8d4b86594d97174249e11e1038ca482a286d-1581x1577.jpg",
+      "img/home/545a8a5c075032702b281968a6a3635280b444b6-1577x1577.jpg",
+      "img/home/56be069f6a33d56f51d21d721eada2449ddf424b-3840x2160.png",
+      "img/home/60ed6714aad3abcb1f19c061e3edf9cf28ded384-3840x2160.jpg",
+      "img/home/6e018c78ac0527bd5501ed9c072d92a030967dff-688x731.png",
+      "img/home/7a478723f741b7c66f9f76ad116bc7d3fcfc05cd-3840x2160.jpg",
+      "img/home/7b29d8d228b95c915a72e1f9af07e60a164131eb-1056x745.png",
+      "img/home/7be0be63e18b838296b643302fc3b14e3b417a3c-1581x1577.jpg",
+      "img/home/986a154c29a0b0b406905a181aee041d6e81b6e1-1080x1080.jpg",
+      "img/home/a6bac4a969c736026e501c30b25c11a9ec4e3729-790x788.jpg",
+      "img/home/a72b959dfaf3ca04e3375c9511851b935cc10c8d-1080x1080.jpg",
+      "img/home/ab3eb3e52cbc7c03c2fd2b20877ad2983e80a05b-1573x1577.jpg",
+      "img/home/c636ca01af772df9c85329994673115863ca7dc3-3840x2160.jpg",
+      "img/home/c6fe737f52b942f826e4d505140b44e3641c536d-754x1498.jpg",
+      "img/home/d07d9fb521f25ca23fa887d2fb7a7c74606e89b5-2404x2144.jpg",
+      "img/home/d58d400d88f4d8e069580cd3444fbcd4ac38ea7a-3840x2160.png",
+      "img/home/e8db81271c7a6d437841aa4fcc6b896c975ac1a5-748x1376.jpg",
+      "img/pricing/41555aa1ac458b41a13ca8ffb51c70ac978ef72e-1920x1097.jpg",
+      "img/pricing/41555aa1ac458b41a13ca8ffb51c70ac978ef72e-750x1500.jpg",
+      "img/pricing/dd1705dcb4b45503d30981963c24e17a743ed1d2-1920x2031.png",
+      "img/whats-new/00ac01e4febd5eec7e3db57dc89f6fdbc1c8ed3d-2112x1400-mobile.jpg",
+      "img/whats-new/00ac01e4febd5eec7e3db57dc89f6fdbc1c8ed3d-2112x1400.jpg",
+      "img/whats-new/0250fb84881909e4f667fbcb1aea00361310633c-2112x1400-mobile.jpg",
+      "img/whats-new/0250fb84881909e4f667fbcb1aea00361310633c-2112x1400.jpg",
+      "img/whats-new/1871aedc4af015a122141725e23afd8e98c9ca57-1920x1275.jpg",
+      "img/whats-new/265544c0518f0e10aea129983ae1d3b59be0f9c4-1600x1200-mobile.jpg",
+      "img/whats-new/265544c0518f0e10aea129983ae1d3b59be0f9c4-1600x1200.jpg",
+      "img/whats-new/27e0a4dc33f1eee9d6a267696a84d7628d7892e5-1057x701.jpg",
+      "img/whats-new/31f7b80692771bb18ac9a083979dbb8820f1d323-5760x3840-mobile.jpg",
+      "img/whats-new/31f7b80692771bb18ac9a083979dbb8820f1d323-5760x3840.jpg",
+      "img/whats-new/36f83374c82643a9062cc130453d7455e30046fe-1996x1350.jpg",
+      "img/whats-new/3735f414152d138f3a6dfa350d6e84bf0a97bb99-1056x700.jpg",
+      "img/whats-new/37f0cd31d8a51275ac78887b6d6bb10a5c5e3350-1920x1275.jpg",
+      "img/whats-new/4577ad80a16f1caa1ea4e9c2042149e8a87304ad-2112x1400-mobile.jpg",
+      "img/whats-new/4577ad80a16f1caa1ea4e9c2042149e8a87304ad-2112x1400.jpg",
+      "img/whats-new/4a052b98f2b65a60502e2e23ed6b9e275a524075-2400x1350.jpg",
+      "img/whats-new/4cf0873b8aade1cfd7a9dbb2422a99f6ea4deb75-2048x1152.jpg",
+      "img/whats-new/501c7e02f80302da138cd3983e474d7605d7b319-1920x1275.jpg",
+      "img/whats-new/53efa11b5e728a34448fcb35e298da35564fb24a-1123x760.jpg",
+      "img/whats-new/5e8440569caa82894eabe9dc7321349470331052-1920x1275.jpg",
+      "img/whats-new/5eeb0a741e6aa62acf4c3dd7371118d5807e4185-2880x1921.jpg",
+      "img/whats-new/6c113305ad3e8b10a417e8f93d72ce41a1fc6485-1056x701.jpg",
+      "img/whats-new/6c71e18b016ffe6416feed78c257ec3f4cc56603-2112x1400-mobile.jpg",
+      "img/whats-new/6c71e18b016ffe6416feed78c257ec3f4cc56603-2112x1400.jpg",
+      "img/whats-new/6e28c89b7cf3d1e629ed87e15228af9979cf6a1b-1920x1275.jpg",
+      "img/whats-new/71c12b560def38c0dffaf79824f93a6799a92f3f-1920x1275.jpg",
+      "img/whats-new/761125b6b61bd6f9fa3ff2ac5b4d5b7577d992cf-1123x745.jpg",
+      "img/whats-new/79ff0bfd13d269172f4b5592608d6be24aa6c08b-3840x2160-mobile.jpg",
+      "img/whats-new/79ff0bfd13d269172f4b5592608d6be24aa6c08b-3840x2160.jpg",
+      "img/whats-new/986adc2908061112f6f627b6f33228757ddb3e62-2112x1400-mobile.jpg",
+      "img/whats-new/986adc2908061112f6f627b6f33228757ddb3e62-2112x1400.jpg",
+      "img/whats-new/a08b52a89cdf1ff296abffe9a481df3b778edb36-1920x1275.jpg",
+      "img/whats-new/a3beb218a9f9afff0e60434ab4757d88fe02e8ce-2112x1400-mobile.jpg",
+      "img/whats-new/a3beb218a9f9afff0e60434ab4757d88fe02e8ce-2112x1400.jpg",
+      "img/whats-new/a6f2305bedac972c5038d6b95ce2046fdf120f42-1920x1275.jpg",
+      "img/whats-new/aa387d9c706777b8eddf2aac8e1cee1034454ce8-1424x966-mobile.jpg",
+      "img/whats-new/aa387d9c706777b8eddf2aac8e1cee1034454ce8-1424x966.jpg",
+      "img/whats-new/b97444d983a7d8d4e1085e21b2a4fea85e8721c4-2112x1400-mobile.jpg",
+      "img/whats-new/b97444d983a7d8d4e1085e21b2a4fea85e8721c4-2112x1400.jpg",
+      "img/whats-new/c173574e85aeca77c036e36528fb9eb0b372aada-2400x1350.jpg",
+      "img/whats-new/c33517096bf5ab333bd90abc6c8c9602730772c9-2400x1350.jpg",
+      "img/whats-new/c4accc1a8c19902ffe58543548a2d6ae4a77a5e2-1920x1275.jpg",
+      "img/whats-new/d392a1273e7ab249b3bf72ee1a5aaf03fed9e764-3840x2160-mobile.jpg",
+      "img/whats-new/d392a1273e7ab249b3bf72ee1a5aaf03fed9e764-3840x2160.jpg",
+      "img/whats-new/d61f5dec15ff357c0c93cace9e8aaf6a7351a5fb-1920x1275.jpg",
+      "img/whats-new/dc9c6067ac39d4bf21f7490c85eb41b884d0b91b-4096x2311-mobile.jpg",
+      "img/whats-new/dc9c6067ac39d4bf21f7490c85eb41b884d0b91b-4096x2311.jpg",
+      "img/whats-new/ec034a0363483bc04b1104a8ffb77f4aabb176ea-1920x1275.jpg",
+      "img/whats-new/f42f73bd1cb6c7e83c7050ec574aa615bf529b4c-1920x1275.jpg",
+      "img/whats-new/f5cca0a2db09e867bcfd3ffda31ff307c52803d5-1123x745.jpg",
+      "img/whats-new/fcff3b0792ed060abc94f67c3541459841965e95-1920x1275.jpg",
+      "img/whats-new/fe0a03ce27af3d30efe1dddd994896552c7affd9-1920x1275.jpg",
+      "index.css",
+      "index.js",
+      "pricing.css",
+      "pricing.js",
+      "shared.css",
+      "shared.js",
+      "whats-new.css",
+      "whats-new.js"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 38
+      },
+      {
+        "slug": "pricing",
+        "file": "stardust/migrated/pricing/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "whats-new",
+        "file": "stardust/migrated/whats-new/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "creative-cloud",
+        "file": "stardust/migrated/creative-cloud/index.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "capture-to-campaign",
+        "file": "stardust/migrated/capture-to-campaign/index.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "capture-review-deliver",
+        "file": "stardust/migrated/capture-review-deliver/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "centralized-platform",
+        "file": "stardust/migrated/centralized-platform/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "photo-cloud-workflow",
+        "file": "stardust/migrated/photo-cloud-workflow/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "security",
+        "file": "stardust/migrated/security/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "stamp-enterprise",
+        "file": "stardust/migrated/stamp-enterprise/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "ai",
+        "file": "stardust/migrated/ai/index.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "drive",
+        "file": "stardust/migrated/drive/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "transfer",
+        "file": "stardust/migrated/transfer/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-supply-chain",
+        "file": "stardust/migrated/content-supply-chain/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "creative-management-platform",
+        "file": "stardust/migrated/creative-management-platform/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "customers",
+        "file": "stardust/migrated/customers/index.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "resources",
+        "file": "stardust/migrated/resources/index.html",
+        "assetsBundled": 1
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-10T14:44:00Z",
+      "rendered": [
+        "customers",
+        "resources"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

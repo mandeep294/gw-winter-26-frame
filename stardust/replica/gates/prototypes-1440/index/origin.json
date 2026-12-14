@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/",
+  "reference": {
+    "dir": "stardust/replica/gates/index-1440",
+    "capturedAt": "2026-12-10T08:20:30.876Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 6.97,
+    "variableRows": 4528,
+    "maskArg": "0:268,792:216,2692:536,3772:116,4052:696,4772:616,5652:656,6572:356,8172:216,8412:616,10832:236"
+  },
+  "note": "reused stardust/replica/gates/index-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T09:59:18.596Z"
+}

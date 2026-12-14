@@ -1,0 +1,80 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-10T12:46:41.212Z",
+  "url": "https://frame.io/stamp-enterprise",
+  "width": 1440,
+  "vh": 900,
+  "height": 6151,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 22,
+    "intervals": 13,
+    "chains": 9,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6151,
+    "pct": 1.01,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6151,
+    6151
+  ],
+  "noiseFloor": 1,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 5092,
+      "h": 236,
+      "pct": 37.2
+    }
+  ],
+  "variableShare": 3.84,
+  "maskArg": "5092:236",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-10T12:47:22.975Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

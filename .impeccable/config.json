@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "framegothic fallback",
+        "createdAt": "2026-12-10T06:56:43.926Z",
+        "reason": "replica same-design migration: face lifted verbatim from the source site CSS (stardust/current/assets/css/3316d1333256ac4f.css), no design delta permitted"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "neuemachinainktrap",
+        "createdAt": "2026-12-10T06:56:43.933Z",
+        "reason": "replica same-design migration: face lifted verbatim from the source site CSS (stardust/current/assets/css/3316d1333256ac4f.css), no design delta permitted"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "neuemachinainktrap fallback",
+        "createdAt": "2026-12-10T06:56:43.940Z",
+        "reason": "replica same-design migration: face lifted verbatim from the source site CSS (stardust/current/assets/css/3316d1333256ac4f.css), no design delta permitted"
+      }
+    ]
+  }
+}

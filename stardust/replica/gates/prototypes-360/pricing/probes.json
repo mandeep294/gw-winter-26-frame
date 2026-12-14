@@ -1,0 +1,67 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-10T10:02:52.657Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 373,
+   "textNodes": 595,
+   "controls": 151,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.ptable__switch-inner",
+    "path": "div.ptable__switch-inner > ul.ptable__switch-track > li.ptable__switch-slide > button.btn.btn--glass",
+    "text": "free $0/mo",
+    "cutMin": 138,
+    "cutMax": 138
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ptable__switch-inner",
+    "path": "ul.ptable__switch-track > li.ptable__switch-slide > button.btn.btn--glass > span",
+    "text": "$0/mo",
+    "cutMin": 41,
+    "cutMax": 41
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ptable__switch-inner",
+    "path": "li.ptable__switch-slide > button.btn.btn--glass > span > span.ptable__switch-title",
+    "text": "team",
+    "cutMin": 23,
+    "cutMax": 23
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 17,
+   "within": 137,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

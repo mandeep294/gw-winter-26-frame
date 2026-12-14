@@ -1,0 +1,350 @@
+{
+  "slug": "centralized-platform",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "creative-cloud",
+  "modules": [
+    "book-end",
+    "faq",
+    "hero",
+    "side-by-sides",
+    "speed-bump",
+    "text-over-image",
+    "touts"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "div",
+    "div",
+    "div"
+  ],
+  "canonShas": {
+    "header": "590e3e4068a0",
+    "footer": "73dffd734473",
+    "css": "2852cc75540c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frame.io | Centralized Platform",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "canonical": "https://frame.io/centralized-platform",
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frame.io | Centralized Platform",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "url": "https://frame.io/centralized-platform"
+  },
+  "migratedAt": "2026-12-10T12:06:42Z",
+  "designSha": "f93a55369a11",
+  "migrationJsonSha": "98b541000f9f",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "478be8b6b8f0",
+  "sourceProposedSha": "f343bb9054e7",
+  "fidelityTier": "sibling",
+  "archetypeSource": "creative-cloud",
+  "archetypeSha": "272794ed787b",
+  "variants": [
+    "side-by-sides-bleed"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /centralized-platform)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/drive",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/drive",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/ios-ipad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/transfer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/live",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy#my-personal-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de-de/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/es-es/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr-fr/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it-it/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ja-jp/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ko-kr/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pt-br/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ru-ru/centralized-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/zh-cn/centralized-platform",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "centralized-platform/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "centralized-platform/_meta.json",
+  "driverVersion": "1"
+}

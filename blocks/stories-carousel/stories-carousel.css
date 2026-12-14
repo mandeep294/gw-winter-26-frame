@@ -1,0 +1,495 @@
+/* Stories carousel, two-up (source Carousel_twoUp / CarouselSlide_*) + its section head */
+
+/* the section that holds the carousel (source wn-s2 background) */
+main > .section.stories-carousel-container {
+  background: linear-gradient(161deg, #101221 2.02%, #000 23.86%);
+}
+
+/* section head (source StandaloneText, rounded-top padding when it opens the section) */
+.stories-carousel .stories-carousel-head {
+  padding-bottom: 2.4rem;
+}
+
+.stories-carousel .stories-carousel-head.rt {
+  padding-top: 6.4rem;
+}
+
+.stories-carousel .lockup-title-split {
+  color: var(--color-alpha-light-50);
+}
+
+.stories-carousel .lockup-title em {
+  font-style: normal;
+  color: var(--color-grey-100);
+}
+
+.stories-carousel .lockup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.stories-carousel a.button.ghost {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+  --btn-hover-bg: var(--color-alpha-light-30);
+}
+
+.stories-carousel a.button.has-arrow {
+  gap: 0.6rem;
+}
+
+/* shadow slices sit in <picture> (as on the source); the picture fills its slice */
+.stories-carousel .shadow picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* the carousel */
+.stories-carousel .stories-carousel-module {
+  position: relative;
+  padding-top: 2.4rem;
+  padding-bottom: 16rem;
+}
+
+.stories-carousel .stories-carousel-grid {
+  position: relative;
+}
+
+.stories-carousel .stories-carousel-track {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 2.4rem;
+  transition: transform 0.6s var(--ease-basic-butter);
+  user-select: none;
+}
+
+.stories-carousel .stories-carousel-slide {
+  position: relative;
+  flex: 0 0 calc(100% - 2.5rem);
+  min-width: 0;
+  aspect-ratio: 0.75;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.stories-carousel .stories-carousel-inner {
+  position: relative;
+  display: flex;
+  height: 100%;
+  padding: 2.4rem;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+/* slide glow (source Shadow at the slide's scale): 37px up, 45px in, 149px past the right */
+.stories-carousel .stories-carousel-slide .shadow-bottom {
+  top: calc(100% - 37px);
+  width: calc(100% + 149px);
+}
+
+.stories-carousel .stories-carousel-slide .shadow-right {
+  left: calc(100% - 45px);
+  height: calc(100% - 37px);
+}
+
+.stories-carousel :is(.stories-carousel-media, .stories-carousel-overlay, .stories-carousel-dim) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.stories-carousel .stories-carousel-media {
+  backface-visibility: hidden;
+}
+
+.stories-carousel .stories-carousel-image,
+.stories-carousel .stories-carousel-image picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.stories-carousel .stories-carousel-image.is-desktop {
+  display: none;
+}
+
+.stories-carousel .stories-carousel-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stories-carousel .stories-carousel-image img.img-fade {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.stories-carousel .stories-carousel-image img.img-fade.is-loaded {
+  opacity: 1;
+}
+
+.stories-carousel .stories-carousel-overlay {
+  background: var(--overlay-medium);
+}
+
+.stories-carousel .stories-carousel-dim {
+  z-index: 2;
+  background: var(--overlay-dim80, rgb(0 0 0 / 80%));
+  border-radius: 1rem;
+  opacity: 0.5;
+  pointer-events: none;
+  transition: opacity 0.5s var(--ease-basic-butter);
+}
+
+.stories-carousel .stories-carousel-slide.is-active-m .stories-carousel-dim {
+  opacity: 0;
+}
+
+.stories-carousel .stories-carousel-lockup {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-basic-butter);
+}
+
+.stories-carousel .stories-carousel-slide.is-active-m .stories-carousel-lockup {
+  opacity: 1;
+}
+
+.stories-carousel .stories-carousel-graphic picture,
+.stories-carousel .stories-carousel-graphic img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: auto;
+}
+
+.stories-carousel .stories-carousel-title {
+  margin-top: auto;
+  text-wrap: balance;
+}
+
+.stories-carousel .stories-carousel-ctas {
+  display: flex;
+  margin-top: 1.6rem;
+}
+
+.stories-carousel .stories-carousel-ctas a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.stories-carousel .stories-carousel-dots {
+  display: flex;
+  justify-content: center;
+  grid-column: 1 / -1;
+  height: 1.3rem;
+  margin-top: 2.4rem;
+}
+
+.stories-carousel .stories-carousel-dots ul {
+  display: flex;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stories-carousel .stories-carousel-dots li {
+  opacity: 0.3;
+  transition: opacity 0.6s var(--ease-out, ease-out);
+}
+
+.stories-carousel .stories-carousel-dots li.is-active {
+  opacity: 1;
+}
+
+.stories-carousel .stories-carousel-dots button {
+  position: relative;
+  display: block;
+  width: 0.7rem;
+  height: 1rem;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 1rem;
+  background: none;
+}
+
+.stories-carousel .stories-carousel-dots button span {
+  position: absolute;
+  top: calc(50% - 0.35rem);
+  left: calc(50% - 0.35rem);
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--color-grey-100);
+}
+
+.stories-carousel .stories-carousel-arrows {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .stories-carousel .stories-carousel-head.rt {
+    padding-top: 9.6rem;
+  }
+
+  .stories-carousel .lockup-cols-8 {
+    grid-column: 1 / span 8;
+  }
+
+  .stories-carousel .stories-carousel-slide {
+    flex-basis: calc((100% - 2.4rem) / 2);
+    aspect-ratio: 1.5;
+  }
+
+  .stories-carousel .stories-carousel-image.is-desktop {
+    display: block;
+  }
+
+  .stories-carousel .stories-carousel-image.is-mobile {
+    display: none;
+  }
+
+  .stories-carousel .stories-carousel-inner {
+    overflow: visible;
+  }
+
+  .stories-carousel :is(.stories-carousel-media, .stories-carousel-overlay) {
+    overflow: hidden;
+    border-radius: 1rem;
+  }
+
+  .stories-carousel .stories-carousel-dim {
+    opacity: 1;
+  }
+
+  .stories-carousel .stories-carousel-slide.is-active .stories-carousel-dim {
+    opacity: 0;
+  }
+
+  .stories-carousel .stories-carousel-lockup {
+    opacity: 0.2;
+  }
+
+  .stories-carousel .stories-carousel-slide.is-active .stories-carousel-lockup {
+    opacity: 1;
+  }
+
+  .stories-carousel .stories-carousel-dots {
+    display: none;
+  }
+
+  .stories-carousel .stories-carousel-arrows {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    display: block;
+    width: 100vw;
+    height: 100%;
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+
+  .stories-carousel .stories-carousel-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 4.4rem;
+    height: 4.4rem;
+    margin-top: -2.2rem;
+    padding: 0;
+    border: 0;
+    border-radius: 100%;
+    background: var(--color-alpha-light-20);
+    box-shadow: inset 0 0 0 1px var(--color-alpha-light-5);
+    backdrop-filter: blur(15px);
+    cursor: pointer;
+    pointer-events: auto;
+  }
+
+  .stories-carousel .stories-carousel-arrow-icon svg {
+    display: block;
+    width: 4.4rem;
+    height: 4.4rem;
+  }
+
+  .stories-carousel .stories-carousel-arrow.prev {
+    left: 2.4rem;
+  }
+
+  .stories-carousel .stories-carousel-arrow.next {
+    right: 2.4rem;
+  }
+
+  .stories-carousel .stories-carousel-arrow.is-disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+@media (width >= 1240px) {
+  .stories-carousel .stories-carousel-head.rt {
+    padding-top: 12.4rem;
+  }
+
+  .stories-carousel .stories-carousel-arrow.prev {
+    left: 3.2rem;
+  }
+
+  .stories-carousel .stories-carousel-arrow.next {
+    right: 3.2rem;
+  }
+}
+
+/* the inline svg logo (source CarouselSlide graphic: drawn at its own size) */
+.stories-carousel .stories-carousel-graphic.is-inline {
+  width: var(--gw);
+  height: var(--gh);
+}
+
+.stories-carousel .stories-carousel-graphic svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.stories-carousel .stories-carousel-graphic [hidden] {
+  display: none;
+}
+
+/* `one-card` (source Carousel_oneCard + CarouselSlide oneCard, customers): one wide card,
+   the quote and its label bottom-left over a dimmed image */
+main > .section.stories-carousel-container:has(.stories-carousel.one-card) {
+  background: linear-gradient(161deg, #1b1d32 7.02%, #000 23.86%);
+}
+
+.stories-carousel.one-card .stories-carousel-module {
+  padding-top: calc(8.4rem + var(--corner-radius));
+  padding-bottom: 8rem;
+}
+
+.stories-carousel.one-card .stories-carousel-track {
+  gap: 0;
+  margin-inline: calc(var(--grid-margin) * -1);
+}
+
+.stories-carousel.one-card .stories-carousel-slide {
+  flex: 0 0 100%;
+  aspect-ratio: auto;
+  height: 83.7rem;
+  border-radius: 0;
+}
+
+.stories-carousel.one-card .stories-carousel-inner {
+  padding: 2.4rem 2.4rem 4rem;
+  border-radius: 0;
+}
+
+.stories-carousel.one-card .stories-carousel-overlay {
+  background: rgb(0 0 0 / 40%);
+}
+
+.stories-carousel.one-card .stories-carousel-title {
+  margin-top: 1.6rem;
+  font-size: 2rem;
+  line-height: 1.2;
+  text-wrap: wrap;
+  text-indent: -1rem; /* the quote hangs its opening mark (source indentTitle4Quote) */
+}
+
+.stories-carousel.one-card .stories-carousel-graphic {
+  margin-top: auto;
+}
+
+.stories-carousel.one-card .stories-carousel-label {
+  margin-top: 1.6rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  color: var(--color-grey-100);
+}
+
+.stories-carousel.one-card .stories-carousel-label em {
+  display: block;
+  font-style: normal;
+  color: var(--color-alpha-light-50);
+}
+
+.stories-carousel.one-card .stories-carousel-dots {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .stories-carousel.one-card .stories-carousel-module {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+
+  .stories-carousel.one-card .stories-carousel-track {
+    gap: 6.4rem;
+    margin-inline: -0.5rem;
+  }
+
+  .stories-carousel.one-card .stories-carousel-slide {
+    height: auto;
+    aspect-ratio: 1090 / 556;
+    border-radius: 1rem;
+  }
+
+  .stories-carousel.one-card .stories-carousel-inner {
+    padding: 6.4rem 9.3rem;
+    border-radius: 1rem;
+  }
+
+  .stories-carousel.one-card .stories-carousel-lockup {
+    width: 53.3rem;
+  }
+
+  .stories-carousel.one-card .stories-carousel-label em {
+    display: inline;
+  }
+}
+
+@media (width >= 1240px) {
+  .stories-carousel.one-card .stories-carousel-module {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+
+  .stories-carousel.one-card .stories-carousel-title {
+    font-size: 2.5rem;
+    line-height: 1.12;
+  }
+
+  .stories-carousel.one-card .stories-carousel-label {
+    font-size: 1.6rem;
+  }
+}
+
+.stories-carousel .stories-carousel-open-quote {
+  margin-right: -0.25em;
+  white-space: pre;
+}
+
+@media (width >= 768px) {
+  /* name — role (source title4Block_emWithDash) */
+  .stories-carousel.one-card .stories-carousel-label em::before {
+    margin: 0 1.2rem;
+    color: var(--color-grey-100);
+    content: '—';
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/photo-cloud-workflow",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/photo-cloud-workflow",
+    "capturedAt": "2026-12-10T12:40:53.560Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.99,
+    "variableRows": 272,
+    "maskArg": "3572:36,5732:236"
+  },
+  "note": "reused stardust/replica/gates/all-1440/photo-cloud-workflow/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T16:51:09.392Z"
+}

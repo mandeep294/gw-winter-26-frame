@@ -1,0 +1,27 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero-image-wall",
+  "title": "Hero image wall (source HeroImageWall_*)",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    { "part": "wall", "selector": ".hero-image-wall-wall", "description": "Scattered 4:3 rounded tiles at the source's measured places" },
+    { "part": "lockup", "selector": ".hero-image-wall-lockup" },
+    { "part": "title", "selector": ".hero-image-wall-title" },
+    { "part": "body", "selector": ".hero-image-wall-body" }
+  ],
+  "properties": [
+    { "name": "title", "type": "text", "required": true, "part": "title", "description": "h1, first row" },
+    { "name": "body", "type": "richtext", "part": "body" },
+    {
+      "name": "images",
+      "type": "list",
+      "part": "wall",
+      "description": "One image per row, in the source order (27 places)",
+      "of": [{ "name": "image", "type": "image", "required": true }]
+    }
+  ]
+}

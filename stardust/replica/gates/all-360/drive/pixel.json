@@ -1,0 +1,308 @@
+{
+  "a": "stardust/replica/gates/all-360/drive/origin.png",
+  "b": "stardust/replica/gates/all-360/drive/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5029,
+    "mode": "overlap"
+  },
+  "heightDelta": 4,
+  "differingPixels": 230196,
+  "pct": 13.18,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/drive/diff.png",
+  "masks": [
+    {
+      "yA": 3232,
+      "h": 176,
+      "yB": 3232
+    }
+  ],
+  "maskedRows": 176,
+  "textPct": 26.65,
+  "textBoxes": 89,
+  "textPixels": 285427,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 26.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 27.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 14.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 21.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 17.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5029,
+      "pct": 1.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.18,
+    "differingPixels": 164478,
+    "compared": {
+      "width": 360,
+      "height": 4976,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 341,
+        "shift": 48,
+        "cumulative": 48
+      },
+      {
+        "y": 1284,
+        "shift": 31,
+        "cumulative": 79
+      },
+      {
+        "y": 2519,
+        "shift": -79,
+        "cumulative": 0
+      },
+      {
+        "y": 2747,
+        "shift": -44,
+        "cumulative": -44
+      },
+      {
+        "y": 3234,
+        "shift": 42,
+        "cumulative": -2
+      },
+      {
+        "y": 3553,
+        "shift": -1,
+        "cumulative": -3
+      },
+      {
+        "y": 5032,
+        "shift": -1,
+        "cumulative": -4
+      }
+    ],
+    "maxOffset": 79,
+    "totalShift": 246,
+    "insertedRows": 121,
+    "deletedRows": 125,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 24.6,
+        "unaligned": 26.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.2,
+        "unaligned": 27.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 14.7,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.9,
+        "unaligned": 21.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.6,
+        "unaligned": 10.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 26.8,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 11.5,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.9,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.5,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5033,
+        "pct": 3.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/drive/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 50,
+    "totalShift": 246,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 246px total — +48px at y=341, +31px at y=1284, −79px at y=2519, −44px at y=2747, +42px at y=3234, −1px at y=3553, … 1 more (bound 50px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.86%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/drive",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/drive",
+      "source": "https://frame.io/drive",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "b1a06eb3311a82ac",
+      "options": "bf5047b0a5c65691",
+      "reference": "85733dc6e9f5ec54",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "e775a31dfbcb1d14",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "dbb7b94ead650172",
+      "shared code": "88e7f1bd6952be52",
+      "block book-end": "dca795d7d521c234",
+      "block faq": "05787afa1c2d83d4",
+      "block hero-gradient": "8ce9bfb1495afd87",
+      "block standalone-media": "16f23ed7de3b094b",
+      "block touts": "1f70514ec4b830e0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 5,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 14,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 72,
+          "controls": 55,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 71,
+          "controls": 53,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 5,
+          "within": 10,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T18:32:58.730Z"
+  }
+}

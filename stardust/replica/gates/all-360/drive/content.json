@@ -1,0 +1,4078 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T18:32:34.825Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/drive",
+  "at": "2026-12-10T18:32:34.638Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5033,
+  "root": "main#page-wrapper",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationInner__zlXmn.global_grid__4e_JW > div.Navigation_left__dy5ft > a.Navigation_logoLeft__Nk3b3",
+    "x": 24,
+    "y": 19,
+    "w": 30,
+    "h": 34,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > a.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 246,
+    "y": 29,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.NavMobile_container__89OwP > div.NavMobile_navMobileRight__ZkWiw > button.ToggleButton_navMobileButton__WW3qe",
+    "x": 314,
+    "y": 26,
+    "w": 25,
+    "h": 20,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroScreen_heroInner__GYU4u > div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > span#285bc5161098",
+    "x": 24,
+    "y": 152,
+    "w": 312,
+    "h": 11,
+    "text": "FRAME.IO DRIVE"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroScreen_heroInner__GYU4u > div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > h1#333f321c6b64",
+    "x": 24,
+    "y": 175,
+    "w": 312,
+    "h": 145,
+    "level": 1,
+    "text": "a better way to handle creative files."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > h1#333f321c6b64 > span",
+    "x": 24,
+    "y": 172,
+    "w": 257,
+    "h": 150,
+    "text": "A better way to handle creative files."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroScreen_heroInner__GYU4u > div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > p#342bb4f6fe91",
+    "x": 24,
+    "y": 332,
+    "w": 312,
+    "h": 121,
+    "text": "Frame.io Drive lets you upload and download large files fast — or skip the downl"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 477,
+    "w": 312,
+    "h": 38,
+    "text": "download for macos (apple silicon)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 477,
+    "w": 312,
+    "h": 38,
+    "label": "trigger",
+    "value": "download for macos (apple silicon)",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 531,
+    "w": 312,
+    "h": 38,
+    "text": "download for macos (intel)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 531,
+    "w": 312,
+    "h": 38,
+    "label": "trigger",
+    "value": "download for macos (intel)",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 585,
+    "w": 312,
+    "h": 38,
+    "text": "download for windows"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.HeroScreen_content__wfE72 > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 24,
+    "y": 585,
+    "w": 312,
+    "h": 38,
+    "label": "trigger",
+    "value": "download for windows",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroScreen_uiContainerInner__b05xz > picture > img.HeroScreen_media__lMCy2.Image_image__4HGeB",
+    "x": 11,
+    "y": 676,
+    "w": 338,
+    "h": 187,
+    "text": "dark mode project management interface displaying the 'sprin",
+    "file": "e1bcbd161c93cd9d5c656515eb28e232989c5b4b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 833,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 833,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 833,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#6463cd5cd536",
+    "x": 24,
+    "y": 952,
+    "w": 312,
+    "h": 11,
+    "text": "Reliability and Speed"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#a835a7f29f99",
+    "x": 24,
+    "y": 975,
+    "w": 312,
+    "h": 104,
+    "level": 2,
+    "text": "instant file access. fast transfers. no interruptions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#8ec5222ae4cb",
+    "x": 24,
+    "y": 1090,
+    "w": 312,
+    "h": 121,
+    "text": "Connect Frame.io projects to your Mac or Windows desktop and work directly from "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#05a28f33ae8b",
+    "x": 24,
+    "y": 1278,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "stream your files instantly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#aa6a6767557e",
+    "x": 24,
+    "y": 1301,
+    "w": 312,
+    "h": 87,
+    "text": "Mount your Frame.io projects directly on your desktop and stream media directly "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#4b22fbfa8825",
+    "x": 24,
+    "y": 1446,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "transfers that don’t fail"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#c9ad98c11110",
+    "x": 24,
+    "y": 1470,
+    "w": 312,
+    "h": 65,
+    "text": "Uploads and downloads automatically resume if your connection drops. No restarts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#a629abe038a4",
+    "x": 24,
+    "y": 1593,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "move large files fast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#d113086faddc",
+    "x": 24,
+    "y": 1617,
+    "w": 312,
+    "h": 65,
+    "text": "Move large files and entire projects in minutes instead of hours with industry-l"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 1711,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 1711,
+    "w": 109,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 305,
+    "y": 1711,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 25,
+    "y": 1980,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 220,
+    "y": 1980,
+    "w": 61,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 281,
+    "y": 1980,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 281,
+    "y": 1830,
+    "w": 195,
+    "h": 150,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.GlassWrapper_glassWrapper__v7ny9 > div.GlassWrapper_glassWrapperContent__L5PB1 > button.UIButtonBase_uiButton__O5h6Y.ButtonPlay_buttonPlay__aSv9h",
+    "x": 160,
+    "y": 1900,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img.Video_thumbnail__SvFQE.Video_shown__Hhp71",
+    "x": 29,
+    "y": 1835,
+    "w": 302,
+    "h": 170,
+    "text": "",
+    "file": "2497eb95bc1308b68dd9db0b0c26a18470cf0732"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.PortableText_portableText__iCL6x.Faq_content__VItbH > h2#f5f94ea60b7e",
+    "x": 24,
+    "y": 2126,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Faq_content__VItbH > h2#f5f94ea60b7e > span",
+    "x": 24,
+    "y": 2125,
+    "w": 304,
+    "h": 29,
+    "text": "Frequently asked questions"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2187,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io drive?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2187,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io drive?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2271,
+    "w": 312,
+    "h": 39,
+    "text": "does frame.io drive replace the transfer app?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2271,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "does frame.io drive replace the transfer app?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2375,
+    "w": 312,
+    "h": 39,
+    "text": "does frame.io drive replace frame.io?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2375,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "does frame.io drive replace frame.io?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2479,
+    "w": 312,
+    "h": 39,
+    "text": "do i need frame.io drive to access mounted storage?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2479,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "do i need frame.io drive to access mounted storage?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2583,
+    "w": 312,
+    "h": 39,
+    "text": "how much is frame.io drive? does mounted storage cost extra?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX > button.AccordionItem_header__GBa0C.FaqItem_question__IbZrz",
+    "x": 24,
+    "y": 2583,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "how much is frame.io drive? does mounted storage cost extra?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BookEnd_container__ubcoM.global_grid__4e_JW > div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > h2#e5f762f15177",
+    "x": 24,
+    "y": 2815,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "get frame.io drive for free"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 34,
+    "y": 2868,
+    "w": 292,
+    "h": 38,
+    "text": "download for macos (apple silicon)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 34,
+    "y": 2868,
+    "w": 292,
+    "h": 38,
+    "label": "trigger",
+    "value": "download for macos (apple silicon)",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 63,
+    "y": 2922,
+    "w": 234,
+    "h": 38,
+    "text": "download for macos (intel)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 63,
+    "y": 2922,
+    "w": 234,
+    "h": 38,
+    "label": "trigger",
+    "value": "download for macos (intel)",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 79,
+    "y": 2975,
+    "w": 203,
+    "h": 38,
+    "text": "download for windows"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 79,
+    "y": 2975,
+    "w": 203,
+    "h": 38,
+    "label": "trigger",
+    "value": "download for windows",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img.Video_thumbnail__SvFQE.Video_shown__Hhp71",
+    "x": -420,
+    "y": 3173,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowPrimary__ofbyn.global_grid__4e_JW > div.Footer_columnLogo__ZmOOW > a",
+    "x": 24,
+    "y": 3443,
+    "w": 312,
+    "h": 34,
+    "text": "",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 3525,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3552,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3587,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3621,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3656,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3691,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3726,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3760,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3795,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3830,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 3897,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3924,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3958,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 3993,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4028,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4063,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4097,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4132,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4167,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 4234,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4260,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4295,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4330,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4365,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 4431,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4458,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4493,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4528,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 24,
+    "y": 4594,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > button.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 24,
+    "y": 4621,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4652,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 24,
+    "y": 4687,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > a.AdobeLogo_adobeLogo__DGZYd",
+    "x": 24,
+    "y": 4796,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > span.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U",
+    "x": 55,
+    "y": 4798,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 4824,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 4852,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > button#manage-cookies",
+    "x": 24,
+    "y": 4880,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 24,
+    "y": 4908,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 4936,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 24,
+    "y": 4936,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 24,
+    "y": 4992,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 50,
+    "y": 4992,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 76,
+    "y": 4992,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 102,
+    "y": 4992,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 71,
+    "controls": 53,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/drive",
+  "at": "2026-12-10T18:32:31.511Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5029,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > span.announcement-link > a",
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 26,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-wrapper > div.announcement > button.announcement-close",
+    "x": 326,
+    "y": 12,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo > p > a",
+    "x": 24,
+    "y": 67,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logo",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > a.text-link",
+    "x": 246,
+    "y": 77,
+    "w": 46,
+    "h": 14,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "text": "toggle mobile navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-mobile > div.nav-mobile-right > button.nav-toggle",
+    "x": 316,
+    "y": 72,
+    "w": 20,
+    "h": 25,
+    "label": "toggle mobile navigation",
+    "value": "toggle mobile navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-gradient-content > div.hero-gradient-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 196,
+    "w": 312,
+    "h": 11,
+    "text": "FRAME.IO DRIVE"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-gradient-content > div.hero-gradient-title.t-title1 > h1#a-better-way-tohandle-creative-files",
+    "x": 24,
+    "y": 223,
+    "w": 312,
+    "h": 145,
+    "level": 1,
+    "text": "a better way to handle creative files."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-gradient-content > div.hero-gradient-body > p",
+    "x": 24,
+    "y": 380,
+    "w": 312,
+    "h": 121,
+    "text": "Frame.io Drive lets you upload and download large files fast — or skip the downl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-gradient-buttons > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 525,
+    "w": 312,
+    "h": 38,
+    "text": "download for macos (apple silicon)",
+    "href": "/latest/downloads/darwin/arm64/Frame.io%20Drive.pkg"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-gradient-buttons > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 579,
+    "w": 312,
+    "h": 38,
+    "text": "download for macos (intel)",
+    "href": "/latest/downloads/darwin/x64/Frame.io%20Drive.pkg"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-gradient-buttons > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 633,
+    "w": 312,
+    "h": 38,
+    "text": "download for windows",
+    "href": "/latest/downloads/win32/x64/Frame.io%20Drive.exe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.glass-content > picture > img",
+    "x": 21,
+    "y": 724,
+    "w": 318,
+    "h": 179,
+    "text": "dark mode project management interface displaying the 'sprin",
+    "file": "media_1280c49b784bf441a1a9c374d116dff73a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 24,
+    "y": 1024,
+    "w": 312,
+    "h": 11,
+    "text": "Reliability and Speed"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-title.t-title2 > h2#instant-file-access-fast-transfers-no-interruptions",
+    "x": 24,
+    "y": 1046,
+    "w": 312,
+    "h": 104,
+    "level": 2,
+    "text": "instant file access. fast transfers. no interruptions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-center > div.lockup-body > p",
+    "x": 24,
+    "y": 1162,
+    "w": 312,
+    "h": 121,
+    "text": "Connect Frame.io projects to your Mac or Windows desktop and work directly from "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1331,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#stream-your-files-instantly",
+    "x": 24,
+    "y": 1357,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "stream your files instantly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1381,
+    "w": 312,
+    "h": 87,
+    "text": "Mount your Frame.io projects directly on your desktop and stream media directly "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1500,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#transfers-that-dont-fail",
+    "x": 24,
+    "y": 1526,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "transfers that don’t fail"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1549,
+    "w": 312,
+    "h": 65,
+    "text": "Uploads and downloads automatically resume if your connection drops. No restarts"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 24,
+    "y": 1647,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#move-large-files-fast",
+    "x": 24,
+    "y": 1673,
+    "w": 312,
+    "h": 20,
+    "level": 6,
+    "text": "move large files fast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 24,
+    "y": 1696,
+    "w": 312,
+    "h": 65,
+    "text": "Move large files and entire projects in minutes instead of hours with industry-l"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.glass-content > picture > img",
+    "x": 29,
+    "y": 1914,
+    "w": 302,
+    "h": 170,
+    "text": "",
+    "file": "media_1afeed9425976c1d87b673731929afb6e2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.standalone-media-media > div.glass.standalone-media-glass > div.standalone-media-play",
+    "x": 156,
+    "y": 1975,
+    "w": 48,
+    "h": 48,
+    "text": "play"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-inner.fio-grid > div.faq-title.t-title3 > h2#frequentlyasked-questions",
+    "x": 24,
+    "y": 2237,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-title.t-title3 > h2#frequentlyasked-questions > span",
+    "x": 24,
+    "y": 2236,
+    "w": 304,
+    "h": 29,
+    "text": "Frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#what-is-frameio-drive",
+    "x": 24,
+    "y": 2298,
+    "w": 312,
+    "h": 20,
+    "level": 3,
+    "text": "what is frame.io drive?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-drive > span#faq-1-1-q",
+    "x": 24,
+    "y": 2298,
+    "w": 312,
+    "h": 20,
+    "text": "what is frame.io drive?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#what-is-frameio-drive > span#faq-1-1-q",
+    "x": 24,
+    "y": 2298,
+    "w": 312,
+    "h": 20,
+    "label": "trigger",
+    "value": "what is frame.io drive?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#does-frameio-drive-replace-the-transfer-app",
+    "x": 24,
+    "y": 2383,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "does frame.io drive replace the transfer app?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#does-frameio-drive-replace-the-transfer-app > span#faq-2-2-q",
+    "x": 24,
+    "y": 2383,
+    "w": 312,
+    "h": 39,
+    "text": "does frame.io drive replace the transfer app?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#does-frameio-drive-replace-the-transfer-app > span#faq-2-2-q",
+    "x": 24,
+    "y": 2383,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "does frame.io drive replace the transfer app?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#does-frameio-drive-replace-frameio",
+    "x": 24,
+    "y": 2487,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "does frame.io drive replace frame.io?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#does-frameio-drive-replace-frameio > span#faq-3-3-q",
+    "x": 24,
+    "y": 2487,
+    "w": 312,
+    "h": 39,
+    "text": "does frame.io drive replace frame.io?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#does-frameio-drive-replace-frameio > span#faq-3-3-q",
+    "x": 24,
+    "y": 2487,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "does frame.io drive replace frame.io?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#do-i-need-frameio-drive-to-access-mounted-storage",
+    "x": 24,
+    "y": 2591,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "do i need frame.io drive to access mounted storage?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#do-i-need-frameio-drive-to-access-mounted-storage > span#faq-4-4-q",
+    "x": 24,
+    "y": 2591,
+    "w": 312,
+    "h": 39,
+    "text": "do i need frame.io drive to access mounted storage?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#do-i-need-frameio-drive-to-access-mounted-storage > span#faq-4-4-q",
+    "x": 24,
+    "y": 2591,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "do i need frame.io drive to access mounted storage?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > div.accordion-item-header.t-title6 > h3#how-much-is-frameio-drive-does-mounted-storage-cost-extra",
+    "x": 24,
+    "y": 2695,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "how much is frame.io drive? does mounted storage cost extra?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#how-much-is-frameio-drive-does-mounted-storage-cost-extra > span#faq-5-5-q",
+    "x": 24,
+    "y": 2695,
+    "w": 312,
+    "h": 39,
+    "text": "how much is frame.io drive? does mounted storage cost extra?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item-header.t-title6 > h3#how-much-is-frameio-drive-does-mounted-storage-cost-extra > span#faq-5-5-q",
+    "x": 24,
+    "y": 2695,
+    "w": 312,
+    "h": 39,
+    "label": "trigger",
+    "value": "how much is frame.io drive? does mounted storage cost extra?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-content > div.book-end-title.t-title3 > h2#get-frameio-drive-for-free",
+    "x": 24,
+    "y": 2771,
+    "w": 312,
+    "h": 29,
+    "level": 2,
+    "text": "get frame.io drive for free"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-buttons > p.button-wrapper > a.button.secondary",
+    "x": 34,
+    "y": 2823,
+    "w": 292,
+    "h": 38,
+    "text": "download for macos (apple silicon)",
+    "href": "/latest/downloads/darwin/arm64/Frame.io%20Drive.pkg"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-buttons > p.button-wrapper > a.button.secondary",
+    "x": 63,
+    "y": 2877,
+    "w": 234,
+    "h": 38,
+    "text": "download for macos (intel)",
+    "href": "/latest/downloads/darwin/x64/Frame.io%20Drive.pkg"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-buttons > p.button-wrapper > a.button.secondary",
+    "x": 79,
+    "y": 2931,
+    "w": 203,
+    "h": 38,
+    "text": "download for windows",
+    "href": "/latest/downloads/win32/x64/Frame.io%20Drive.exe"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.footer-video > picture > img",
+    "x": -420,
+    "y": 3128,
+    "w": 1200,
+    "h": 600,
+    "text": "",
+    "file": "media_1123a592a25f967a645eccf43ecc2fd90d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 3441,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logotype",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 3523,
+    "w": 312,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3549,
+    "w": 174,
+    "h": 35,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3584,
+    "w": 132,
+    "h": 35,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3619,
+    "w": 124,
+    "h": 35,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3654,
+    "w": 142,
+    "h": 35,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3688,
+    "w": 85,
+    "h": 35,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3723,
+    "w": 132,
+    "h": 35,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3758,
+    "w": 69,
+    "h": 35,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3793,
+    "w": 95,
+    "h": 35,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3827,
+    "w": 59,
+    "h": 19,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 3894,
+    "w": 312,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3921,
+    "w": 44,
+    "h": 35,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3956,
+    "w": 135,
+    "h": 35,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3990,
+    "w": 105,
+    "h": 35,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4025,
+    "w": 93,
+    "h": 35,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4060,
+    "w": 69,
+    "h": 35,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4095,
+    "w": 110,
+    "h": 35,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4129,
+    "w": 91,
+    "h": 35,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4164,
+    "w": 46,
+    "h": 19,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 4231,
+    "w": 312,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4258,
+    "w": 78,
+    "h": 35,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4293,
+    "w": 76,
+    "h": 35,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4327,
+    "w": 61,
+    "h": 35,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4362,
+    "w": 160,
+    "h": 19,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 4429,
+    "w": 312,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4456,
+    "w": 52,
+    "h": 35,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4490,
+    "w": 54,
+    "h": 35,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4525,
+    "w": 146,
+    "h": 19,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 24,
+    "y": 4592,
+    "w": 312,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4619,
+    "w": 113,
+    "h": 31,
+    "text": "talk with sales",
+    "href": "/drive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4650,
+    "w": 68,
+    "h": 35,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4684,
+    "w": 80,
+    "h": 19,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > a",
+    "x": 24,
+    "y": 4793,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > span.site-footer-copyright-text",
+    "x": 55,
+    "y": 4795,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4821,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4849,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4877,
+    "w": 312,
+    "h": 12,
+    "text": "cookie preferences",
+    "href": "/drive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4905,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 4933,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 24,
+    "y": 4933,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 24,
+    "y": 4989,
+    "w": 16,
+    "h": 16,
+    "text": "instagram",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 50,
+    "y": 4989,
+    "w": 16,
+    "h": 16,
+    "text": "youtube",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 76,
+    "y": 4989,
+    "w": 16,
+    "h": 16,
+    "text": "facebook",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 102,
+    "y": 4989,
+    "w": 16,
+    "h": 16,
+    "text": "twitter",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 72,
+    "controls": 55,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "a better way to handle creative files.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 3,
+    "text": 2,
+    "image": 4
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES",
+    "CONTROL MISSING",
+    "CONTROL MISSING",
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "instant file access. fast transfers. no interruptions.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 5,
+    "image": 8
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 5,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 5,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "get frame.io drive for free",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 3,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 1
+   },
+   "findings": [
+    "CONTROL MISSING",
+    "CONTROL MISSING",
+    "CONTROL MISSING"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"what is frame.io drive?\" (y 2298) has no origin heading",
+   "text": "what is frame.io drive?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"does frame.io drive replace the transfer app?\" (y 2383) has no origin heading",
+   "text": "does frame.io drive replace the transfer app?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"does frame.io drive replace frame.io?\" (y 2487) has no origin heading",
+   "text": "does frame.io drive replace frame.io?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"do i need frame.io drive to access mounted storage?\" (y 2591) has no origin heading",
+   "text": "do i need frame.io drive to access mounted storage?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"how much is frame.io drive? does mounted storage cost extra?\" (y 2695) has no origin heading",
+   "text": "how much is frame.io drive? does mounted storage cost extra?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"a better way to handle creative files.\": 4 origin → 1 served visible",
+   "band": 1,
+   "origin": 4,
+   "eds": 1,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "trigger = \"download for macos (apple silicon)\" (band \"a better way to handle creative files.\") has no served counterpart",
+   "band": 1,
+   "label": "trigger",
+   "value": "download for macos (apple silicon)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "trigger = \"download for macos (intel)\" (band \"a better way to handle creative files.\") has no served counterpart",
+   "band": 1,
+   "label": "trigger",
+   "value": "download for macos (intel)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "trigger = \"download for windows\" (band \"a better way to handle creative files.\") has no served counterpart",
+   "band": 1,
+   "label": "trigger",
+   "value": "download for windows"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"play\" served in band \"instant file access. fast transfers. no interruptions.\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "play"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"instant file access. fast transfers. no interruptions.\": 8 origin → 4 served visible",
+   "band": 2,
+   "origin": 8,
+   "eds": 4,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "trigger = \"download for macos (apple silicon)\" (band \"get frame.io drive for free\") has no served counterpart",
+   "band": 4,
+   "label": "trigger",
+   "value": "download for macos (apple silicon)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "trigger = \"download for macos (intel)\" (band \"get frame.io drive for free\") has no served counterpart",
+   "band": 4,
+   "label": "trigger",
+   "value": "download for macos (intel)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "trigger = \"download for windows\" (band \"get frame.io drive for free\") has no served counterpart",
+   "band": 4,
+   "label": "trigger",
+   "value": "download for windows"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 5,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 14,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 246,
+    "y": 28,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 151,
+    "w": 113,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 172,
+    "w": 249,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 220,
+    "w": 49,
+    "h": 53
+   },
+   {
+    "x": 73,
+    "y": 220,
+    "w": 133,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 269,
+    "w": 257,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 333,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 357,
+    "w": 296,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 382,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 406,
+    "w": 288,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 430,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 488,
+    "w": 244,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": 541,
+    "w": 186,
+    "h": 16
+   },
+   {
+    "x": 103,
+    "y": 595,
+    "w": 155,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 951,
+    "w": 168,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 974,
+    "w": 246,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1008,
+    "w": 191,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1043,
+    "w": 222,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1091,
+    "w": 300,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1116,
+    "w": 304,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1140,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1164,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1189,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1278,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1302,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1324,
+    "w": 306,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1346,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1368,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1446,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1471,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1493,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1514,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1593,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1618,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1639,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1661,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2125,
+    "w": 125,
+    "h": 29
+   },
+   {
+    "x": 149,
+    "y": 2125,
+    "w": 179,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2187,
+    "w": 165,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2271,
+    "w": 224,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2291,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2375,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2395,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2479,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2499,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2583,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2603,
+    "w": 204,
+    "h": 18
+   },
+   {
+    "x": 34,
+    "y": 2814,
+    "w": 292,
+    "h": 29
+   },
+   {
+    "x": 58,
+    "y": 2878,
+    "w": 244,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": 2932,
+    "w": 186,
+    "h": 16
+   },
+   {
+    "x": 103,
+    "y": 2986,
+    "w": 155,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3524,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3552,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3587,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3621,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3656,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3691,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3726,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3760,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3795,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3830,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3896,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3924,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3958,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3993,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4028,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4063,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4097,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4132,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4167,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4233,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4260,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4295,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4330,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4365,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4430,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4458,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4493,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4528,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4593,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4619,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4652,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4687,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 4798,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4824,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4852,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4880,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4908,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 4946,
+    "w": 56,
+    "h": 12
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 11,
+    "w": 289,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 23,
+    "w": 114,
+    "h": 14
+   },
+   {
+    "x": 246,
+    "y": 76,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 195,
+    "w": 113,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 220,
+    "w": 249,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 268,
+    "w": 40,
+    "h": 53
+   },
+   {
+    "x": 64,
+    "y": 268,
+    "w": 133,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 317,
+    "w": 257,
+    "h": 53
+   },
+   {
+    "x": 24,
+    "y": 381,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 405,
+    "w": 296,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 430,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 454,
+    "w": 288,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 478,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 536,
+    "w": 244,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": 589,
+    "w": 186,
+    "h": 16
+   },
+   {
+    "x": 103,
+    "y": 643,
+    "w": 155,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 1023,
+    "w": 168,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 1045,
+    "w": 246,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1080,
+    "w": 191,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1114,
+    "w": 222,
+    "h": 36
+   },
+   {
+    "x": 24,
+    "y": 1163,
+    "w": 300,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1187,
+    "w": 304,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1211,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1236,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1260,
+    "w": 104,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1357,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1382,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1404,
+    "w": 306,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1425,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1447,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1526,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1550,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1572,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1594,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1673,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1697,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1719,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1741,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2236,
+    "w": 125,
+    "h": 29
+   },
+   {
+    "x": 149,
+    "y": 2236,
+    "w": 179,
+    "h": 29
+   },
+   {
+    "x": 24,
+    "y": 2298,
+    "w": 165,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2383,
+    "w": 224,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2402,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2487,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2506,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2591,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2610,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2695,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2714,
+    "w": 204,
+    "h": 18
+   },
+   {
+    "x": 34,
+    "y": 2770,
+    "w": 292,
+    "h": 29
+   },
+   {
+    "x": 58,
+    "y": 2834,
+    "w": 244,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": 2887,
+    "w": 186,
+    "h": 16
+   },
+   {
+    "x": 103,
+    "y": 2941,
+    "w": 155,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3522,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3549,
+    "w": 162,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3584,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3619,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3654,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3688,
+    "w": 73,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3723,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3758,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3793,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3827,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3893,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 3921,
+    "w": 32,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3956,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3990,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4025,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4060,
+    "w": 57,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4095,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4129,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4164,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4230,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4258,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4293,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4327,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4362,
+    "w": 160,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4428,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4456,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4490,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4525,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4591,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4617,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4650,
+    "w": 56,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4684,
+    "w": 80,
+    "h": 18
+   },
+   {
+    "x": 55,
+    "y": 4795,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4821,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4849,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4877,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 24,
+    "y": 4905,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 56,
+    "y": 4943,
+    "w": 56,
+    "h": 12
+   }
+  ]
+ }
+}

@@ -1,0 +1,255 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing",
+        "unique",
+        "listing",
+        "program"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-10T10:59:09Z",
+      "endedAt": "2026-12-10T11:25:24.379Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "structuralChromeDeltas": 0
+        },
+        "1440": {
+          "structuralChromeDeltas": 0
+        },
+        "crop": "deferred to first archetype (no page on origin yet)",
+        "chrome": "deferred to first archetype; local structural 0/0"
+      },
+      "verdict": "foundation: styles+fonts+header+footer live, nav/footer published, lint clean, chrome-parity 1440 deferred to first archetype / 360 deferred to first archetype, tokens check 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "pages": 1,
+      "slugs": [
+        "creative-cloud"
+      ],
+      "startedAt": "2026-12-10T11:25:32.373Z",
+      "endedAt": "2026-12-10T12:02:21.271Z",
+      "blocks": 8,
+      "gates": {
+        "360": {
+          "creative-cloud": "0.78%, dh +1px, clip 0, missing 0"
+        },
+        "1440": {
+          "creative-cloud": "0.25%, dh -1px, clip 0, missing 0"
+        },
+        "crop": "header 0.22%/0.27%, footer 0.05%/1.47%",
+        "chrome": "parity quiet 1440 + 360"
+      },
+      "verdict": "archetype-program: pages 1/1 live, blocks 8, gate 1440 0.25% / 360 0.78%, requests 2"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "slugs": [
+        "index"
+      ],
+      "startedAt": "2026-12-10T12:02:36.582Z",
+      "endedAt": "2026-12-10T12:48:03.111Z",
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "index": "2.7% aligned, dh +22, clip 0, missing 0 (hidden bento shadow units waived)"
+        },
+        "1440": {
+          "index": "5.84% aligned, dh +25, clip 0, missing 0"
+        },
+        "crop": "360 header 0.22% footer 0.73%",
+        "chrome": "foundation frozen, parity from archetype-program"
+      },
+      "verdict": "archetype-landing: pages 1/1 live, blocks 9 new (+4 shared blocks given variants), gate 1440 5.84% / 360 2.7%, requests 2"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "pages": 1,
+      "slugs": [
+        "whats-new"
+      ],
+      "startedAt": "2026-12-10T14:20:44.970Z",
+      "endedAt": "2026-12-10T14:41:26.749Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "whats-new": "2.3% aligned, dh 0, clip 0, missing 0 (shadow-slice units waived)"
+        },
+        "1440": {
+          "whats-new": "1.28% aligned, dh -1, clip 0, missing 0"
+        }
+      },
+      "verdict": "archetype-listing: pages 1/1 live, blocks 2 new + 2 variants, gate 1440 1.28% / 360 2.3%, requests 1"
+    },
+    "archetype-unique": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "unique"
+      ],
+      "pages": 1,
+      "slugs": [
+        "pricing"
+      ],
+      "startedAt": "2026-12-10T14:44:47.889Z",
+      "endedAt": "2026-12-10T15:29:22.509Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "pricing": "1.65% aligned, dh 1, clip 0, missing 0"
+        },
+        "1440": {
+          "pricing": "1.32%, dh 0, clip 0, missing 0"
+        }
+      },
+      "verdict": "archetype-unique: pages 1/1 live, blocks 2 new + 6 variants, gate 1440 1.32% / 360 1.65%, requests 0; shared faq.js title-break space fix re-verify at gate-all"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "pages": 2,
+      "slugs": [
+        "customers",
+        "resources"
+      ],
+      "startedAt": "2026-12-10T14:44:47.889Z",
+      "endedAt": "2026-12-10T15:18:37.140Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "customers": "6.59% aligned dh -4",
+          "resources": "7.79% aligned dh -243"
+        },
+        "1440": {
+          "customers": "7.34% aligned dh +26",
+          "resources": "5.56% dh -283 (4.8%)"
+        }
+      },
+      "verdict": "cluster-listing: pages 2/2 live, blocks 2 new + 9 variants, gate 1440 7.34% / 360 7.79% (worst page), requests 0; clip 0, missing 0; shared card-grid/side-by-sides/stories-carousel changes re-verify at gate-all"
+    },
+    "cluster-program-1": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 5,
+      "slugs": [
+        "ai",
+        "drive",
+        "transfer",
+        "content-supply-chain",
+        "creative-management-platform"
+      ],
+      "startedAt": "2026-12-10T14:20:12.221Z",
+      "endedAt": "2026-12-10T14:20:12.221Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "drive": "13.12% dh 4",
+          "transfer": "10.48% dh 15",
+          "ai": "25.82% dh 867",
+          "content-supply-chain": "14.52% dh 9",
+          "creative-management-platform": "16.54% dh 124"
+        },
+        "1440": {
+          "drive": "8.85% PASS dh 84",
+          "transfer": "10.09% dh -3",
+          "ai": "12.87% dh -23",
+          "content-supply-chain": "13.06% dh -423 missing 1",
+          "creative-management-platform": "21.78% dh -529 missing 1"
+        }
+      },
+      "verdict": "5/5 live; 1/10 gate rows pass, 9 closed accept-residual at round cap (rounds.mjs decide); re-gate ai + creative-management-platform at C-final; new blocks hero-tube, floating-video, standalone-media"
+    },
+    "cluster-program-2": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 6,
+      "slugs": [
+        "capture-to-campaign",
+        "capture-review-deliver",
+        "centralized-platform",
+        "photo-cloud-workflow",
+        "security",
+        "stamp-enterprise"
+      ],
+      "startedAt": "2026-12-10T12:02:36.582Z",
+      "endedAt": "2026-12-10T14:22:34.641Z",
+      "gates": {
+        "360": {
+          "centralized-platform": "2.2% dh -4",
+          "photo-cloud-workflow": "2.27% dh -31",
+          "capture-review-deliver": "1.04% dh 3",
+          "capture-to-campaign": "2.75% dh 22",
+          "security": "9.42% dh -4",
+          "stamp-enterprise": "7.21% dh -5"
+        },
+        "1440": {
+          "centralized-platform": "0.81% dh -1",
+          "photo-cloud-workflow": "1.26% dh -1",
+          "capture-review-deliver": "0.93% dh -1 (override: shadow slices)",
+          "capture-to-campaign": "2.6% dh 0",
+          "security": "6.59% dh 0",
+          "stamp-enterprise": "4.5% dh 19"
+        }
+      },
+      "verdict": "6/6 live and gated at 1440 + 360 (overrides: side-by-sides shadow slices clipped by frozen overflow-x, 2 parallax rows, 1 tout wrap); spacing variants on 7 blocks; one shared side-by-sides default change (eyebrow fit, link arrow box) — re-verify at gate-all"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "pages": 17,
+      "startedAt": "2026-12-10T15:29:34.820Z",
+      "endedAt": "2026-12-10T17:01:17.943Z",
+      "verdict": "gate-all 1440: 16/17 delivered (11 pass + 5 documented overrides: creative-cloud, capture-review-deliver, customers shadow/unit-pairing; content-supply-chain, transfer scroll-driven); ai FAIL pixel 13.6% at round cap — open for C-final; content 0 missing on all 17"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "pages": 17,
+      "startedAt": "2026-12-10T17:11:30.000Z",
+      "endedAt": "2026-12-10T17:22:40.278Z",
+      "verdict": "gate-all 360: 15/17 delivered (4 pass + 11 documented overrides: shadow-slice units under the foundation main clip, csc/transfer scroll-driven); ai FAIL pixel 14.51% Δh 428 and creative-management-platform FAIL pixel 12.08% Δh 254, both past the round cap (accept-residual) — open for C-final; content 0 missing on all 17"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "pages": 17,
+      "startedAt": "2026-12-10T17:25:00.000Z",
+      "endedAt": "2026-12-10T17:57:37.175Z",
+      "verdict": "wide 2560 report (not a delivery criterion): pixel-only 15/17; over 10% or off in height: content-supply-chain 12.4% Δh -2798 (sticky SideBySideStack/WebGL sequence, override at 1440/360), transfer 11.74% Δh -61 (covering-module travel); units rows are the shadow-slice clip effect"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "pages": 17,
+      "startedAt": "2026-12-10T18:18:11.531Z",
+      "verdict": "C-final: foundation requests applied 3/7 (main z-index 1, accent-blue theme, <br> hidden below 1240) and skipped 4 with reasons (contain: paint unsafe ×2, bentos section shadow under mask, /transfer banner is content); re-gated 16 pages, none regressed; tables 1440 17/17 (11 PASS + 6 overrides), 360 17/17 (4 PASS + 13 overrides); coverage updated; foundation re-frozen (17 files)",
+      "endedAt": "2026-12-10T18:37:05.321Z"
+    }
+  }
+}

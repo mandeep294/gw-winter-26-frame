@@ -1,0 +1,310 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-10T10:58:32.144Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T10:58:32.144Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "ai",
+    "capture-review-deliver",
+    "capture-to-campaign",
+    "centralized-platform",
+    "content-supply-chain",
+    "creative-management-platform",
+    "drive",
+    "photo-cloud-workflow",
+    "security",
+    "stamp-enterprise",
+    "transfer",
+    "customers",
+    "resources",
+    "creative-cloud",
+    "index",
+    "pricing",
+    "whats-new"
+  ],
+  "steps": [
+    {
+      "slug": "ai",
+      "path": "/ai",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "capture-review-deliver",
+      "path": "/capture-review-deliver",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "capture-to-campaign",
+      "path": "/capture-to-campaign",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "centralized-platform",
+      "path": "/centralized-platform",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-supply-chain",
+      "path": "/content-supply-chain",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "creative-management-platform",
+      "path": "/creative-management-platform",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "drive",
+      "path": "/drive",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "photo-cloud-workflow",
+      "path": "/photo-cloud-workflow",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "security",
+      "path": "/security",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "stamp-enterprise",
+      "path": "/stamp-enterprise",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "transfer",
+      "path": "/transfer",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "customers",
+      "path": "/customers",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "resources",
+      "path": "/resources",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "creative-cloud",
+      "path": "/creative-cloud",
+      "templateId": "creative-cloud",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero"
+        },
+        {
+          "id": "touts",
+          "edsBlockName": "touts"
+        },
+        {
+          "id": "side-by-sides",
+          "edsBlockName": "side-by-sides"
+        },
+        {
+          "id": "faq",
+          "edsBlockName": "faq"
+        },
+        {
+          "id": "text-over-image",
+          "edsBlockName": "text-over-image"
+        },
+        {
+          "id": "speed-bump",
+          "edsBlockName": "speed-bump"
+        },
+        {
+          "id": "logo-wall",
+          "edsBlockName": "logo-wall"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero-gradient",
+          "edsBlockName": "hero-gradient"
+        },
+        {
+          "id": "hero-transition-v4",
+          "edsBlockName": "hero-transition-v4"
+        },
+        {
+          "id": "bentos",
+          "edsBlockName": "bentos"
+        },
+        {
+          "id": "feature-card",
+          "edsBlockName": "feature-card"
+        },
+        {
+          "id": "pothole-v4",
+          "edsBlockName": "pothole-v4"
+        },
+        {
+          "id": "pricing-overview",
+          "edsBlockName": "pricing-overview"
+        },
+        {
+          "id": "pricing-card",
+          "edsBlockName": "pricing-card"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "touts",
+          "edsBlockName": "touts",
+          "convertedBy": "creative-cloud"
+        },
+        {
+          "id": "side-by-sides",
+          "edsBlockName": "side-by-sides",
+          "convertedBy": "creative-cloud"
+        },
+        {
+          "id": "logo-wall",
+          "edsBlockName": "logo-wall",
+          "convertedBy": "creative-cloud"
+        }
+      ]
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing",
+      "templateId": "pricing",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "pothole",
+          "edsBlockName": "pothole"
+        },
+        {
+          "id": "calendly",
+          "edsBlockName": "calendly"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "pricing-overview",
+          "edsBlockName": "pricing-overview",
+          "convertedBy": "index"
+        },
+        {
+          "id": "pricing-card",
+          "edsBlockName": "pricing-card",
+          "convertedBy": "index"
+        },
+        {
+          "id": "faq",
+          "edsBlockName": "faq",
+          "convertedBy": "creative-cloud"
+        },
+        {
+          "id": "logo-wall",
+          "edsBlockName": "logo-wall",
+          "convertedBy": "creative-cloud"
+        }
+      ]
+    },
+    {
+      "slug": "whats-new",
+      "path": "/whats-new",
+      "templateId": "whats-new",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "card-grid-editorial",
+          "edsBlockName": "card-grid-editorial"
+        },
+        {
+          "id": "carousel",
+          "edsBlockName": "carousel"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero",
+          "convertedBy": "creative-cloud"
+        },
+        {
+          "id": "pothole-v4",
+          "edsBlockName": "pothole-v4",
+          "convertedBy": "index"
+        }
+      ]
+    }
+  ]
+}

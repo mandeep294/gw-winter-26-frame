@@ -1,0 +1,120 @@
+{
+  "live": "stardust/replica/motion/whats-new-live-1440.json",
+  "build": "stardust/replica/motion/whats-new-proto-1440.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 3,
+  "counts": {
+    "behaviors": 14,
+    "parity": 2,
+    "missing": 2,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 4,
+    "advisory": 5
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 0px, restore on first upward sample, n/a",
+      "line": "motion header scroll-morph: parity (Δheight 0px, restore on first upward sample, n/a)"
+    },
+    {
+      "cls": "widget",
+      "name": "[class*=CardGridEditorial_triggerWrapper] button → .card-grid__more",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [class*=CardGridEditorial_triggerWrapper] button → .card-grid__more: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "[class*=global_carouselArrowsButtonNext] → .cs-arrow--next",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [class*=global_carouselArrowsButtonNext] → .cs-arrow--next: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "a[class*=CardGridEditorial_card] → .card-ed",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover a[class*=CardGridEditorial_card] → .card-ed: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=CarouselSlide_slide__] → .cs-slide",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=CarouselSlide_slide__] → .cs-slide: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "345 event(s) on live, 34 on build, 600ms",
+      "line": "motion transition opacity: parity (345 event(s) on live, 34 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "tolerance",
+      "deltas": [
+        "timing delta 540ms > 150ms [longest duration: live 60ms, build 600ms]"
+      ],
+      "note": "1 event(s) on live, 9 on build",
+      "line": "motion transition transform: timing delta 540ms > 150ms [longest duration: live 60ms, build 600ms] (1 event(s) on live, 9 on build)"
+    },
+    {
+      "cls": "transition",
+      "name": "width",
+      "state": "advisory",
+      "note": "2 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion",
+      "line": "motion transition width: extra on build — advisory (2 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion)"
+    },
+    {
+      "cls": "class",
+      "name": "CarouselSlide_isActive__5KXhn",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class CarouselSlide_isActive__5KXhn: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "PaginationDots_active__EviL0",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class PaginationDots_active__EviL0: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active-m",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active-m: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-expanded",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-expanded: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-loaded",
+      "state": "advisory",
+      "note": "added 16× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-loaded: extra on build — advisory (added 16× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

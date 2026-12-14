@@ -1,0 +1,1915 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-10T08:15:27.384Z",
+    "urls": [
+      "https://frame.io/"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      "#page-wrapper > div:nth-of-type(5) article",
+      "#page-wrapper > div:nth-of-type(4) article",
+      "[class*=StandoutMosaic_card__]",
+      "[class*=StandoutMosaic_title]",
+      "[class*=PricingOverview_pricingCardsWrapper]",
+      "[class*=PricingCard_cardIntro]",
+      "[class*=PricingCard_cardDescription__]",
+      "[class*=PricingCard_cardDetailsTitle]",
+      "[class*=CarouselWithToutsMobile_slideDescriptionContainer]",
+      "[class*=SideBySideItem_contentWrapper]",
+      "[class*=Touts_container__lYFO0]",
+      "[class*=PotholeV4_backgroundOverlay]"
+    ],
+    "props": [
+      "padding",
+      "margin",
+      "transform",
+      "height",
+      "width"
+    ],
+    "allMatches": true,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    "#page-wrapper > div:nth-of-type(5) article",
+    "#page-wrapper > div:nth-of-type(4) article",
+    "[class*=StandoutMosaic_card__]",
+    "[class*=StandoutMosaic_title]",
+    "[class*=PricingOverview_pricingCardsWrapper]",
+    "[class*=PricingCard_cardIntro]",
+    "[class*=PricingCard_cardDescription__]",
+    "[class*=PricingCard_cardDetailsTitle]",
+    "[class*=CarouselWithToutsMobile_slideDescriptionContainer]",
+    "[class*=SideBySideItem_contentWrapper]",
+    "[class*=Touts_container__lYFO0]",
+    "[class*=PotholeV4_backgroundOverlay]"
+  ],
+  "root": {
+    "https://frame.io/": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 15502,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 11917,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://frame.io/": {
+      "360": {
+        "#page-wrapper > div:nth-of-type(5) article": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 7819,
+              "w": 360,
+              "h": 276
+            },
+            "visible": true,
+            "text": "SHARING & PRESENTING Share and present …",
+            "props": {
+              "padding": "64px 0px 24px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "276.047px",
+              "width": "360px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 8095,
+              "w": 360,
+              "h": 1648
+            },
+            "visible": true,
+            "text": "Curate effectively Showcase your work w…",
+            "props": {
+              "padding": "24px 0px 42px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "1647.88px",
+              "width": "360px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 9743,
+              "w": 360,
+              "h": 767
+            },
+            "visible": true,
+            "text": "CUSTOMERS See how Frame.io is reinventi…",
+            "props": {
+              "padding": "42px 0px 64px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "767.047px",
+              "width": "360px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 10510,
+              "w": 360,
+              "h": 174
+            },
+            "visible": true,
+            "text": "PLANS & PRICING Plans that fit how you …",
+            "props": {
+              "padding": "0px 0px 20px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "173.547px",
+              "width": "360px"
+            }
+          },
+          {
+            "index": 4,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 10683,
+              "w": 360,
+              "h": 2670
+            },
+            "visible": true,
+            "text": "FOR BASIC USE Free $0 Start experiencin…",
+            "props": {
+              "padding": "20px 0px 80px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "2669.75px",
+              "width": "360px"
+            }
+          },
+          {
+            "index": 5,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 13353,
+              "w": 360,
+              "h": 359
+            },
+            "visible": true,
+            "text": "Start using Frame.io today for free. St…",
+            "props": {
+              "padding": "80px 0px 0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "359.344px",
+              "width": "360px"
+            }
+          }
+        ],
+        "#page-wrapper > div:nth-of-type(4) article": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 4604,
+              "w": 360,
+              "h": 577
+            },
+            "visible": true,
+            "text": "Experience 2.7x faster review and appro…",
+            "props": {
+              "padding": "316px 0px 0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "577.25px",
+              "width": "360px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 5182,
+              "w": 360,
+              "h": 1888
+            },
+            "visible": true,
+            "text": "REVIEW & APPROVAL Review with great acc…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "1888.05px",
+              "width": "360px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 7070,
+              "w": 360,
+              "h": 601
+            },
+            "visible": true,
+            "text": "Frame.io reduces churn in reviews by 31…",
+            "props": {
+              "padding": "0px 0px 340px",
+              "margin": "0px 0px -170px",
+              "transform": "none",
+              "height": "601.25px",
+              "width": "360px"
+            }
+          }
+        ],
+        "[class*=StandoutMosaic_card__]": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": -138,
+              "y": 10133,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 8,
+            "rect": {
+              "x": -138,
+              "y": 10294,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 8,
+            "rect": {
+              "x": 24,
+              "y": 10093,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 8,
+            "rect": {
+              "x": 24,
+              "y": 10254,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          },
+          {
+            "index": 4,
+            "of": 8,
+            "rect": {
+              "x": 185,
+              "y": 10073,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          },
+          {
+            "index": 5,
+            "of": 8,
+            "rect": {
+              "x": 185,
+              "y": 10234,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          },
+          {
+            "index": 6,
+            "of": 8,
+            "rect": {
+              "x": 347,
+              "y": 10113,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          },
+          {
+            "index": 7,
+            "of": 8,
+            "rect": {
+              "x": 347,
+              "y": 10274,
+              "w": 152,
+              "h": 152
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "151.5px",
+              "width": "151.5px"
+            }
+          }
+        ],
+        "[class*=StandoutMosaic_title]": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 9785,
+              "w": 312,
+              "h": 188
+            },
+            "visible": true,
+            "text": "CUSTOMERS See how Frame.io is reinventi…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "188.047px",
+              "width": "312px"
+            }
+          }
+        ],
+        "[class*=PricingOverview_pricingCardsWrapper]": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 10703,
+              "w": 360,
+              "h": 2546
+            },
+            "visible": true,
+            "text": "FOR BASIC USE Free $0 Start experiencin…",
+            "props": {
+              "padding": "0px 32px",
+              "margin": "0px 0px 24px",
+              "transform": "none",
+              "height": "2545.75px",
+              "width": "360px"
+            }
+          }
+        ],
+        "[class*=PricingCard_cardIntro]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 10780,
+              "w": 246,
+              "h": 151
+            },
+            "visible": true,
+            "text": "$0 Start experiencing Frame.io right no…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "150.5px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 11346,
+              "w": 246,
+              "h": 151
+            },
+            "visible": true,
+            "text": "15 dollars $15 per member per month + t…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "150.5px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 12065,
+              "w": 246,
+              "h": 151
+            },
+            "visible": true,
+            "text": "25 dollars $25 per member per month + t…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "150.5px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 12623,
+              "w": 246,
+              "h": 151
+            },
+            "visible": true,
+            "text": "Custom Industry-leading security, scala…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "150.5px",
+              "width": "246px"
+            }
+          }
+        ],
+        "[class*=PricingCard_cardDescription__]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 10837,
+              "w": 246,
+              "h": 94
+            },
+            "visible": true,
+            "text": "Start experiencing Frame.io right now. …",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "93.5px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 11403,
+              "w": 246,
+              "h": 94
+            },
+            "visible": true,
+            "text": "Share and present securely, easily, and…",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "93.5px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 12122,
+              "w": 246,
+              "h": 94
+            },
+            "visible": true,
+            "text": "Remove blockers to create and deliver h…",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "93.5px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 12680,
+              "w": 246,
+              "h": 94
+            },
+            "visible": true,
+            "text": "Industry-leading security, scalability,…",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "93.5px",
+              "width": "246px"
+            }
+          }
+        ],
+        "[class*=PricingCard_cardDetailsTitle]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 10930,
+              "w": 246,
+              "h": 43
+            },
+            "visible": true,
+            "text": "FREE PLAN INCLUDES",
+            "props": {
+              "padding": "32px 0px 0px",
+              "margin": "0px 0px 8px",
+              "transform": "none",
+              "height": "42.7969px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 11496,
+              "w": 246,
+              "h": 43
+            },
+            "visible": true,
+            "text": "EVERYTHING IN FREE, PLUS",
+            "props": {
+              "padding": "32px 0px 0px",
+              "margin": "0px 0px 8px",
+              "transform": "none",
+              "height": "42.7969px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 12215,
+              "w": 246,
+              "h": 43
+            },
+            "visible": true,
+            "text": "EVERYTHING IN PRO, PLUS",
+            "props": {
+              "padding": "32px 0px 0px",
+              "margin": "0px 0px 8px",
+              "transform": "none",
+              "height": "42.7969px",
+              "width": "246px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 57,
+              "y": 12773,
+              "w": 246,
+              "h": 43
+            },
+            "visible": true,
+            "text": "EVERYTHING IN TEAM, PLUS",
+            "props": {
+              "padding": "32px 0px 0px",
+              "margin": "0px 0px 8px",
+              "transform": "none",
+              "height": "42.7969px",
+              "width": "246px"
+            }
+          }
+        ],
+        "[class*=CarouselWithToutsMobile_slideDescriptionContainer]": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 8516,
+              "w": 312,
+              "h": 89
+            },
+            "visible": true,
+            "text": "Curate effectively Showcase your work w…",
+            "props": {
+              "padding": "0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "88.75px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 9042,
+              "w": 312,
+              "h": 111
+            },
+            "visible": true,
+            "text": "Customize extensively Elevate presentat…",
+            "props": {
+              "padding": "0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "110.5px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 9590,
+              "w": 312,
+              "h": 111
+            },
+            "visible": true,
+            "text": "Control completely You decide who can v…",
+            "props": {
+              "padding": "0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "110.5px",
+              "width": "312px"
+            }
+          }
+        ],
+        "[class*=SideBySideItem_contentWrapper]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 24,
+              "y": 5182,
+              "w": 312,
+              "h": 92
+            },
+            "visible": true,
+            "text": "REVIEW & APPROVAL Review with great acc…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 40px",
+              "transform": "none",
+              "height": "91.7969px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 24,
+              "y": 5794,
+              "w": 312,
+              "h": 276
+            },
+            "visible": true,
+            "text": "Precise feedback Provide meaningful fee…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 40px",
+              "transform": "none",
+              "height": "275.75px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 24,
+              "y": 6193,
+              "w": 312,
+              "h": 0
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "0px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 24,
+              "y": 6673,
+              "w": 312,
+              "h": 397
+            },
+            "visible": true,
+            "text": "A central repository Eliminate guessing…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "396.5px",
+              "width": "312px"
+            }
+          }
+        ],
+        "[class*=Touts_container__lYFO0]": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 24,
+              "y": 1314,
+              "w": 312,
+              "h": 567
+            },
+            "visible": true,
+            "text": "File Management for Creatives Upload ne…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "567px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 6,
+            "rect": {
+              "x": 24,
+              "y": 2478,
+              "w": 312,
+              "h": 374
+            },
+            "visible": true,
+            "text": "Organize everything Flexible metadata l…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "373.75px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 138,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Precise feedbackProvide meaningful feed…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          },
+          {
+            "index": 3,
+            "of": 6,
+            "rect": {
+              "x": 24,
+              "y": 5834,
+              "w": 312,
+              "h": 236
+            },
+            "visible": true,
+            "text": "Precise feedback Provide meaningful fee…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "235.75px",
+              "width": "312px"
+            }
+          },
+          {
+            "index": 4,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 138,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "A central repositoryEliminate guessing …",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          },
+          {
+            "index": 5,
+            "of": 6,
+            "rect": {
+              "x": 24,
+              "y": 6713,
+              "w": 312,
+              "h": 357
+            },
+            "visible": true,
+            "text": "A central repository Eliminate guessing…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "356.5px",
+              "width": "312px"
+            }
+          }
+        ],
+        "[class*=PotholeV4_backgroundOverlay]": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": -90,
+              "y": 3079,
+              "w": 540,
+              "h": 540
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 270, 0)",
+              "height": "540px",
+              "width": "540px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 3,
+            "rect": {
+              "x": -90,
+              "y": 4430,
+              "w": 540,
+              "h": 540
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 270, 0)",
+              "height": "540px",
+              "width": "540px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 3,
+            "rect": {
+              "x": -90,
+              "y": 7281,
+              "w": 540,
+              "h": 540
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 270, 0)",
+              "height": "540px",
+              "width": "540px"
+            }
+          }
+        ]
+      },
+      "1440": {
+        "#page-wrapper > div:nth-of-type(5) article": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 7049,
+              "w": 1440,
+              "h": 332
+            },
+            "visible": true,
+            "text": "SHARING & PRESENTING Share and present …",
+            "props": {
+              "padding": "124px 0px 24px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "332.453px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 7381,
+              "w": 1440,
+              "h": 836
+            },
+            "visible": true,
+            "text": "Go to previous slide Go to next slide C…",
+            "props": {
+              "padding": "24px 0px 62px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "836.375px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 8218,
+              "w": 1440,
+              "h": 1130
+            },
+            "visible": true,
+            "text": "CUSTOMERS See how Frame.io is reinventi…",
+            "props": {
+              "padding": "62px 0px 0px",
+              "margin": "0px 0px 32px",
+              "transform": "none",
+              "height": "1130.45px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 9380,
+              "w": 1440,
+              "h": 208
+            },
+            "visible": true,
+            "text": "PLANS & PRICING Plans that fit how you …",
+            "props": {
+              "padding": "0px 0px 24px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "208.453px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 4,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 9588,
+              "w": 1440,
+              "h": 893
+            },
+            "visible": true,
+            "text": "FOR BASIC USE Free $0 Start experiencin…",
+            "props": {
+              "padding": "24px 0px 80px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "892.75px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 5,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 10481,
+              "w": 1440,
+              "h": 392
+            },
+            "visible": true,
+            "text": "Start using Frame.io today for free. St…",
+            "props": {
+              "padding": "80px 0px 0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "391.906px",
+              "width": "1440px"
+            }
+          }
+        ],
+        "#page-wrapper > div:nth-of-type(4) article": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 3809,
+              "w": 1440,
+              "h": 700
+            },
+            "visible": true,
+            "text": "Experience 2.7x faster review and appro…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "700px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 4509,
+              "w": 1440,
+              "h": 1647
+            },
+            "visible": true,
+            "text": "REVIEW & APPROVAL Review with great acc…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "1646.56px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 6155,
+              "w": 1440,
+              "h": 824
+            },
+            "visible": true,
+            "text": "Frame.io reduces churn in reviews by 31…",
+            "props": {
+              "padding": "0px 0px 144px",
+              "margin": "0px 0px -248px",
+              "transform": "none",
+              "height": "824px",
+              "width": "1440px"
+            }
+          }
+        ],
+        "[class*=StandoutMosaic_card__]": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": -12,
+              "y": 8741,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 116.797)",
+              "height": "353.984px",
+              "width": "353.984px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 8,
+            "rect": {
+              "x": -12,
+              "y": 9058,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 63.622)",
+              "height": "353.984px",
+              "width": "353.984px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 8,
+            "rect": {
+              "x": 358,
+              "y": 8703,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 116.797)",
+              "height": "354px",
+              "width": "354px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 8,
+            "rect": {
+              "x": 358,
+              "y": 9006,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 49.891)",
+              "height": "354px",
+              "width": "354px"
+            }
+          },
+          {
+            "index": 4,
+            "of": 8,
+            "rect": {
+              "x": 728,
+              "y": 8683,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 116.797)",
+              "height": "354px",
+              "width": "354px"
+            }
+          },
+          {
+            "index": 5,
+            "of": 8,
+            "rect": {
+              "x": 728,
+              "y": 9053,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 116.797)",
+              "height": "354px",
+              "width": "354px"
+            }
+          },
+          {
+            "index": 6,
+            "of": 8,
+            "rect": {
+              "x": 1098,
+              "y": 8722,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 116.797)",
+              "height": "354px",
+              "width": "354px"
+            }
+          },
+          {
+            "index": 7,
+            "of": 8,
+            "rect": {
+              "x": 1098,
+              "y": 9060,
+              "w": 354,
+              "h": 354
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 84.771)",
+              "height": "354px",
+              "width": "354px"
+            }
+          }
+        ],
+        "[class*=StandoutMosaic_title]": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 180,
+              "y": 8321,
+              "w": 1080,
+              "h": 184
+            },
+            "visible": true,
+            "text": "CUSTOMERS See how Frame.io is reinventi…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 0, 41.901)",
+              "height": "184.453px",
+              "width": "1080px"
+            }
+          }
+        ],
+        "[class*=PricingOverview_pricingCardsWrapper]": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 180,
+              "y": 9612,
+              "w": 1080,
+              "h": 765
+            },
+            "visible": true,
+            "text": "FOR BASIC USE Free $0 Start experiencin…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 24px",
+              "transform": "none",
+              "height": "764.75px",
+              "width": "1080px"
+            }
+          }
+        ],
+        "[class*=PricingCard_cardIntro]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 205,
+              "y": 9695,
+              "w": 202,
+              "h": 170
+            },
+            "visible": true,
+            "text": "$0 Start experiencing Frame.io right no…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 40px",
+              "transform": "none",
+              "height": "169.844px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 481,
+              "y": 9695,
+              "w": 202,
+              "h": 170
+            },
+            "visible": true,
+            "text": "15 dollars $15 per member per month + t…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 40px",
+              "transform": "none",
+              "height": "169.844px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 757,
+              "y": 9695,
+              "w": 202,
+              "h": 170
+            },
+            "visible": true,
+            "text": "25 dollars $25 per member per month + t…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 40px",
+              "transform": "none",
+              "height": "169.844px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 1033,
+              "y": 9695,
+              "w": 202,
+              "h": 170
+            },
+            "visible": true,
+            "text": "Custom Industry-leading security, scala…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 40px",
+              "transform": "none",
+              "height": "169.844px",
+              "width": "202px"
+            }
+          }
+        ],
+        "[class*=PricingCard_cardDescription__]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 205,
+              "y": 9749,
+              "w": 202,
+              "h": 115
+            },
+            "visible": true,
+            "text": "Start experiencing Frame.io right now. …",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "115.25px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 481,
+              "y": 9749,
+              "w": 202,
+              "h": 115
+            },
+            "visible": true,
+            "text": "Share and present securely, easily, and…",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "115.25px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 757,
+              "y": 9749,
+              "w": 202,
+              "h": 115
+            },
+            "visible": true,
+            "text": "Remove blockers to create and deliver h…",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "115.25px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 1033,
+              "y": 9749,
+              "w": 202,
+              "h": 115
+            },
+            "visible": true,
+            "text": "Industry-leading security, scalability,…",
+            "props": {
+              "padding": "24px 0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "115.25px",
+              "width": "202px"
+            }
+          }
+        ],
+        "[class*=PricingCard_cardDetailsTitle]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 205,
+              "y": 9905,
+              "w": 202,
+              "h": 11
+            },
+            "visible": true,
+            "text": "FREE PLAN INCLUDES",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 16px",
+              "transform": "none",
+              "height": "10.7969px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 481,
+              "y": 9905,
+              "w": 202,
+              "h": 11
+            },
+            "visible": true,
+            "text": "EVERYTHING IN FREE, PLUS",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 16px",
+              "transform": "none",
+              "height": "10.7969px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 757,
+              "y": 9905,
+              "w": 202,
+              "h": 11
+            },
+            "visible": true,
+            "text": "EVERYTHING IN PRO, PLUS",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 16px",
+              "transform": "none",
+              "height": "10.7969px",
+              "width": "202px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 1033,
+              "y": 9905,
+              "w": 202,
+              "h": 11
+            },
+            "visible": true,
+            "text": "EVERYTHING IN TEAM, PLUS",
+            "props": {
+              "padding": "0px",
+              "margin": "0px 0px 16px",
+              "transform": "none",
+              "height": "10.7969px",
+              "width": "202px"
+            }
+          }
+        ],
+        "[class*=CarouselWithToutsMobile_slideDescriptionContainer]": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 6496,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Curate effectivelyShowcase your work wi…",
+            "props": {
+              "padding": "0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          },
+          {
+            "index": 1,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 6496,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Customize extensivelyElevate presentati…",
+            "props": {
+              "padding": "0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          },
+          {
+            "index": 2,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 6496,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Control completelyYou decide who can vi…",
+            "props": {
+              "padding": "0px",
+              "margin": "24px 0px 0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          }
+        ],
+        "[class*=SideBySideItem_contentWrapper]": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 180,
+              "y": 4509,
+              "w": 1080,
+              "h": 761
+            },
+            "visible": true,
+            "text": "REVIEW & APPROVAL Review with great acc…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "761.281px",
+              "width": "1080px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 6496,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Precise feedbackProvide meaningful feed…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          },
+          {
+            "index": 2,
+            "of": 4,
+            "rect": {
+              "x": 180,
+              "y": 5394,
+              "w": 1080,
+              "h": 761
+            },
+            "visible": true,
+            "text": "A central repository Eliminate guessing…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "761.281px",
+              "width": "1080px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 6496,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "A central repositoryEliminate guessing …",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          }
+        ],
+        "[class*=Touts_container__lYFO0]": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 180,
+              "y": 1337,
+              "w": 1080,
+              "h": 140
+            },
+            "visible": true,
+            "text": "File Management for Creatives Upload ne…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "139.5px",
+              "width": "1080px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 6,
+            "rect": {
+              "x": 180,
+              "y": 2495,
+              "w": 1080,
+              "h": 89
+            },
+            "visible": true,
+            "text": "Organize everything Flexible metadata l…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "88.75px",
+              "width": "1080px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 6,
+            "rect": {
+              "x": 180,
+              "y": 4879,
+              "w": 252,
+              "h": 238
+            },
+            "visible": true,
+            "text": "Precise feedback Provide meaningful fee…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "237.75px",
+              "width": "252px"
+            }
+          },
+          {
+            "index": 3,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 6496,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Precise feedbackProvide meaningful feed…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          },
+          {
+            "index": 4,
+            "of": 6,
+            "rect": {
+              "x": 824,
+              "y": 5584,
+              "w": 252,
+              "h": 380
+            },
+            "visible": true,
+            "text": "A central repository Eliminate guessing…",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "380.25px",
+              "width": "252px"
+            }
+          },
+          {
+            "index": 5,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 6496,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "A central repositoryEliminate guessing …",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "none",
+              "height": "auto",
+              "width": "auto"
+            }
+          }
+        ],
+        "[class*=PotholeV4_backgroundOverlay]": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 472,
+              "y": 2584,
+              "w": 1440,
+              "h": 1440
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 652, 0)",
+              "height": "1440px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 1,
+            "of": 3,
+            "rect": {
+              "x": 472,
+              "y": 3269,
+              "w": 1440,
+              "h": 1440
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 652, 0)",
+              "height": "1440px",
+              "width": "1440px"
+            }
+          },
+          {
+            "index": 2,
+            "of": 3,
+            "rect": {
+              "x": 472,
+              "y": 6155,
+              "w": 1440,
+              "h": 1440
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "padding": "0px",
+              "margin": "0px",
+              "transform": "matrix(1, 0, 0, 1, 652, 0)",
+              "height": "1440px",
+              "width": "1440px"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

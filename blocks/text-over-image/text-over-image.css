@@ -1,0 +1,185 @@
+/* Text over image (source TextOverImage_*); lockup type comes from the shared canon */
+.text-over-image {
+  --image-height: 40rem;
+  --image-box: 60.1rem;
+
+  position: relative;
+  z-index: 1;
+  background: #000;
+}
+
+.text-over-image .text-over-image-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.text-over-image .text-over-image-media img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--image-box);
+  object-fit: cover;
+}
+
+.text-over-image .text-over-image-desktop {
+  display: none;
+}
+
+.text-over-image .text-over-image-dim {
+  position: absolute;
+  inset: 0;
+  background: var(--overlay-heavy);
+}
+
+.text-over-image .text-over-image-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.text-over-image .text-over-image-inner::before {
+  content: '';
+  grid-column: 1 / -1;
+  height: var(--image-height);
+}
+
+@media (width >= 768px) {
+  .text-over-image {
+    --image-height: 39rem;
+  }
+
+  .text-over-image .text-over-image-desktop {
+    display: block;
+  }
+
+  .text-over-image .text-over-image-mobile {
+    display: none;
+  }
+
+  .text-over-image .lockup-body {
+    max-width: calc((100% - 7 * var(--grid-gutter)) / 8 * 6 + 5 * var(--grid-gutter));
+  }
+}
+
+@media (width >= 1240px) {
+  .text-over-image {
+    --image-height: 58.4rem;
+    --image-box: 72rem;
+  }
+}
+
+/* spacing variants (source decorations spacer after; 1240px rem x10, laddered down):
+   after-N below the block */
+.text-over-image.after-24,
+.text-over-image.after-32,
+.text-over-image.after-48 {
+  padding-bottom: 2.4rem;
+}
+
+.text-over-image.after-62,
+.text-over-image.after-80 {
+  padding-bottom: 4.2rem;
+}
+
+.text-over-image.after-124 {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .text-over-image.after-32,
+  .text-over-image.after-48 {
+    padding-bottom: 3.2rem;
+  }
+
+  .text-over-image.after-62 {
+    padding-bottom: 4.8rem;
+  }
+
+  .text-over-image.after-80 {
+    padding-bottom: 6.2rem;
+  }
+
+  .text-over-image.after-124 {
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .text-over-image.after-48 {
+    padding-bottom: 4.8rem;
+  }
+
+  .text-over-image.after-62 {
+    padding-bottom: 6.2rem;
+  }
+
+  .text-over-image.after-80 {
+    padding-bottom: 8rem;
+  }
+
+  .text-over-image.after-124 {
+    padding-bottom: 12.4rem;
+  }
+}
+
+/* cols-9 / cols-10 (source textLockupColumns9/10): the lockup spans nine / ten columns,
+   the body six / eight */
+@media (width >= 768px) {
+  .text-over-image.cols-9 .lockup {
+    grid-column: 1 / span 9;
+  }
+
+  .text-over-image.cols-10 .lockup {
+    grid-column: 1 / span 10;
+  }
+
+  .text-over-image.cols-9 .lockup-body {
+    max-width: calc((100% - 8 * var(--grid-gutter)) / 9 * 6 + 5 * var(--grid-gutter));
+  }
+
+  .text-over-image.cols-10 .lockup-body {
+    max-width: calc((100% - 9 * var(--grid-gutter)) / 10 * 8 + 7 * var(--grid-gutter));
+  }
+}
+
+/* revealed (source ModuleWrapper isRevealedModule): the first module of a section that
+   slides out from under the previous one clears the overlap */
+.text-over-image.revealed {
+  padding-top: calc(8.4rem + var(--corner-radius));
+}
+
+@media (width >= 768px) {
+  .text-over-image.revealed {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+}
+
+@media (width >= 1240px) {
+  .text-over-image.revealed {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+}
+
+/* ctas (source title2Block buttonGroup, measured): room between the lockup and its buttons */
+.text-over-image.ctas .lockup-body .button-wrapper {
+  margin-top: 1.2rem;
+}
+
+/* `covered` (the next, covering section slides over the module's lower part) */
+.text-over-image.covered {
+  padding-bottom: calc(8.4rem + var(--corner-radius));
+}
+
+@media (width >= 768px) {
+  .text-over-image.covered {
+    padding-bottom: calc(12.4rem + var(--corner-radius));
+  }
+}
+
+@media (width >= 1240px) {
+  .text-over-image.covered {
+    padding-bottom: calc(16rem + var(--corner-radius));
+  }
+}

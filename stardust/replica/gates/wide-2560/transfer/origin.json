@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/transfer",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/transfer",
+    "capturedAt": "2026-12-10T17:55:17.642Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.88,
+    "variableRows": 928,
+    "maskArg": "892:416,1332:216,4312:296"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/transfer/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:56:13.386Z"
+}

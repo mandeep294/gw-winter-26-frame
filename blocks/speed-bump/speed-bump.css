@@ -1,0 +1,449 @@
+/* Speed bump (source SpeedBump_* / bodyXLBlock); text link and arrow from the shared canon */
+.speed-bump {
+  position: relative;
+  z-index: 2;
+}
+
+.speed-bump .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.speed-bump .standalone-text.spacer-before {
+  padding-top: 4.2rem;
+}
+
+.speed-bump .speed-bump-card {
+  position: relative;
+  padding-top: 2.4rem;
+}
+
+.speed-bump .speed-bump-link {
+  display: block;
+}
+
+.speed-bump .speed-bump-box {
+  position: relative;
+  padding: 4.8rem 0;
+}
+
+.speed-bump .shadow-bottom {
+  top: calc(100% - 30px);
+  width: calc(100% + 139px);
+}
+
+.speed-bump .shadow-right {
+  left: calc(100% - 55px);
+  height: calc(100% - 30px);
+}
+
+.speed-bump .speed-bump-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.speed-bump .speed-bump-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: 1px solid var(--color-alpha-light-10);
+  border-radius: 10px;
+}
+
+.speed-bump .speed-bump-bg img {
+  position: absolute;
+  top: var(--speed-bump-img-top, 0);
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: calc(100% + 4rem);
+  object-fit: cover;
+  object-position: 50% 46.988%;
+}
+
+.speed-bump .speed-bump-dim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: var(--overlay-light);
+}
+
+.speed-bump .speed-bump-content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr));
+  column-gap: var(--grid-gutter);
+  width: min(100% - 2 * var(--grid-margin), var(--grid-max));
+  margin-inline: auto;
+}
+
+.speed-bump .speed-bump-graphic,
+.speed-bump .speed-bump-title,
+.speed-bump .speed-bump-ctas {
+  grid-column: 1 / -1;
+}
+
+.speed-bump .speed-bump-graphic {
+  height: 2rem;
+  margin-bottom: 9rem;
+}
+
+.speed-bump .speed-bump-graphic :is(p, picture) {
+  display: block;
+  height: 100%;
+}
+
+.speed-bump .speed-bump-graphic img {
+  width: 14.6rem;
+  height: 2rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.speed-bump .speed-bump-title {
+  text-wrap: balance;
+}
+
+.speed-bump .speed-bump-graphic + .speed-bump-title {
+  margin-top: 1.2rem;
+}
+
+.speed-bump .speed-bump-ctas {
+  display: flex;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+@media (width >= 768px) {
+  .speed-bump .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .speed-bump .standalone-text.spacer-before {
+    padding-top: 4.8rem;
+  }
+
+  .speed-bump .speed-bump-card {
+    padding-top: 3.2rem;
+  }
+
+  .speed-bump .speed-bump-box {
+    width: min(100% - 2 * var(--grid-margin), var(--grid-max));
+    margin-inline: auto;
+  }
+
+  .speed-bump .speed-bump-content {
+    width: 100%;
+  }
+
+  .speed-bump .speed-bump-graphic,
+  .speed-bump .speed-bump-title,
+  .speed-bump .speed-bump-ctas {
+    grid-column: 2 / span 8;
+  }
+
+  .speed-bump .speed-bump-bg img {
+    height: calc(100% + 8rem);
+  }
+}
+
+@media (width >= 1240px) {
+  .speed-bump .standalone-text.spacer-before {
+    padding-top: 6.2rem;
+  }
+
+  .speed-bump .speed-bump-box {
+    padding: 6.4rem 0;
+  }
+
+  .speed-bump .speed-bump-graphic {
+    margin-bottom: 11.2rem;
+  }
+}
+
+/* quote card (source bodyXLBlock openQuote + label) */
+.speed-bump .speed-bump-hanging {
+  text-indent: -1rem;
+}
+
+.speed-bump .speed-bump-label {
+  grid-column: 1 / -1;
+  margin-top: 2.4rem;
+  color: var(--color-grey-100);
+}
+
+.speed-bump .speed-bump-label em {
+  display: block;
+  font-style: normal;
+  color: var(--color-alpha-light-50);
+}
+
+@media (width >= 768px) {
+  .speed-bump .speed-bump-label {
+    grid-column: 2 / span 8;
+  }
+
+  .speed-bump .speed-bump-label em {
+    display: inline;
+  }
+
+  .speed-bump .speed-bump-label em::before {
+    content: '—';
+    margin: 0 calc(1rem - 0.2em);
+    color: var(--color-grey-100);
+  }
+}
+
+@media (width >= 1240px) {
+  .speed-bump .speed-bump-label {
+    margin-top: 3.2rem;
+  }
+}
+
+.speed-bump .speed-bump-btn p {
+  display: contents;
+}
+
+/* spacing variants (source decorations spacer before/after; values are the 1240px rem x10,
+   laddered down per breakpoint): before-N above the card, after-N below the block */
+.speed-bump.before-24 .speed-bump-card,
+.speed-bump.before-32 .speed-bump-card,
+.speed-bump.before-48 .speed-bump-card {
+  padding-top: 2.4rem;
+}
+
+.speed-bump.before-62 .speed-bump-card,
+.speed-bump.before-80 .speed-bump-card {
+  padding-top: 4.2rem;
+}
+
+.speed-bump.before-124 .speed-bump-card {
+  padding-top: 6.4rem;
+}
+
+.speed-bump.after-24,
+.speed-bump.after-32,
+.speed-bump.after-48 {
+  padding-bottom: 2.4rem;
+}
+
+.speed-bump.after-62,
+.speed-bump.after-80 {
+  padding-bottom: 4.2rem;
+}
+
+.speed-bump.after-124 {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .speed-bump.before-32 .speed-bump-card,
+  .speed-bump.before-48 .speed-bump-card {
+    padding-top: 3.2rem;
+  }
+
+  .speed-bump.before-62 .speed-bump-card {
+    padding-top: 4.8rem;
+  }
+
+  .speed-bump.before-80 .speed-bump-card {
+    padding-top: 6.2rem;
+  }
+
+  .speed-bump.before-124 .speed-bump-card {
+    padding-top: 9.6rem;
+  }
+
+  .speed-bump.after-32,
+  .speed-bump.after-48 {
+    padding-bottom: 3.2rem;
+  }
+
+  .speed-bump.after-62 {
+    padding-bottom: 4.8rem;
+  }
+
+  .speed-bump.after-80 {
+    padding-bottom: 6.2rem;
+  }
+
+  .speed-bump.after-124 {
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .speed-bump.before-48 .speed-bump-card {
+    padding-top: 4.8rem;
+  }
+
+  .speed-bump.before-62 .speed-bump-card {
+    padding-top: 6.2rem;
+  }
+
+  .speed-bump.before-80 .speed-bump-card {
+    padding-top: 8rem;
+  }
+
+  .speed-bump.before-124 .speed-bump-card {
+    padding-top: 12.4rem;
+  }
+
+  .speed-bump.after-48 {
+    padding-bottom: 4.8rem;
+  }
+
+  .speed-bump.after-62 {
+    padding-bottom: 6.2rem;
+  }
+
+  .speed-bump.after-80 {
+    padding-bottom: 8rem;
+  }
+
+  .speed-bump.after-124 {
+    padding-bottom: 12.4rem;
+  }
+}
+
+/* cols-9 (source textLockupColumns9): the lockup spans nine columns */
+@media (width >= 768px) {
+  .speed-bump.cols-9 .speed-bump-graphic,
+  .speed-bump.cols-9 .speed-bump-title,
+  .speed-bump.cols-9 .speed-bump-ctas {
+    grid-column: 2 / span 9;
+  }
+}
+
+/* covered (source ModuleWrapper isCoveredModule with the section overlap below): room under
+   the card, pulled under the next, covering section */
+.speed-bump.covered {
+  padding-bottom: calc(8.4rem + var(--corner-radius));
+  margin-bottom: calc((8.4rem + var(--corner-radius)) / -2);
+}
+
+@media (width >= 768px) {
+  .speed-bump.covered {
+    padding-bottom: calc(16.12rem + var(--corner-radius));
+    margin-bottom: calc((16.12rem + var(--corner-radius)) * -1);
+  }
+}
+
+@media (width >= 1240px) {
+  .speed-bump.covered {
+    padding-bottom: calc(20.8rem + var(--corner-radius));
+    margin-bottom: calc((20.8rem + var(--corner-radius)) * -1);
+  }
+}
+
+/* head spacing variants (source StandaloneText spacer before/after; 1240px rem x10, laddered
+   down): head-before-N / head-after-N on the reabsorbed head */
+.speed-bump.head-before-24 .standalone-text,
+.speed-bump.head-before-32 .standalone-text,
+.speed-bump.head-before-48 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.speed-bump.head-before-62 .standalone-text,
+.speed-bump.head-before-80 .standalone-text {
+  padding-top: 4.2rem;
+}
+
+.speed-bump.head-before-124 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.speed-bump.head-after-24 .standalone-text,
+.speed-bump.head-after-32 .standalone-text,
+.speed-bump.head-after-48 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.speed-bump.head-after-62 .standalone-text,
+.speed-bump.head-after-80 .standalone-text {
+  padding-bottom: 4.2rem;
+}
+
+.speed-bump.head-after-124 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .speed-bump.head-before-32 .standalone-text,
+  .speed-bump.head-before-48 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .speed-bump.head-before-62 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .speed-bump.head-before-80 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .speed-bump.head-before-124 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .speed-bump.head-after-32 .standalone-text,
+  .speed-bump.head-after-48 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .speed-bump.head-after-62 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .speed-bump.head-after-80 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .speed-bump.head-after-124 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .speed-bump.head-before-48 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .speed-bump.head-before-62 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .speed-bump.head-before-80 .standalone-text {
+    padding-top: 8rem;
+  }
+
+  .speed-bump.head-before-124 .standalone-text {
+    padding-top: 12.4rem;
+  }
+
+  .speed-bump.head-after-48 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .speed-bump.head-after-62 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .speed-bump.head-after-80 .standalone-text {
+    padding-bottom: 8rem;
+  }
+
+  .speed-bump.head-after-124 .standalone-text {
+    padding-bottom: 12.4rem;
+  }
+}
+
+/* head-wide (source StandaloneText textLockupColumns10): the left head spans ten columns */
+@media (width >= 768px) {
+  .speed-bump.head-wide .standalone-text .lockup {
+    grid-column: 1 / span 10;
+  }
+}

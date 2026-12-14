@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-touts",
+  "title": "Candidate touts",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "items-icon",
+      "type": "image"
+    },
+    {
+      "name": "items-title",
+      "type": "text"
+    },
+    {
+      "name": "items-body",
+      "type": "text"
+    }
+  ]
+}

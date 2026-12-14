@@ -1,0 +1,67 @@
+{
+ "url": "https://main--d4c5a3af--aemcoder.aem.page/pricing",
+ "at": "2026-12-10T19:34:12.053Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 373,
+  "textNodes": 594,
+  "controls": 151,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.pricing-table-switch-inner",
+   "path": "div.pricing-table-switch-inner > ul.pricing-table-switch-track > li.pricing-table-switch-slide > button.btn.btn-glass",
+   "text": "free $0/mo",
+   "cutMin": 138,
+   "cutMax": 138
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.pricing-table-switch-inner",
+   "path": "ul.pricing-table-switch-track > li.pricing-table-switch-slide > button.btn.btn-glass > span",
+   "text": "$0/mo",
+   "cutMin": 41,
+   "cutMax": 41
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.pricing-table-switch-inner",
+   "path": "li.pricing-table-switch-slide > button.btn.btn-glass > span > span.pricing-table-switch-title",
+   "text": "team",
+   "cutMin": 23,
+   "cutMax": 23
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 331,
+   "textNodes": 598,
+   "controls": 151,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "/capture-review-deliver": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T14:09:41.186Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/capture-to-campaign": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T14:09:41.187Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/centralized-platform": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T14:09:47.465Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/photo-cloud-workflow": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T14:09:47.469Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/security": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T14:09:54.166Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/stamp-enterprise": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T14:09:54.432Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

@@ -1,0 +1,8 @@
+Out-of-round live probe (playwright, 360x900, networkidle + 2.5s), first three
+CarouselSlide_slideImage <img> boxes on https://frame.io/whats-new:
+  before scrolling the carousel into view: 48x48 (wrapper 48x48), naturalWidth 0, no currentSrc  (lazy placeholder)
+  after scrollIntoView:                    287x382 (wrapper 287x382), naturalWidth 360, rendition loaded
+content-diff inventories icons as rendered boxes <= 64px inside an interactive host (the slides are
+role=button tabindex=0 on the source, mirrored), so the unscrolled probe reads the 12 lazy slide
+images as 48x48 "icons" on the live side only. source-spec (scrolled) measures them 287x382 and pairs
+them with the build's slide images; unit-geometry story-slides PASS (units-iter2.txt).

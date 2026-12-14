@@ -1,0 +1,57 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "faq",
+  "title": "FAQ (source Faq_* / AccordionItem_* / FaqItem_*)",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".faq-title",
+      "description": "Reabsorbed heading before the block"
+    },
+    {
+      "part": "item",
+      "selector": ".accordion-item",
+      "repeats": true
+    },
+    {
+      "part": "question",
+      "selector": ".accordion-item-header"
+    },
+    {
+      "part": "answer",
+      "selector": ".accordion-item-panel"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "description": "Default content heading before the block; Shift+Enter break shows at 768px+"
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "One row per question",
+      "of": [
+        {
+          "name": "question",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "answer",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

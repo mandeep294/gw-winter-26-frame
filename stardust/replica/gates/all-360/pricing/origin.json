@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/pricing",
+  "reference": {
+    "dir": "stardust/replica/gates/pricing-360",
+    "capturedAt": "2026-12-10T09:35:35.234Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.12,
+    "variableRows": 292,
+    "maskArg": "3012:56,3372:236"
+  },
+  "note": "reused stardust/replica/gates/pricing-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T19:32:06.650Z"
+}

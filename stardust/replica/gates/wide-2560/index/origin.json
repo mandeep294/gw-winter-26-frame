@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/index",
+    "capturedAt": "2026-12-10T17:45:15.118Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 4.29,
+    "variableRows": 5240,
+    "maskArg": "0:88,1072:96,1812:236,2092:756,2892:116,3092:876,3992:36,4092:416,4732:776,5752:76,6692:76,6792:456,7292:36,7772:416,9692:136,9932:76,10212:36,10292:36,10352:56,10432:76,10572:36,10672:76,12732:256"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/index/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:47:17.170Z"
+}

@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/capture-review-deliver",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/capture-review-deliver",
+    "capturedAt": "2026-12-10T17:26:09.735Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.1,
+    "variableRows": 404,
+    "maskArg": "0:128,7092:276"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/capture-review-deliver/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:27:27.527Z"
+}

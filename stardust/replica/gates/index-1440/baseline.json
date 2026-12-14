@@ -1,0 +1,130 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-10T08:20:30.876Z",
+  "url": "https://frame.io/",
+  "width": 1440,
+  "vh": 900,
+  "height": 11892,
+  "settle": true,
+  "chunks": 14,
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 23,
+    "intervals": 13,
+    "chains": 10,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 11892,
+    "pct": 2.83,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    11892,
+    11892
+  ],
+  "noiseFloor": 6.97,
+  "heightSpread": 0,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 0,
+      "h": 268,
+      "pct": 93.5
+    },
+    {
+      "y": 792,
+      "h": 216,
+      "pct": 28.2
+    },
+    {
+      "y": 2692,
+      "h": 536,
+      "pct": 20.7
+    },
+    {
+      "y": 3772,
+      "h": 116,
+      "pct": 2.3
+    },
+    {
+      "y": 4052,
+      "h": 696,
+      "pct": 58.9
+    },
+    {
+      "y": 4772,
+      "h": 616,
+      "pct": 46.9
+    },
+    {
+      "y": 5652,
+      "h": 656,
+      "pct": 37.9
+    },
+    {
+      "y": 6572,
+      "h": 356,
+      "pct": 14.2
+    },
+    {
+      "y": 8172,
+      "h": 216,
+      "pct": 3.2
+    },
+    {
+      "y": 8412,
+      "h": 616,
+      "pct": 15.1
+    },
+    {
+      "y": 10832,
+      "h": 236,
+      "pct": 16.3
+    }
+  ],
+  "variableShare": 38.08,
+  "maskArg": "0:268,792:216,2692:536,3772:116,4052:696,4772:616,5652:656,6572:356,8172:216,8412:616,10832:236",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-10T08:21:41.851Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

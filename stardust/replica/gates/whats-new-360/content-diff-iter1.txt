@@ -1,0 +1,63 @@
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Content diff @ 360px (profile "generic", roots: #page-wrapper, header, footer)
+root "#page-wrapper"
+  source: 106 text nodes — 39 headings, 3 eyebrows, 16 CTAs, 48 body; 236 img
+  build: 106 text nodes — 40 headings, 3 eyebrows, 42 CTAs, 21 body; 236 img
+  editable texts (outermost h*/p/ul/ol): source 44 / build 44
+  attributes (placeholder/aria-label/title): source 16 / build 15; icons: source 67 / build 55
+root "header"
+  source: 76 text nodes — 14 headings, 0 eyebrows, 50 CTAs, 12 body; 0 img
+  build: 76 text nodes — 14 headings, 0 eyebrows, 50 CTAs, 12 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 12 / build 12; icons: source 15 / build 15
+root "footer"
+  source: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  build: 49 text nodes — 0 headings, 6 eyebrows, 39 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 10
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 8 / build 8
+
+Findings: 42 (39 structural 🔴)
+Tiers: looks-same 🔴 39 · nothing-lost 🟡 1 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See the Announcement" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Post" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Guide" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What's New at Adobe MAX 2025" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released in August and Septembe" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What's New at IBC 2025" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Customer Story" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Read the Article" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released in July" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What Released in June" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See All of May's Releases" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Frame.io Ecosystem and Integrations: Pow" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What's New with APIs and Integration" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "See What We Released in April" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Find Out About Frame.io Announcements at" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#page-wrapper]: "Learn More" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING ICON [#page-wrapper]: source image aa387d9c706777b8eddf2aac8e1cee1034454ce8-1424x966.png (48×48) at "princess cruises sails through complex p" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image d392a1273e7ab249b3bf72ee1a5aaf03fed9e764-3840x2160.jpg (48×48) at "adobe’s integrated supply chain saves vm" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image 79ff0bfd13d269172f4b5592608d6be24aa6c08b-3840x2160.jpg (48×48) at "frame.io helped v/speed show how up clos" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image 265544c0518f0e10aea129983ae1d3b59be0f9c4-1600x1200.jpg (48×48) at "dream lens used frame.io with premiere t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image dc9c6067ac39d4bf21f7490c85eb41b884d0b91b-4096x2311.png (48×48) at "stamp used frame.io to reduce emissions " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image 4577ad80a16f1caa1ea4e9c2042149e8a87304ad-2112x1400.jpg (48×48) at "jd dillard flew through 450 hours of dai" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image a3beb218a9f9afff0e60434ab4757d88fe02e8ce-2112x1400.jpg (48×48) at "frame.io helps sandwich serve up gourmet" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image 6c71e18b016ffe6416feed78c257ec3f4cc56603-2112x1400.jpg (48×48) at "yeti brought continents closer together " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image 00ac01e4febd5eec7e3db57dc89f6fdbc1c8ed3d-2112x1400.jpg (48×48) at "david lowery appeared in two places at o" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image b97444d983a7d8d4e1085e21b2a4fea85e8721c4-2112x1400.jpg (48×48) at "full-service agency malka uses frame.io " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image 0250fb84881909e4f667fbcb1aea00361310633c-2112x1400.jpg (48×48) at "elastique. used frame.io to engineer the" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#page-wrapper]: source image 986adc2908061112f6f627b6f33228757ddb3e62-2112x1400.jpg (48×48) at "team bronco used frame.io to take remote" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 FONT FORK [#page-wrapper]: 12 matched line(s) render a DIFFERENT face: body "Princess Cruises - White": source Times New Roman vs build FrameGothic Fallback (16%); body "VMWare - White": source Times New Roman vs build FrameGothic Fallback (14%); body "V-Speed - White": source Times New Roman vs build FrameGothic Fallback (18%); body "The North Face - White": source Times New Roman vs build FrameGothic Fallback (16%); body "Stamp - White": source Times New Roman vs build FrameGothic Fallback (17%); body "Devotion - White": source Times New Roman vs build FrameGothic Fallback (14%); body "Sandwich - White": source Times New Roman vs build FrameGothic Fallback (14%); body "YETI - White": source Times New Roman vs build FrameGothic Fallback (12%) (+4 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING ARIA-LABEL [#page-wrapper]: source <h5> aria-label="Frame.io Ecosystem and Integrations: Powering Cr" has no build <h5> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 ICON MOVED [header]: source inline svg 0 0 30 34 / 1 shape(s) (30×34) at "/" is at "frame.io logo" in the build — same icon, paired by order within "features". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "touts",
+  "title": "Touts (source Touts_* / title6Tout)",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "four",
+      "class": "four",
+      "description": "4 across at 1240px+ (2x2 at 768px); default when the count is a multiple of 4"
+    },
+    {
+      "name": "three",
+      "class": "three",
+      "description": "3 across at 768px+"
+    },
+    {
+      "name": "head-center",
+      "class": "head-center",
+      "description": "Section head centred (default: left, 8 columns)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".standalone-text",
+      "description": "Reabsorbed default content before the block"
+    },
+    {
+      "part": "grid",
+      "selector": ".touts-grid"
+    },
+    {
+      "part": "tout",
+      "selector": ".tout",
+      "repeats": true
+    },
+    {
+      "part": "icon",
+      "selector": ".tout-icon"
+    },
+    {
+      "part": "title",
+      "selector": ".tout-title"
+    },
+    {
+      "part": "body",
+      "selector": ".tout-body"
+    }
+  ],
+  "properties": [
+    {
+      "name": "head-eyebrow",
+      "type": "text",
+      "part": "head",
+      "description": "Default content before the block: paragraph above the heading"
+    },
+    {
+      "name": "head-title",
+      "type": "text",
+      "part": "head",
+      "description": "Default content before the block: the section heading (h2)"
+    },
+    {
+      "name": "head-body",
+      "type": "richtext",
+      "part": "head",
+      "description": "Default content before the block: lede paragraph(s)"
+    },
+    {
+      "name": "touts",
+      "type": "list",
+      "required": true,
+      "part": "grid",
+      "description": "One row per tout",
+      "of": [
+        {
+          "name": "icon",
+          "type": "image",
+          "description": ":checkmark: icon or a small image"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext"
+        }
+      ]
+    }
+  ]
+}

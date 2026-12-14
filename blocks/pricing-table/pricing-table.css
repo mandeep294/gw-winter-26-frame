@@ -1,0 +1,428 @@
+/* Pricing table (source PricingTable_*), lifted from the unique archetype prototype */
+
+/* page tokens the source pricing page runs (prototype main#page-wrapper) */
+.pricing-table {
+  --color-grey-20: rgb(46 47 64);
+
+  padding-top: 6.4rem;
+  padding-bottom: 6.4rem;
+  background: #000;
+}
+
+/* plan headings (source typography_title4) */
+.pricing-table .t-title4 {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+@media (width >= 768px) {
+  .pricing-table .t-title4 {
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+  }
+}
+
+@media (width >= 1240px) {
+  .pricing-table .t-title4 {
+    font-size: 2.5rem;
+  }
+}
+
+.pricing-table .pricing-table-container {
+  padding-inline: 0;
+}
+
+.pricing-table .pricing-table-container > * {
+  grid-column: 1 / -1;
+}
+
+.pricing-table .pricing-table-header {
+  position: relative;
+  z-index: 1;
+  padding: 2.8rem 0 0;
+}
+
+.pricing-table .pricing-table-heading {
+  padding-left: var(--grid-margin-computed);
+}
+
+.pricing-table .pricing-table-plans {
+  display: none;
+}
+
+.pricing-table .pricing-table-switch {
+  padding-top: 4rem;
+}
+
+.pricing-table .pricing-table-switch-inner {
+  display: flex;
+  overflow: hidden;
+  padding: 0;
+}
+
+.pricing-table .pricing-table-switch-track {
+  --slide: 215px;
+
+  display: flex;
+  flex-direction: row;
+  transform: translateX(calc(50% - 102.5px - var(--plan, 1) * var(--slide)));
+  transition: transform 0.5s var(--ease-basic-butter);
+  width: 100%;
+}
+
+.pricing-table .pricing-table-switch-slide {
+  flex: none;
+}
+
+.pricing-table .pricing-table-switch-btn {
+  width: 205px;
+  height: 4.8rem;
+  margin-right: 1rem;
+  opacity: 0.4;
+  transition: opacity 0.5s var(--ease-basic-butter),
+    background-color 0.5s var(--ease-basic-butter);
+}
+
+.pricing-table .pricing-table-switch-btn.is-selected {
+  opacity: 1;
+}
+
+.pricing-table .pricing-table-switch-title {
+  margin-right: 0.6rem;
+  color: var(--color-cobalt);
+}
+
+.pricing-table .pricing-table-body {
+  padding: 0;
+}
+
+/* mobile plan slides (source PricingTable_sliderContainer / slide): the switcher plan shows;
+   the list height follows the active slide (pricing-table.js) */
+.pricing-table .pricing-table-slides {
+  display: flex;
+  align-items: flex-start;
+  overflow: hidden;
+  transition: height 0.5s var(--ease-basic-butter);
+}
+
+.pricing-table .pricing-table-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  transform: translateX(calc(var(--plan, 1) * -100%));
+  transition: transform 0.5s var(--ease-basic-butter);
+}
+
+.pricing-table .pricing-table-cat-desktop {
+  display: none;
+}
+
+/* stuck header (source PricingTable_isStuck): sticky under the viewport top */
+.pricing-table .pricing-table-header.is-stuck {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(15px);
+  background: linear-gradient(180deg, rgb(0 0 0 / 90%) 50%, rgb(0 0 0 / 50%));
+  transition: transform 0.12s var(--ease-basic-butter);
+}
+
+.pricing-table .pricing-table-header.is-stuck .pricing-table-switch {
+  padding-bottom: 4rem;
+}
+
+.pricing-table .pricing-table-cat {
+  margin: 0 var(--grid-margin-computed);
+  border-bottom: 1px solid var(--color-grey-20);
+}
+
+.pricing-table .pricing-table-cat-title {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 1rem;
+  margin-top: 4.8rem;
+  color: var(--color-grey-100);
+}
+
+.pricing-table .pricing-table-cat-icon {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 1.2rem;
+  transform: rotate(180deg);
+  transition: transform 0.5s var(--ease-basic-butter);
+}
+
+.pricing-table .pricing-table-cat-icon path {
+  fill: var(--color-grey-100);
+}
+
+.pricing-table .pricing-table-cat:not(.is-open) .pricing-table-cat-icon {
+  transform: none;
+}
+
+.pricing-table .pricing-table-features {
+  overflow: hidden;
+  transition: height 0.5s var(--ease-basic-butter);
+}
+
+.pricing-table .pricing-table-row {
+  border-bottom: 1px solid var(--color-grey-20);
+}
+
+.pricing-table .pricing-table-row:last-child {
+  border-bottom: 0;
+}
+
+.pricing-table .pricing-table-feature {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 1.6rem 0;
+}
+
+.pricing-table .pricing-table-mobile-value {
+  margin-left: 0.4rem;
+  text-align: right;
+}
+
+.pricing-table .pricing-table-limits {
+  display: none;
+}
+
+.pricing-table .pricing-table-check {
+  display: block;
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.pricing-table .pricing-table-check path {
+  fill: var(--color-accent);
+}
+
+.pricing-table .pricing-table-dash {
+  display: flex;
+  height: 1.8rem;
+  align-items: center;
+  color: var(--color-alpha-light-50);
+}
+
+.pricing-table .pricing-table-mobile-value .pricing-table-check {
+  margin-left: auto;
+}
+
+.pricing-table .pricing-table-disclaimers {
+  display: flex;
+  flex-direction: column;
+  padding-top: 3rem;
+  margin: 0 var(--grid-margin-computed);
+}
+
+/* phones: the notes sit 3rem below the slides (source slider height) */
+.pricing-table .pricing-table-disclaimer {
+  padding-top: 0.4rem;
+  color: var(--color-alpha-light-50);
+}
+
+@media (width >= 768px) {
+  .pricing-table {
+    padding-top: 9.6rem;
+    padding-bottom: 9.6rem;
+  }
+
+  .pricing-table .pricing-table-container {
+    padding-inline: max(var(--grid-margin), (100% - var(--grid-max)) / 2);
+  }
+
+  .pricing-table .pricing-table-header {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gutter);
+    padding: 4rem 0;
+    border-bottom: 1px solid var(--color-alpha-light-20);
+  }
+
+  .pricing-table .pricing-table-heading {
+    grid-column: 1 / span 4;
+    padding-left: 0;
+  }
+
+  .pricing-table .pricing-table-plans {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 1rem;
+    grid-column: 5 / -1;
+  }
+
+  .pricing-table .pricing-table-plan {
+    flex: 1 1;
+  }
+
+  .pricing-table .pricing-table-plan-title,
+  .pricing-table .pricing-table-plan-price {
+    letter-spacing: -0.06rem;
+  }
+
+  .pricing-table .pricing-table-plan-title {
+    color: var(--color-grey-100);
+  }
+
+  .pricing-table .pricing-table-plan-price {
+    margin-top: -0.04rem;
+    color: var(--color-alpha-light-50);
+  }
+
+  .pricing-table .pricing-table-plan-btn {
+    width: 100%;
+    height: auto;
+    padding: 1rem 0;
+    margin-top: 1.2rem;
+    font-size: 1.2rem;
+  }
+
+  .pricing-table .pricing-table-switch {
+    display: none;
+  }
+
+  .pricing-table .pricing-table-slides {
+    display: none;
+  }
+
+  .pricing-table .pricing-table-cat-desktop {
+    display: block;
+  }
+
+  .pricing-table .pricing-table-cat {
+    margin: 0;
+  }
+
+  .pricing-table .pricing-table-row {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gutter);
+  }
+
+  .pricing-table .pricing-table-feature {
+    grid-column: 1 / span 4;
+    align-self: start;
+  }
+
+  .pricing-table .pricing-table-mobile-value {
+    display: none;
+  }
+
+  .pricing-table .pricing-table-limits {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 1rem;
+    grid-column: 5 / -1;
+  }
+
+  .pricing-table .pricing-table-limit {
+    flex: 1 1;
+    padding: 1.6rem 0;
+  }
+
+  .pricing-table .pricing-table-disclaimers {
+    padding-top: 4.8rem;
+    margin: 0;
+  }
+}
+
+@media (width >= 1240px) {
+  .pricing-table {
+    padding-top: 12.4rem;
+    padding-bottom: 12.4rem;
+  }
+
+  .pricing-table .pricing-table-plan-title,
+  .pricing-table .pricing-table-plan-price {
+    letter-spacing: -0.075rem;
+  }
+
+  .pricing-table .pricing-table-plan-btn {
+    padding: 1.45rem 3.7rem 1.5rem;
+  }
+}
+
+.pricing-table .pricing-table-title br {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .pricing-table .pricing-table-title br {
+    display: inline;
+  }
+}
+
+
+@media (width >= 768px) {
+  .pricing-table .pricing-table-header.is-stuck {
+    transition-duration: 0.3s;
+  }
+}
+
+/* the plan CTA bar lives on <body> (source: outside the content root) */
+.pricing-table-sticky-cta {
+  position: fixed;
+  z-index: 10;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  width: 100vw;
+  height: 8.8rem;
+  padding: 2.4rem 0;
+  border: 0.1rem solid var(--color-alpha-light-10);
+  border-radius: 20px 20px 0 0;
+  background: rgb(18 19 29);
+  transform: translateY(8.8rem);
+  transition: transform 0.5s var(--ease-basic-butter);
+}
+
+.pricing-table-sticky-cta.is-sticky {
+  transform: none;
+}
+
+.pricing-table-sticky-track {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  min-height: 1.5rem;
+}
+
+.pricing-table-cta-slide {
+  flex: 0 0 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  transform: translateX(calc(var(--plan, 1) * -100%));
+  transition: transform 0.5s var(--ease-basic-butter);
+}
+
+.pricing-table-sticky-btn {
+  width: calc(100% - var(--grid-gutter) * 2);
+}
+
+@media (width >= 768px) {
+  .pricing-table-sticky-cta {
+    display: none;
+  }
+}
+
+
+
+.pricing-table .pricing-table-cat-title span {
+  display: block;
+}
+
+.pricing-table .pricing-table-limit > div p,
+.pricing-table .pricing-table-feature > span p {
+  display: inline;
+}

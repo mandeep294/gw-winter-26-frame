@@ -1,0 +1,92 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "side-by-sides",
+  "title": "Side by sides (source SideBySides_* / SideBySideItem_*)",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "bleed",
+      "class": "bleed",
+      "description": "Glass-framed screenshot running off the page edge, touts beside it"
+    },
+    {
+      "name": "covered",
+      "class": "covered",
+      "description": "Room below for the next (covering) section to slide over"
+    },
+    {
+      "name": "head-left",
+      "class": "head-left",
+      "description": "Section head on 8 columns (default centred)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".standalone-text",
+      "description": "Reabsorbed default content before the block"
+    },
+    {
+      "part": "item",
+      "selector": ".sbs",
+      "repeats": true
+    },
+    {
+      "part": "text",
+      "selector": ".sbs-text"
+    },
+    {
+      "part": "media",
+      "selector": ".sbs-media"
+    },
+    {
+      "part": "touts",
+      "selector": ".sbs-touts"
+    }
+  ],
+  "properties": [
+    {
+      "name": "head-eyebrow",
+      "type": "text",
+      "part": "head",
+      "description": "Default content before the block: paragraph above the heading"
+    },
+    {
+      "name": "head-title",
+      "type": "text",
+      "part": "head",
+      "description": "Default content before the block: the section heading (h2)"
+    },
+    {
+      "name": "head-body",
+      "type": "richtext",
+      "part": "head",
+      "description": "Default content before the block: lede paragraph(s)"
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "One row per item; image cell first = text on the right",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "description": "Paragraphs and CTAs; touts (icon, heading, body) in the bleed look"
+        }
+      ]
+    }
+  ]
+}

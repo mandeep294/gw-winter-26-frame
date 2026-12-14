@@ -1,0 +1,3125 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T18:28:48.737Z",
+  "tol": 4,
+  "n": 7,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/capture-review-deliver",
+  "at": "2026-12-10T13:53:38.500Z",
+  "docH": 8344
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/capture-review-deliver",
+  "at": "2026-12-10T18:28:48.625Z",
+  "docH": 8341
+ },
+ "results": [
+  {
+   "sel": "[class*=AccordionItem_accordionItem]=.accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what is frame.io?",
+       "role": "button",
+       "text": "what is frame.io?",
+       "edsText": "what is frame.io?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 312,
+        "h": 20,
+        "sel": "span#faq-1-1-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 296,
+        "y": 2,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 296,
+        "y": 2,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#what-is-frameio",
+       "text": "what is frame.io?",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 312,
+       "h": 20,
+       "absY": 5564,
+       "hidden": false,
+       "fs": 15,
+       "lh": 20,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:what is frame.io?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5567,
+       "w": 312,
+       "h": 53
+      },
+      "eds": {
+       "x": 24,
+       "y": 5564,
+       "w": 312,
+       "h": 53
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what is frame.io camera to cloud?",
+       "role": "button",
+       "text": "what is frame.io camera to cloud?",
+       "edsText": "what is frame.io camera to cloud?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 20,
+        "sel": "span#faq-2-2-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 296,
+        "y": 34,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 296,
+        "y": 34,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#what-is-frameio-camera-to-cloud",
+       "text": "what is frame.io camera to cloud?",
+       "boxed": false,
+       "x": 0,
+       "y": 32,
+       "w": 312,
+       "h": 20,
+       "absY": 5649,
+       "hidden": false,
+       "fs": 15,
+       "lh": 20,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:what is frame.io camera to cloud?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5620,
+       "w": 312,
+       "h": 85
+      },
+      "eds": {
+       "x": 24,
+       "y": 5617,
+       "w": 312,
+       "h": 85
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:how do i connect my fujifilm camera to f",
+       "role": "button",
+       "text": "how do i connect my fujifilm camera to frame.io?",
+       "edsText": "how do i connect my fujifilm camera to frame.io?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 39,
+        "sel": "span#faq-3-3-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 296,
+        "y": 44,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 296,
+        "y": 44,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#how-do-i-connect-my-fujifilm-camera-to-frameio",
+       "text": "how do i connect my fujifilm camera to frame.io?",
+       "boxed": false,
+       "x": 0,
+       "y": 32,
+       "w": 312,
+       "h": 39,
+       "absY": 5733,
+       "hidden": false,
+       "fs": 15,
+       "lh": 20,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:how do i connect my fujifilm camera to f"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5704,
+       "w": 312,
+       "h": 104
+      },
+      "eds": {
+       "x": 24,
+       "y": 5701,
+       "w": 312,
+       "h": 104
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:how do i connect my frame.io account to ",
+       "role": "button",
+       "text": "how do i connect my frame.io account to lightroom?",
+       "edsText": "how do i connect my frame.io account to lightroom?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 39,
+        "sel": "span#faq-4-4-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 296,
+        "y": 44,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 296,
+        "y": 44,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#how-do-i-connect-my-frameio-account-to-lightroom",
+       "text": "how do i connect my frame.io account to lightroom?",
+       "boxed": false,
+       "x": 0,
+       "y": 32,
+       "w": 312,
+       "h": 39,
+       "absY": 5837,
+       "hidden": false,
+       "fs": 15,
+       "lh": 20,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:how do i connect my frame.io account to "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5808,
+       "w": 312,
+       "h": 104
+      },
+      "eds": {
+       "x": 24,
+       "y": 5805,
+       "w": 312,
+       "h": 104
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.Faq_container__w6AsC.global_subgrid__ZRhT6 > div.Faq_sections__GPaBR > div.AccordionItem_accordionItem__XkZ99.FaqItem_faqItem__HfaUX"
+     },
+     "eds": {
+      "path": "div.faq-inner.fio-grid > div.faq-items > div.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:i have a creative cloud account. do i al",
+       "role": "button",
+       "text": "i have a creative cloud account. do i already have access to",
+       "edsText": "i have a creative cloud account. do i already have access to",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 32,
+        "w": 312,
+        "h": 39,
+        "sel": "span#faq-5-5-q",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 296,
+        "y": 44,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 296,
+        "y": 44,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#i-have-a-creative-cloud-account-do-i-already-have-access-to-frameio",
+       "text": "i have a creative cloud account. do i already have access to",
+       "boxed": false,
+       "x": 0,
+       "y": 32,
+       "w": 312,
+       "h": 39,
+       "absY": 5941,
+       "hidden": false,
+       "fs": 15,
+       "lh": 20,
+       "fw": "500",
+       "color": "rgb(252, 252, 252)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:i have a creative cloud account. do i al"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 5912,
+       "w": 312,
+       "h": 104
+      },
+      "eds": {
+       "x": 24,
+       "y": 5909,
+       "w": 312,
+       "h": 104
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout, .touts.touts-4 .touts-grid > .tout",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 19,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": -1,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:centralize everything",
+       "role": "heading",
+       "text": "centralize everything",
+       "edsText": "centralize everything",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 231,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 26,
+        "w": 231,
+        "h": 20,
+        "sel": "h6#centralize-everything",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:video, photos, design, briefs, and more ",
+       "role": "text",
+       "text": "video, photos, design, briefs, and more — all your files in ",
+       "edsText": "video, photos, design, briefs, and more — all your files in ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 53,
+        "w": 231,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 50,
+        "w": 231,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 1282,
+       "w": 231,
+       "h": 96
+      },
+      "eds": {
+       "x": 24,
+       "y": 1282,
+       "w": 231,
+       "h": 93
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": -3
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 5,
+        "w": 18,
+        "h": 16
+       },
+       "eds": {
+        "x": 0,
+        "y": 5,
+        "w": 18,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:collaborate immediately",
+       "role": "heading",
+       "text": "collaborate immediately",
+       "edsText": "collaborate immediately",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 231,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 231,
+        "h": 20,
+        "sel": "h6#collaborate-immediately",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:work with creatives, digitechs, and clie",
+       "role": "text",
+       "text": "work with creatives, digitechs, and clients all in the cloud",
+       "edsText": "work with creatives, digitechs, and clients all in the cloud",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 53,
+        "w": 231,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 53,
+        "w": 231,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 1410,
+       "w": 231,
+       "h": 96
+      },
+      "eds": {
+       "x": 24,
+       "y": 1407,
+       "w": 231,
+       "h": 96
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 1,
+        "w": 17,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 3,
+        "w": 18,
+        "h": 18,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 1,
+       "dh": -2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:share with confidence",
+       "role": "heading",
+       "text": "share with confidence",
+       "edsText": "share with confidence",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 231,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 231,
+        "h": 20,
+        "sel": "h6#share-with-confidence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:industry-leading security keeps your con",
+       "role": "text",
+       "text": "industry-leading security keeps your content safe.",
+       "edsText": "industry-leading security keeps your content safe.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 53,
+        "w": 231,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 53,
+        "w": 231,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 1538,
+       "w": 231,
+       "h": 96
+      },
+      "eds": {
+       "x": 24,
+       "y": 1535,
+       "w": 231,
+       "h": 96
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Touts_touts__tzgjP > div.Touts_container__lYFO0.global_subgrid__ZRhT6 > div.tout.Touts_toutInnerWrapper__DvOcQ"
+     },
+     "eds": {
+      "path": "div.touts-inner.fio-grid > div.touts-grid.touts-spacer-before > div.tout"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "heading:accessible anywhere",
+       "role": "heading",
+       "text": "accessible anywhere",
+       "edsText": "accessible anywhere",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 231,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 231,
+        "h": 20,
+        "sel": "h6#accessible-anywhere",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/20/500",
+        "eds": "15/20/500"
+       }
+      },
+      {
+       "key": "text:stakeholders can review on pc, web, or m",
+       "role": "text",
+       "text": "stakeholders can review on pc, web, or mobile devices.",
+       "edsText": "stakeholders can review on pc, web, or mobile devices.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 53,
+        "w": 231,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 53,
+        "w": 231,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 1666,
+       "w": 231,
+       "h": 96
+      },
+      "eds": {
+       "x": 24,
+       "y": 1663,
+       "w": 231,
+       "h": 96
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=SideBySides_sideBySideItem]=.side-by-sides > .sbs, .side-by-sides .side-by-sides-items > .sbs",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.PageSection_pageSection__8v9It.PageSection_hasRoundedBottom__eMhqV > article.SideBySides_sideBySides__HSWLZ.ModuleWrapper_moduleWrapper__BCXKK > div.SideBySideItem_sideBySide__d0KmA.global_grid__4e_JW"
+     },
+     "eds": {
+      "path": "div.side-by-sides.before-62 > div.side-by-sides-items > div.sbs.fio-grid"
+     },
+     "rows": [
+      {
+       "key": "heading:bring creatives, digitechs, stakeholders",
+       "role": "heading",
+       "text": "bring creatives, digitechs, stakeholders, & clients together",
+       "edsText": "bring creatives, digitechs, stakeholders, & clients together",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 0,
+        "w": 312,
+        "h": 138
+       },
+       "eds": {
+        "x": 24,
+        "y": 0,
+        "w": 312,
+        "h": 138,
+        "sel": "h2#bring-creatives-digitechs-stakeholders--clients-together",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/35/600",
+        "eds": "30/35/600"
+       }
+      },
+      {
+       "key": "heading:make it easy for stakeholders",
+       "role": "heading",
+       "text": "make it easy for stakeholders",
+       "edsText": "make it easy for stakeholders",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 162,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 162,
+        "w": 312,
+        "h": 24,
+        "sel": "h5",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:help them help you with more accurate no",
+       "role": "text",
+       "text": "help them help you with more accurate notes in context, for ",
+       "edsText": "help them help you with more accurate notes in context, for ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 192,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 192,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "heading:world-class review and approval",
+       "role": "heading",
+       "text": "world-class review and approval",
+       "edsText": "world-class review and approval",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 275,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 275,
+        "w": 312,
+        "h": 24,
+        "sel": "h5",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:feedback and notes live with each asset ",
+       "role": "text",
+       "text": "feedback and notes live with each asset for easy collaborati",
+       "edsText": "feedback and notes live with each asset for easy collaborati",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 305,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 305,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "heading:image comparison tools",
+       "role": "heading",
+       "text": "image comparison tools",
+       "edsText": "image comparison tools",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 389,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 389,
+        "w": 312,
+        "h": 24,
+        "sel": "h5",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:display photos side by side for fast, fi",
+       "role": "text",
+       "text": "display photos side by side for fast, fine-tuned decision ma",
+       "edsText": "display photos side by side for fast, fine-tuned decision ma",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 419,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 419,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "link:start free trial",
+       "role": "link",
+       "text": "start free trial",
+       "edsText": "start free trial",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 486,
+        "w": 112,
+        "h": 14
+       },
+       "eds": {
+        "x": 24,
+        "y": 486,
+        "w": 112,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 132,
+        "y": 490,
+        "w": 4,
+        "h": 8
+       },
+       "eds": {
+        "x": 132,
+        "y": 490,
+        "w": 4,
+        "h": 8,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/600",
+        "eds": "14/14/600"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 540,
+        "w": 312,
+        "h": 391
+       },
+       "eds": {
+        "x": 24,
+        "y": 540,
+        "w": 312,
+        "h": 391,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 540,
+        "w": 312,
+        "h": 391
+       },
+       "eds": {
+        "x": 24,
+        "y": 540,
+        "w": 312,
+        "h": 391,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 540,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 286,
+        "y": 540,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 540,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 286,
+        "y": 540,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 750,
+        "w": 195,
+        "h": 108
+       },
+       "eds": {
+        "x": 286,
+        "y": 750,
+        "w": 195,
+        "h": 108,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 858,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 25,
+        "y": 859,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 858,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 25,
+        "y": 859,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 220,
+        "y": 858,
+        "w": 66,
+        "h": 250
+       },
+       "eds": {
+        "x": 220,
+        "y": 859,
+        "w": 66,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 220,
+        "y": 858,
+        "w": 66,
+        "h": 250
+       },
+       "eds": {
+        "x": 220,
+        "y": 859,
+        "w": 66,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 858,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 286,
+        "y": 859,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 858,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 286,
+        "y": 859,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.arrow-tail",
+       "text": "",
+       "boxed": true,
+       "x": 126,
+       "y": 492,
+       "w": 10,
+       "h": 2,
+       "absY": 2335,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "600",
+       "color": "rgb(245, 245, 248)",
+       "bg": "rgb(245, 245, 248)",
+       "position": "absolute",
+       "key": "box:span.arrow-tail#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 1846,
+       "w": 360,
+       "h": 932
+      },
+      "eds": {
+       "x": 0,
+       "y": 1843,
+       "w": 360,
+       "h": 932
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 20,
+      "within": 15,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 5,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.PageSection_pageSection__8v9It.PageSection_hasRoundedBottom__eMhqV > article.SideBySides_sideBySides__HSWLZ.ModuleWrapper_moduleWrapper__BCXKK > div.SideBySideItem_sideBySide__d0KmA.global_grid__4e_JW"
+     },
+     "eds": {
+      "path": "div.side-by-sides.before-62 > div.side-by-sides-items > div.sbs.fio-grid"
+     },
+     "rows": [
+      {
+       "key": "heading:professional scalable storage",
+       "role": "heading",
+       "text": "professional scalable storage",
+       "edsText": "professional scalable storage",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 0,
+        "w": 312,
+        "h": 69
+       },
+       "eds": {
+        "x": 24,
+        "y": 0,
+        "w": 312,
+        "h": 69,
+        "sel": "h2#professional-scalable-storage",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/35/600",
+        "eds": "30/35/600"
+       }
+      },
+      {
+       "key": "heading:lightning-fast file transfers",
+       "role": "heading",
+       "text": "lightning-fast file transfers",
+       "edsText": "lightning-fast file transfers",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 93,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 93,
+        "w": 312,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:move files at professional speeds with t",
+       "role": "text",
+       "text": "move files at professional speeds with the free interruption",
+       "edsText": "move files at professional speeds with the free interruption",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 123,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 123,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "heading:upgrade your archives",
+       "role": "heading",
+       "text": "upgrade your archives",
+       "edsText": "upgrade your archives",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 206,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 206,
+        "w": 312,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:keep raw files organized, retrievable, a",
+       "role": "text",
+       "text": "keep raw files organized, retrievable, and eminently viewabl",
+       "edsText": "keep raw files organized, retrievable, and eminently viewabl",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 236,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 236,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "heading:next-generation security",
+       "role": "heading",
+       "text": "next-generation security",
+       "edsText": "next-generation security",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 320,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 320,
+        "w": 312,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:frame.io is your photo and video asset v",
+       "role": "text",
+       "text": "frame.io is your photo and video asset vault featuring indus",
+       "edsText": "frame.io is your photo and video asset vault featuring indus",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 350,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 350,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "image:img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 393,
+        "w": 312,
+        "h": 391
+       },
+       "eds": {
+        "x": 24,
+        "y": 433,
+        "w": 312,
+        "h": 391,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 40,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 433,
+        "w": 312,
+        "h": 391
+       },
+       "eds": {
+        "x": 24,
+        "y": 433,
+        "w": 312,
+        "h": 391,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 433,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 286,
+        "y": 433,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 433,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 286,
+        "y": 433,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 643,
+        "w": 195,
+        "h": 108
+       },
+       "eds": {
+        "x": 286,
+        "y": 643,
+        "w": 195,
+        "h": 108,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 751,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 25,
+        "y": 752,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 751,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 25,
+        "y": 752,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 220,
+        "y": 751,
+        "w": 66,
+        "h": 250
+       },
+       "eds": {
+        "x": 220,
+        "y": 752,
+        "w": 66,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 220,
+        "y": 751,
+        "w": 66,
+        "h": 250
+       },
+       "eds": {
+        "x": 220,
+        "y": 752,
+        "w": 66,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 751,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 286,
+        "y": 752,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 751,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 286,
+        "y": 752,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 2861,
+       "w": 360,
+       "h": 825
+      },
+      "eds": {
+       "x": 0,
+       "y": 2858,
+       "w": 360,
+       "h": 825
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 18,
+      "within": 12,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 5,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.PageSection_pageSection__8v9It.PageSection_hasRoundedBottom__eMhqV > article.SideBySides_sideBySides__HSWLZ.ModuleWrapper_moduleWrapper__BCXKK > div.SideBySideItem_sideBySide__d0KmA.global_grid__4e_JW"
+     },
+     "eds": {
+      "path": "div.side-by-sides.bleed > div.side-by-sides-items > div.sbs.fio-grid"
+     },
+     "rows": [
+      {
+       "key": "heading:centralize your photo libraries",
+       "role": "heading",
+       "text": "centralize your photo libraries",
+       "edsText": "centralize your photo libraries",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 0,
+        "w": 312,
+        "h": 69
+       },
+       "eds": {
+        "x": 24,
+        "y": 0,
+        "w": 312,
+        "h": 69,
+        "sel": "h2#centralize-your-photo-libraries",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/35/600",
+        "eds": "30/35/600"
+       }
+      },
+      {
+       "key": "heading:native color space support",
+       "role": "heading",
+       "text": "native color space support",
+       "edsText": "native color space support",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 93,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 93,
+        "w": 312,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:view photos, videos, and design files in",
+       "role": "text",
+       "text": "view photos, videos, and design files in srgb, cmyk, or what",
+       "edsText": "view photos, videos, and design files in srgb, cmyk, or what",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 123,
+        "w": 312,
+        "h": 65
+       },
+       "eds": {
+        "x": 24,
+        "y": 123,
+        "w": 312,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "heading:adobe lightroom connection",
+       "role": "heading",
+       "text": "adobe lightroom connection",
+       "edsText": "adobe lightroom connection",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 228,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 228,
+        "w": 312,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:automate image uploads from your camera ",
+       "role": "text",
+       "text": "automate image uploads from your camera to lightroom — now i",
+       "edsText": "automate image uploads from your camera to lightroom — now i",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 258,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 258,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "heading:intuitive design for easy navigation",
+       "role": "heading",
+       "text": "intuitive design for easy navigation",
+       "edsText": "intuitive design for easy navigation",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 342,
+        "w": 312,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 342,
+        "w": 312,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/600",
+        "eds": "18/24/600"
+       }
+      },
+      {
+       "key": "text:projects and portfolios are easy to navi",
+       "role": "text",
+       "text": "projects and portfolios are easy to navigate — no learning c",
+       "edsText": "projects and portfolios are easy to navigate — no learning c",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 372,
+        "w": 312,
+        "h": 44
+       },
+       "eds": {
+        "x": 24,
+        "y": 372,
+        "w": 312,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "box:div.GlassWrapper_glassWrapper__v7ny9.SingleImageMediaContainer_mediaWrapper__0Ofgz#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 455,
+        "w": 555,
+        "h": 312
+       },
+       "eds": {
+        "x": 24,
+        "y": 455,
+        "w": 554,
+        "h": 312,
+        "sel": "div.glass",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 455,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 286,
+        "y": 455,
+        "w": 195,
+        "h": 210,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#4",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 455,
+        "w": 195,
+        "h": 210
+       },
+       "eds": {
+        "x": 286,
+        "y": 455,
+        "w": 195,
+        "h": 210,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#5",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 460,
+        "w": 545,
+        "h": 302
+       },
+       "eds": {
+        "x": 29,
+        "y": 460,
+        "w": 544,
+        "h": 302,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.SingleImageMediaContainer_media__dwRvi.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 460,
+        "w": 545,
+        "h": 302
+       },
+       "eds": {
+        "x": 29,
+        "y": 460,
+        "w": 544,
+        "h": 302,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 665,
+        "w": 195,
+        "h": 69
+       },
+       "eds": {
+        "x": 286,
+        "y": 665,
+        "w": 195,
+        "h": 69,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 734,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 25,
+        "y": 734,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 734,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 25,
+        "y": 734,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 220,
+        "y": 734,
+        "w": 66,
+        "h": 250
+       },
+       "eds": {
+        "x": 220,
+        "y": 734,
+        "w": 66,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 220,
+        "y": 734,
+        "w": 66,
+        "h": 250
+       },
+       "eds": {
+        "x": 220,
+        "y": 734,
+        "w": 66,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:picture#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 734,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 286,
+        "y": 734,
+        "w": 195,
+        "h": 250,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      },
+      {
+       "key": "image:img.Shadow_shadowImage__pTZEN.Image_image__4HGeB#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 734,
+        "w": 195,
+        "h": 250
+       },
+       "eds": {
+        "x": 286,
+        "y": 734,
+        "w": 195,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "10/10/400",
+        "eds": "16/16/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 3770,
+       "w": 360,
+       "h": 807
+      },
+      "eds": {
+       "x": 0,
+       "y": 3767,
+       "w": 360,
+       "h": 807
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 19,
+      "within": 14,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 5,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 12,
+  "within": 63,
+  "off": 1,
+  "hidden": 15,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 16
+ }
+}

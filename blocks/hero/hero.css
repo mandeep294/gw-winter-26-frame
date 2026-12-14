@@ -1,37 +1,332 @@
-.hero-container .hero-wrapper {
-  max-width: unset;
-  padding: 0;
-}
-
+/* Hero (source Hero_*), lifted from the program archetype prototype */
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+  width: 100%;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+.hero .hero-frame {
+  position: relative;
+  background: #000;
 }
 
-.hero picture {
+/* the section's rounded corners move onto the frame so the glow below is not masked */
+main > .section.hero-container:is(.rounded-bottom, [data-corners='bottom']) {
+  mask-image: none;
+}
+
+main > .section:is(.rounded-bottom, [data-corners='bottom']) .hero .hero-frame {
+  mask-image: var(--bottom-mask);
+}
+
+.hero .hero-inner {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  min-height: 100dvh;
+  align-content: end;
+  padding-top: 9.6rem;
+  padding-bottom: 6.4rem;
+}
+
+.hero .hero-content {
+  position: relative;
+  grid-column: 1 / -1;
+}
+
+.hero .hero-title {
+  margin-bottom: 1.2rem;
+  text-wrap: balance;
+}
+
+.hero .hero-body {
+  color: var(--color-grey-90);
+  font-size: 1.8rem;
+  letter-spacing: 0.025em;
+  line-height: 1.35;
+}
+
+.hero .hero-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.hero .hero-buttons .button-wrapper {
+  display: flex;
+}
+
+.hero .hero-buttons .button-wrapper a {
+  flex: 1 1 auto;
+}
+
+.hero .hero-media {
   position: absolute;
-  z-index: -1;
   inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
+  z-index: 0;
+  overflow: hidden;
 }
 
-.hero img {
-  object-fit: cover;
+.hero .hero-media img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
+  object-fit: cover;
 }
 
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+.hero .hero-image-desktop {
+  display: none;
+}
+
+.hero .hero-dim {
+  position: absolute;
+  inset: 0;
+  background: var(--overlay-medium);
+}
+
+/* the soft glow under the hero's bottom edge, painted over the next section */
+.hero .hero-shadow {
+  position: absolute;
+  z-index: -1;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 0;
+  transform: translateY(-2px);
+}
+
+.hero .hero-shadow .shadow-bottom {
+  width: calc(100% + 139px);
+}
+
+/* video dialog (the glass play CTA) */
+.hero .hero-video-dialog {
+  width: min(100% - 2 * var(--grid-margin), 128rem);
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  overflow: visible;
+  background: #000;
+}
+
+.hero .hero-video-dialog::backdrop {
+  background: var(--color-alpha-dark-80);
+  backdrop-filter: blur(16px);
+}
+
+.hero .hero-video-dialog video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: inherit;
+}
+
+.hero .hero-video-close {
+  position: absolute;
+  top: -4.4rem;
+  right: 0;
+  width: 3.2rem;
+  height: 3.2rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-alpha-light-20);
+  cursor: pointer;
+}
+
+.hero .hero-video-close::before,
+.hero .hero-video-close::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1.4rem;
+  height: 2px;
+  background: var(--color-grey-100);
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.hero .hero-video-close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+@media (width >= 768px) {
+  .hero .hero-inner {
+    min-height: 100vh;
+    padding-top: 3.2rem;
+    padding-bottom: 9.6rem;
+  }
+
+  .hero .hero-body {
+    font-size: 1.7rem;
+    letter-spacing: 0;
+    line-height: 1.45;
+  }
+
+  .hero .hero-buttons {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(var(--nb-buttons, 2), minmax(auto, 1fr));
+    justify-content: start;
+    justify-self: start;
+  }
+
+  .hero .hero-image-desktop {
+    display: block;
+  }
+
+  .hero .hero-image-mobile {
+    display: none;
+  }
+
+  .hero.left .hero-content {
+    grid-column: 1 / span 11;
+  }
+
+  .hero.left .hero-body {
+    max-width: calc((100% - 10 * var(--grid-gutter)) / 11 * 7 + 6 * var(--grid-gutter));
+  }
+}
+
+@media (width >= 1240px) {
+  .hero .hero-inner {
+    padding-bottom: 12.4rem;
+  }
+
+  .hero.left .hero-content {
+    left: calc((var(--grid-margin-computed) - 12.4rem) * -1);
+  }
+
+  .hero .hero-body {
+    font-size: 1.8rem;
+  }
+}
+
+/* plain CTA link = the source's ghost button (transparent, hairline border) */
+.hero .hero-buttons p > a:only-child:not(.button) {
+  --btn-bg: transparent;
+  --btn-color: var(--color-grey-100);
+  --btn-border: var(--color-alpha-light-20);
+
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--button-height);
+  padding: 0 2.4rem;
+  border-radius: 100px;
+  white-space: nowrap;
+  color: var(--btn-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 0.96;
+  flex: 1 1 auto;
+}
+
+.hero .hero-buttons p > a:only-child:not(.button)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid var(--btn-border);
+  border-radius: inherit;
+  background: var(--btn-bg);
+}
+
+.hero .hero-buttons p:has(> a:only-child:not(.button)) {
+  display: flex;
+}
+
+/* cols-9 / cols-10 (source textLockupColumns9/10): a narrower left lockup; the body keeps
+   its seven columns */
+@media (width >= 768px) {
+  .hero.left.cols-9 .hero-content {
+    grid-column: 1 / span 9;
+  }
+
+  .hero.left.cols-9 .hero-body {
+    max-width: calc((100% - 8 * var(--grid-gutter)) / 9 * 7 + 6 * var(--grid-gutter));
+  }
+
+  .hero.left.cols-10 .hero-content {
+    grid-column: 1 / span 10;
+  }
+
+  .hero.left.cols-10 .hero-body {
+    max-width: calc((100% - 9 * var(--grid-gutter)) / 10 * 7 + 6 * var(--grid-gutter));
+  }
+}
+
+/* `middle` (source Hero_middle: the lockup centred in the frame); `covered` is carried
+   for the record (the next, covering section slides over the hero) and adds no room */
+.hero.middle .hero-inner {
+  align-content: center;
+}
+
+/* `listing` (source whats-new hero): eyebrow, mobile white primary, ghost + arrow, scroll dim */
+.hero.listing .hero-eyebrow {
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+.hero.listing .hero-buttons {
+  margin-top: 3.6rem;
+}
+
+.hero.listing .hero-buttons p > a.has-arrow:not(.button) {
+  gap: 0.6rem;
+}
+
+.hero.listing .hero-scroll-dim {
+  position: absolute;
+  inset: 0;
+  background-color: #000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.1s;
+}
+
+@media (width < 768px) {
+  .hero.listing .hero-buttons a.button.secondary {
+    --btn-bg: var(--color-grey-97);
+    --btn-color: #000;
+    --btn-border: var(--color-grey-80);
+    --btn-hover-bg: var(--color-alpha-light-70);
+  }
+
+  .hero.listing .hero-buttons a.button.secondary::before {
+    backdrop-filter: none;
+  }
+}
+
+/* `organic` (source Hero_organicHeight): content-tall, the eyebrow over the heading */
+.hero.organic .hero-inner {
+  min-height: 0;
+  padding-top: 13.6rem;
+}
+
+.hero.organic .hero-eyebrow {
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+@media (width >= 768px) {
+  .hero.organic .hero-inner {
+    min-height: 0;
+    padding-top: 17.6rem;
+  }
+}
+
+/* `video-inside` (source Hero_hasFloatingVideoPreview on phones): the preview is the third
+   row of the centred hero grid (empty row, lockup, preview; 56px gaps), so the hero keeps
+   room for it under the lockup — measured at 360 x 900 */
+@media (width < 768px) {
+  .hero.video-inside .hero-inner {
+    padding-top: 15.2rem;
+    padding-bottom: 36.4rem;
   }
 }

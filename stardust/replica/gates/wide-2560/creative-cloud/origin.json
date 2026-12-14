@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/creative-cloud",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/creative-cloud",
+    "capturedAt": "2026-12-10T17:35:27.489Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.56,
+    "variableRows": 332,
+    "maskArg": "1072:96,9352:236"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/creative-cloud/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:37:05.533Z"
+}

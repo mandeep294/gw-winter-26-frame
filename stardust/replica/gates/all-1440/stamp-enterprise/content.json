@@ -1,0 +1,5028 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T17:00:07.459Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://frame.io/stamp-enterprise",
+  "at": "2026-12-10T17:00:07.340Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6151,
+  "root": "main#page-wrapper",
+  "items": [
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.PortableText_portableText__iCL6x.textLockupLeft > p#ced6ce396014 > span",
+    "x": 431,
+    "y": 11,
+    "w": 578,
+    "h": 14,
+    "text": "Heading to IBC 2025? Visit Frame.io at Adobe booth #7.B35, Hall 7, Sept. 12–15."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span > span.PortableText_link__0_w3U.typography_inlineLink__40h2E > a",
+    "x": 887,
+    "y": 11,
+    "w": 122,
+    "h": 14,
+    "text": "let’s talk workflow →",
+    "href": "/www.google.com"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationWrapper__rCBDL.Navigation_isReducedNav__rYxA3 > div.AnnouncementBanner_announcementBanner__g9QLM.Navigation_navigationBannerEl__zSvOh > button.AnnouncementBanner_closeButton__jZGzk",
+    "x": 1406,
+    "y": 6,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Navigation_navigationInner__zlXmn.global_grid__4e_JW > div.Navigation_left__dy5ft > a.Navigation_logoLeft__Nk3b3",
+    "x": 48,
+    "y": 59,
+    "w": 30,
+    "h": 34,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.Navigation_right__IGhL2 > li > a.NavItem_isReducedNavNavItem__kqUAm.typography_reducedNavigation__4_qzl",
+    "x": 1148,
+    "y": 69,
+    "w": 75,
+    "h": 13,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.Navigation_right__IGhL2 > li > a.Button_glass__B8SwH.Button_base__1G9eD",
+    "x": 1251,
+    "y": 56,
+    "w": 94,
+    "h": 40,
+    "text": "sign in",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.Navigation_right__IGhL2 > li.Navigation_adobeLogo__I75bs > a.AdobeLogo_adobeLogo__DGZYd",
+    "x": 1373,
+    "y": 67,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > h1#6bd8eadd005b",
+    "x": 124,
+    "y": 315,
+    "w": 896,
+    "h": 333,
+    "level": 1,
+    "text": "client security and confidence: how stamp productions grows with frame.io enterprise."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Hero_container__uGqO8.global_grid__4e_JW > div.PortableText_portableText__iCL6x.Hero_content___5zob > p#cdabbbf92c52",
+    "x": 124,
+    "y": 660,
+    "w": 620,
+    "h": 52,
+    "text": "See how Frame.io helped Stamp Productions scale up to meet top-tier client secur"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.Hero_content___5zob > div.ButtonGroup_buttonGroup__IqHNF.title1Block_buttonGroup__mtzAp > button.Button_white__XYP1F.Button_base__1G9eD",
+    "x": 124,
+    "y": 736,
+    "w": 182,
+    "h": 40,
+    "text": "schedule a meeting"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.Hero_backgroundWrapper__s1VpK > picture > img.Hero_backgroundImageContainer__LCVoC.Image_image__4HGeB",
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 900,
+    "text": "",
+    "file": "3354828c2ad54ba96f354b9bb4c7c45b1665d189"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 196,
+    "y": 865,
+    "w": 1189,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1385,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#d8e3b6424a8a",
+    "x": 180,
+    "y": 776,
+    "w": 1080,
+    "h": 88,
+    "level": 2,
+    "text": "“if another production company that we're competing with isn't using frame.io, then i think we have a distinct advantage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#a6ca977f053b > span",
+    "x": 528,
+    "y": 884,
+    "w": 383,
+    "h": 19,
+    "text": "Martyn Black -"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > span#fe1d5a2d7185",
+    "x": 180,
+    "y": 1984,
+    "w": 896,
+    "h": 11,
+    "text": "Enterprise-Grade Security"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > h2#6818f5d216bb",
+    "x": 180,
+    "y": 2007,
+    "w": 896,
+    "h": 49,
+    "level": 2,
+    "text": "meeting top-tier security needs."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.TextOverImage_container__cXmB9.global_grid__4e_JW > div.PortableText_portableText__iCL6x.TextOverImage_content__JSA70 > p#69d32616d4c6",
+    "x": 180,
+    "y": 2068,
+    "w": 712,
+    "h": 130,
+    "text": "Enhanced security features available with a Frame.io Enterprise plan, like Water"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.TextOverImage_backgroundWrapper__Wp4I8 > picture > img.TextOverImage_backgroundImage___gzIo.Image_image__4HGeB",
+    "x": 0,
+    "y": 1400,
+    "w": 1440,
+    "h": 798,
+    "text": "",
+    "file": "ada457c7eb3fb6396f35797fd481d12eee2ed399"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#00d216460263",
+    "x": 180,
+    "y": 2224,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "digital rights management"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#93248d4c33bc",
+    "x": 180,
+    "y": 2248,
+    "w": 252,
+    "h": 65,
+    "text": "Protect your IP with encrypted access that stops unauthorized viewing and downlo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#08f19178bcdc",
+    "x": 456,
+    "y": 2224,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "two-factor authentication"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#7ed2454c4754",
+    "x": 456,
+    "y": 2248,
+    "w": 252,
+    "h": 87,
+    "text": "Add an extra layer of defense to user logins to prevent weak passwords from turn"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#44096002f410",
+    "x": 732,
+    "y": 2224,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "single sign-on (sso)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#6c7d68a644db",
+    "x": 732,
+    "y": 2248,
+    "w": 252,
+    "h": 65,
+    "text": "Authenticate account members using your existing SAML 2.0 based identity provide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#43a7e890919d",
+    "x": 1008,
+    "y": 2224,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "audits and compliances"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#b5825722c692",
+    "x": 1008,
+    "y": 2248,
+    "w": 252,
+    "h": 87,
+    "text": "Review takes as they’re happening and make adjustments in the moment, eliminatin"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 181,
+    "y": 2715,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 376,
+    "y": 2715,
+    "w": 829,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1205,
+    "y": 2715,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1205,
+    "y": 2495,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.SpeedBump_backgroundOverlay__4S_pQ > picture > img.SpeedBump_background__orxze.Image_image__4HGeB",
+    "x": 180,
+    "y": 2489,
+    "w": 1080,
+    "h": 330,
+    "text": "",
+    "file": "2ee668a15bf5093cc39970f31efb2532891e5fe6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SpeedBump_contentContainer__P3hT2.global_grid__4e_JW > div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#85adf2dc33fd",
+    "x": 272,
+    "y": 2559,
+    "w": 712,
+    "h": 70,
+    "level": 4,
+    "text": "“ i don’t think we would be able to have clients like [rolls royce] without frame.io enterprise.”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#85adf2dc33fd > span",
+    "x": 272,
+    "y": 2557,
+    "w": 698,
+    "h": 73,
+    "text": "I don’t think we would be able to have clients like [Rolls Royce] without Frame."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > span#67d1afa5c2ab > span",
+    "x": 272,
+    "y": 2661,
+    "w": 417,
+    "h": 19,
+    "text": "Ben Uttley"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#699e1078eb24",
+    "x": 180,
+    "y": 2621,
+    "w": 712,
+    "h": 11,
+    "text": "Collaboration"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#85e1d88d8ac5",
+    "x": 180,
+    "y": 2644,
+    "w": 712,
+    "h": 49,
+    "level": 2,
+    "text": "easy collaboration from day one."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#5d6f9ce934fb > span",
+    "x": 180,
+    "y": 2707,
+    "w": 704,
+    "h": 178,
+    "text": "With Frame.io Enterprise, Stamp can bring in several freelancers and assign acce"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.allLockup_content__ephGB > div.ButtonGroup_buttonGroup__IqHNF.allLockup_buttonGroup__fx_sx > button.Button_white__XYP1F.Button_base__1G9eD",
+    "x": 180,
+    "y": 2912,
+    "w": 182,
+    "h": 40,
+    "text": "schedule a meeting"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 181,
+    "y": 3332,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 376,
+    "y": 3332,
+    "w": 829,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1205,
+    "y": 3332,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1205,
+    "y": 3111,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.SpeedBump_backgroundOverlay__4S_pQ > picture > img.SpeedBump_background__orxze.Image_image__4HGeB",
+    "x": 180,
+    "y": 3098,
+    "w": 1080,
+    "h": 330,
+    "text": "",
+    "file": "c871ab1f12c83c94e98f15cab7744f9d570838bd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SpeedBump_contentContainer__P3hT2.global_grid__4e_JW > div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#73f60c810f37",
+    "x": 272,
+    "y": 3175,
+    "w": 712,
+    "h": 70,
+    "level": 4,
+    "text": "“ the greatest thing the enterprise gave us was the ability to set up project-specific channels.”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#73f60c810f37 > span",
+    "x": 272,
+    "y": 3173,
+    "w": 699,
+    "h": 73,
+    "text": "The greatest thing the Enterprise gave us was the ability to set up project-spec"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > span#90d20f6ad98a > span",
+    "x": 272,
+    "y": 3278,
+    "w": 400,
+    "h": 19,
+    "text": "Martyn Black"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#7ec32e998399",
+    "x": 180,
+    "y": 3486,
+    "w": 896,
+    "h": 11,
+    "text": "Workflow Efficiency"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#3a0e2b43ee57",
+    "x": 180,
+    "y": 3509,
+    "w": 896,
+    "h": 49,
+    "level": 2,
+    "text": "‘mind-blowing’ workflow improvements."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#c5b26770b2b7",
+    "x": 180,
+    "y": 3570,
+    "w": 896,
+    "h": 78,
+    "text": "Stamp scales big results with a small team by embracing new tech like Frame.io's"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomLeft__hh9nY > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 181,
+    "y": 4003,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "36d11ff293608f88b5224a50f80c25db768f370a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomMiddle__xXJc1 > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 376,
+    "y": 4003,
+    "w": 829,
+    "h": 250,
+    "text": "",
+    "file": "7c771fbba0c494be5706c341fa8c64f8b3fbcd64"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_bottomRight__qnUMJ > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1205,
+    "y": 4003,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "0f8956cbcb6b1884336786bb240a9b59a340c915"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_topRight__VIyei > picture > img.Shadow_shadowImage__pTZEN.Image_image__4HGeB",
+    "x": 1205,
+    "y": 3712,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "3121d6999a46b21e34d055d2d1eca0522b136846"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Shadow_middleRight__m2spU > picture > img.Shadow_middleRightImg__tXfSd.Image_image__4HGeB",
+    "x": 1205,
+    "y": 3922,
+    "w": 195,
+    "h": 81,
+    "text": "",
+    "file": "d7b74e9e64496ca8c42dc61e7d95859b2087120b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EnhancedMedia_enhancedMedia__63S1k.SpeedBump_backgroundOverlay__4S_pQ > picture > img.SpeedBump_background__orxze.Image_image__4HGeB",
+    "x": 180,
+    "y": 3649,
+    "w": 1080,
+    "h": 401,
+    "text": "",
+    "file": "5df4c53f3addf4ef0cdc579b919bd5941f395957"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.SpeedBump_contentContainer__P3hT2.global_grid__4e_JW > div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#0374618d4584",
+    "x": 272,
+    "y": 3776,
+    "w": 712,
+    "h": 141,
+    "level": 4,
+    "text": "“ when i first saw camera to cloud it blew my mind. we get quick feedback efficiently and clearly so that we’re not wast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > h4#0374618d4584 > span",
+    "x": 272,
+    "y": 3774,
+    "w": 582,
+    "h": 144,
+    "text": "When I first saw Camera to Cloud it blew my mind. We get quick feedback efficien"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.SpeedBump_content__ppNAQ > span#8ba68dccf47a > span",
+    "x": 272,
+    "y": 3949,
+    "w": 417,
+    "h": 19,
+    "text": "Ben Uttley"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > span#c79c5ec4e028",
+    "x": 180,
+    "y": 4157,
+    "w": 896,
+    "h": 11,
+    "text": "Support and Services"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > h2#0312f426003d",
+    "x": 180,
+    "y": 4179,
+    "w": 896,
+    "h": 49,
+    "level": 2,
+    "text": "tier one support that’s second to none."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.StandaloneText_container__OjNQe.global_grid__4e_JW > div.PortableText_portableText__iCL6x.allLockup_content__ephGB > p#1c02cb2b61f0",
+    "x": 180,
+    "y": 4240,
+    "w": 896,
+    "h": 26,
+    "text": "Frame.io Enterprise includes fast access to personalized services."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#d92b9aa61744",
+    "x": 180,
+    "y": 4356,
+    "w": 344,
+    "h": 20,
+    "level": 6,
+    "text": "around the clock support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#02304b850705",
+    "x": 180,
+    "y": 4380,
+    "w": 344,
+    "h": 65,
+    "text": "Our SLA guarantees response times in less than an hour — with worldwide support "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#69ce2a6e445f",
+    "x": 548,
+    "y": 4356,
+    "w": 344,
+    "h": 20,
+    "level": 6,
+    "text": "top-tier onboarding"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#bb723abc533b",
+    "x": 548,
+    "y": 4380,
+    "w": 344,
+    "h": 65,
+    "text": "Make sure that your teams and workflow get the absolute highest productivity, ti"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > h6#1538189520bb",
+    "x": 916,
+    "y": 4356,
+    "w": 344,
+    "h": 20,
+    "level": 6,
+    "text": "dedicated account team"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Touts_tout__lhjIQ > div.PortableText_portableText__iCL6x.title6Tout_content__suFC6 > p#7bcfe5408279",
+    "x": 916,
+    "y": 4380,
+    "w": 344,
+    "h": 65,
+    "text": "Count on a responsive team trained to understand your organization and ready to "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BookEnd_container__ubcoM.global_grid__4e_JW > div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > h3#4dae0e85bea5",
+    "x": 364,
+    "y": 4705,
+    "w": 712,
+    "h": 44,
+    "level": 3,
+    "text": "“we’ve grown our business with frame.io”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BookEnd_container__ubcoM.global_grid__4e_JW > div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > p#b418ca0365d7",
+    "x": 456,
+    "y": 4761,
+    "w": 528,
+    "h": 52,
+    "text": "Talk with a Frame.io team member and get a free personalized demo to see if Fram"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.PortableText_portableText__iCL6x.BookEnd_content__nyy1p > div.ButtonGroup_buttonGroup__IqHNF.title3Block_buttonGroup__pLNNO > button.Button_white__XYP1F.Button_base__1G9eD",
+    "x": 629,
+    "y": 4837,
+    "w": 182,
+    "h": 40,
+    "text": "schedule a meeting"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img.Video_thumbnail__SvFQE.Video_shown__Hhp71",
+    "x": 20,
+    "y": 5037,
+    "w": 1400,
+    "h": 700,
+    "text": "",
+    "file": "9a5e2fb85a6531e42d48f691cb9c636117bc22a7"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowPrimary__ofbyn.global_grid__4e_JW > div.Footer_columnLogo__ZmOOW > a",
+    "x": 180,
+    "y": 5309,
+    "w": 252,
+    "h": 34,
+    "text": "",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 456,
+    "y": 5309,
+    "w": 268,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5335,
+    "w": 197,
+    "h": 36,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5371,
+    "w": 152,
+    "h": 36,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5407,
+    "w": 144,
+    "h": 36,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5443,
+    "w": 163,
+    "h": 36,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5479,
+    "w": 102,
+    "h": 36,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5515,
+    "w": 152,
+    "h": 36,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5551,
+    "w": 85,
+    "h": 36,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5587,
+    "w": 113,
+    "h": 36,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 456,
+    "y": 5623,
+    "w": 63,
+    "h": 20,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 724,
+    "y": 5309,
+    "w": 268,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5335,
+    "w": 58,
+    "h": 36,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5371,
+    "w": 155,
+    "h": 36,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5407,
+    "w": 123,
+    "h": 36,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5443,
+    "w": 111,
+    "h": 36,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5479,
+    "w": 85,
+    "h": 36,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5515,
+    "w": 129,
+    "h": 36,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5551,
+    "w": 108,
+    "h": 36,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 724,
+    "y": 5587,
+    "w": 49,
+    "h": 20,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 992,
+    "y": 5309,
+    "w": 268,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5335,
+    "w": 94,
+    "h": 36,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5371,
+    "w": 93,
+    "h": 36,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5407,
+    "w": 77,
+    "h": 36,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5443,
+    "w": 171,
+    "h": 20,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 992,
+    "y": 5503,
+    "w": 268,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5530,
+    "w": 67,
+    "h": 36,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5566,
+    "w": 69,
+    "h": 36,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5602,
+    "w": 156,
+    "h": 20,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnPrimaryLink__JXxbx > div > p.FooterGroup_groupLabel__jg7Ks.typography_eyebrow__vJy3S",
+    "x": 992,
+    "y": 5662,
+    "w": 268,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > button.Button_textLink__A_4Vq.Button_base__1G9eD",
+    "x": 992,
+    "y": 5689,
+    "w": 132,
+    "h": 32,
+    "text": "talk with sales"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5721,
+    "w": 83,
+    "h": 36,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > li.FooterGroup_linkItemWrapper__TgrBb > a.Footer_linkItem__KZHYD.FooterGroup_linkItem__xiLYd",
+    "x": 992,
+    "y": 5757,
+    "w": 85,
+    "h": 20,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > a.AdobeLogo_adobeLogo__DGZYd",
+    "x": 180,
+    "y": 5979,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftCopyright__yBomw > div.Footer_bottomLeftCopyright__o_7IE > span.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U",
+    "x": 211,
+    "y": 5981,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 405,
+    "y": 5981,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 454,
+    "y": 5981,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > button#manage-cookies",
+    "x": 509,
+    "y": 5981,
+    "w": 91,
+    "h": 12,
+    "text": "cookie preferences"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnBottomLeftLinks__xhMVX > div.Footer_bottomLeftItem__EmEaX.typography_footnote__h8r_U > a.Footer_bottomLeftLink__w_D5t",
+    "x": 620,
+    "y": 5981,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 963,
+    "y": 5971,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_columnLanguageSelector__nDPGb > div.LanguageSelector_wrapper__wCZ8t > button.LanguageSelector_trigger__IwXGd.typography_footnote__h8r_U",
+    "x": 963,
+    "y": 5971,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 1166,
+    "y": 5978,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 1192,
+    "y": 5978,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 1218,
+    "y": 5978,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.Footer_rowSecondary__dHZWA.global_grid__4e_JW > div.Footer_columnBottomRightSocials__jD01S > a",
+    "x": 1244,
+    "y": 5978,
+    "w": 16,
+    "h": 17,
+    "text": "",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 91,
+    "controls": 47,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--d4c5a3af--aemcoder.aem.page/stamp-enterprise",
+  "at": "2026-12-10T17:00:03.435Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6132,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > span.announcement-link > a",
+    "x": 517,
+    "y": 11,
+    "w": 406,
+    "h": 14,
+    "text": "introducing upload links: an easier way to receive files from anyone →",
+    "href": "/en/articles/17719235-upload-links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-wrapper > div.announcement > button.announcement-close",
+    "x": 1406,
+    "y": 6,
+    "w": 24,
+    "h": 24,
+    "text": "click to close"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.main-nav-logo > p > a",
+    "x": 48,
+    "y": 59,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logo",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-title.t-title1 > h1#client-security-and-confidence-how-stamp-productions-grows-with-frameio-enterprise",
+    "x": 124,
+    "y": 315,
+    "w": 896,
+    "h": 333,
+    "level": 1,
+    "text": "client security and confidence: how stamp productions grows with frame.io enterprise."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.hero-body > p",
+    "x": 124,
+    "y": 660,
+    "w": 620,
+    "h": 52,
+    "text": "See how Frame.io helped Stamp Productions scale up to meet top-tier client secur"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.primary",
+    "x": 124,
+    "y": 736,
+    "w": 182,
+    "h": 40,
+    "text": "schedule a meeting",
+    "href": "/d/csgd-cpz-y3d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-image.hero-image-desktop > picture > img",
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 900,
+    "text": "",
+    "file": "media_1b757a62251daf417959e56e594a1d58e0"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 1,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 196,
+    "y": 865,
+    "w": 1189,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 1385,
+    "y": 865,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.standalone-text-lockup > div.standalone-text-title.t-title3 > h2#if-another-production-company-that-were-competing-with-isnt-using-frameio-then-i-think-we-have-a-distinct-advantage",
+    "x": 180,
+    "y": 776,
+    "w": 1080,
+    "h": 88,
+    "level": 2,
+    "text": "“if another production company that we're competing with isn't using frame.io, then i think we have a distinct advantage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.standalone-text-lockup > div.standalone-text-label.t-label > p",
+    "x": 180,
+    "y": 888,
+    "w": 1080,
+    "h": 20,
+    "text": "Martyn Black -"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 180,
+    "y": 1988,
+    "w": 896,
+    "h": 11,
+    "text": "Enterprise-Grade Security"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#meeting-top-tier-security-needs",
+    "x": 180,
+    "y": 2011,
+    "w": 896,
+    "h": 49,
+    "level": 2,
+    "text": "meeting top-tier security needs."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 180,
+    "y": 2072,
+    "w": 712,
+    "h": 130,
+    "text": "Enhanced security features available with a Frame.io Enterprise plan, like Water"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-over-image-image.text-over-image-desktop > picture > img",
+    "x": 0,
+    "y": 1404,
+    "w": 1440,
+    "h": 720,
+    "text": "",
+    "file": "media_1f2503d112e494def5622e51714cd4e281"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 180,
+    "y": 2202,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#digital-rights-management",
+    "x": 180,
+    "y": 2228,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "digital rights management"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 180,
+    "y": 2252,
+    "w": 252,
+    "h": 65,
+    "text": "Protect your IP with encrypted access that stops unauthorized viewing and downlo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 456,
+    "y": 2202,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#two-factor-authentication",
+    "x": 456,
+    "y": 2228,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "two-factor authentication"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 456,
+    "y": 2252,
+    "w": 252,
+    "h": 87,
+    "text": "Add an extra layer of defense to user logins to prevent weak passwords from turn"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 732,
+    "y": 2202,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#single-sign-on-sso",
+    "x": 732,
+    "y": 2228,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "single sign-on (sso)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 732,
+    "y": 2252,
+    "w": 252,
+    "h": 65,
+    "text": "Authenticate account members using your existing SAML 2.0 based identity provide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 1008,
+    "y": 2202,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#audits-and-compliances",
+    "x": 1008,
+    "y": 2228,
+    "w": 252,
+    "h": 20,
+    "level": 6,
+    "text": "audits and compliances"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 1008,
+    "y": 2252,
+    "w": 252,
+    "h": 87,
+    "text": "Review takes as they’re happening and make adjustments in the moment, eliminatin"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 181,
+    "y": 2719,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 376,
+    "y": 2719,
+    "w": 829,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 1205,
+    "y": 2719,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 1205,
+    "y": 2499,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-bg > picture > img",
+    "x": 180,
+    "y": 2499,
+    "w": 1080,
+    "h": 330,
+    "text": "",
+    "file": "media_175c90f18515bd37c27a7473456c639093"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-title.t-body-xl > h4#i-dont-think-we-would-be-able-to-have-clients-like-rolls-royce-without-frameio-enterprise",
+    "x": 272,
+    "y": 2563,
+    "w": 712,
+    "h": 70,
+    "level": 4,
+    "text": "“i don’t think we would be able to have clients like [rolls royce] without frame.io enterprise.”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-label.t-label > p",
+    "x": 272,
+    "y": 2665,
+    "w": 712,
+    "h": 20,
+    "text": "Ben Uttley"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 180,
+    "y": 2625,
+    "w": 712,
+    "h": 11,
+    "text": "Collaboration"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#easy-collaboration-from-day-one",
+    "x": 180,
+    "y": 2648,
+    "w": 712,
+    "h": 49,
+    "level": 2,
+    "text": "easy collaboration from day one."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 180,
+    "y": 2709,
+    "w": 712,
+    "h": 183,
+    "text": "With Frame.io Enterprise, Stamp can bring in several freelancers and assign acce"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup-body > p.button-wrapper > a.button.primary",
+    "x": 180,
+    "y": 2892,
+    "w": 182,
+    "h": 40,
+    "text": "schedule a meeting",
+    "href": "/d/csgd-cpz-y3d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 181,
+    "y": 3312,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 376,
+    "y": 3312,
+    "w": 829,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 1205,
+    "y": 3312,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 1205,
+    "y": 3091,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-bg > picture > img",
+    "x": 180,
+    "y": 3091,
+    "w": 1080,
+    "h": 330,
+    "text": "",
+    "file": "media_19a4839aebfcaa6cf4f8a6d4303ae95b69"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-title.t-body-xl > h4#the-greatest-thing-the-enterprise-gave-us-was-the-ability-to-set-up-project-specific-channels",
+    "x": 272,
+    "y": 3155,
+    "w": 712,
+    "h": 70,
+    "level": 4,
+    "text": "“the greatest thing the enterprise gave us was the ability to set up project-specific channels.”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-label.t-label > p",
+    "x": 272,
+    "y": 3258,
+    "w": 712,
+    "h": 20,
+    "text": "Martyn Black"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 180,
+    "y": 3466,
+    "w": 896,
+    "h": 11,
+    "text": "Workflow Efficiency"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-title.t-title2 > h2#mind-blowing-workflow-improvements",
+    "x": 180,
+    "y": 3489,
+    "w": 896,
+    "h": 49,
+    "level": 2,
+    "text": "‘mind-blowing’ workflow improvements."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-cols-8 > div.lockup-body > p",
+    "x": 180,
+    "y": 3550,
+    "w": 896,
+    "h": 78,
+    "text": "Stamp scales big results with a small team by embracing new tech like Frame.io's"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-left > picture > img",
+    "x": 181,
+    "y": 3983,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-left"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-middle > picture > img",
+    "x": 376,
+    "y": 3983,
+    "w": 829,
+    "h": 250,
+    "text": "",
+    "file": "bottom-middle"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-bottom-right > picture > img",
+    "x": 1205,
+    "y": 3983,
+    "w": 195,
+    "h": 250,
+    "text": "",
+    "file": "bottom-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-top-right > picture > img",
+    "x": 1205,
+    "y": 3692,
+    "w": 195,
+    "h": 210,
+    "text": "",
+    "file": "top-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shadow-right > div.shadow-middle-right > img",
+    "x": 1205,
+    "y": 3902,
+    "w": 195,
+    "h": 81,
+    "text": "",
+    "file": "middle-right"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-bg > picture > img",
+    "x": 180,
+    "y": 3692,
+    "w": 1080,
+    "h": 401,
+    "text": "",
+    "file": "media_1c176f9b34ee068dd046744f399742dace"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-title.t-body-xl > h4#when-i-first-saw-camera-to-cloud-it-blew-my-mind-we-get-quick-feedback-efficiently-and-clearly-so-that-were-not-wasting-rounds-of-edits",
+    "x": 272,
+    "y": 3756,
+    "w": 712,
+    "h": 141,
+    "level": 4,
+    "text": "“when i first saw camera to cloud it blew my mind. we get quick feedback efficiently and clearly so that we’re not wasti"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.speed-bump-content > div.speed-bump-label.t-label > p",
+    "x": 272,
+    "y": 3929,
+    "w": 712,
+    "h": 20,
+    "text": "Ben Uttley"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-wide > div.lockup-eyebrow.t-eyebrow > p",
+    "x": 180,
+    "y": 4137,
+    "w": 896,
+    "h": 11,
+    "text": "Support and Services"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-wide > div.lockup-title.t-title2 > h2#tier-one-support-thats-second-to-none",
+    "x": 180,
+    "y": 4159,
+    "w": 896,
+    "h": 49,
+    "level": 2,
+    "text": "tier one support that’s second to none."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lockup.lockup-wide > div.lockup-body > p",
+    "x": 180,
+    "y": 4220,
+    "w": 896,
+    "h": 26,
+    "text": "Frame.io Enterprise includes fast access to personalized services."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 180,
+    "y": 4310,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#around-the-clock-support",
+    "x": 180,
+    "y": 4336,
+    "w": 344,
+    "h": 20,
+    "level": 6,
+    "text": "around the clock support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 180,
+    "y": 4360,
+    "w": 344,
+    "h": 65,
+    "text": "Our SLA guarantees response times in less than an hour — with worldwide support "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 548,
+    "y": 4310,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#top-tier-onboarding",
+    "x": 548,
+    "y": 4336,
+    "w": 344,
+    "h": 20,
+    "level": 6,
+    "text": "top-tier onboarding"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 548,
+    "y": 4360,
+    "w": 344,
+    "h": 65,
+    "text": "Make sure that your teams and workflow get the absolute highest productivity, ti"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-checkmark > img",
+    "x": 916,
+    "y": 4310,
+    "w": 18,
+    "h": 18,
+    "text": "",
+    "file": "checkmark"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-title.t-title6 > h6#dedicated-account-team",
+    "x": 916,
+    "y": 4336,
+    "w": 344,
+    "h": 20,
+    "level": 6,
+    "text": "dedicated account team"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tout > div.tout-body.t-body > p",
+    "x": 916,
+    "y": 4360,
+    "w": 344,
+    "h": 65,
+    "text": "Count on a responsive team trained to understand your organization and ready to "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-content > div.book-end-title.t-title3 > h3#weve-grown-our-business-with-frameio",
+    "x": 364,
+    "y": 4685,
+    "w": 712,
+    "h": 44,
+    "level": 3,
+    "text": "“we’ve grown our business with frame.io”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-content > div.book-end-body.t-body-medium > p",
+    "x": 456,
+    "y": 4741,
+    "w": 528,
+    "h": 52,
+    "text": "Talk with a Frame.io team member and get a free personalized demo to see if Fram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.book-end-buttons > p.button-wrapper > a.button.primary",
+    "x": 629,
+    "y": 4817,
+    "w": 182,
+    "h": 40,
+    "text": "schedule a meeting",
+    "href": "/d/csgd-cpz-y3d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.footer-video > picture > img",
+    "x": 20,
+    "y": 5016,
+    "w": 1400,
+    "h": 700,
+    "text": "",
+    "file": "media_1123a592a25f967a645eccf43ecc2fd90d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 180,
+    "y": 5289,
+    "w": 30,
+    "h": 34,
+    "text": "frame.io logotype",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 456,
+    "y": 5289,
+    "w": 268,
+    "h": 11,
+    "text": "Features"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5316,
+    "w": 197,
+    "h": 36,
+    "text": "workflow management",
+    "href": "/features/workflow-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5352,
+    "w": 152,
+    "h": 36,
+    "text": "file management",
+    "href": "/features/file-management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5388,
+    "w": 144,
+    "h": 36,
+    "text": "share & present",
+    "href": "/features/present"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5424,
+    "w": 163,
+    "h": 36,
+    "text": "review & approval",
+    "href": "/features/review-and-approval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5460,
+    "w": 102,
+    "h": 36,
+    "text": "ios & ipad",
+    "href": "/features/ios-ipad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5496,
+    "w": 152,
+    "h": 36,
+    "text": "camera to cloud",
+    "href": "/features/c2c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5532,
+    "w": 85,
+    "h": 36,
+    "text": "transfer",
+    "href": "/transfer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5568,
+    "w": 113,
+    "h": 36,
+    "text": "integrations",
+    "href": "/integrations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 456,
+    "y": 5604,
+    "w": 63,
+    "h": 20,
+    "text": "security",
+    "href": "/security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 724,
+    "y": 5289,
+    "w": 268,
+    "h": 11,
+    "text": "Resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5316,
+    "w": 58,
+    "h": 36,
+    "text": "blog",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5352,
+    "w": 155,
+    "h": 36,
+    "text": "customer stories",
+    "href": "/customers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5388,
+    "w": 123,
+    "h": 36,
+    "text": "frame.io live",
+    "href": "/live"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5424,
+    "w": 111,
+    "h": 36,
+    "text": "what's new",
+    "href": "/whats-new"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5460,
+    "w": 85,
+    "h": 36,
+    "text": "support",
+    "href": "/en/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5496,
+    "w": 129,
+    "h": 36,
+    "text": "resource hub",
+    "href": "/resources"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5532,
+    "w": 108,
+    "h": 36,
+    "text": "developers",
+    "href": "/frameio/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 724,
+    "y": 5568,
+    "w": 49,
+    "h": 20,
+    "text": "status",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 992,
+    "y": 5289,
+    "w": 268,
+    "h": 11,
+    "text": "Enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5316,
+    "w": 94,
+    "h": 36,
+    "text": "overview",
+    "href": "/enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5352,
+    "w": 93,
+    "h": 36,
+    "text": "agencies",
+    "href": "/enterprise/agencies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5388,
+    "w": 77,
+    "h": 36,
+    "text": "brands",
+    "href": "/enterprise/brands"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5424,
+    "w": 171,
+    "h": 20,
+    "text": "media & entertainment",
+    "href": "/enterprise/media-and-entertainment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 992,
+    "y": 5484,
+    "w": 268,
+    "h": 11,
+    "text": "Use cases"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5511,
+    "w": 67,
+    "h": 36,
+    "text": "video",
+    "href": "/enterprise/video-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5547,
+    "w": 69,
+    "h": 36,
+    "text": "photo",
+    "href": "/enterprise/photo-workflows"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5583,
+    "w": 156,
+    "h": 20,
+    "text": "marketing campaign",
+    "href": "/enterprise/campaign-workflows"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-group > div.footer-group-label > p",
+    "x": 992,
+    "y": 5643,
+    "w": 268,
+    "h": 11,
+    "text": "Company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5670,
+    "w": 132,
+    "h": 32,
+    "text": "talk with sales",
+    "href": "/stamp-enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5702,
+    "w": 83,
+    "h": 36,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 992,
+    "y": 5738,
+    "w": 85,
+    "h": 20,
+    "text": "contact us",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > a",
+    "x": 180,
+    "y": 5960,
+    "w": 19,
+    "h": 16,
+    "text": "adobe",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-copyright > p > span.site-footer-copyright-text",
+    "x": 211,
+    "y": 5962,
+    "w": 174,
+    "h": 12,
+    "text": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 405,
+    "y": 5962,
+    "w": 29,
+    "h": 12,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 454,
+    "y": 5962,
+    "w": 35,
+    "h": 12,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 509,
+    "y": 5962,
+    "w": 91,
+    "h": 12,
+    "text": "cookie preferences",
+    "href": "/stamp-enterprise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 620,
+    "y": 5962,
+    "w": 203,
+    "h": 12,
+    "text": "do not sell or share my personal information",
+    "href": "/privacy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 963,
+    "y": 5952,
+    "w": 114,
+    "h": 32,
+    "text": "english (us)"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-secondary.fio-grid > div.site-footer-lang > button.lang-trigger",
+    "x": 963,
+    "y": 5952,
+    "w": 114,
+    "h": 32,
+    "label": "change language. current: english (us)",
+    "value": "english (us)",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 1166,
+    "y": 5960,
+    "w": 16,
+    "h": 16,
+    "text": "instagram",
+    "href": "/frame_io"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 1192,
+    "y": 5960,
+    "w": 16,
+    "h": 16,
+    "text": "youtube",
+    "href": "/c/Frameioapp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 1218,
+    "y": 5960,
+    "w": 16,
+    "h": 16,
+    "text": "facebook",
+    "href": "/frameioapp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-socials > p > a",
+    "x": 1244,
+    "y": 5960,
+    "w": 16,
+    "h": 16,
+    "text": "twitter",
+    "href": "/frame_io"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 92,
+    "controls": 52,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "client security and confidence: how stamp productions grows with frame.io enterprise.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "“if another production company that we're competing with isn't using frame.io, then i think we have a distinct advantage",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 4
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "meeting top-tier security needs.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 7,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "easy collaboration from day one.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 5,
+    "image": 8
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 8,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "‘mind-blowing’ workflow improvements.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 6
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "tier one support that’s second to none.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 7,
+   "heading": "“we’ve grown our business with frame.io”",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"meeting top-tier security needs.\": 2 origin → 6 served visible",
+   "band": 3,
+   "origin": 2,
+   "eds": 6,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"tier one support that’s second to none.\": 0 origin → 3 served visible",
+   "band": 6,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 431,
+    "y": 11,
+    "w": 456,
+    "h": 14
+   },
+   {
+    "x": 887,
+    "y": 11,
+    "w": 122,
+    "h": 14
+   },
+   {
+    "x": 1148,
+    "y": 67,
+    "w": 75,
+    "h": 16
+   },
+   {
+    "x": 1275,
+    "y": 67,
+    "w": 46,
+    "h": 16
+   },
+   {
+    "x": 124,
+    "y": 309,
+    "w": 646,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 393,
+    "w": 833,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 476,
+    "w": 809,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 559,
+    "w": 689,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 662,
+    "w": 586,
+    "h": 21
+   },
+   {
+    "x": 124,
+    "y": 688,
+    "w": 574,
+    "h": 21
+   },
+   {
+    "x": 148,
+    "y": 747,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 231,
+    "y": 775,
+    "w": 977,
+    "h": 45
+   },
+   {
+    "x": 206,
+    "y": 819,
+    "w": 1028,
+    "h": 45
+   },
+   {
+    "x": 528,
+    "y": 884,
+    "w": 113,
+    "h": 19
+   },
+   {
+    "x": 641,
+    "y": 884,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 1983,
+    "w": 210,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 2002,
+    "w": 669,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 2070,
+    "w": 700,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2096,
+    "w": 665,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2122,
+    "w": 692,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2148,
+    "w": 680,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2174,
+    "w": 114,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2224,
+    "w": 190,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 2249,
+    "w": 212,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 2271,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 2292,
+    "w": 178,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2224,
+    "w": 184,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2249,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2271,
+    "w": 189,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2292,
+    "w": 194,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2314,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2224,
+    "w": 150,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2249,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2271,
+    "w": 245,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2292,
+    "w": 221,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2224,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2249,
+    "w": 239,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2271,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2292,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2314,
+    "w": 171,
+    "h": 18
+   },
+   {
+    "x": 262,
+    "y": 2557,
+    "w": 13,
+    "h": 38
+   },
+   {
+    "x": 275,
+    "y": 2557,
+    "w": 667,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 2592,
+    "w": 698,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 2661,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 377,
+    "y": 2661,
+    "w": 312,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 2620,
+    "w": 115,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 2639,
+    "w": 683,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 2707,
+    "w": 689,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2733,
+    "w": 616,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2785,
+    "w": 701,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2811,
+    "w": 691,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2837,
+    "w": 704,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2864,
+    "w": 249,
+    "h": 21
+   },
+   {
+    "x": 204,
+    "y": 2923,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 262,
+    "y": 3173,
+    "w": 13,
+    "h": 38
+   },
+   {
+    "x": 275,
+    "y": 3173,
+    "w": 690,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3209,
+    "w": 699,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3278,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 398,
+    "y": 3278,
+    "w": 274,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 3485,
+    "w": 163,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 3504,
+    "w": 834,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 3572,
+    "w": 875,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 3598,
+    "w": 882,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 3624,
+    "w": 713,
+    "h": 21
+   },
+   {
+    "x": 262,
+    "y": 3774,
+    "w": 13,
+    "h": 38
+   },
+   {
+    "x": 275,
+    "y": 3774,
+    "w": 504,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3809,
+    "w": 450,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3844,
+    "w": 518,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3879,
+    "w": 582,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3949,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 377,
+    "y": 3949,
+    "w": 312,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 4156,
+    "w": 167,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 4174,
+    "w": 811,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 4242,
+    "w": 547,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 4356,
+    "w": 178,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4381,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4403,
+    "w": 329,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4424,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4356,
+    "w": 141,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4381,
+    "w": 333,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4403,
+    "w": 329,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4424,
+    "w": 234,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4356,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4381,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4403,
+    "w": 328,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4424,
+    "w": 163,
+    "h": 18
+   },
+   {
+    "x": 372,
+    "y": 4704,
+    "w": 695,
+    "h": 45
+   },
+   {
+    "x": 462,
+    "y": 4763,
+    "w": 517,
+    "h": 21
+   },
+   {
+    "x": 514,
+    "y": 4789,
+    "w": 411,
+    "h": 21
+   },
+   {
+    "x": 653,
+    "y": 4849,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 456,
+    "y": 5308,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 456,
+    "y": 5335,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5371,
+    "w": 128,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5407,
+    "w": 120,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5443,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5479,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5515,
+    "w": 128,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5551,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5587,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5623,
+    "w": 63,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5308,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 724,
+    "y": 5335,
+    "w": 34,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5371,
+    "w": 131,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5407,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5443,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5479,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5515,
+    "w": 105,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5551,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5587,
+    "w": 49,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5308,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 992,
+    "y": 5335,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5371,
+    "w": 69,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5407,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5443,
+    "w": 171,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5502,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 992,
+    "y": 5530,
+    "w": 43,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5566,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5602,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5661,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 992,
+    "y": 5687,
+    "w": 108,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5721,
+    "w": 59,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5757,
+    "w": 85,
+    "h": 19
+   },
+   {
+    "x": 211,
+    "y": 5981,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 405,
+    "y": 5981,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 454,
+    "y": 5981,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 509,
+    "y": 5981,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 620,
+    "y": 5981,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 995,
+    "y": 5981,
+    "w": 56,
+    "h": 12
+   }
+  ],
+  "eds": [
+   {
+    "x": 517,
+    "y": 11,
+    "w": 406,
+    "h": 14
+   },
+   {
+    "x": 124,
+    "y": 309,
+    "w": 646,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 393,
+    "w": 833,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 476,
+    "w": 809,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 559,
+    "w": 689,
+    "h": 95
+   },
+   {
+    "x": 124,
+    "y": 662,
+    "w": 586,
+    "h": 21
+   },
+   {
+    "x": 124,
+    "y": 688,
+    "w": 574,
+    "h": 21
+   },
+   {
+    "x": 148,
+    "y": 747,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 231,
+    "y": 775,
+    "w": 977,
+    "h": 45
+   },
+   {
+    "x": 206,
+    "y": 819,
+    "w": 1028,
+    "h": 45
+   },
+   {
+    "x": 528,
+    "y": 888,
+    "w": 113,
+    "h": 19
+   },
+   {
+    "x": 641,
+    "y": 888,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 1987,
+    "w": 210,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 2006,
+    "w": 669,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 2074,
+    "w": 700,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2100,
+    "w": 665,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2126,
+    "w": 692,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2152,
+    "w": 680,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2178,
+    "w": 114,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2228,
+    "w": 190,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 2253,
+    "w": 212,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 2275,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 2296,
+    "w": 178,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2228,
+    "w": 184,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2253,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2275,
+    "w": 189,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2296,
+    "w": 194,
+    "h": 18
+   },
+   {
+    "x": 456,
+    "y": 2318,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2228,
+    "w": 150,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2253,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2275,
+    "w": 245,
+    "h": 18
+   },
+   {
+    "x": 732,
+    "y": 2296,
+    "w": 221,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2228,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2253,
+    "w": 239,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2275,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2296,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 2318,
+    "w": 171,
+    "h": 18
+   },
+   {
+    "x": 262,
+    "y": 2561,
+    "w": 681,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 2596,
+    "w": 698,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 2665,
+    "w": 81,
+    "h": 19
+   },
+   {
+    "x": 381,
+    "y": 2665,
+    "w": 308,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 2624,
+    "w": 115,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 2643,
+    "w": 683,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 2711,
+    "w": 689,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2737,
+    "w": 616,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2789,
+    "w": 701,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2815,
+    "w": 691,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2841,
+    "w": 704,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 2868,
+    "w": 249,
+    "h": 21
+   },
+   {
+    "x": 204,
+    "y": 2903,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 262,
+    "y": 3153,
+    "w": 703,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3189,
+    "w": 699,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3258,
+    "w": 102,
+    "h": 19
+   },
+   {
+    "x": 401,
+    "y": 3258,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 3465,
+    "w": 163,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 3484,
+    "w": 834,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 3552,
+    "w": 875,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 3578,
+    "w": 882,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 3604,
+    "w": 713,
+    "h": 21
+   },
+   {
+    "x": 262,
+    "y": 3754,
+    "w": 518,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3789,
+    "w": 450,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3824,
+    "w": 518,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3859,
+    "w": 582,
+    "h": 38
+   },
+   {
+    "x": 272,
+    "y": 3929,
+    "w": 81,
+    "h": 19
+   },
+   {
+    "x": 381,
+    "y": 3929,
+    "w": 308,
+    "h": 19
+   },
+   {
+    "x": 180,
+    "y": 4136,
+    "w": 167,
+    "h": 12
+   },
+   {
+    "x": 180,
+    "y": 4154,
+    "w": 811,
+    "h": 58
+   },
+   {
+    "x": 180,
+    "y": 4222,
+    "w": 547,
+    "h": 21
+   },
+   {
+    "x": 180,
+    "y": 4336,
+    "w": 178,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4361,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4383,
+    "w": 329,
+    "h": 18
+   },
+   {
+    "x": 180,
+    "y": 4404,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4336,
+    "w": 141,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4361,
+    "w": 333,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4383,
+    "w": 329,
+    "h": 18
+   },
+   {
+    "x": 548,
+    "y": 4404,
+    "w": 234,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4336,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4361,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4383,
+    "w": 328,
+    "h": 18
+   },
+   {
+    "x": 916,
+    "y": 4404,
+    "w": 163,
+    "h": 18
+   },
+   {
+    "x": 372,
+    "y": 4684,
+    "w": 695,
+    "h": 45
+   },
+   {
+    "x": 462,
+    "y": 4743,
+    "w": 517,
+    "h": 21
+   },
+   {
+    "x": 514,
+    "y": 4769,
+    "w": 411,
+    "h": 21
+   },
+   {
+    "x": 653,
+    "y": 4829,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 456,
+    "y": 5288,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 456,
+    "y": 5316,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5352,
+    "w": 128,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5388,
+    "w": 120,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5424,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5460,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5496,
+    "w": 128,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5532,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5568,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 456,
+    "y": 5604,
+    "w": 63,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5288,
+    "w": 80,
+    "h": 12
+   },
+   {
+    "x": 724,
+    "y": 5316,
+    "w": 34,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5352,
+    "w": 131,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5388,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5424,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5460,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5496,
+    "w": 105,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5532,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 724,
+    "y": 5568,
+    "w": 49,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5288,
+    "w": 84,
+    "h": 12
+   },
+   {
+    "x": 992,
+    "y": 5316,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5352,
+    "w": 69,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5388,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5424,
+    "w": 171,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5483,
+    "w": 75,
+    "h": 12
+   },
+   {
+    "x": 992,
+    "y": 5511,
+    "w": 43,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5547,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5583,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5642,
+    "w": 67,
+    "h": 12
+   },
+   {
+    "x": 992,
+    "y": 5668,
+    "w": 108,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5702,
+    "w": 59,
+    "h": 19
+   },
+   {
+    "x": 992,
+    "y": 5738,
+    "w": 85,
+    "h": 19
+   },
+   {
+    "x": 211,
+    "y": 5962,
+    "w": 174,
+    "h": 12
+   },
+   {
+    "x": 405,
+    "y": 5962,
+    "w": 29,
+    "h": 12
+   },
+   {
+    "x": 454,
+    "y": 5962,
+    "w": 35,
+    "h": 12
+   },
+   {
+    "x": 509,
+    "y": 5962,
+    "w": 91,
+    "h": 12
+   },
+   {
+    "x": 620,
+    "y": 5962,
+    "w": 203,
+    "h": 12
+   },
+   {
+    "x": 995,
+    "y": 5962,
+    "w": 56,
+    "h": 12
+   }
+  ]
+ }
+}

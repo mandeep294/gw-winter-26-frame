@@ -1,0 +1,123 @@
+{
+  "faq-rows": {
+    "origin": "[class*=AccordionItem_accordionItem]",
+    "build": ".accordion-item",
+    "n": 7,
+    "required": true,
+    "pages": [
+      "creative-cloud",
+      "drive",
+      "centralized-platform",
+      "capture-review-deliver",
+      "photo-cloud-workflow",
+      "capture-to-campaign"
+    ],
+    "templates": []
+  },
+  "touts-4up": {
+    "origin": "[class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]",
+    "build": ".touts--4 > .tout, .touts.touts-4 .touts-grid > .tout",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "creative-cloud",
+      "index",
+      "ai",
+      "centralized-platform",
+      "capture-review-deliver",
+      "photo-cloud-workflow",
+      "capture-to-campaign",
+      "security",
+      "stamp-enterprise"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "side-by-side-items": {
+    "origin": "[class*=SideBySides_sideBySideItem]",
+    "build": ".side-by-sides > .sbs, .side-by-sides .side-by-sides-items > .sbs",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "creative-cloud",
+      "ai",
+      "centralized-platform",
+      "capture-review-deliver",
+      "photo-cloud-workflow",
+      "capture-to-campaign",
+      "security"
+    ],
+    "templates": []
+  },
+  "bento-cards": {
+    "origin": "[class*=Bentos_bentoCardWrapper]",
+    "build": ".bentos__grid > .bento-wrap, .bentos .bentos-grid .feature-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "pricing-cards": {
+    "origin": "[class*=PricingCard_pricingCard__]",
+    "build": ".pricing__cards > .pricing-card, .pricing-overview .pricing-overview-cards .pricing-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "editorial-cards": {
+    "origin": "a[class*=CardGridEditorial_card___]",
+    "build": ".card-grid__list > .card-ed, .card-grid .card-grid-list > .card-grid-card",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "whats-new",
+      "customers"
+    ],
+    "templates": []
+  },
+  "story-slides": {
+    "origin": "[class*=CarouselSlide_slide__]",
+    "build": ".cs-carousel__track > .cs-slide, .stories-carousel .stories-carousel-track > .stories-carousel-slide",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "whats-new",
+      "customers"
+    ],
+    "templates": []
+  },
+  "pricing-plan-cards": {
+    "origin": "[class*=PricingCard_pricingCard__]",
+    "build": ".pricing-overview__cards > .pcard, .pricing-overview .pricing-overview-cards .pricing-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "pricing"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "pricing-faq-rows": {
+    "origin": "[class*=FaqItem_faqItem]",
+    "build": ".pr-faq .accordion-item, .faq .accordion-item",
+    "n": 13,
+    "required": true,
+    "pages": [
+      "pricing"
+    ],
+    "templates": [
+      "unique"
+    ]
+  }
+}

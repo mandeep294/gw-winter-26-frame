@@ -1,0 +1,27 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-side-by-sides",
+  "title": "Candidate side by sides",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "items-title",
+      "type": "text"
+    },
+    {
+      "name": "items-body",
+      "type": "richtext"
+    },
+    {
+      "name": "items-media",
+      "type": "image"
+    },
+    {
+      "name": "items-cta",
+      "type": "link"
+    }
+  ]
+}

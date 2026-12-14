@@ -1,0 +1,205 @@
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 1440px, tol 4px — https://frame.io/pricing vs http://localhost:8795/pricing-proposed.html
+unit 1 of pricing-plan-cards (required) [class*=PricingCard_pricingCard__]=.pricing-overview__cards > .pcard: origin 180,514 252×778 vs served 180,514 252×778 → Δx 0 Δy 0 Δw 0 Δh 0; 20 elements: 20 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "for basic use" | 25,25 202×11 | 25,25 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "free" | 25,52 194×31 | 25,52 194×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "$ 0" ≈ "$0" (by position) | 25,79 37×36 | 25,79 37×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "per member" | 70,82 64×17 | 70,82 64×17 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,137 202×114 | 25,137 202×114 | 0 | 0 | 0 | 0 | ✓ |
+| text "start experiencing frame.io right no" | 25,162 202×65 | 25,162 202×65 | 0 | 0 | 0 | 0 | ✓ |
+| link "sign up now" | 25,251 202×40 | 25,251 202×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "free plan includes" | 25,331 202×11 | 25,331 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 2 members" | 25,359 105×15 | 25,359 105×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "2gb storage" | 25,386 76×15 | 25,386 76×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,411 24×24 | 208,411 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "2gb mounted storage" | 25,412 136×15 | 25,412 136×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 216,413 16×17 | 216,411 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| text "up to 2 projects" | 25,439 96×15 | 25,439 96×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,465 24×24 | 208,465 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "camera to cloud" | 25,466 104×15 | 25,466 104×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 216,467 16×17 | 216,465 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| text "transcription and captions" | 25,493 162×15 | 25,493 162×15 | 0 | 0 | 0 | 0 | ✓ |
+| link "view all features" | 25,738 130×16 | 25,738 130×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 143,739 12×12 | 143,739 12×12 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of pricing-plan-cards (required) [class*=PricingCard_pricingCard__]=.pricing-overview__cards > .pcard: origin 456,514 252×778 vs served 456,514 252×778 → Δx 0 Δy 0 Δw 0 Δh 0; 32 elements: 32 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "for professionals" | 25,25 202×11 | 25,25 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "pro" | 25,52 194×31 | 25,52 194×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "$ 15" ≈ "$15" (by position) | 25,79 46×36 | 25,79 46×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "per member + tax" | 79,82 91×17 | 79,82 91×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "per month" | 79,95 91×17 | 79,95 91×17 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,137 202×114 | 25,137 202×114 | 0 | 0 | 0 | 0 | ✓ |
+| text "share and present securely, easily, " | 25,162 202×65 | 25,162 202×65 | 0 | 0 | 0 | 0 | ✓ |
+| link "start free trial" | 25,251 202×40 | 25,251 202×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "everything in free, plus" | 25,331 202×11 | 25,331 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 5 members" | 25,359 105×15 | 25,359 105×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "2 tb included + 2tb per additional m" | 25,386 143×34 | 25,386 143×34 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,430 24×24 | 208,430 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "250gb mounted storage" | 25,431 152×15 | 25,431 152×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 216,432 16×17 | 216,430 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| text "unlimited projects" | 25,458 111×15 | 25,458 111×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "custom-branded shares" | 25,485 150×15 | 25,485 150×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,510 24×24 | 208,510 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "passphrase-protected shares" | 25,512 181×15 | 25,512 181×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 216,512 16×17 | 216,511 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,537 24×24 | 208,537 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "share link expiration" | 25,539 123×15 | 25,539 123×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 216,539 16×17 | 216,538 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,564 24×24 | 208,564 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "share permissions" | 25,566 112×15 | 25,566 112×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#4" | 216,566 16×17 | 216,565 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| text "comment attachments" | 25,592 143×15 | 25,592 143×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "one static watermark template" | 25,619 190×15 | 25,619 190×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,644 24×24 | 208,644 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "upload links‡" | 25,646 84×15 | 25,646 84×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#5" | 216,646 16×17 | 216,645 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| link "view all features" | 25,738 130×16 | 25,738 130×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#6" | 143,739 12×12 | 143,739 12×12 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of pricing-plan-cards (required) [class*=PricingCard_pricingCard__]=.pricing-overview__cards > .pcard: origin 732,514 252×778 vs served 732,514 252×778 → Δx 0 Δy 0 Δw 0 Δh 0; 20 elements: 20 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "most popular" | 25,25 202×11 | 25,25 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "team" | 25,52 194×31 | 25,52 194×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "$ 25" ≈ "$25" (by position) | 25,79 52×36 | 25,79 52×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "per member + tax" | 85,82 91×17 | 85,82 91×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "per month" | 85,95 91×17 | 85,95 91×17 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,137 202×114 | 25,137 202×114 | 0 | 0 | 0 | 0 | ✓ |
+| text "remove blockers to create and delive" | 25,162 202×65 | 25,162 202×65 | 0 | 0 | 0 | 0 | ✓ |
+| link "start free trial" | 25,251 202×40 | 25,251 202×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "everything in pro, plus" | 25,331 202×11 | 25,331 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 15 members" | 25,359 110×15 | 25,359 110×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "3tb included + 2tb per additional me" | 25,386 141×34 | 25,386 141×34 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,430 24×24 | 208,430 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "500gb mounted storage†" | 25,431 158×15 | 25,431 158×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 216,432 16×17 | 216,430 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| text "restricted projects & folders" | 25,458 174×15 | 25,458 174×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,483 24×24 | 208,483 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "internal comments" | 25,485 115×15 | 25,485 115×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 216,485 16×17 | 216,484 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| link "view all features" | 25,738 130×16 | 25,738 130×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 143,739 12×12 | 143,739 12×12 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of pricing-plan-cards (required) [class*=PricingCard_pricingCard__]=.pricing-overview__cards > .pcard: origin 1008,514 252×778 vs served 1008,514 252×778 → Δx 0 Δy 0 Δw 0 Δh 0; 39 elements: 39 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "for multiple teams" | 25,25 202×11 | 25,25 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "enterprise" | 25,52 194×31 | 25,52 194×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "custom" | 25,82 108×31 | 25,82 108×31 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,137 202×114 | 25,137 202×114 | 0 | 0 | 0 | 0 | ✓ |
+| text "industry-leading security, scalabili" | 25,162 202×65 | 25,162 202×65 | 0 | 0 | 0 | 0 | ✓ |
+| link "book a meeting" | 25,251 202×40 | 25,251 202×40 (button) | 0 | 0 | 0 | 0 | ✓ |
+| text "everything in team, plus" | 25,331 202×11 | 25,331 202×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "custom members and storage" | 25,359 186×15 | 25,359 186×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "single sign-on" | 25,386 87×15 | 25,386 87×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,411 24×24 | 208,411 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "multiple team workspaces" | 25,412 159×15 | 25,412 159×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 216,413 16×17 | 216,411 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,438 24×24 | 208,438 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "2tb mounted storage" | 25,439 134×15 | 25,439 134×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 216,440 16×17 | 216,438 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,465 24×24 | 208,465 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "session-based watermarking**" | 25,466 192×15 | 25,466 192×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 216,467 16×17 | 216,465 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| text "unlimited watermarking templates" | 25,493 146×34 | 25,493 146×34 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,537 24×24 | 208,537 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "asset lifecycle management" | 25,539 177×15 | 25,539 177×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#4" | 216,539 16×17 | 216,538 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,564 24×24 | 208,564 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "secure sharing*" | 25,566 100×15 | 25,566 100×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#5" | 216,566 16×17 | 216,565 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,591 24×24 | 208,591 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "priority in-app support" | 25,592 139×15 | 25,592 139×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#6" | 216,593 16×17 | 216,591 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,618 24×24 | 208,618 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "storage connect*" | 25,619 111×15 | 25,619 111×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#7" | 216,620 16×17 | 216,618 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,644 24×24 | 208,644 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "forensic watermarking*" | 25,646 149×15 | 25,646 149×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#8" | 216,646 16×17 | 216,645 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 208,671 24×24 | 208,671 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "digital rights management*" | 25,673 171×15 | 25,673 171×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#9" | 216,673 16×17 | 216,672 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| link "view all features" | 25,738 130×16 | 25,738 130×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#10" | 143,739 12×12 | 143,739 12×12 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8192 1080×53 vs served 180,8192 1080×53 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "how do monthly and annual pricing di" | 0,0 1080×20 | 0,0 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,2 16×16 | 1064,2 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how do monthly and annual pricing di" | — | 0,0 1080×20 | | | | | 🟡 extra |
+unit 2 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8245 1080×85 vs served 180,8245 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "how many users are included in pro a" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how many users are included in pro a" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 3 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8329 1080×85 vs served 180,8329 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "is there a minimum contract length?" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "is there a minimum contract length?" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 4 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8414 1080×85 vs served 180,8414 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "how does the free trial work?" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how does the free trial work?" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 5 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8498 1080×85 vs served 180,8498 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "will i be charged sales tax?" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "will i be charged sales tax?" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 6 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8583 1080×85 vs served 180,8583 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "who on my account can add paid users" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "who on my account can add paid users" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 7 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8667 1080×85 vs served 180,8667 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what happens if i exceed my current " | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what happens if i exceed my current " | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 8 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8752 1080×85 vs served 180,8752 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what types of enterprise plans do yo" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what types of enterprise plans do yo" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 9 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8836 1080×85 vs served 180,8836 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "do my external clients need to have " | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "do my external clients need to have " | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 10 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,8921 1080×85 vs served 180,8921 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "can i upgrade my plan mid-cycle?" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "can i upgrade my plan mid-cycle?" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 11 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,9005 1080×85 vs served 180,9005 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what are access groups?" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what are access groups?" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 12 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,9090 1080×85 vs served 180,9090 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what's the difference between mounte" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what's the difference between mounte" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 13 of pricing-faq-rows (required) [class*=FaqItem_faqItem]=.pr-faq .accordion-item: origin 180,9174 1080×85 vs served 180,9174 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "why is mounted storage separate from" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "why is mounted storage separate from" | — | 0,32 1080×20 | | | | | 🟡 extra |
+Units: 17 compared; elements within 137, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/pricing-1440/units-iter3.json

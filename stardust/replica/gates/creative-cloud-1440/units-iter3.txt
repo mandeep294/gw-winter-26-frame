@@ -1,0 +1,142 @@
+[live-session] waiting to pace live navigations to frame.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 1440px, tol 4px — https://frame.io/creative-cloud vs http://localhost:8791/creative-cloud-proposed.html
+unit 1 of faq-rows (required) [class*=AccordionItem_accordionItem]=.accordion-item: origin 180,6225 1080×53 vs served 180,6225 1080×53 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what is frame.io for adobe creative " | 0,0 1080×20 | 0,0 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,2 16×16 | 1064,2 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what is frame.io for adobe creative " | — | 0,0 1080×20 | | | | | 🟡 extra |
+unit 2 of faq-rows (required) [class*=AccordionItem_accordionItem]=.accordion-item: origin 180,6278 1080×85 vs served 180,6278 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what’s included in frame.io for crea" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what’s included in frame.io for crea" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 3 of faq-rows (required) [class*=AccordionItem_accordionItem]=.accordion-item: origin 180,6362 1080×85 vs served 180,6362 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "how do i begin using frame.io for cr" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how do i begin using frame.io for cr" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 4 of faq-rows (required) [class*=AccordionItem_accordionItem]=.accordion-item: origin 180,6447 1080×85 vs served 180,6447 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "i have an existing frame.io account." | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "i have an existing frame.io account." | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 5 of faq-rows (required) [class*=AccordionItem_accordionItem]=.accordion-item: origin 180,6531 1080×85 vs served 180,6531 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "am i charged when i sign in to frame" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "am i charged when i sign in to frame" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 6 of faq-rows (required) [class*=AccordionItem_accordionItem]=.accordion-item: origin 180,6616 1080×85 vs served 180,6616 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what creative cloud accounts include" | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what creative cloud accounts include" | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 7 of faq-rows (required) [class*=AccordionItem_accordionItem]=.accordion-item: origin 180,6700 1080×85 vs served 180,6700 1080×85 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "do i need to update premiere to get " | 0,32 1080×20 | 0,32 1080×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 1064,34 16×16 | 1064,34 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "do i need to update premiere to get " | — | 0,32 1080×20 | | | | | 🟡 extra |
+unit 1 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 180,1204 252×115 vs served 180,1204 252×115 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 18×18 | 0,0 18×18 | 0 | 0 | 0 | 0 | ✓ |
+| heading "two frame.io users" | 0,26 252×20 | 0,26 252×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "share your frame.io account with ano" | 0,50 252×65 | 0,50 252×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 456,1204 252×115 vs served 456,1204 252×115 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 18×18 | 0,0 18×18 | 0 | 0 | 0 | 0 | ✓ |
+| heading "five concurrent projects" | 0,26 252×20 | 0,26 252×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "keep your work for multiple clients " | 0,50 252×65 | 0,50 252×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 732,1204 252×115 vs served 732,1204 252×115 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 18×18 | 0,0 18×18 | 0 | 0 | 0 | 0 | ✓ |
+| heading "100gb frame.io storage" | 0,26 252×20 | 0,26 252×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "enough footage to host multiple 4k h" | 0,50 252×65 | 0,50 252×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 1008,1204 252×115 vs served 1008,1204 252×115 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 18×18 | 0,0 18×18 | 0 | 0 | 0 | 0 | ✓ |
+| heading "camera to cloud" | 0,26 252×20 | 0,26 252×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "send media right from your camera in" | 0,50 252×65 | 0,50 252×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of side-by-side-items (required) [class*=SideBySides_sideBySideItem]=.side-by-sides > .sbs: origin 0,1940 1440×767 vs served 180,1940 1080×767 → Δx +180 Δy 0 Δw -360 Δh 0  ✗ unit size; 21 elements: 0 within 4px, 16 off, 3 hidden, 5 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.GlassWrapper_glassWrapper__v" | 732,0 1361×767 | 552,0 1361×767 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:svg#1" | 180,147 18×18 | 0,147 18×18 | -180 | 0 | 0 | 0 | ✗ |
+| heading "centralize feedback" | 180,173 252×20 | 0,173 252×20 | -180 | 0 | 0 | 0 | ✗ |
+| text "get rid of email chains and sticky n" | 180,196 252×87 | 0,196 252×87 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:svg#2" | 180,315 18×18 | 0,315 18×18 | -180 | 0 | 0 | 0 | ✗ |
+| heading "render directly to frame.io" | 180,341 252×20 | 0,341 252×20 | -180 | 0 | 0 | 0 | ✗ |
+| text "render and automatically upload your" | 180,365 252×87 | 0,365 252×87 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:svg#3" | 180,484 18×18 | 0,484 18×18 | -180 | 0 | 0 | 0 | ✗ |
+| heading "easily post versions" | 180,510 252×20 | 0,510 252×20 | -180 | 0 | 0 | 0 | ✗ |
+| text "automatically stack versions of a se" | 180,533 252×87 | 0,533 252×87 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:picture#1" | 733,734 195×250 | 553,734 195×250 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 733,734 195×250 | 748,734 462×250 | +15 | 0 | +267 | 0 | ✗ |
+| image "image:picture#2" | 928,734 462×250 | 1210,734 195×250 | +282 | 0 | -267 | 0 | ✗ hidden (clipped) |
+| image "image:img.Shadow_shadowImage__pTZEN." | 928,734 462×250 | 1210,0 195×210 | +282 | -734 | -267 | -40 | ✗ hidden (clipped) |
+| image "image:picture#3" | 1390,734 195×250 | 1210,210 195×524 | -180 | -524 | 0 | +274 | ✗ hidden (clipped) |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1390,734 195×250 | 559,7 1347×753 | -831 | -727 | +1152 | +503 | ✗ |
+| image "image:picture#4" | 1390,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1390,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_middleRightImg__tXf" | 1390,210 195×524 | — | | | | | ✗ missing |
+| image "image:picture#5" | 739,7 1347×753 | — | | | | | ✗ missing |
+| image "image:img.SingleImageMediaContainer_" | 739,7 1347×753 | — | | | | | ✗ missing |
+unit 2 of side-by-side-items (required) [class*=SideBySides_sideBySideItem]=.side-by-sides > .sbs: origin 0,3917 1440×595 vs served 180,3917 1080×595 → Δx +180 Δy 0 Δw -360 Δh 0  ✗ unit size; 13 elements: 0 within 4px, 8 off, 0 hidden, 5 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "do more with a team plan" | 824,225 344×25 | 644,225 344×25 | -180 | 0 | 0 | 0 | ✗ |
+| text "get access to custom metadata to bui" | 824,261 344×109 | 644,261 344×109 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:picture#1" | 181,561 195×250 | 1,562 195×250 | -180 | +1 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 181,561 195×250 | 196,562 282×250 | +15 | +1 | +87 | 0 | ✗ |
+| image "image:picture#2" | 376,561 282×250 | 478,562 195×250 | +102 | +1 | -87 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 376,561 282×250 | 478,0 195×210 | +102 | -561 | -87 | -40 | ✗ |
+| image "image:picture#3" | 658,561 195×250 | 478,210 195×352 | -180 | -351 | 0 | +102 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 658,561 195×250 | 0,0 528×675 | -658 | -561 | +333 | +425 | ✗ |
+| image "image:picture#4" | 658,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_shadowImage__pTZEN." | 658,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_middleRightImg__tXf" | 658,210 195×351 | — | | | | | ✗ missing |
+| image "image:picture#5" | 180,0 528×675 | — | | | | | ✗ missing |
+| image "image:img.SingleImageMediaContainer_" | 180,0 528×675 | — | | | | | ✗ missing |
+unit 3 of side-by-side-items (required) [class*=SideBySides_sideBySideItem]=.side-by-sides > .sbs: origin 0,4636 1440×595 vs served 180,4636 1080×595 → Δx +180 Δy 0 Δw -360 Δh 0  ✗ unit size; 13 elements: 0 within 4px, 8 off, 0 hidden, 5 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "more storage and more users" | 180,236 344×25 | 0,236 344×25 | -180 | 0 | 0 | 0 | ✗ |
+| text "life’s easier when projects and team" | 180,272 344×87 | 0,272 344×87 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:picture#1" | 733,561 195×250 | 553,562 195×250 | -180 | +1 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 733,561 195×250 | 748,562 282×250 | +15 | +1 | +87 | 0 | ✗ |
+| image "image:picture#2" | 928,561 282×250 | 1030,562 195×250 | +102 | +1 | -87 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 928,561 282×250 | 1030,0 195×210 | +102 | -561 | -87 | -40 | ✗ |
+| image "image:picture#3" | 1210,561 195×250 | 1030,210 195×352 | -180 | -351 | 0 | +102 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1210,561 195×250 | 552,0 528×675 | -658 | -561 | +333 | +425 | ✗ |
+| image "image:picture#4" | 1210,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1210,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_middleRightImg__tXf" | 1210,210 195×351 | — | | | | | ✗ missing |
+| image "image:picture#5" | 732,0 528×675 | — | | | | | ✗ missing |
+| image "image:img.SingleImageMediaContainer_" | 732,0 528×675 | — | | | | | ✗ missing |
+unit 4 of side-by-side-items (required) [class*=SideBySides_sideBySideItem]=.side-by-sides > .sbs: origin 0,5355 1440×595 vs served 180,5355 1080×595 → Δx +180 Δy 0 Δw -360 Δh 0  ✗ unit size; 13 elements: 0 within 4px, 8 off, 0 hidden, 5 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "industry-leading security & complian" | 824,212 344×49 | 644,212 344×49 | -180 | 0 | 0 | 0 | ✗ |
+| text "frame.io is designed and certified t" | 824,274 344×109 | 644,274 344×109 | -180 | 0 | 0 | 0 | ✗ |
+| image "image:picture#1" | 181,561 195×250 | 1,562 195×250 | -180 | +1 | 0 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 181,561 195×250 | 196,562 282×250 | +15 | +1 | +87 | 0 | ✗ |
+| image "image:picture#2" | 376,561 282×250 | 478,562 195×250 | +102 | +1 | -87 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 376,561 282×250 | 478,0 195×210 | +102 | -561 | -87 | -40 | ✗ |
+| image "image:picture#3" | 658,561 195×250 | 478,210 195×352 | -180 | -351 | 0 | +102 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 658,561 195×250 | 0,0 528×675 | -658 | -561 | +333 | +425 | ✗ |
+| image "image:picture#4" | 658,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_shadowImage__pTZEN." | 658,0 195×210 | — | | | | | ✗ missing |
+| image "image:img.Shadow_middleRightImg__tXf" | 658,210 195×351 | — | | | | | ✗ missing |
+| image "image:picture#5" | 180,0 528×675 | — | | | | | ✗ missing |
+| image "image:img.SingleImageMediaContainer_" | 180,0 528×675 | — | | | | | ✗ missing |
+Units: 15 compared; elements within 26, off 40, hidden 3, missing 20 → FAIL
+json → stardust/replica/gates/creative-cloud-1440/units-iter3.json

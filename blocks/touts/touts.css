@@ -1,0 +1,364 @@
+/* Touts (source Touts_* / title6Tout); tout and lockup type come from the shared canon */
+.touts.block {
+  display: block;
+}
+
+.touts .touts-grid {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr));
+  gap: 3.2rem var(--grid-gutter);
+}
+
+.touts .tout-icon :is(p, span) {
+  display: flex;
+}
+
+/* section head (source standalone text, after-sm when touts follow) */
+.touts .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.touts .standalone-text.spacer-before {
+  padding-top: 4.2rem;
+}
+
+@media (width >= 768px) {
+  .touts .standalone-text.spacer-before {
+    padding-top: 4.8rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .touts .standalone-text.spacer-before {
+    padding-top: 6.2rem;
+  }
+}
+
+/* split title: an emphasised part of the head's heading is its bright half */
+.touts .lockup-title:has(em) {
+  color: var(--color-alpha-light-50);
+}
+
+.touts .lockup-title em {
+  font-style: normal;
+  color: var(--color-grey-100);
+}
+
+/* landing tout icons (source sizes per glyph) */
+.touts .tout-icon:has(:is(.icon-tout-reviews, .icon-tout-people, .icon-tout-cloud,
+  .icon-tout-globe)) {
+  height: 2.1rem;
+}
+
+.touts .icon-tout-reviews img {
+  width: 2rem;
+  height: 1.9rem;
+}
+
+.touts .icon-tout-people img {
+  width: 1.8rem;
+  height: 1.6rem;
+}
+
+.touts .icon-tout-cloud img {
+  width: 2rem;
+  height: 1.4rem;
+}
+
+.touts .icon-tout-globe img {
+  width: 2.1rem;
+  height: 2.1rem;
+}
+
+/* head-wide: the landing intro (source StandaloneText over touts in the hero section) */
+.touts.head-wide .standalone-text.spacer-before {
+  padding-top: 4.8rem;
+}
+
+/* covered (source ModuleWrapper isCoveredModule): room below, pulled under the next section */
+.touts.covered {
+  padding-bottom: 10.4rem;
+  margin-bottom: -5.2rem;
+}
+
+@media (width >= 768px) {
+  .touts .lockup-wide {
+    grid-column: 1 / span 10;
+  }
+
+  .touts.covered {
+    padding-bottom: 20.4rem;
+    margin-bottom: -20.4rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .touts.head-wide .standalone-text.spacer-before {
+    padding-top: 6.2rem;
+    padding-bottom: 3.2rem;
+  }
+
+  .touts.head-wide .touts-spacer-before {
+    padding-top: 3.2rem;
+  }
+
+  .touts.covered {
+    padding-bottom: 22.8rem;
+    margin-bottom: -22.8rem;
+  }
+}
+
+/* spacing variants (source decorations spacer before/after, per module; values are the
+   1240px rem x10, laddered down per breakpoint): head-before-N / head-after-N on the head,
+   before-N on the tout grid, after-N below the block; revealed = the revealed-module top */
+.touts.head-before-24 .standalone-text,
+.touts.head-before-32 .standalone-text,
+.touts.head-before-48 .standalone-text {
+  padding-top: 2.4rem;
+}
+
+.touts.head-before-62 .standalone-text,
+.touts.head-before-80 .standalone-text {
+  padding-top: 4.2rem;
+}
+
+.touts.head-before-124 .standalone-text {
+  padding-top: 6.4rem;
+}
+
+.touts.head-after-24 .standalone-text,
+.touts.head-after-32 .standalone-text,
+.touts.head-after-48 .standalone-text {
+  padding-bottom: 2.4rem;
+}
+
+.touts.head-after-62 .standalone-text,
+.touts.head-after-80 .standalone-text {
+  padding-bottom: 4.2rem;
+}
+
+.touts.head-after-124 .standalone-text {
+  padding-bottom: 6.4rem;
+}
+
+.touts.before-24 .touts-grid,
+.touts.before-32 .touts-grid,
+.touts.before-48 .touts-grid {
+  padding-top: 2.4rem;
+}
+
+.touts.before-62 .touts-grid,
+.touts.before-80 .touts-grid {
+  padding-top: 4.2rem;
+}
+
+.touts.before-124 .touts-grid {
+  padding-top: 6.4rem;
+}
+
+.touts.after-24,
+.touts.after-32,
+.touts.after-48 {
+  padding-bottom: 2.4rem;
+}
+
+.touts.after-62,
+.touts.after-80 {
+  padding-bottom: 4.2rem;
+}
+
+.touts.after-124 {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .touts.head-before-32 .standalone-text,
+  .touts.head-before-48 .standalone-text {
+    padding-top: 3.2rem;
+  }
+
+  .touts.head-before-62 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .touts.head-before-80 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .touts.head-before-124 .standalone-text {
+    padding-top: 9.6rem;
+  }
+
+  .touts.head-after-32 .standalone-text,
+  .touts.head-after-48 .standalone-text {
+    padding-bottom: 3.2rem;
+  }
+
+  .touts.head-after-62 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .touts.head-after-80 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .touts.head-after-124 .standalone-text {
+    padding-bottom: 9.6rem;
+  }
+
+  .touts.before-32 .touts-grid,
+  .touts.before-48 .touts-grid {
+    padding-top: 3.2rem;
+  }
+
+  .touts.before-62 .touts-grid {
+    padding-top: 4.8rem;
+  }
+
+  .touts.before-80 .touts-grid {
+    padding-top: 6.2rem;
+  }
+
+  .touts.before-124 .touts-grid {
+    padding-top: 9.6rem;
+  }
+
+  .touts.after-32,
+  .touts.after-48 {
+    padding-bottom: 3.2rem;
+  }
+
+  .touts.after-62 {
+    padding-bottom: 4.8rem;
+  }
+
+  .touts.after-80 {
+    padding-bottom: 6.2rem;
+  }
+
+  .touts.after-124 {
+    padding-bottom: 9.6rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .touts.head-before-48 .standalone-text {
+    padding-top: 4.8rem;
+  }
+
+  .touts.head-before-62 .standalone-text {
+    padding-top: 6.2rem;
+  }
+
+  .touts.head-before-80 .standalone-text {
+    padding-top: 8rem;
+  }
+
+  .touts.head-before-124 .standalone-text {
+    padding-top: 12.4rem;
+  }
+
+  .touts.head-after-48 .standalone-text {
+    padding-bottom: 4.8rem;
+  }
+
+  .touts.head-after-62 .standalone-text {
+    padding-bottom: 6.2rem;
+  }
+
+  .touts.head-after-80 .standalone-text {
+    padding-bottom: 8rem;
+  }
+
+  .touts.head-after-124 .standalone-text {
+    padding-bottom: 12.4rem;
+  }
+
+  .touts.before-48 .touts-grid {
+    padding-top: 4.8rem;
+  }
+
+  .touts.before-62 .touts-grid {
+    padding-top: 6.2rem;
+  }
+
+  .touts.before-80 .touts-grid {
+    padding-top: 8rem;
+  }
+
+  .touts.before-124 .touts-grid {
+    padding-top: 12.4rem;
+  }
+
+  .touts.after-48 {
+    padding-bottom: 4.8rem;
+  }
+
+  .touts.after-62 {
+    padding-bottom: 6.2rem;
+  }
+
+  .touts.after-80 {
+    padding-bottom: 8rem;
+  }
+
+  .touts.after-124 {
+    padding-bottom: 12.4rem;
+  }
+}
+
+.touts.revealed .standalone-text {
+  padding-top: calc(8.4rem + var(--corner-radius));
+}
+
+@media (width >= 768px) {
+  .touts.revealed .standalone-text {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+}
+
+@media (width >= 1240px) {
+  .touts.revealed .standalone-text {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+}
+
+/* program tout icons (source sizes per glyph); a row holding the shield is 2.3rem tall and
+   every icon sits on its baseline */
+.touts .icon-tout-seats img {
+  width: 1.8rem;
+  height: 1.6rem;
+}
+
+.touts .icon-tout-shield img {
+  width: 1.9rem;
+  height: 2.3rem;
+}
+
+.touts .icon-tout-app-logs img {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.touts .tout-icon:has(:is(.icon-tout-workspace, .icon-tout-share)) {
+  height: 2.1rem;
+}
+
+.touts .touts-grid:has(.icon-tout-shield) .tout-icon {
+  height: 2.3rem;
+}
+
+/* mobile-small (source Touts mobileSmallLayout): phone touts span three of the four columns */
+@media (width < 768px) {
+  .touts.mobile-small .tout {
+    grid-column: auto / span 3;
+  }
+}
+
+/* phone spacer exceptions (source sp-h-a-sm larger than the ladder): sm-after-62 */
+@media (width < 768px) {
+  .touts.sm-after-62 {
+    padding-bottom: 6.2rem;
+  }
+}

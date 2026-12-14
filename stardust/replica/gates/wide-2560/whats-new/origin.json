@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/whats-new",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/whats-new",
+    "capturedAt": "2026-12-10T17:56:16.645Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.45,
+    "variableRows": 424,
+    "maskArg": "12:96,3712:56,5632:236,5952:36"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/whats-new/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:57:19.644Z"
+}

@@ -1,0 +1,2865 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 17,
+    "selection": "pages",
+    "max": 0,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [
+      {
+        "root": "/ai",
+        "slug": "ai",
+        "linked": 0,
+        "uncaptured": []
+      }
+    ],
+    "detail": "uncaptured first-level targets: ai 0"
+  },
+  "dynamicSurface": {
+    "pages": 17,
+    "pagesWithSameSiteData": 17,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c.json",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/42bd8eaa-3d2a-4607-bd4d-1746a6d7dc0c/019caf6e-4366-72a5-961b-00e18d133360/en.json",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202501.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otFlat.json",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202501.1.0/assets/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otPcCenter.json",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202501.1.0/assets/otCommonStyles.css",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.segment.com",
+        "path": "/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.segment.com/v1/projects/JlMEiYCRWaIYGWJCYULjsuTVO7hCsVfo/settings",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_c",
+          "_et",
+          "_eu",
+          "_p",
+          "_prs",
+          "_s",
+          "_tu",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gaf",
+          "gcd",
+          "gtm",
+          "ir",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/measurement/conversion",
+        "query": [
+          "_tu",
+          "auid",
+          "cv",
+          "dma",
+          "en",
+          "fmt",
+          "frm",
+          "fst",
+          "gacid",
+          "gcd",
+          "gtm",
+          "gtm_ee",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "tid",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/measurement/conversion",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/929747318/",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.segment.io",
+        "path": "/v1/t",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.segment.io/v1/t",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.segment.io",
+        "path": "/v1/p",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.segment.io/v1/p",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/",
+        "pages": 16,
+        "examples": [
+          "pricing",
+          "customers",
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/features/workflow-management",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/features/workflow-management",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/features/review-and-approval",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/features/review-and-approval",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/contact",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/contact",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/features/present",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/features/present",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/features/file-management",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/features/file-management",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/features/c2c",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/features/c2c",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/integrations",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/integrations",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/features/mounted-storage",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/features/mounted-storage",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/enterprise",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/enterprise",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/enterprise/agencies",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/enterprise/agencies",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/enterprise/media-and-entertainment",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/enterprise/media-and-entertainment",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/enterprise/video-workflows",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/enterprise/video-workflows",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/enterprise/photo-workflows",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/enterprise/photo-workflows",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/enterprise/brands",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/enterprise/brands",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/customers",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/customers",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/enterprise/campaign-workflows",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/enterprise/campaign-workflows",
+        "pages": 15,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/drive",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/drive",
+        "pages": 14,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/whats-new",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/whats-new",
+        "pages": 14,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/resources",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/resources",
+        "pages": 14,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/pricing",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/pricing",
+        "pages": 14,
+        "examples": [
+          "index",
+          "customers",
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/6309vhtc3z.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/6309vhtc3z.m3u8",
+        "pages": 14,
+        "examples": [
+          "customers",
+          "drive",
+          "ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8",
+        "pages": 14,
+        "examples": [
+          "customers",
+          "drive",
+          "ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-1-v1-a1.ts",
+        "pages": 14,
+        "examples": [
+          "customers",
+          "drive",
+          "ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ipv6.6sc.co",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ipv6.6sc.co/",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "dh",
+          "dr",
+          "dt",
+          "dw",
+          "ex",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.az.contentsquare.net/pageview",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "app.clearbit.com",
+        "path": "/v1/p",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://app.clearbit.com/v1/p",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "match.adsrvr.org",
+        "path": "/track/rid",
+        "query": [
+          "domain",
+          "fmt",
+          "ttd_pid"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://match.adsrvr.org/track/rid",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/user/",
+        "query": [
+          "cb",
+          "dep",
+          "pd",
+          "tid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/user/",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/v3/",
+        "query": [
+          "ad",
+          "cb",
+          "event",
+          "pd",
+          "tid"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/v3/",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "d9.flashtalking.com",
+        "path": "/lgc",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://d9.flashtalking.com/lgc",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-2-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-2-v1-a1.ts",
+        "pages": 12,
+        "examples": [
+          "customers",
+          "drive",
+          "ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "pages": 6,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 6,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "sstats.adobe.com",
+        "path": "/ee/or2/v1/interact",
+        "query": [
+          "configId",
+          "requestId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://sstats.adobe.com/ee/or2/v1/interact",
+        "pages": 6,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "bat.bing.com",
+        "path": "/p/conversions/c/p",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://bat.bing.com/p/conversions/c/p",
+        "pages": 5,
+        "examples": [
+          "drive",
+          "creative-cloud",
+          "centralized-platform"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "bat.bing.com",
+        "path": "/p/conversions/c/h",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://bat.bing.com/p/conversions/c/h",
+        "pages": 5,
+        "examples": [
+          "ai",
+          "capture-to-campaign",
+          "resources"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "a6.pinterest.com",
+        "path": "/pcv/v1/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://a6.pinterest.com/pcv/v1/",
+        "pages": 4,
+        "examples": [
+          "drive",
+          "whats-new",
+          "resources"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "bat.bing.com",
+        "path": "/p/conversions/c/s",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://bat.bing.com/p/conversions/c/s",
+        "pages": 4,
+        "examples": [
+          "whats-new",
+          "capture-review-deliver",
+          "photo-cloud-workflow"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.6sc.co",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.6sc.co/",
+        "pages": 3,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.6sc.co",
+        "path": "/refresh",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.6sc.co/refresh",
+        "pages": 3,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "lasteventf-tm.everesttech.net",
+        "path": "/",
+        "query": [
+          "_les_afx",
+          "_les_id5",
+          "_les_imsOrgId",
+          "_les_last_search_click",
+          "_les_mid",
+          "_les_rampid_env",
+          "_les_rsid",
+          "_les_sdid",
+          "_les_url"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://lasteventf-tm.everesttech.net/",
+        "pages": 3,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/vmware",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/vmware",
+        "pages": 2,
+        "examples": [
+          "customers",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/princess-cruises",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/princess-cruises",
+        "pages": 2,
+        "examples": [
+          "customers",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/vspeed",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/vspeed",
+        "pages": 2,
+        "examples": [
+          "customers",
+          "whats-new"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.sanity.io",
+        "path": "/images/s6lu43cv/production-v4/1b6faef41393a59b2905d3a8afa09974ee782fdf-2880x2469.png",
+        "query": [
+          "auto",
+          "h",
+          "q",
+          "rect",
+          "w"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/png",
+        "sameSite": false,
+        "example": "https://cdn.sanity.io/images/s6lu43cv/production-v4/1b6faef41393a59b2905d3a8afa09974ee782fdf-2880x2469.png",
+        "pages": 2,
+        "examples": [
+          "drive",
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/features/ios-ipad",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/features/ios-ipad",
+        "pages": 2,
+        "examples": [
+          "drive",
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/live",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/live",
+        "pages": 2,
+        "examples": [
+          "drive",
+          "transfer"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ct.pinterest.com",
+        "path": "/stats/",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/stats/",
+        "pages": 2,
+        "examples": [
+          "whats-new",
+          "security"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/z9tcxow477.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/z9tcxow477.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/tnxdyr634u.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/tnxdyr634u.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.sanity.io",
+        "path": "/images/s6lu43cv/production-v4/10184f51ff7bd4b76fd4f8780d795831fa6d1ab9-2880x2469.jpg",
+        "query": [
+          "auto",
+          "h",
+          "q",
+          "rect",
+          "w"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": false,
+        "example": "https://cdn.sanity.io/images/s6lu43cv/production-v4/10184f51ff7bd4b76fd4f8780d795831fa6d1ab9-2880x2469.jpg",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/fb765259094237322b7dc4049a76fc42b102b342.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a8675aeae756be1ed0c5af89594e7801d241f16f.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/467dfc74f751c3ca5f20acea2f545d94c89252fa.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/467dfc74f751c3ca5f20acea2f545d94c89252fa.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8/seg-2-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/c1fe6c352029d7e874dbc8ebac7aff1bfc072845.m3u8/seg-2-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/15fqi6ul5m.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/15fqi6ul5m.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/rxqwzxleuj.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/rxqwzxleuj.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/dpbsrg07cg.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/dpbsrg07cg.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/1xe4bg7asg.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/1xe4bg7asg.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/93e0e612e14d7a5dac76a5455f4cb6a6554b2fd9.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/1f74d49c353092e4c574515e847211339e278ec9.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a5898cf31d9cde71832cf29e042c7e12e7f751e5.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/54d9bd45403317046683a620f4fa72cdb39da128.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/54d9bd45403317046683a620f4fa72cdb39da128.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8/seg-2-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/a3d2919f0cfa1268af4dd7955303141a2314321b.m3u8/seg-2-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8dd68f4f0024f779a75df8e72c503958ac20d42e.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8dd68f4f0024f779a75df8e72c503958ac20d42e.m3u8",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/saturation",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/saturation",
+        "pages": 1,
+        "examples": [
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/sundance-film-festival",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/sundance-film-festival",
+        "pages": 1,
+        "examples": [
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/la-rams",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/la-rams",
+        "pages": 1,
+        "examples": [
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/xfinity",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/xfinity",
+        "pages": 1,
+        "examples": [
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/elastique-bmw",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/elastique-bmw",
+        "pages": 1,
+        "examples": [
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/sandwich",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/sandwich",
+        "pages": 1,
+        "examples": [
+          "customers"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/r2hfntzd8r.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/r2hfntzd8r.m3u8",
+        "pages": 1,
+        "examples": [
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/b5c4c698cc7c68572f3cc5428a8708eb00672821.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/b5c4c698cc7c68572f3cc5428a8708eb00672821.m3u8",
+        "pages": 1,
+        "examples": [
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/b5c4c698cc7c68572f3cc5428a8708eb00672821.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/b5c4c698cc7c68572f3cc5428a8708eb00672821.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/b7551fb3fe4a8e39600d59c775f58d409d0c88bd.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/b7551fb3fe4a8e39600d59c775f58d409d0c88bd.m3u8",
+        "pages": 1,
+        "examples": [
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/transfer",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/transfer",
+        "pages": 1,
+        "examples": [
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/de-de/drive",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/de-de/drive",
+        "pages": 1,
+        "examples": [
+          "drive"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.sanity.io",
+        "path": "/images/s6lu43cv/production-v4/c8287263239727ec447e3e3d2a440491a1fabcb0-2880x2469.png",
+        "query": [
+          "auto",
+          "h",
+          "q",
+          "rect",
+          "w"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/png",
+        "sameSite": false,
+        "example": "https://cdn.sanity.io/images/s6lu43cv/production-v4/c8287263239727ec447e3e3d2a440491a1fabcb0-2880x2469.png",
+        "pages": 1,
+        "examples": [
+          "ai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/case-studies/the-green-knight",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/case-studies/the-green-knight",
+        "pages": 1,
+        "examples": [
+          "creative-cloud"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/l6n91hlo26.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/l6n91hlo26.m3u8",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-1-v1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-1-v1.ts",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-2-v1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-2-v1.ts",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "dcs.adobedc.net",
+        "path": "/collection/{hash}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://dcs.adobedc.net/collection/e891d3631145f2a3263cc9791b49ce1aa98295228a85170b4d9a0e9b7ac07d25",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "sstats.adobe.com",
+        "path": "/ee/or2/v1/privacy/set-consent",
+        "query": [
+          "configId",
+          "requestId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://sstats.adobe.com/ee/or2/v1/privacy/set-consent",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-3-v1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/7f29b7c7282532233e2c8755f55a6abe91d51735.m3u8/seg-3-v1.ts",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/security",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/security",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/de-de/transfer",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/de-de/transfer",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/careers",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": true,
+        "example": "https://frame.io/careers",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/ja-jp/transfer",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/ja-jp/transfer",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/it-it/transfer",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/it-it/transfer",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/es-es/transfer",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/es-es/transfer",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/ko-kr/transfer",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/ko-kr/transfer",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frame.io",
+        "path": "/fr-fr/transfer",
+        "query": [
+          "_rsc"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/x-component",
+        "sameSite": true,
+        "example": "https://frame.io/fr-fr/transfer",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-3-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/521b8ed18637a9eb1bfd01a1178306ac51bf546a.m3u8/seg-3-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "transfer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/1jw1375uky.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/1jw1375uky.m3u8",
+        "pages": 1,
+        "examples": [
+          "creative-management-platform"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8",
+        "pages": 1,
+        "examples": [
+          "creative-management-platform"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/5b3bcb35b01c1a337736c6da187876d6e84b5c5f.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "creative-management-platform"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/5cff5a7c0a3418771ff66a709b8d746852fc13b7.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/5cff5a7c0a3418771ff66a709b8d746852fc13b7.m3u8",
+        "pages": 1,
+        "examples": [
+          "creative-management-platform"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/oh3hz8dg8i.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/oh3hz8dg8i.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/91a162485bd8093ecf7c015ca1f82f99a46f6eec.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/91a162485bd8093ecf7c015ca1f82f99a46f6eec.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/91a162485bd8093ecf7c015ca1f82f99a46f6eec.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/91a162485bd8093ecf7c015ca1f82f99a46f6eec.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/da61c6e9e3e8da527442c86a623b51451ff65e22.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/da61c6e9e3e8da527442c86a623b51451ff65e22.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/3tpguisbl1.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/3tpguisbl1.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8d5747b0198ea3597bca78ee403d3c7e8db8c298.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8d5747b0198ea3597bca78ee403d3c7e8db8c298.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8d5747b0198ea3597bca78ee403d3c7e8db8c298.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8d5747b0198ea3597bca78ee403d3c7e8db8c298.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/pfdhx8d8us.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/pfdhx8d8us.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/9k7hvph8ks.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/9k7hvph8ks.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/aclu8etfdp.m3u8",
+        "query": [
+          "quality_max",
+          "quality_min"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/aclu8etfdp.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/068e73de4b907c6aab1d55abee8902cd7afe09f8.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/068e73de4b907c6aab1d55abee8902cd7afe09f8.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/45d9e2971658ca7acb5996a12496e80f2f07cb06.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/45d9e2971658ca7acb5996a12496e80f2f07cb06.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/0e71d00d7e09972cd6e9a37f862289d8be3b9755.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/0e71d00d7e09972cd6e9a37f862289d8be3b9755.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/d156c6ba526b15ac3dd75e458699ced446d0ae07.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/d156c6ba526b15ac3dd75e458699ced446d0ae07.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/068e73de4b907c6aab1d55abee8902cd7afe09f8.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/068e73de4b907c6aab1d55abee8902cd7afe09f8.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/0e71d00d7e09972cd6e9a37f862289d8be3b9755.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/0e71d00d7e09972cd6e9a37f862289d8be3b9755.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/45d9e2971658ca7acb5996a12496e80f2f07cb06.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/45d9e2971658ca7acb5996a12496e80f2f07cb06.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/c1e8d8558b0aa5de1e7491083f4f8bd0e75f420f.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/c1e8d8558b0aa5de1e7491083f4f8bd0e75f420f.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/8411151c8b8c56da719616128c531f75891b07d9.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/8411151c8b8c56da719616128c531f75891b07d9.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/55e31fefa42d0c5cb1aea5747c25b871504342f4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/55e31fefa42d0c5cb1aea5747c25b871504342f4.m3u8",
+        "pages": 1,
+        "examples": [
+          "content-supply-chain"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn.segment.com",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "www.googleadservices.com",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "www.adobe.com",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "assets.calendly.com",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "geo2.adobe.com",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "pages": 16,
+        "examples": [
+          "index",
+          "customers",
+          "drive"
+        ]
+      },
+      {
+        "host": "bat.bing.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "t.contentsquare.net",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "x.clearbitjs.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "s.pinimg.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "sc-static.net",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "px.mountain.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "dx.mountain.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "j.6sc.co",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "tag.clearbitscripts.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "ga.clearbit.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "www.everestjs.net",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "ct.pinterest.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "pixel.everesttech.net",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "tr.snapchat.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "d9.flashtalking.com",
+        "pages": 14,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "pages": 13,
+        "examples": [
+          "drive",
+          "whats-new",
+          "creative-cloud"
+        ]
+      },
+      {
+        "host": "api.demandbase.com",
+        "pages": 3,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      },
+      {
+        "host": "gs.mountain.com",
+        "pages": 3,
+        "examples": [
+          "drive",
+          "ai",
+          "whats-new"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 17,
+        "examples": [
+          "index",
+          "pricing",
+          "customers"
+        ]
+      }
+    ],
+    "formTargets": []
+  },
+  "runs": [
+    {
+      "at": "2026-12-10T06:20:35.244Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 17,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "ai",
+      "verdict": "ok",
+      "note": "real page; hero 'Your creative work has context' matches; pinned Firefly scroll section overlaps neighbouring text (animation artifact)",
+      "resolution": "ok"
+    },
+    {
+      "slug": "capture-review-deliver",
+      "verdict": "suspect",
+      "note": "real page, hero matches; ~1000px blank black band before FAQ where 'Frame.io lets you upload photos directly...' section should render (scroll-reveal/lazy not triggered)",
+      "resolution": "content present in record (headings/body); screenshot shows scroll-triggered fade-in not fired — gate captures scroll the page; not recaptured"
+    },
+    {
+      "slug": "capture-to-campaign",
+      "verdict": "ok",
+      "note": "real page; hero 'Create better videos with fewer hurdles' and sections match; intro band faint (scroll-reveal)",
+      "resolution": "ok"
+    },
+    {
+      "slug": "centralized-platform",
+      "verdict": "ok",
+      "note": "real page; hero 'Centralize and thrive' matches; reduced nav variant; intro band faint",
+      "resolution": "ok"
+    },
+    {
+      "slug": "content-supply-chain",
+      "verdict": "ok",
+      "note": "real page; hero 'Content demand is real' matches; large empty bands are pinned-animation spacing",
+      "resolution": "ok"
+    },
+    {
+      "slug": "creative-cloud",
+      "verdict": "ok",
+      "note": "real page; hero 'Streamline your workflow with Frame.io + Adobe Creative Cloud' matches",
+      "resolution": "ok"
+    },
+    {
+      "slug": "creative-management-platform",
+      "verdict": "ok",
+      "note": "real page; hero 'Where creative work comes together' matches",
+      "resolution": "ok"
+    },
+    {
+      "slug": "customers",
+      "verdict": "suspect",
+      "note": "real page, hero 'Collaborate and conquer' matches; 'Results you can see' stats band (50%/7x/20%) nearly invisible (reveal not triggered); floating pill CTA at right",
+      "resolution": "content present in record (headings/body); screenshot shows scroll-triggered fade-in not fired — gate captures scroll the page; not recaptured"
+    },
+    {
+      "slug": "drive",
+      "verdict": "ok",
+      "note": "real page; hero 'A better way to handle creative files' matches; intro text partly faded",
+      "resolution": "ok"
+    },
+    {
+      "slug": "index",
+      "verdict": "suspect",
+      "note": "real page, hero 'One platform for all your creative work' matches; 'Remove blockers' section renders as an empty dark panel (media/animation not captured)",
+      "resolution": "content present in record (headings/body); screenshot shows scroll-triggered fade-in not fired — gate captures scroll the page; not recaptured"
+    },
+    {
+      "slug": "photo-cloud-workflow",
+      "verdict": "ok",
+      "note": "real page; hero 'Centralize your photo workflow in the cloud' matches",
+      "resolution": "ok"
+    },
+    {
+      "slug": "pricing",
+      "verdict": "ok",
+      "note": "real page; plan cards, compare table, FAQ present; floating pill CTA over plan cards",
+      "resolution": "ok"
+    },
+    {
+      "slug": "resources",
+      "verdict": "ok",
+      "note": "real page; hero 'Frame.io learning, tips, and support' and resource grids match",
+      "resolution": "ok"
+    },
+    {
+      "slug": "security",
+      "verdict": "ok",
+      "note": "real page; hero 'Full protection for your organization's creative work' matches",
+      "resolution": "ok"
+    },
+    {
+      "slug": "stamp-enterprise",
+      "verdict": "suspect",
+      "note": "real page, hero matches; blank band below hero where the pull quote ('If another production company...') should be (reveal not triggered)",
+      "resolution": "content present in record (headings/body); screenshot shows scroll-triggered fade-in not fired — gate captures scroll the page; not recaptured"
+    },
+    {
+      "slug": "transfer",
+      "verdict": "ok",
+      "note": "real page; hero 'Faster file transfers without fail' matches",
+      "resolution": "ok"
+    },
+    {
+      "slug": "whats-new",
+      "verdict": "ok",
+      "note": "real page; hero 'Your home for all of the freshest Frame.io news' and story grid match",
+      "resolution": "ok"
+    }
+  ]
+}

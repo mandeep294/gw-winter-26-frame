@@ -1,0 +1,410 @@
+/* Standalone text (source StandaloneText_* / allLockup); type from the shared canon */
+.standalone-text.block {
+  position: relative;
+  z-index: 1;
+}
+
+.standalone-text .standalone-text-lockup {
+  grid-column: 1 / -1;
+}
+
+.standalone-text .standalone-text-title {
+  color: var(--color-grey-100);
+  text-wrap: balance;
+}
+
+.standalone-text .standalone-text-eyebrow + .standalone-text-title {
+  margin-top: 1.2rem;
+}
+
+.standalone-text .standalone-text-body {
+  margin-top: 1.2rem;
+  color: var(--color-alpha-light-50);
+}
+
+.standalone-text .standalone-text-label {
+  margin-top: 2.4rem;
+  color: var(--color-accent);
+}
+
+.standalone-text .standalone-text-label em {
+  font-style: normal;
+}
+
+.standalone-text .standalone-text-ctas {
+  display: flex;
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+}
+
+.standalone-text.center .standalone-text-lockup {
+  text-align: center;
+}
+
+.standalone-text.center .standalone-text-ctas {
+  justify-content: center;
+}
+
+.standalone-text.revealed {
+  padding-top: calc(8.4rem + var(--corner-radius));
+}
+
+.standalone-text.covered {
+  padding-bottom: calc(8.4rem + var(--corner-radius));
+  margin-bottom: calc((8.4rem + var(--corner-radius)) / -2);
+}
+
+@media (width >= 768px) {
+  .standalone-text .standalone-text-lockup {
+    grid-column: 1 / span 8;
+  }
+
+  .standalone-text.center .standalone-text-lockup {
+    grid-column: 1 / -1;
+  }
+
+  .standalone-text.revealed {
+    padding-top: calc(9.6rem + var(--corner-radius));
+  }
+
+  .standalone-text.covered {
+    padding-bottom: calc(12.4rem + var(--corner-radius));
+    margin-bottom: calc((12.4rem + var(--corner-radius)) * -1);
+  }
+}
+
+@media (width >= 1240px) {
+  .standalone-text.revealed {
+    padding-top: calc(12.4rem + var(--corner-radius));
+  }
+
+  .standalone-text.covered {
+    padding-bottom: calc(16rem + var(--corner-radius));
+    margin-bottom: calc((16rem + var(--corner-radius)) * -1);
+  }
+}
+
+/* `quote-display` (source DistortedText: a WebGL display quote, title1 over 12 columns;
+   its attribution is a small accent label) */
+.standalone-text.quote-display {
+  padding: 2rem 0;
+}
+
+.standalone-text.quote-display .standalone-text-title {
+  font-size: 4.4rem;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.standalone-text.quote-display .split-word,
+.standalone-text.quote-display .split-letter {
+  display: inline-block;
+  text-decoration: inherit;
+}
+
+.standalone-text.quote-display .split-space {
+  visibility: hidden;
+}
+
+.standalone-text.quote-display .standalone-text-body {
+  margin-top: 2.4rem;
+  color: var(--color-accent);
+  font-size: 1.2rem;
+}
+
+@media (width >= 768px) {
+  .standalone-text.quote-display {
+    padding: 2.4rem 0;
+  }
+
+  .standalone-text.quote-display .standalone-text-lockup {
+    grid-column: 1 / span 10;
+  }
+
+  .standalone-text.quote-display .standalone-text-title {
+    font-size: 5.6rem;
+    letter-spacing: -0.045em;
+    line-height: 1.04;
+  }
+}
+
+@media (width >= 1240px) {
+  .standalone-text.quote-display .standalone-text-lockup {
+    grid-column: 1 / span 12;
+  }
+
+  .standalone-text.quote-display .standalone-text-title {
+    font-size: 8rem;
+  }
+}
+
+/* spacer variants (source decorations spacer before/after, per module: N = the 1240px
+   rem x10, laddered per breakpoint) */
+
+.standalone-text.before-24 {
+  padding-top: 2.4rem;
+}
+
+.standalone-text.before-32 {
+  padding-top: 2.4rem;
+}
+
+.standalone-text.before-36 {
+  padding-top: 2.4rem;
+}
+
+.standalone-text.before-48 {
+  padding-top: 2.4rem;
+}
+
+.standalone-text.before-62 {
+  padding-top: 4.2rem;
+}
+
+.standalone-text.before-80 {
+  padding-top: 4.2rem;
+}
+
+.standalone-text.before-96 {
+  padding-top: 6.4rem;
+}
+
+.standalone-text.before-120 {
+  padding-top: 6.4rem;
+}
+
+.standalone-text.before-124 {
+  padding-top: 6.4rem;
+}
+
+.standalone-text.before-160 {
+  padding-top: 6.4rem;
+}
+
+.standalone-text.before-192 {
+  padding-top: 6.4rem;
+}
+
+.standalone-text.after-24 {
+  padding-bottom: 2.4rem;
+}
+
+.standalone-text.after-32 {
+  padding-bottom: 2.4rem;
+}
+
+.standalone-text.after-36 {
+  padding-bottom: 2.4rem;
+}
+
+.standalone-text.after-48 {
+  padding-bottom: 2.4rem;
+}
+
+.standalone-text.after-62 {
+  padding-bottom: 4.2rem;
+}
+
+.standalone-text.after-80 {
+  padding-bottom: 4.2rem;
+}
+
+.standalone-text.after-96 {
+  padding-bottom: 6.4rem;
+}
+
+.standalone-text.after-120 {
+  padding-bottom: 6.4rem;
+}
+
+.standalone-text.after-124 {
+  padding-bottom: 6.4rem;
+}
+
+.standalone-text.after-160 {
+  padding-bottom: 6.4rem;
+}
+
+.standalone-text.after-192 {
+  padding-bottom: 6.4rem;
+}
+
+@media (width >= 768px) {
+  .standalone-text.before-32 {
+    padding-top: 3.2rem;
+  }
+
+  .standalone-text.before-36 {
+    padding-top: 3.2rem;
+  }
+
+  .standalone-text.before-48 {
+    padding-top: 3.2rem;
+  }
+
+  .standalone-text.before-62 {
+    padding-top: 4.8rem;
+  }
+
+  .standalone-text.before-80 {
+    padding-top: 6.2rem;
+  }
+
+  .standalone-text.before-96 {
+    padding-top: 9.6rem;
+  }
+
+  .standalone-text.before-120 {
+    padding-top: 9.6rem;
+  }
+
+  .standalone-text.before-124 {
+    padding-top: 9.6rem;
+  }
+
+  .standalone-text.before-160 {
+    padding-top: 9.6rem;
+  }
+
+  .standalone-text.before-192 {
+    padding-top: 12.4rem;
+  }
+
+  .standalone-text.after-32 {
+    padding-bottom: 3.2rem;
+  }
+
+  .standalone-text.after-36 {
+    padding-bottom: 3.2rem;
+  }
+
+  .standalone-text.after-48 {
+    padding-bottom: 3.2rem;
+  }
+
+  .standalone-text.after-62 {
+    padding-bottom: 4.8rem;
+  }
+
+  .standalone-text.after-80 {
+    padding-bottom: 6.2rem;
+  }
+
+  .standalone-text.after-96 {
+    padding-bottom: 9.6rem;
+  }
+
+  .standalone-text.after-120 {
+    padding-bottom: 9.6rem;
+  }
+
+  .standalone-text.after-124 {
+    padding-bottom: 9.6rem;
+  }
+
+  .standalone-text.after-160 {
+    padding-bottom: 9.6rem;
+  }
+
+  .standalone-text.after-192 {
+    padding-bottom: 12.4rem;
+  }
+
+}
+
+@media (width >= 1240px) {
+  .standalone-text.before-36 {
+    padding-top: 3.6rem;
+  }
+
+  .standalone-text.before-48 {
+    padding-top: 4.8rem;
+  }
+
+  .standalone-text.before-62 {
+    padding-top: 6.2rem;
+  }
+
+  .standalone-text.before-80 {
+    padding-top: 8rem;
+  }
+
+  .standalone-text.before-120 {
+    padding-top: 12rem;
+  }
+
+  .standalone-text.before-124 {
+    padding-top: 12.4rem;
+  }
+
+  .standalone-text.before-160 {
+    padding-top: 16rem;
+  }
+
+  .standalone-text.before-192 {
+    padding-top: 19.2rem;
+  }
+
+  .standalone-text.after-36 {
+    padding-bottom: 3.6rem;
+  }
+
+  .standalone-text.after-48 {
+    padding-bottom: 4.8rem;
+  }
+
+  .standalone-text.after-62 {
+    padding-bottom: 6.2rem;
+  }
+
+  .standalone-text.after-80 {
+    padding-bottom: 8rem;
+  }
+
+  .standalone-text.after-120 {
+    padding-bottom: 12rem;
+  }
+
+  .standalone-text.after-124 {
+    padding-bottom: 12.4rem;
+  }
+
+  .standalone-text.after-160 {
+    padding-bottom: 16rem;
+  }
+
+  .standalone-text.after-192 {
+    padding-bottom: 19.2rem;
+  }
+
+}
+
+/* `ends-with` (source EndsWithModules: a scroll sequence the lockup closes at its bottom;
+   the sequence's room is kept as space above the lockup) */
+.standalone-text.ends-with {
+  padding-top: 367rem;
+}
+
+@media (width >= 768px) {
+  .standalone-text.ends-with {
+    padding-top: 240rem;
+  }
+}
+
+@media (width >= 1240px) {
+  .standalone-text.ends-with {
+    padding-top: 320rem;
+  }
+}
+
+/* `cols-10` (source textLockupColumns10): the lockup on ten of the twelve columns */
+@media (width >= 768px) {
+  .standalone-text.cols-10 .standalone-text-lockup {
+    grid-column: 1 / span 10;
+  }
+}
+
+/* `body-medium` (source bodyMedium lockup): paragraphs 24px apart */
+.standalone-text.body-medium .standalone-text-body p + p {
+  margin-top: 2.4rem;
+}

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T08:25:33.518Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T08:33:43.294Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T08:42:43.490Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3 (--full): pixel aligned 1.45%/unaligned 3.15% PASS (6 x 1px steps, bound 8), dh -2, clipped 0, overflow ok, content-diff 0 red / 0 nothing-lost, chrome-parity quiet, chrome crops header 0.22% / footer 0.67%; only FAIL = unit-geometry 4 off (bento card 2 foreground glow slices 195 vs 188 px: the source Shadow side slices shrink in a narrow row). Fixed after the cap (flex 0 1 195px on the bento foreground glow) and verified out-of-round: unit-geometry 360 PASS (11 units, 0 off; evidence units-post.txt), build-side stitch vs frozen reference unchanged at aligned 1.45%.",
+          "at": "2026-12-10T08:50:23.995Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T12-33-48-122Z",
+          "at": "2026-12-10T12:36:02.479Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T12-41-14-612Z",
+          "at": "2026-12-10T12:43:21.647Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T12-45-46-861Z",
+          "at": "2026-12-10T12:47:11.106Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T17-11-31-936Z",
+          "at": "2026-12-10T17:21:59.025Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T18-23-48-908Z",
+          "at": "2026-12-10T18:27:06.436Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T19-32-06-449Z",
+          "at": "2026-12-10T19:34:17.718Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units: 15 hidden rows = feature-card Shadow right slices past the page edge (foundation overflow-x: clip, request filed by archetype-program), geometry dx/dy/dw/dh 0; waived in gates/all-360/overrides.json. Pixel 2.7% aligned, dh +22, clip 0, content 0 missing/hidden",
+          "at": "2026-12-10T12:47:16.509Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "a": "stardust/replica/gates/all-360/content-supply-chain/origin.png",
+  "b": "stardust/replica/gates/all-360/content-supply-chain/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 14991,
+    "mode": "overlap"
+  },
+  "heightDelta": 43,
+  "differingPixels": 787185,
+  "pct": 14.9,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/content-supply-chain/diff.png",
+  "masks": [
+    {
+      "yA": 11572,
+      "h": 136,
+      "yB": 11572
+    },
+    {
+      "yA": 13232,
+      "h": 176,
+      "yB": 13232
+    }
+  ],
+  "maskedRows": 312,
+  "textPct": 29.51,
+  "textBoxes": 269,
+  "textPixels": 658881,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 8.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 51.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 32.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 20.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 17.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 9.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 24.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 13.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 24
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 14.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 5.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.7
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 0
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 0
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 0
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 0
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 0
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 0
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 14.2
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 49.4
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 29.3
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 49.1
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 23.8
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 7.4
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 3.5
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 2.5
+    },
+    {
+      "y0": 14500,
+      "y1": 14991,
+      "pct": 2.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 14.86,
+    "differingPixels": 787496,
+    "compared": {
+      "width": 360,
+      "height": 14722,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 13408,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 15033,
+        "shift": -1,
+        "cumulative": -43
+      }
+    ],
+    "maxOffset": 43,
+    "totalShift": 43,
+    "insertedRows": 0,
+    "deletedRows": 43,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 8.2,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 51.6,
+        "unaligned": 51.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 32.3,
+        "unaligned": 32.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.1,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 12.5,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 13.2,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 20.7,
+        "unaligned": 20.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 17.6,
+        "unaligned": 17.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 9.9,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 24.1,
+        "unaligned": 24.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 13.8,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 24,
+        "unaligned": 24
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 14.8,
+        "unaligned": 14.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 5.6,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 14.2,
+        "unaligned": 14.2
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 49.4,
+        "unaligned": 49.4
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 40.3,
+        "unaligned": 29.3
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 49.1,
+        "unaligned": 49.1
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 23.8,
+        "unaligned": 23.8
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 24,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0.2,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 0.3,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0.1,
+        "unaligned": null
+      },
+      {
+        "y0": 15000,
+        "y1": 15034,
+        "pct": 3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/content-supply-chain/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 150,
+    "totalShift": 43,
+    "pass": true
+  },
+  "reason": "pixel aligned 14.86% (unaligned 14.9%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.14%)"
+}

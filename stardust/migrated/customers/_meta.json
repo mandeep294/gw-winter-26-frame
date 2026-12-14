@@ -1,0 +1,383 @@
+{
+  "slug": "customers",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "whats-new",
+  "modules": [
+    "hero-image-wall",
+    "logo-wall",
+    "standalone-text",
+    "bentos",
+    "side-by-sides",
+    "card-grid-editorial",
+    "carousel",
+    "book-end"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "div",
+    "div",
+    "div"
+  ],
+  "canonShas": {
+    "header": "994405f66256",
+    "footer": "e2efa31a46d2",
+    "css": "2852cc75540c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frame.io | Customers",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "canonical": "https://frame.io/customers",
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frame.io | Customers",
+    "description": "Frame.io is the world's leading creative review and collaboration platform. Share media, collect feedback, manage reviews, and deliver finished work faster — from anywhere in the world.",
+    "url": "https://frame.io/customers"
+  },
+  "migratedAt": "2026-12-10T14:44:00Z",
+  "designSha": "f93a55369a11",
+  "migrationJsonSha": "98b541000f9f",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "ce6bec523b0d",
+  "sourceProposedSha": "93e7fade7801",
+  "fidelityTier": "sibling",
+  "archetypeSource": "whats-new",
+  "archetypeSha": "dc71bbabe795",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint",
+    "content-count",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "variance-probe": "exit 2 vs https://frame.io/whats-new @1440 (stardust/.work/rollout/cluster-listing/variance.json): hero is a HeroImageWall family (h 900→1185, image wall 344×258 tiles), card-grid 6 style families vs 8 — new block hero-image-wall + card-grid variants",
+    "content-fidelity": "encoder input = verbatim hydrated capture stardust/current/pages/customers.html (Path A′, as cluster-program-1/2); deviations in contentDeviations[]",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /customers)",
+    "content-count": "gate-all content-presence 1440+360: MISSING 0 / HIDDEN 0 on the published page",
+    "media-reconcile": "media-reconcile --apply: all hosted (content.da.live, media ledger)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/mounted-storage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/saturation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/princess-cruises",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/vmware",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/stamp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/sundance-film-festival",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/xfinity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/la-rams",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/vspeed",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/sandwich",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/elastique-bmw",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/devotion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/ford",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/north-face",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/vice-speaker-session",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/the-green-knight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/yeti",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/case-studies/sky-sports",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/workflow-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/file-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/present",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/review-and-approval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/ios-ipad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/features/c2c",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/integrations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/live",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/agencies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/brands",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/video-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/photo-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/enterprise/campaign-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contact",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy#my-personal-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de-de/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/es-es/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr-fr/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it-it/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ja-jp/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ko-kr/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pt-br/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/ru-ru/customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/zh-cn/customers",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "customers/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "customers/_meta.json",
+  "driverVersion": "1"
+}

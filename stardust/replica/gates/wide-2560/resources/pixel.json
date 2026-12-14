@@ -1,0 +1,271 @@
+{
+  "a": "stardust/replica/gates/wide-2560/resources/origin.png",
+  "b": "stardust/replica/gates/wide-2560/resources/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6908,
+    "mode": "overlap"
+  },
+  "heightDelta": -275,
+  "differingPixels": 787885,
+  "pct": 4.61,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/resources/diff.png",
+  "masks": [
+    {
+      "yA": 5652,
+      "h": 236,
+      "yB": 5652
+    }
+  ],
+  "maskedRows": 236,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 8.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 17
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 15.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6908,
+      "pct": 0.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 4.61,
+    "differingPixels": 787885,
+    "compared": {
+      "width": 2560,
+      "height": 6908,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 8.5,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.9,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 17,
+        "unaligned": 17
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 15.2,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6908,
+        "pct": 0.6,
+        "unaligned": 0.6
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 6.79,
+      "steps": 2,
+      "totalShift": 275
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.8%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/resources",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/resources",
+      "source": "https://frame.io/resources",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "52e91b09cc1410ca",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9fd94dc2d357655c",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "c254185d1d2201b5",
+      "shared code": "9c7ff04194a2ed43",
+      "block book-end": "b7e36f3b064bc6d3",
+      "block hero": "0346cb3c418d5f52",
+      "block tile-table": "0ad886d327ac7dd1"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 0,
+          "textNodes": 147,
+          "controls": 135,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p.tile-table-label",
+            "path": "div#tile-table-case-studies > div.tile-table-items > button.tile-table-tile > p.tile-table-label",
+            "text": "xfinity creative",
+            "cutMin": 8,
+            "cutMax": 8
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-10T17:51:32.634Z"
+  }
+}

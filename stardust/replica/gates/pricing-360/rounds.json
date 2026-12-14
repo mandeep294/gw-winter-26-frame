@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T09:39:09.870Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T09:45:16.312Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T09:55:15.002Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: unaligned 3.36% / aligned 1.14%, Clipped 0, units PASS, content 0 red / 0 nothing-lost, chrome crops 0.24%/0.00%; fails on dh 41 (build dropped the source's kept isStuck +40px plan-header padding after the table: pricing.js regression from the iter3 fix, corrected after the round) and alternating 1px row-rounding steps in the plan slides (sub-pixel phase); residuals logged, prototype table re-measures the corrected prototype",
+          "at": "2026-12-10T09:58:20.272Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T15-13-07-041Z",
+          "at": "2026-12-10T15:14:51.234Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T15-17-17-966Z",
+          "at": "2026-12-10T15:19:12.082Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-26-59-187Z",
+          "at": "2026-12-10T15:28:51.085Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T17-11-31-936Z",
+          "at": "2026-12-10T17:20:08.629Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T18-23-48-908Z",
+          "at": "2026-12-10T18:26:34.154Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T19-32-06-449Z",
+          "at": "2026-12-10T19:34:17.700Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "published row PASS aligned 1.65% (1.91%) dh 1; 17 one-pixel offset steps in the stuck-header/plan-slide stretch as at the prototype gate; same residuals as 1440",
+          "at": "2026-12-10T15:29:01.921Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

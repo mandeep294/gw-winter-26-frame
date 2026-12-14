@@ -1,0 +1,57 @@
+/* Calendly floating button (source Calendly_* + Button_white with a right icon) */
+.calendly-wrapper.calendly-moved {
+  display: none;
+}
+
+.calendly-floating {
+  position: fixed;
+  z-index: 20;
+  right: 40px;
+  bottom: 40px;
+  display: none;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.calendly-floating.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(40px) scale(0.8);
+}
+
+.calendly-floating p {
+  display: contents;
+}
+
+.calendly-floating .calendly-btn {
+  height: auto;
+  padding: 6px 6px 6px 24px;
+  gap: 16px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 0.96;
+}
+
+.calendly-floating .calendly-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid rgb(157 157 255 / 5%);
+  border-radius: 50%;
+  background-color: rgb(13 13 24 / 10%);
+}
+
+.calendly-floating .calendly-icon svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+@media (width >= 1240px) {
+  .calendly-floating {
+    display: block;
+  }
+}

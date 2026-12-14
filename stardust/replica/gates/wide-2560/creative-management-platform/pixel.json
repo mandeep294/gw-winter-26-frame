@@ -1,0 +1,384 @@
+{
+  "a": "stardust/replica/gates/wide-2560/creative-management-platform/origin.png",
+  "b": "stardust/replica/gates/wide-2560/creative-management-platform/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 10234,
+    "mode": "overlap"
+  },
+  "heightDelta": 139,
+  "differingPixels": 1747758,
+  "pct": 7.89,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/creative-management-platform/diff.png",
+  "masks": [
+    {
+      "yA": 1692,
+      "h": 96,
+      "yB": 1692
+    },
+    {
+      "yA": 3032,
+      "h": 36,
+      "yB": 3032
+    },
+    {
+      "yA": 3092,
+      "h": 96,
+      "yB": 3092
+    },
+    {
+      "yA": 4332,
+      "h": 176,
+      "yB": 4332
+    },
+    {
+      "yA": 5072,
+      "h": 36,
+      "yB": 5072
+    },
+    {
+      "yA": 5672,
+      "h": 76,
+      "yB": 5672
+    },
+    {
+      "yA": 5872,
+      "h": 56,
+      "yB": 5872
+    },
+    {
+      "yA": 6792,
+      "h": 116,
+      "yB": 6792
+    },
+    {
+      "yA": 7472,
+      "h": 636,
+      "yB": 7472
+    },
+    {
+      "yA": 9112,
+      "h": 256,
+      "yB": 9112
+    }
+  ],
+  "maskedRows": 1580,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 13.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 13.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 12.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 13.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2.3
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 0
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.4
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 27.3
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 13.3
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 1
+    },
+    {
+      "y0": 10000,
+      "y1": 10234,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 7.89,
+    "differingPixels": 1747758,
+    "compared": {
+      "width": 2560,
+      "height": 10234,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 13.4,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.8,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.9,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7.6,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7,
+        "unaligned": 7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 13.8,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 12.2,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 13.3,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 4.4,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 27.3,
+        "unaligned": 27.3
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 13.3,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 10000,
+        "y1": 10234,
+        "pct": 0.4,
+        "unaligned": 0.4
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 9.27,
+      "steps": 1,
+      "totalShift": 139
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.96%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform",
+    "key": {
+      "v": 3,
+      "build": "https://main--d4c5a3af--aemcoder.aem.page/creative-management-platform",
+      "source": "https://frame.io/creative-management-platform",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "450792e219023300",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "5351d089f53489e3",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "09cd3cdf268f4558",
+      "shared code": "9c7ff04194a2ed43",
+      "block bentos": "4ba2918ac31ab7d4",
+      "block book-end": "b7e36f3b064bc6d3",
+      "block floating-video": "8f63bdb13ffff29d",
+      "block hero": "0346cb3c418d5f52",
+      "block pothole-v4": "c707c2477f54ceb6"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 107,
+          "controls": 55,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-10T17:42:43.669Z"
+  }
+}

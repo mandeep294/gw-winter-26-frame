@@ -1,0 +1,207 @@
+origin: cached index-360-units (2026-12-10T08:24:35.715Z)
+unit-geometry @ 360px, tol 4px — https://frame.io/ vs http://localhost:8791/index-proposed.html
+unit 1 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 24,1314 312×118 vs served 24,1314 312×118 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,2 20×19 | 0,2 20×19 | 0 | 0 | 0 | 0 | ✓ |
+| heading "file management for creatives" | 0,29 312×20 | 0,29 312×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "upload nearly any creative file ligh" | 0,53 312×65 | 0,53 312×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 24,1464 312×118 vs served 24,1464 312×118 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,5 18×16 | 0,5 18×16 | 0 | 0 | 0 | 0 | ✓ |
+| heading "best-in-class review & approval" | 0,29 312×20 | 0,29 312×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "get actionable feedback on videos, i" | 0,53 312×65 | 0,53 312×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 24,1614 312×118 vs served 24,1614 312×118 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,7 20×14 | 0,7 20×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "customized workflow management" | 0,29 312×20 | 0,29 312×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "assign creative tasks, track milesto" | 0,53 312×65 | 0,53 312×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of touts-4up (required) [class*=Touts_with4Touts] > [class*=Touts_toutInnerWrapper]=.touts--4 > .tout: origin 24,1763 312×118 vs served 24,1763 312×118 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 21×21 | 0,0 21×21 | 0 | 0 | 0 | 0 | ✓ |
+| heading "beautiful sharing & presentations" | 0,29 312×20 | 0,29 312×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "showcase your work with custom-brand" | 0,53 312×65 | 0,53 312×65 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of bento-cards (required) [class*=Bentos_bentoCardWrapper]=.bentos__grid > .bento-wrap: origin 24,3600 312×384 vs served 24,3600 312×384 → Δx 0 Δy 0 Δw 0 Δh 0; 21 elements: 21 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.FeatureCard_bentoCard___SlXN" | 0,0 312×384 | 0,0 312×384 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.FeatureCard_backgroundMedi" | 0,0 312×207 | 0,0 312×208 | 0 | 0 | 0 | +1 | ✓ |
+| image "image:picture#4" | 257,0 195×210 | 257,0 195×210 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 257,0 195×210 | 257,0 195×210 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#8" | 32,32 248×175 | 33,33 246×174 | +1 | +1 | -2 | -1 | ✓ |
+| image "frame.io interface screenshot" | 32,32 248×175 | 33,33 246×174 | +1 | +1 | -2 | -1 | ✓ |
+| image "image:picture#7" | 225,32 195×145 | 225,32 195×146 | 0 | 0 | 0 | +1 | ✓ clipped on both sides |
+| image "image:img.Shadow_shadowImage__pTZEN." | 225,32 195×145 | 225,32 195×146 | 0 | 0 | 0 | +1 | ✓ clipped on both sides |
+| image "image:picture#5" | 33,177 193×250 | 33,178 195×250 | 0 | +1 | +2 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 33,177 193×250 | 33,178 195×250 | 0 | +1 | +2 | 0 | ✓ |
+| image "image:picture#6" | 227,177 193×250 | 228,178 195×250 | +1 | +1 | +2 | 0 | ✓ clipped on both sides |
+| image "image:img.Shadow_shadowImage__pTZEN." | 227,177 193×250 | 228,178 195×250 | +1 | +1 | +2 | 0 | ✓ clipped on both sides |
+| image "image:img.Shadow_middleRightImg__tXf" | 257,210 195×144 | 257,210 195×144 | 0 | 0 | 0 | 0 | ✓ |
+| heading "organize and prioritize" | 24,247 264×20 | 24,248 264×20 | 0 | +1 | 0 | 0 | ✓ |
+| text "tag, sort, and group assets into col" | 24,270 264×65 | 24,271 264×65 | 0 | +1 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,354 195×250 | 1,354 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,354 195×250 | 1,354 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,354 61×250 | 196,354 61×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,354 61×250 | 196,354 61×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#3" | 257,354 195×250 | 257,354 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 257,354 195×250 | 257,354 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.glass#1" | — | 32,32 248×176 | | | | | 🟡 extra |
+unit 2 of bento-cards (required) [class*=Bentos_bentoCardWrapper]=.bentos__grid > .bento-wrap: origin 24,3999 312×399 vs served 24,4000 312×399 → Δx 0 Δy +1 Δw 0 Δh 0; 21 elements: 17 within 4px, 4 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.FeatureCard_bentoCard___SlXN" | 0,0 312×399 | 0,0 312×399 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 257,0 195×210 | 257,0 195×210 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 257,0 195×210 | 257,0 195×210 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.GlassWrapper_glassWrapper__v" | 38,32 237×190 | 38,32 237×190 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#7" | 220,32 195×160 | 220,32 195×160 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:img.Shadow_shadowImage__pTZEN." | 220,32 195×160 | 220,32 195×160 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:picture#8" | 43,37 227×180 | 43,37 227×180 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.FeatureCard_foregroundMedi" | 43,37 227×180 | 43,37 227×180 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#5" | 39,192 188×250 | 39,192 195×250 | 0 | 0 | +7 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 39,192 188×250 | 39,192 195×250 | 0 | 0 | +7 | 0 | ✗ |
+| image "image:picture#6" | 227,192 188×250 | 234,192 195×250 | +7 | 0 | +7 | 0 | ✗ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 227,192 188×250 | 234,192 195×250 | +7 | 0 | +7 | 0 | ✗ |
+| image "image:img.Shadow_middleRightImg__tXf" | 257,210 195×159 | 257,210 195×159 | 0 | 0 | 0 | 0 | ✓ |
+| heading "work without the wait" | 24,262 264×20 | 24,262 264×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "stream files directly into creative " | 24,285 264×65 | 24,285 264×65 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,369 195×250 | 1,369 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,369 195×250 | 1,369 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,369 61×250 | 196,369 61×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,369 61×250 | 196,369 61×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#3" | 257,369 195×250 | 257,369 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 257,369 195×250 | 257,369 195×250 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of bento-cards (required) [class*=Bentos_bentoCardWrapper]=.bentos__grid > .bento-wrap: origin 24,4414 312×395 vs served 24,4414 312×395 → Δx 0 Δy 0 Δw 0 Δh 0; 13 elements: 13 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.FeatureCard_bentoCard___SlXN" | 0,0 312×395 | 0,0 312×395 | 0 | 0 | 0 | 0 | ✓ |
+| image "frame.io interface screenshot" | 0,0 312×338 | 0,0 312×338 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#4" | 257,0 195×210 | 257,0 195×210 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 257,0 195×210 | 257,0 195×210 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_middleRightImg__tXf" | 257,210 195×155 | 257,210 195×155 | 0 | 0 | 0 | 0 | ✓ |
+| heading "navigate easily" | 24,258 264×20 | 24,258 264×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "panel-based workspaces and nested fo" | 24,282 264×65 | 24,282 264×65 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,365 195×250 | 1,365 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 1,365 195×250 | 1,365 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#2" | 196,365 61×250 | 196,365 61×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 196,365 61×250 | 196,365 61×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#3" | 257,365 195×250 | 257,365 195×250 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.Shadow_shadowImage__pTZEN." | 257,365 195×250 | 257,365 195×250 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of pricing-cards (required) [class*=PricingCard_pricingCard__]=.pricing__cards > .pricing-card: origin 32,10634 296×542 vs served 32,10636 296×542 → Δx 0 Δy +2 Δw 0 Δh 0; 17 elements: 17 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "for basic use" | 25,25 246×11 | 25,25 246×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "free" | 25,44 238×33 | 25,44 238×33 | 0 | 0 | 0 | 0 | ✓ |
+| text "$0" | 25,77 37×33 | 25,77 37×33 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,134 246×94 | 25,134 246×94 | 0 | 0 | 0 | 0 | ✓ |
+| text "start experiencing frame.io right no" | 25,159 246×44 | 25,159 246×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "free plan includes" | 25,227 246×43 | 25,227 246×43 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 2 members" | 25,279 105×15 | 25,279 105×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "2gb storage" | 25,306 76×15 | 25,306 76×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,331 24×24 | 252,331 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "2gb mounted storage" | 25,333 136×15 | 25,333 136×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 260,333 16×17 | 260,332 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| text "up to 2 projects" | 25,360 96×15 | 25,360 96×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,385 24×24 | 252,385 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "camera to cloud" | 25,386 104×15 | 25,386 104×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 260,387 16×17 | 260,385 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| text "transcription and captions" | 25,413 162×15 | 25,413 162×15 | 0 | 0 | 0 | 0 | ✓ |
+| link "sign up now" | 25,479 246×38 | 25,479 246×38 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of pricing-cards (required) [class*=PricingCard_pricingCard__]=.pricing__cards > .pricing-card: origin 32,11200 296×695 vs served 32,11202 296×695 → Δx 0 Δy +2 Δw 0 Δh 0; 30 elements: 30 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "for professionals" | 25,25 246×11 | 25,25 246×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "pro" | 25,44 238×33 | 25,44 238×33 | 0 | 0 | 0 | 0 | ✓ |
+| text "$ 15" | 25,75 46×36 | 25,75 46×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "per member" | 79,77 81×17 | 79,77 81×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "per month + tax" | 79,91 81×17 | 79,91 81×17 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,134 246×94 | 25,134 246×94 | 0 | 0 | 0 | 0 | ✓ |
+| text "share and present securely, easily, " | 25,159 246×44 | 25,159 246×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "everything in free, plus" | 25,227 246×43 | 25,227 246×43 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 5 members" | 25,279 105×15 | 25,279 105×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "2 tb included + 2tb per additional m" | 25,306 206×34 | 25,306 206×34 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,350 24×24 | 252,350 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "250gb mounted storage" | 25,352 152×15 | 25,352 152×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 260,352 16×17 | 260,351 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| text "unlimited projects" | 25,378 111×15 | 25,378 111×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "custom-branded shares" | 25,405 150×15 | 25,405 150×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,431 24×24 | 252,431 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "passphrase-protected shares" | 25,432 181×15 | 25,432 181×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 260,433 16×17 | 260,431 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,457 24×24 | 252,457 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "share link expiration" | 25,459 123×15 | 25,459 123×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 260,459 16×17 | 260,458 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,484 24×24 | 252,484 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "share permissions" | 25,486 112×15 | 25,486 112×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#4" | 260,486 16×17 | 260,485 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| text "comment attachments" | 25,513 143×15 | 25,513 143×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "one static watermark template" | 25,540 190×15 | 25,540 190×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,565 24×24 | 252,565 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "upload links‡" | 25,566 84×15 | 25,566 84×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#5" | 260,567 16×17 | 260,565 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| link "start free trial" | 25,632 246×38 | 25,632 246×38 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of pricing-cards (required) [class*=PricingCard_pricingCard__]=.pricing__cards > .pricing-card: origin 32,11919 296×534 vs served 32,11921 296×534 → Δx 0 Δy +2 Δw 0 Δh 0; 18 elements: 18 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "most popular" | 25,25 246×11 | 25,25 246×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "team" | 25,44 238×33 | 25,44 238×33 | 0 | 0 | 0 | 0 | ✓ |
+| text "$ 25" | 25,75 52×36 | 25,75 52×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "per member" | 85,77 81×17 | 85,77 81×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "per month + tax" | 85,91 81×17 | 85,91 81×17 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,134 246×94 | 25,134 246×94 | 0 | 0 | 0 | 0 | ✓ |
+| text "remove blockers to create and delive" | 25,159 246×44 | 25,159 246×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "everything in pro, plus" | 25,227 246×43 | 25,227 246×43 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 15 members" | 25,279 110×15 | 25,279 110×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "3tb included + 2tb per additional me" | 25,306 204×34 | 25,306 204×34 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,350 24×24 | 252,350 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "500gb mounted storage †" | 25,352 161×15 | 25,352 161×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 260,352 16×17 | 260,351 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| text "restricted projects & folders" | 25,378 174×15 | 25,378 174×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,404 24×24 | 252,404 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "internal comments" | 25,405 115×15 | 25,405 115×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 260,406 16×17 | 260,404 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| link "start free trial" | 25,471 246×38 | 25,471 246×38 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of pricing-cards (required) [class*=PricingCard_pricingCard__]=.pricing__cards > .pricing-card: origin 32,12477 296×703 vs served 32,12479 296×703 → Δx 0 Δy +2 Δw 0 Δh 0; 37 elements: 37 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "for multiple teams" | 25,25 246×11 | 25,25 246×11 | 0 | 0 | 0 | 0 | ✓ |
+| text "enterprise" | 25,44 238×33 | 25,44 238×33 | 0 | 0 | 0 | 0 | ✓ |
+| text "custom" | 25,77 108×33 | 25,77 108×33 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.PricingCard_cardDescription_" | 25,134 246×94 | 25,134 246×94 | 0 | 0 | 0 | 0 | ✓ |
+| text "industry-leading security, scalabili" | 25,159 246×44 | 25,159 246×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "everything in team, plus" | 25,227 246×43 | 25,227 246×43 | 0 | 0 | 0 | 0 | ✓ |
+| text "custom members and storage" | 25,279 186×15 | 25,279 186×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "single sign-on" | 25,306 87×15 | 25,306 87×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,331 24×24 | 252,331 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "multiple team workspaces" | 25,333 159×15 | 25,333 159×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 260,333 16×17 | 260,332 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,358 24×24 | 252,358 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "2tb mounted storage" | 25,360 134×15 | 25,360 134×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 260,360 16×17 | 260,359 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,385 24×24 | 252,385 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "session-based watermarking**" | 25,386 192×15 | 25,386 192×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 260,387 16×17 | 260,385 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| text "unlimited watermarking templates" | 25,413 210×15 | 25,413 210×15 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,439 24×24 | 252,439 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "asset lifecycle management" | 25,440 177×15 | 25,440 177×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#4" | 260,441 16×17 | 260,439 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,465 24×24 | 252,465 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "secure sharing*" | 25,467 100×15 | 25,467 100×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#5" | 260,467 16×17 | 260,466 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,492 24×24 | 252,492 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "priority in-app support" | 25,494 139×15 | 25,494 139×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#6" | 260,494 16×17 | 260,493 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,519 24×24 | 252,519 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "storage connect*" | 25,521 111×15 | 25,521 111×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#7" | 260,521 16×17 | 260,520 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,546 24×24 | 252,546 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "forensic watermarking*" | 25,548 149×15 | 25,548 149×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#8" | 260,548 16×17 | 260,547 16×17 | 0 | -1 | 0 | 0 | ✓ |
+| button "button:button.PricingCard_cardDetail" | 252,573 24×24 | 252,573 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "digital rights management*" | 25,574 171×15 | 25,574 171×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#9" | 260,575 16×17 | 260,573 16×17 | 0 | -2 | 0 | 0 | ✓ |
+| link "book a meeting" | 25,640 246×38 | 25,640 246×38 (button) | 0 | 0 | 0 | 0 | ✓ |
+Units: 11 compared; elements within 165, off 4, hidden 0, missing 0 → FAIL
+json → stardust/replica/gates/index-360/units-iter3.json

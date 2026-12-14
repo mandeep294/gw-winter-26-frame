@@ -1,0 +1,51 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "text-over-image",
+  "title": "Text over image (source TextOverImage_*)",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "lockup",
+      "selector": ".lockup"
+    },
+    {
+      "part": "media",
+      "selector": ".text-over-image-media"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image-desktop",
+      "type": "image",
+      "required": true,
+      "part": "media",
+      "description": "First image; 768px+"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "part": "media",
+      "description": "Second image; below 768px"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "lockup"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "lockup"
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "lockup"
+    }
+  ]
+}

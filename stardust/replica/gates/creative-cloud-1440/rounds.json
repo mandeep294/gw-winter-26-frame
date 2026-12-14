@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T07:08:15.055Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T07:15:48.041Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T07:35:24.812Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3 (--full): pixel aligned 0.20%/unaligned 0.30% PASS, Δh -1, content-diff 0 red/0 nothing-lost, chrome parity quiet, clipped 0, overflow ok; only unit-geometry FAIL (units declared this round; picture-wrapper granularity + unit box width). Fixed after the cap and verified out-of-round: unit-geometry 1440 PASS (15 units, 0 off), build-side stitch vs frozen reference 0.30% aligned 0.21%, cap-probe PASS; evidence units-iter3.txt",
+          "at": "2026-12-10T07:56:26.393Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T11-43-25-135Z",
+          "at": "2026-12-10T11:45:02.456Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T11-45-20-083Z",
+          "at": "2026-12-10T11:46:21.436Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T11-48-44-376Z",
+          "at": "2026-12-10T11:50:20.994Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T11-52-26-484Z",
+          "at": "2026-12-10T11:54:03.571Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T11-56-24-258Z",
+          "at": "2026-12-10T11:57:24.033Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-29-35-153Z",
+          "at": "2026-12-10T15:35:06.759Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T15-35-31-572Z",
+          "at": "2026-12-10T15:40:25.710Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T16-51-07-053Z",
+          "at": "2026-12-10T17:01:05.196Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T18-20-23-329Z",
+          "at": "2026-12-10T18:23:41.071Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.25% / dh -1 / clip 0 / content 0 from round 1; rounds 1-2 spent on an instrument defect (units.json build selectors named prototype classes; fixed to also match the EDS blocks), rounds 3-4 fixed real unit deltas (shadow picture wrappers, bleed touts order, framed picture overscan); residual = 5 Shadow right slices read hidden by main overflow-x: clip (dx/dy/dw/dh 0), waived by name in gates/all-1440/overrides.json, foundation request filed",
+          "at": "2026-12-10T12:01:28.425Z",
+          "counted": 5
+        }
+      ]
+    }
+  }
+}

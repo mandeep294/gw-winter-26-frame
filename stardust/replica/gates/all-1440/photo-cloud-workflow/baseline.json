@@ -1,0 +1,85 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-10T12:40:53.560Z",
+  "url": "https://frame.io/photo-cloud-workflow",
+  "width": 1440,
+  "vh": 900,
+  "height": 6781,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 22,
+    "intervals": 13,
+    "chains": 9,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6781,
+    "pct": 0.46,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6781,
+    6781
+  ],
+  "noiseFloor": 0.99,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3572,
+      "h": 36,
+      "pct": 15
+    },
+    {
+      "y": 5732,
+      "h": 236,
+      "pct": 35.2
+    }
+  ],
+  "variableShare": 4.01,
+  "maskArg": "3572:36,5732:236",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-10T12:41:38.866Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

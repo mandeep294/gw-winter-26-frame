@@ -1,0 +1,442 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-10T06:44:57.411Z",
+  "url": "https://frame.io/creative-cloud",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://frame.io/creative-cloud",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 10442,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "FrameGothic, \"FrameGothic Fallback\"",
+    "n": 86
+   },
+   {
+    "stack": "NeueMachinaInktrap, \"NeueMachinaInktrap Fallback\"",
+    "n": 10
+   }
+  ],
+  "loadedFaces": [
+   "FrameGothic 400 600 normal",
+   "NeueMachinaInktrap 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "15/18.75 400 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 18.75,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 26,
+    "roles": {
+     "link": 26
+    },
+    "sample": "Workflow Management"
+   },
+   {
+    "key": "15/19.5 500 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 19.5,
+    "fontWeight": "500",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 17,
+    "roles": {
+     "h6": 10,
+     "button": 7
+    },
+    "sample": "Two Frame.io users"
+   },
+   {
+    "key": "15/21.75 400 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 21.75,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "p": 13
+    },
+    "sample": "Share your Frame.io account with another user to stay connected from home, the …"
+   },
+   {
+    "key": "12/10.8 400 NeueMachinaInktrap uppercase",
+    "fontSize": 12,
+    "lineHeight": 10.8,
+    "fontWeight": "400",
+    "fontFamily": "NeueMachinaInktrap",
+    "textTransform": "uppercase",
+    "n": 10,
+    "roles": {
+     "span": 5,
+     "p": 5
+    },
+    "sample": "Built right in"
+   },
+   {
+    "key": "18/24.3 400 FrameGothic",
+    "fontSize": 18,
+    "lineHeight": 24.3,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "p": 7
+    },
+    "sample": "Add powerful media and asset management and collaboration to your Adobe Creativ…"
+   },
+   {
+    "key": "10/normal 400 FrameGothic",
+    "fontSize": 10,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "span": 1,
+     "link": 3,
+     "button": 2
+    },
+    "sample": "© 2025 Adobe Inc. All rights reserved."
+   },
+   {
+    "key": "30/34.5 600 FrameGothic",
+    "fontSize": 30,
+    "lineHeight": 34.5,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h2": 5
+    },
+    "sample": "Collaborate where you create."
+   },
+   {
+    "key": "24/28.8 600 FrameGothic",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 1,
+     "h4": 1,
+     "h3": 1
+    },
+    "sample": "Frequently asked questions"
+   },
+   {
+    "key": "18/23.94 600 FrameGothic",
+    "fontSize": 18,
+    "lineHeight": 23.94,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h5": 3
+    },
+    "sample": "Do more with a Team plan"
+   },
+   {
+    "key": "14/13.44 600 FrameGothic",
+    "fontSize": 14,
+    "lineHeight": 13.44,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 2,
+     "button": 1
+    },
+    "sample": "Sign in with Adobe"
+   },
+   {
+    "key": "44/48.4 600 FrameGothic",
+    "fontSize": 44,
+    "lineHeight": 48.4,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Streamline your workflow with Frame.io + Adobe Creative Cloud."
+   },
+   {
+    "key": "15/15 400 FrameGothic",
+    "fontSize": 15,
+    "lineHeight": 15,
+    "fontWeight": "400",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Talk with Sales"
+   },
+   {
+    "key": "14/14 600 FrameGothic",
+    "fontSize": 14,
+    "lineHeight": 14,
+    "fontWeight": "600",
+    "fontFamily": "FrameGothic",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Learn More"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(252, 252, 252)",
+    "n": 62
+   },
+   {
+    "color": "rgba(234, 234, 255, 0.5)",
+    "n": 19
+   },
+   {
+    "color": "rgb(137, 82, 253)",
+    "n": 5
+   },
+   {
+    "color": "rgba(233, 233, 255, 0.7)",
+    "n": 5
+   },
+   {
+    "color": "rgb(245, 245, 248)",
+    "n": 2
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 1
+   },
+   {
+    "color": "rgb(106, 107, 131)",
+    "n": 1
+   },
+   {
+    "color": "rgb(222, 223, 238)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 24,
+   "content": 312,
+   "leftCommon": {
+    "x": 24,
+    "n": 57
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":0,"h":900,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Streamline your workflow with Frame.io + Adobe Creative Clo…"},
+  {"i":1,"region":"main","y":880,"h":1083,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Built right in"},
+  {"i":2,"region":"main","y":1963,"h":1228,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Easier reviews"},
+  {"i":3,"region":"main","y":3139,"h":1073,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Remote made easy"},
+  {"i":4,"region":"main","y":4212,"h":2368,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Additional features"},
+  {"i":5,"region":"main","y":6580,"h":860,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Frequently asked questions"},
+  {"i":6,"region":"main","y":7440,"h":1384,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Customer stories"},
+  {"i":7,"region":"footer","y":8804,"h":1637,"background":"none","paddingTop":48,"paddingBottom":24,"selectorHint":"footer.Footer_footer__1e_Nd","firstText":"Features"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Streamline your workflow with Frame.io + Adobe Creative Cloud.","x":24,"y":296,"w":312,"h":242,"fontFamily":"FrameGothic","fontSize":44,"lineHeight":48.4,"fontWeight":"600","letterSpacing":-1.32,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":5},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"Add powerful media and asset management and collaboration to your Adobe Creativ…","x":24,"y":550,"w":312,"h":170,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"left","color":"rgb(222, 223, 238)","lines":7},
+  {"section":0,"region":"main","kind":"control","tag":"a","role":"link","text":"Sign in with Adobe","x":24,"y":745,"w":312,"h":38,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":13.44,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://accounts.frame.io/welcome/?signup_as_v4_account=true"},
+  {"section":0,"region":"main","kind":"control","tag":"button","role":"button","text":"See How It Works","x":24,"y":798,"w":312,"h":38,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":13.44,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":1},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":96,"y":807,"w":20,"h":20,"fit":"contain","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":0,"y":0,"w":360,"h":900,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[360,900]},"natural":[396,792],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/ca9795f0c5c0faa8bd08fa43fcf31c4308c4938d-5760x3840.png?rect=1920,0,1920,3840&w=750&h=1500&q=70&auto=format"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":1,"y":865,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=256&h=328&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":196,"y":865,"w":109,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,239],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=256&h=64000&q=80&auto=format&fit=max"},
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":305,"y":865,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=256&h=327&q=80&auto=format&fit=max"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":-59,"y":990,"w":61,"h":31,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":86,"y":998,"w":93,"h":17,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":263,"y":995,"w":76,"h":23,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Built right in","x":24,"y":1112,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(137, 82, 253)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Collaborate where you create.","x":24,"y":1134,"w":312,"h":69,"fontFamily":"FrameGothic","fontSize":30,"lineHeight":34.5,"fontWeight":"600","letterSpacing":-0.9,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Start collaborating right from within Premiere using real-time frame accurate c…","x":24,"y":1215,"w":312,"h":146,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":6},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":1409,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Two Frame.io users","x":24,"y":1435,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Share your Frame.io account with another user to stay connected from home, the …","x":24,"y":1459,"w":312,"h":65,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":1556,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Five concurrent projects","x":24,"y":1582,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Keep your work for multiple clients organized with support for up to 5 concurre…","x":24,"y":1605,"w":312,"h":44,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":2},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":1681,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"h6","role":"h6","text":"100GB Frame.io storage","x":24,"y":1707,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Enough footage to host multiple 4K HDR projects, audio files, LUTs, scripts, ph…","x":24,"y":1730,"w":312,"h":65,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":1828,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Camera to Cloud","x":24,"y":1854,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Send media right from your camera into your Frame.io account over WIFI, 5G, or …","x":24,"y":1877,"w":312,"h":44,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Easier reviews","x":24,"y":2005,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(137, 82, 253)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"See feedback in select Adobe subscriptions.","x":24,"y":2027,"w":312,"h":69,"fontFamily":"FrameGothic","fontSize":30,"lineHeight":34.5,"fontWeight":"600","letterSpacing":-0.9,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Get stakeholder feedback as frame-accurate comments in the Frame.io extension o…","x":24,"y":2108,"w":312,"h":170,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":7},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":25,"y":2605,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=256&h=328&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":220,"y":2605,"w":66,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,239],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=256&h=64000&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":2605,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=256&h=327&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":2326,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,131],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=256&h=275&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":2536,"w":195,"h":69,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[93,0],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=256&h=1&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":29,"y":2331,"w":544,"h":302,"fit":"cover","shape":{"pos":"0% 50%","mask":true,"by":[544,302]},"natural":[360,202],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/4ed83aaf69587110c245dfd7e73d17e911a2dd45-3836x2162.png?w=750&h=423&q=80&auto=format&fit=max"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":2678,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Centralize feedback","x":24,"y":2704,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Get rid of email chains and sticky notes. See all the feedback from stakeholder…","x":24,"y":2728,"w":312,"h":65,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":2825,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Render directly to Frame.io","x":24,"y":2851,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Render and automatically upload your sequence or entire render queue to Frame.i…","x":24,"y":2875,"w":312,"h":65,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":2972,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Easily post versions","x":24,"y":2998,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Automatically stack versions of a sequence or comp in Frame.io, so clients alwa…","x":24,"y":3021,"w":312,"h":65,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"Remote made easy","x":24,"y":3539,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(137, 82, 253)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Collaborate from anywhere.","x":24,"y":3562,"w":312,"h":69,"fontFamily":"FrameGothic","fontSize":30,"lineHeight":34.5,"fontWeight":"600","letterSpacing":-0.9,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Centralize media, project files, and feedback, making it easier to work with re…","x":24,"y":3643,"w":312,"h":97,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":4},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":0,"y":3139,"w":360,"h":601,"fit":"cover","shape":{"pos":"50% 50%","mask":true,"by":[360,1073]},"natural":[360,480],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/5cea347ce6e3adf2aa75a8eb9f74d9ca2b247829-5760x3276.png?rect=1652,0,2457,3276&w=750&h=1000&q=70&auto=format"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":3740,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Camera to Cloud","x":24,"y":3766,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Quickly upload footage and images from your camera to editing tools like Adobe …","x":24,"y":3789,"w":312,"h":65,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":3886,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Organize everything","x":24,"y":3912,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Flexible metadata lets you tag, sort, and group assets by assignee, due date, n…","x":24,"y":3936,"w":312,"h":87,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":4},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":4055,"w":18,"h":18,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h6","role":"h6","text":"Keep clients updated","x":24,"y":4081,"w":312,"h":20,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Notify clients in real-time so they can view dailies or work-in-progress right …","x":24,"y":4104,"w":312,"h":65,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(234, 234, 255, 0.5)","lines":3},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Additional features","x":24,"y":4254,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(137, 82, 253)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"But wait, there’s more…","x":24,"y":4276,"w":312,"h":35,"fontFamily":"FrameGothic","fontSize":30,"lineHeight":34.5,"fontWeight":"600","letterSpacing":-0.9,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"In addition to the features included with Frame.io for Creative Cloud, you’ll g…","x":24,"y":4323,"w":312,"h":243,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":10},
+  {"section":4,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Do more with a Team plan","x":24,"y":4614,"w":312,"h":24,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":23.94,"fontWeight":"600","letterSpacing":-0.09,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Get access to custom metadata to build workflows that fit any creative process,…","x":24,"y":4644,"w":312,"h":131,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":6},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":25,"y":5132,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=256&h=328&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":220,"y":5132,"w":66,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,239],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=256&h=64000&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":5132,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=256&h=327&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":4814,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,131],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=256&h=275&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":5024,"w":195,"h":108,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[93,0],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=256&h=1&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":24,"y":4814,"w":312,"h":391,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[312,351]},"natural":[253,285],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/dc3d0cd29626902cc7493917d91c1f28e2749eca-528x594.png?w=750&h=844&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"text","tag":"h5","role":"h5","text":"More storage and more users","x":24,"y":5290,"w":312,"h":24,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":23.94,"fontWeight":"600","letterSpacing":-0.09,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Life’s easier when projects and team members are all in one place. The Frame.io…","x":24,"y":5320,"w":312,"h":109,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":5},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":25,"y":5786,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=256&h=328&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":220,"y":5786,"w":66,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,239],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=256&h=64000&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":5786,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=256&h=327&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":5468,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,131],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=256&h=275&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":5678,"w":195,"h":108,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[93,0],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=256&h=1&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":24,"y":5468,"w":312,"h":391,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[312,351]},"natural":[253,285],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d2210d891d52ad696eaa760c7aa249bae5152fb9-528x594.png?w=750&h=844&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Industry-leading security & compliance","x":24,"y":5944,"w":312,"h":48,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":23.94,"fontWeight":"600","letterSpacing":-0.09,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Frame.io is designed and certified to meet industry privacy and security standa…","x":24,"y":5998,"w":312,"h":109,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":21.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":5},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":25,"y":6464,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=256&h=328&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":220,"y":6464,"w":66,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,239],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=256&h=64000&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":6464,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=256&h=327&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":6146,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,131],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=256&h=275&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":286,"y":6356,"w":195,"h":108,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[93,0],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=256&h=1&q=80&auto=format&fit=max"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":24,"y":6146,"w":312,"h":391,"fit":"cover","shape":{"pos":"50% 50%","r":"10px","by":[312,351]},"natural":[253,285],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/108f51ef93a6ae8415dd9970e911fc7776724983-528x594.png?w=750&h=844&q=80&auto=format&fit=max"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Frequently asked questions","x":24,"y":6622,"w":312,"h":29,"fontFamily":"FrameGothic","fontSize":24,"lineHeight":28.8,"fontWeight":"600","letterSpacing":-0.36,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"What is Frame.io for Adobe Creative Cloud?","x":24,"y":6683,"w":312,"h":39,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":6694,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"What’s included in Frame.io for Creative Cloud?","x":24,"y":6787,"w":312,"h":39,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":6798,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"How do I begin using Frame.io for Creative Cloud?","x":24,"y":6891,"w":312,"h":39,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":6902,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"I have an existing Frame.io Account. Can I log in with my Adobe ID to use this …","x":24,"y":6995,"w":312,"h":59,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":3},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":7016,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"Am I charged when I sign in to Frame.io with my Adobe ID?","x":24,"y":7118,"w":312,"h":39,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":7130,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"What Creative Cloud accounts include a Frame.io account?","x":24,"y":7222,"w":312,"h":39,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":7234,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"Do I need to update Premiere to get started?","x":24,"y":7326,"w":312,"h":39,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":19.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":320,"y":7338,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":6,"region":"main","kind":"text","tag":"span","role":null,"text":"Customer stories","x":24,"y":7482,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"left","color":"rgb(137, 82, 253)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"The best creators rely on Frame.io","x":24,"y":7505,"w":312,"h":69,"fontFamily":"FrameGothic","fontSize":30,"lineHeight":34.5,"fontWeight":"600","letterSpacing":-0.9,"textTransform":"none","textAlign":"left","color":"rgb(252, 252, 252)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Insights from some of the most respected creators in the industry.","x":24,"y":7586,"w":312,"h":49,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"left","color":"rgba(234, 234, 255, 0.5)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":1,"y":8052,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/36d11ff293608f88b5224a50f80c25db768f370a-390x500.png?w=256&h=328&q=80&auto=format&fit=max","href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":196,"y":8052,"w":109,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[0,239],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/7c771fbba0c494be5706c341fa8c64f8b3fbcd64-2x500.png?w=256&h=64000&q=80&auto=format&fit=max","href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":305,"y":8052,"w":195,"h":250,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,156],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/0f8956cbcb6b1884336786bb240a9b59a340c915-391x500.png?w=256&h=327&q=80&auto=format&fit=max","href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":305,"y":7682,"w":195,"h":210,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[122,131],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/3121d6999a46b21e34d055d2d1eca0522b136846-391x420.png?w=256&h=275&q=80&auto=format&fit=max","href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":305,"y":7892,"w":195,"h":160,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[93,0],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/d7b74e9e64496ca8c42dc61e7d95859b2087120b-390x2.png?w=256&h=1&q=80&auto=format&fit=max","href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":0,"y":7682,"w":360,"h":440,"fit":"cover","shape":{"pos":"50% 46.988%","r":"10px","by":[360,400]},"natural":[360,269],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/f6c6609c01c4d945503edd7449ffcabde3926d45-1280x960.jpg?fp-x=0.5&fp-y=0.4698797487745095&w=750&h=563&q=80&fit=max&crop=focalpoint&auto=format","href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":7730,"w":146,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Learn How Frame.io Helped Filmmaker David Lowery Create a Modern Classic From A…","x":24,"y":7852,"w":312,"h":144,"fontFamily":"FrameGothic","fontSize":24,"lineHeight":28.8,"fontWeight":"600","letterSpacing":-0.36,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":5,"href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"text","tag":"span","role":"link","text":"Learn More","x":24,"y":8020,"w":77,"h":14,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":14,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1,"href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":114,"y":8024,"w":4,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/case-studies/the-green-knight"},
+  {"section":6,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ready to use Frame.io for Adobe Creative Cloud?","x":24,"y":8242,"w":312,"h":58,"fontFamily":"FrameGothic","fontSize":24,"lineHeight":28.8,"fontWeight":"600","letterSpacing":-0.36,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Sign in with your Adobe ID to start collaborating today.","x":24,"y":8312,"w":312,"h":49,"fontFamily":"FrameGothic","fontSize":18,"lineHeight":24.3,"fontWeight":"400","letterSpacing":0.45,"textTransform":"none","textAlign":"center","color":"rgba(234, 234, 255, 0.5)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Sign in with Adobe","x":93,"y":8385,"w":173,"h":38,"fontFamily":"FrameGothic","fontSize":14,"lineHeight":13.44,"fontWeight":"600","letterSpacing":0.14,"textTransform":"none","textAlign":"center","color":"rgb(252, 252, 252)","lines":1,"href":"https://accounts.frame.io/welcome"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":-420,"y":8582,"w":1200,"h":600,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[360,180],"src":"https://cdn.sanity.io/images/s6lu43cv/production-v4/9a5e2fb85a6531e42d48f691cb9c636117bc22a7-2000x1000.jpg?w=750&h=375&q=30&auto=format&fit=max"},
+  {"section":6,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":-420,"y":8582,"w":1200,"h":600,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,960],"src":"blob:https://frame.io/70854808-f57a-4b91-a752-fc00506ec0b4"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":8852,"w":30,"h":34,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/home"},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Features","x":24,"y":8934,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Workflow Management","x":24,"y":8961,"w":174,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/workflow-management"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"File Management","x":24,"y":8996,"w":132,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/file-management"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Share & Present","x":24,"y":9031,"w":124,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/present"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Review & Approval","x":24,"y":9065,"w":142,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/review-and-approval"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"iOS & iPad","x":24,"y":9100,"w":85,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/ios-ipad"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Camera to Cloud","x":24,"y":9135,"w":132,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/features/c2c"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Transfer","x":24,"y":9170,"w":69,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/transfer"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Integrations","x":24,"y":9204,"w":95,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/integrations"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Security","x":24,"y":9239,"w":59,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/security"},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Resources","x":24,"y":9306,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blog","x":24,"y":9333,"w":44,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://blog.frame.io/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Stories","x":24,"y":9367,"w":135,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/customers"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Frame.io Live","x":24,"y":9402,"w":105,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/live"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"What's New","x":24,"y":9437,"w":93,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/whats-new"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Support","x":24,"y":9472,"w":69,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://help.frame.io/en/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Resource Hub","x":24,"y":9506,"w":110,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/resources"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Developers","x":24,"y":9541,"w":91,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://developer.adobe.com/frameio/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Status","x":24,"y":9576,"w":46,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"https://status.frame.io/"},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Enterprise","x":24,"y":9643,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Overview","x":24,"y":9669,"w":78,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Agencies","x":24,"y":9704,"w":76,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/agencies"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Brands","x":24,"y":9739,"w":61,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/brands"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Media & Entertainment","x":24,"y":9774,"w":160,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/media-and-entertainment"},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Use cases","x":24,"y":9840,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Video","x":24,"y":9867,"w":52,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/video-workflows"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Photo","x":24,"y":9902,"w":54,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/photo-workflows"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Marketing Campaign","x":24,"y":9937,"w":146,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/enterprise/campaign-workflows"},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Company","x":24,"y":10004,"w":312,"h":11,"fontFamily":"NeueMachinaInktrap","fontSize":12,"lineHeight":10.8,"fontWeight":"400","letterSpacing":0.72,"textTransform":"uppercase","textAlign":"start","color":"rgba(233, 233, 255, 0.7)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"button","role":"button","text":"Talk with Sales","x":24,"y":10030,"w":113,"h":31,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 248)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":24,"y":10061,"w":68,"h":35,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/careers"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":24,"y":10096,"w":80,"h":19,"fontFamily":"FrameGothic","fontSize":15,"lineHeight":18.75,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/contact"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":10205,"w":19,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.adobe.com"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":null,"text":"© 2025 Adobe Inc. All rights reserved.","x":55,"y":10207,"w":174,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms","x":24,"y":10233,"w":29,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/terms"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":24,"y":10261,"w":35,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/privacy"},
+  {"section":7,"region":"footer","kind":"control","tag":"button","role":"button","text":"Cookie preferences","x":24,"y":10289,"w":312,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do not sell or share my personal information","x":24,"y":10317,"w":203,"h":12,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 252, 252)","lines":1,"href":"/privacy#my-personal-information"},
+  {"section":7,"region":"footer","kind":"control","tag":"button","role":"button","text":"English (US)","x":24,"y":10345,"w":114,"h":32,"fontFamily":"FrameGothic","fontSize":10,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(106, 107, 131)","lines":1},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"button","text":"","x":32,"y":10353,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"button","text":"","x":120,"y":10356,"w":10,"h":10,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":10401,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/frame_io"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":50,"y":10401,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.youtube.com/c/Frameioapp"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":76,"y":10401,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/frameioapp/"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":102,"y":10401,"w":16,"h":17,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.twitter.com/frame_io"}
+ ]
+}

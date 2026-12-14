@@ -35,12 +35,27 @@
     import { sampleRUM } from '/scripts/aem.js';
     sampleRUM('404', { source: document.referrer });
   </script>
+  <link rel="stylesheet" href="/styles/tokens.css">
   <link rel="stylesheet" href="/styles/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <style>
     main.error {
-      min-height: calc(100vh - var(--nav-height));
+      min-height: 100vh;
       display: flex;
       align-items: center;
+      padding: calc(var(--nav-height) + var(--banner-height)) var(--grid-margin) 4.8rem;
+    }
+
+    main.error .section {
+      display: grid;
+      gap: 2.4rem;
+      width: 100%;
+    }
+
+    main.error .error-message {
+      font-size: 3rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
     }
 
     main.error .error-number {
@@ -48,7 +63,8 @@
     }
 
     main.error .error-number text {
-      font-family: monospace;
+      font-family: var(--font-secondary);
+      fill: currentcolor;
     }
   </style>
   <link rel="stylesheet" href="/styles/lazy-styles.css">

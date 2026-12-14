@@ -1,0 +1,19 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-faq",
+  "title": "Candidate faq",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "items-question",
+      "type": "text"
+    },
+    {
+      "name": "items-answer",
+      "type": "richtext"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frame.io/pricing",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/pricing",
+    "capturedAt": "2026-12-10T17:49:26.930Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 5.45,
+    "variableRows": 1156,
+    "maskArg": "0:128,1612:76,1872:36,8092:916"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/pricing/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "at": "2026-12-10T17:51:05.549Z"
+}

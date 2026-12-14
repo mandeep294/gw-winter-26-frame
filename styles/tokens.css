@@ -1,0 +1,102 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --font-main: framegothic, "FrameGothic Fallback", sans-serif;
+  --font-secondary: neuemachinainktrap, "NeueMachinaInktrap Fallback", monospace;
+  --color-grey-100: #fcfcfc;
+  --color-grey-97: #f5f5f8;
+  --color-grey-95: #f0f0f7;
+  --color-grey-90: #dedfee;
+  --color-grey-88: #d5d6ea;
+  --color-grey-80: #c1c2d9;
+  --color-grey-70: #a3a4bf;
+  --color-grey-60: #81859f;
+  --color-grey-50: #6a6b83;
+  --color-grey-05: #0d0d18;
+  --color-grey-00: #000000;
+  --color-iris: #8952fd;
+  --color-cobalt: #5b53ff;
+  --color-sky: #6199f6;
+  --color-slate: #4f5167;
+  --color-alpha-light-5: rgb(157 157 255 / 5%);
+  --color-alpha-light-10: rgb(189 189 244 / 10%);
+  --color-alpha-light-20: rgb(209 209 251 / 20%);
+  --color-alpha-light-30: rgb(220 220 255 / 30%);
+  --color-alpha-light-50: rgb(234 234 255 / 50%);
+  --color-alpha-light-60: rgb(234 234 255 / 60%);
+  --color-alpha-light-70: rgb(233 233 255 / 70%);
+  --color-alpha-dark-30: rgb(13 13 24 / 30%);
+  --color-alpha-dark-80: rgb(13 13 24 / 80%);
+  --color-accent: var(--color-iris);
+  --background-color: #000000;
+  --overlay-heavy: linear-gradient(0deg, rgb(0 0 0 / 20%), rgb(0 0 0 / 20%)), linear-gradient(180deg, rgb(0 0 0 / 0%) 50%, #000), linear-gradient(7.96deg, #000 14.71%, rgb(0 0 0 / 0%) 78.17%);
+  --overlay-medium: linear-gradient(0deg, rgb(0 0 0 / 20%), rgb(0 0 0 / 20%)), linear-gradient(18.61deg, rgb(0 0 0 / 67.2%) 21.85%, rgb(0 0 0 / 0%) 73.55%);
+  --overlay-light: linear-gradient(0deg, rgb(0 0 0 / 20%), rgb(0 0 0 / 20%)), linear-gradient(18.61deg, rgb(0 0 0 / 50.4%) 21.85%, rgb(0 0 0 / 0%) 73.55%);
+  --footer-background-glow: radial-gradient(47.08% 45.75% at 50% 50%, #4e55a8 0%, rgb(69 82 158 / 91%) 33.36%, rgb(72 42 105 / 0%) 100%);
+  --ease-basic-butter: cubic-bezier(0.42, 0, 0.28, 0.99);
+  --ease-out: cubic-bezier(0.28, 0.44, 0.49, 1);
+  --ease-micro-bounce: cubic-bezier(0, 0.44, 0.6, 1);
+  --grid-cols: 4;
+  --grid-gutter: 12px;
+  --grid-margin: 2.4rem;
+  --grid-max: 41rem;
+  --grid-margin-computed: max(var(--grid-margin), (100vw - var(--grid-max)) / 2);
+  --nav-height: 7.2rem;
+  --banner-height: 3.6rem;
+  --button-height: 3.775rem;
+  --corner-radius: 20px;
+  --parallax-start-y: 0px;
+  --glass-border: 0.4rem;
+  --bottom-mask: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" rx="2rem" ry="2rem" fill="black" /><rect width="100%" height="calc(100% - 2rem)" y="0" fill="black" /></svg>');
+  --top-mask: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" rx="2rem" ry="2rem" fill="black" /><rect width="100%" height="100%" y="2rem" fill="black" /></svg>');
+  --mask-rounded: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" rx="2rem" ry="2rem" fill="black" /></svg>');
+  --mask-3px: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" rx="0.3rem" ry="0.3rem" fill="black" /></svg>');
+  --mask-5px: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" rx="0.5rem" ry="0.5rem" fill="black" /></svg>');
+}
+
+@media (width >= 430px) {
+  :root {
+    --grid-max: 100vw;
+    --grid-margin: 3.2rem;
+  }
+}
+
+@media (width >= 600px) {
+  :root {
+    --grid-margin: 4rem;
+    --grid-max: 52rem;
+  }
+}
+
+@media (width >= 768px) {
+  :root {
+    --grid-cols: 12;
+    --grid-gutter: 16px;
+    --grid-margin: 7.2rem;
+    --grid-max: 100vw;
+    --nav-height: 8rem;
+    --button-height: 3.975rem;
+    --parallax-start-y: 19.2rem;
+    --glass-border: 0.6rem;
+  }
+}
+
+@media (width >= 960px) {
+  :root {
+    --grid-margin: 9.8rem;
+  }
+}
+
+@media (width >= 1240px) {
+  :root {
+    --grid-max: 108rem;
+    --grid-gutter: 24px;
+    --parallax-start-y: 24.8rem;
+  }
+}
+
+@media (width >= 1921px) {
+  :root {
+    --grid-max: 112rem;
+  }
+}

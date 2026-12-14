@@ -1,0 +1,120 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-10T17:40:02.149Z",
+  "url": "https://frame.io/creative-management-platform",
+  "width": 2560,
+  "vh": 900,
+  "height": 10373,
+  "settle": true,
+  "chunks": 12,
+  "fontsFailed": [
+    "FrameGothic Fallback"
+  ],
+  "deadFaces": [
+    "framegothic fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 10,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 8,
+    "intervals": 3,
+    "chains": 5,
+    "delays": [
+      4000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 10373,
+    "pct": 0.96,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    10373,
+    10373
+  ],
+  "noiseFloor": 0.96,
+  "heightSpread": 0,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 1692,
+      "h": 96,
+      "pct": 1
+    },
+    {
+      "y": 3032,
+      "h": 36,
+      "pct": 0.6
+    },
+    {
+      "y": 3092,
+      "h": 96,
+      "pct": 1.6
+    },
+    {
+      "y": 4332,
+      "h": 176,
+      "pct": 2.8
+    },
+    {
+      "y": 5072,
+      "h": 36,
+      "pct": 0.8
+    },
+    {
+      "y": 5672,
+      "h": 76,
+      "pct": 2.2
+    },
+    {
+      "y": 5872,
+      "h": 56,
+      "pct": 1.7
+    },
+    {
+      "y": 6792,
+      "h": 116,
+      "pct": 1.8
+    },
+    {
+      "y": 7472,
+      "h": 636,
+      "pct": 15.4
+    },
+    {
+      "y": 9112,
+      "h": 256,
+      "pct": 24.7
+    }
+  ],
+  "variableShare": 15.23,
+  "maskArg": "1692:96,3032:36,3092:96,4332:176,5072:36,5672:76,5872:56,6792:116,7472:636,9112:256",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-10T17:41:37.557Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

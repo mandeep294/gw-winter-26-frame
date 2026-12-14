@@ -1,0 +1,223 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T07:53:54.286Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frame.io/creative-cloud",
+      "http://localhost:8791/creative-cloud-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frame.io/creative-cloud",
+    "http://localhost:8791/creative-cloud-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#page-wrapper",
+      "isBody": false,
+      "leaves": 66,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 2000,
+        "via": "other",
+        "selector": "div > section.PageSection_default__0Qk13 > div.PageSection_pageSection__8v9It > div.Video_wrapper__powM1.page_footerVideo__5M22d",
+        "tier": 4,
+        "share": 0,
+        "section": 6,
+        "w1": 1400,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 4,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 5,
+        "selector": "#page-wrapper > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 6,
+        "selector": "#page-wrapper > div",
+        "px": 2000,
+        "capSelector": "div > section.PageSection_default__0Qk13 > div.PageSection_pageSection__8v9It > div.Video_wrapper__powM1.page_footerVideo__5M22d"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 2000,
+    "contentFrom": "module",
+    "maxCap": 2000,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 371
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#page-wrapper",
+      "isBody": false,
+      "leaves": 66,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 2000,
+        "via": "other",
+        "selector": "section.page-section.page-section--pad-top-half > div.page-section__inner > article.book-end.module > div.footer-video",
+        "tier": 4,
+        "share": 0,
+        "section": 6,
+        "w1": 1400,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#page-wrapper > section.page-section.page-section--rounded-bottom",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#page-wrapper > section.page-section.page-section--overlap-top",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#page-wrapper > section.page-section.page-section--pad-top-half",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#page-wrapper > section.page-section.page-section--covering",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 4,
+        "selector": "#page-wrapper > section.page-section.page-section--pad-top-half",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 5,
+        "selector": "#page-wrapper > section.page-section.page-section--pad-top-half",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 6,
+        "selector": "#page-wrapper > section.page-section.page-section--pad-top-half",
+        "px": 2000,
+        "capSelector": "section.page-section.page-section--pad-top-half > div.page-section__inner > article.book-end.module > div.footer-video"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 2000,
+    "contentFrom": "module",
+    "maxCap": 2000,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 307
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 2000px = build 2000px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/7",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/7",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/7",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/7",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/7",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/7",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 7/7",
+        "detail": "2000px = 2000px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/creative-cloud-2560/cap-iter.json"
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "pricing-table",
+  "title": "Pricing table (source PricingTable_*)",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    { "part": "header", "selector": ".pricing-table-header", "description": "Title, plan columns (768px+) or the plan switcher (phones); sticks while the table scrolls" },
+    { "part": "title", "selector": ".pricing-table-title" },
+    { "part": "plans", "selector": ".pricing-table-plans" },
+    { "part": "switch", "selector": ".pricing-table-switch" },
+    { "part": "category", "selector": ".pricing-table-cat", "description": "Accordion of feature rows, open by default" },
+    { "part": "row", "selector": ".pricing-table-row" },
+    { "part": "notes", "selector": ".pricing-table-disclaimers" },
+    { "part": "cta-bar", "selector": ".pricing-table-sticky-cta", "description": "Phone plan CTA bar on <body>" }
+  ],
+  "properties": [
+    { "name": "title", "type": "text", "required": true, "part": "title", "description": "h2, one-cell row; a <br> shows from 768px" },
+    {
+      "name": "plans",
+      "type": "list",
+      "part": "plans",
+      "description": "One row: an empty first cell, then one cell per plan",
+      "of": [
+        { "name": "name", "type": "text", "required": true },
+        { "name": "price", "type": "text", "required": true },
+        { "name": "cta", "type": "link", "description": "_link_ = glass button" }
+      ]
+    },
+    {
+      "name": "categories",
+      "type": "list",
+      "part": "category",
+      "description": "An h3 one-cell row, then its feature rows",
+      "of": [
+        { "name": "heading", "type": "text", "required": true },
+        { "name": "feature", "type": "text", "required": true, "description": "First cell of a feature row" },
+        { "name": "values", "type": "text", "description": "One cell per plan: text, ✓ (check mark) or — (dash)" }
+      ]
+    },
+    { "name": "notes", "type": "richtext", "part": "notes", "description": "One-cell row of footnote paragraphs" }
+  ]
+}
